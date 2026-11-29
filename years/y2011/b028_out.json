@@ -37,7 +37,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：只查到片名、長度、製作名單，三支影片的劇情與台詞都沒有文字來源（lovethework 卡片只有基本資料、Vimeo 影片頁要驗證、adRuby 只有名單、WARC 那篇講的是 2012 年 HBO GO 上線，未提到這三支片，只用來確認 HBO GO 是什麼），讀稿因此不寫劇情；一句話只能寫到哪一支、誰做的。缺：這支片的劇情文字或逐字稿。圖是影片截圖（有坎城獅子標誌，不是得獎字樣），看不出點子，需本機補圖。已搜爭議：搜「HBO GO Underdog BBDO controversy withdrawn Cannes 2011」，沒有找到這件作品的爭議或撤獎報導（結果出現的 2016 年 BBDO 巴西撤獎是另一件作品）。搜尋摘要未寫入。"
+  "note": "uncertain：只查到片名、長度、製作名單，三支影片的劇情與台詞都沒有文字來源（lovethework 卡片只有基本資料、Vimeo 影片頁要驗證、adRuby 只有名單、WARC 那篇講的是 2012 年 HBO GO 上線，未提到這三支片，只用來確認 HBO GO 是什麼），讀稿因此不寫劇情；一句話只能寫到哪一支、誰做的。缺：這支片的劇情文字或逐字稿。圖是影片截圖（有坎城獅子標誌，不是得獎字樣），看不出點子，需本機補圖。已搜爭議：搜「HBO GO Underdog BBDO controversy withdrawn Cannes 2011」，沒有找到這件作品的爭議或撤獎報導（結果出現的 2016 年 BBDO 巴西撤獎是另一件作品）。搜尋摘要未寫入。 2026-11-29 Opus 驗：再搜 HBO GO Underdog／Hospital／Yacht 劇情：MediaPost、AdsSpot 都被擋（403），Shoot 搜到的是 2012 年另一支 Dog，仍無劇情來源，維持 uncertain。案例板截圖的醫師畫面可能來自 Hospital 那支，待本機看片確認。"
  },
  {
   "id": "ltwm-04928",
@@ -182,9 +182,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "福特 Lobo 皮卡加裝倒車後視鏡頭，海報把車斗拉成彎曲的一圈，繞住站在車尾旁的老太太，點出倒車的視覺死角",
+  "idea_one_liner": "福特 Lobo 皮卡主打倒車鏡頭，海報把車斗拉長彎成一圈，讓車尾繞回車頭前，站在車尾的老太太就在駕駛眼前",
   "brand_display": "福特 Lobo",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銀獅 Outdoor Silver Lion、Press類銅獅 Press Bronze Lion｜代理商：JWT MEXICO, Mexico City\n\n【背景】Lobo 是福特（Ford Motor Company）的皮卡車款，海報右下角寫著「New LOBO with rear view camera」（新 Lobo 配備後視鏡頭）。這件作品由 JWT 墨西哥城製作，官方報名的是 OLD LADY、BOY、DOG 三張，分別得到戶外類銀獅與 Press 類銅獅。\n\n【點子】用畫面把「倒車時車尾後面看不到」這件事誇張地畫出來，再用後視鏡頭解決。這一段是依畫面解讀。\n\n【執行】我看到的是 OLD LADY 這張：從高處俯瞰的停車場，一輛金色皮卡的車頭在左下方，車斗沿著車身往後延伸、彎成一個接近圓形的大弧，一路繞到右邊，尾門停在一位白髮老太太身後；老太太低頭看著手上的東西，腳邊放著一籃蔬菜與牛奶。右下角有 Ford 標誌與上述文字。BOY（男孩）與 DOG（狗）兩張我沒有看到畫面，不描述。創意名單：美術指導 Abraham Navarrete、Leonardo Varela，文案 Leonardo Varela、Jorge Ortega，攝影與 CGI 為 Garrigosa Studio。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/rear-view\nhttps://www.lovethework.com/en/work/entries/old-lady-90879",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銀獅 Outdoor Silver Lion、Press類銅獅 Press Bronze Lion｜代理商：JWT MEXICO, Mexico City\n\n【背景】Lobo 是福特（Ford Motor Company）的皮卡車款，海報右下角寫著「New LOBO with rear view camera」（新 Lobo 配備後視鏡頭）。這件作品由 JWT 墨西哥城製作，官方報名的是 OLD LADY、BOY、DOG 三張，分別得到戶外類銀獅與 Press 類銅獅。\n\n【點子】把車斗拉長、彎成一圈，讓車尾繞回到車頭前面：有了後視鏡頭，車尾後方的狀況就像擺在駕駛眼前一樣。這一段是依畫面與「rear view camera」字樣解讀。\n\n【執行】我看到的是 OLD LADY 這張：從高處俯瞰的停車場，一輛金色皮卡的車頭在左下方，車斗沿著車身往後延伸、彎成一個接近圓形的大弧，一路繞回車頭右前方，尾門停在一位白髮老太太身後，老太太就站在車頭與車尾之間；老太太低頭看著手上的東西，腳邊放著一籃蔬菜與牛奶。右下角有 Ford 標誌與上述文字。BOY（男孩）與 DOG（狗）兩張我沒有看到畫面，不描述。創意名單：美術指導 Abraham Navarrete、Leonardo Varela，文案 Leonardo Varela、Jorge Ortega，攝影與 CGI 為 Garrigosa Studio。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/rear-view\nhttps://www.lovethework.com/en/work/entries/old-lady-90879",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銀獅, Silver Lion, Press 類, Press, 銅獅, Bronze Lion, 汽車類, Cars, Cars & Automotive Services, 福特, Ford, Ford Motor Company, Lobo, 皮卡, Pickup Truck, 卡車, JWT, JWT MEXICO, 倒車, 後視鏡頭, Rear View Camera, 倒車影像, 視覺死角, ⭐海報, Poster, 平面廣告, 戶外廣告, CGI, 修圖, 俯瞰, 停車場, 老太太, 誇張, 墨西哥, Mexico, 墨西哥城, Mexico City",
   "category": "行銷案例",
   "references": [
@@ -196,7 +196,8 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明：Ads of the World 與 lovethework 只有名單與類別。點子是看畫面與「rear view camera」字樣推斷。只看到 OLD LADY 一張，BOY、DOG 未看到畫面。注意：in 檔 ltw_card_urls 的 dog-263565 打開是 Monday Bangkok 的助聽器作品，不是這件，未採用；old-lady-90879 是福特墨西哥的卡片，已採用。Trend Hunter 打不開（403），搜尋摘要有標語說法但未寫入。已搜爭議：搜「Ford Lobo JWT Mexico rear view camera Cannes 2011 scam ad controversy fake」，沒有找到這件的爭議（結果出現的 2013 年 JWT 印度 Figo 假廣告是另一件）。"
+  "note": "依作品畫面解讀，無文字說明：Ads of the World 與 lovethework 只有名單與類別。點子是看畫面與「rear view camera」字樣推斷。只看到 OLD LADY 一張，BOY、DOG 未看到畫面。注意：in 檔 ltw_card_urls 的 dog-263565 打開是 Monday Bangkok 的助聽器作品，不是這件，未採用；old-lady-90879 是福特墨西哥的卡片，已採用。Trend Hunter 打不開（403），搜尋摘要有標語說法但未寫入。已搜爭議：搜「Ford Lobo JWT Mexico rear view camera Cannes 2011 scam ad controversy fake」，沒有找到這件的爭議（結果出現的 2013 年 JWT 印度 Figo 假廣告是另一件）。 2026-11-29 Opus 驗：看過 OLD LADY 圖：車斗繞一圈讓車尾回到車頭前，原一句話「繞住老太太、點出死角」與畫面不合，一句話與【點子】改寫（仍屬依畫面解讀）。",
+  "idea_one_liner_r0": "福特 Lobo 皮卡加裝倒車後視鏡頭，海報把車斗拉成彎曲的一圈，繞住站在車尾旁的老太太，點出倒車的視覺死角"
  },
  {
   "id": "ltwm-04930",
@@ -265,9 +266,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "南非保育團體 EWT 把統計數字換成臉：海報排出 91 張照片，寫著這是地球上僅存的河兔",
+  "idea_one_liner": "南非保育團體 EWT 把僅存的 91 隻河兔照片排成方格，寫「你看到的是地球上每一隻河兔」",
   "brand_display": "瀕危野生動物信託",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銀獅 Outdoor Silver Lion、Press類銀獅 Press Silver Lion｜代理商：TBWA\\HUNT\\LASCARIS JOHANNESBURG\n\n【背景】Endangered Wildlife Trust（EWT，瀕危野生動物信託）是南非的野生動物保育團體，這組廣告是為它的 Wild Dog Protection Programme（野犬保護計畫）做的，由約翰尼斯堡的 TBWA\\Hunt\\Lascaris 製作。官方報名分兩個類別：Press 類與戶外類，作品名包括 WILD DOG、DUGONG、RIVERINE RABBIT、WATTLED CRANE、NORTHERN WHITE RHINO。\n\n【洞察】D&AD 的作品說明提到：EWT 發現大家對它公布的保育統計數字已經麻木，不再有反應，而保育需要的經費因此受影響；說明裡的洞察是「每一個統計數字背後，都是一隻活生生的動物」。\n\n【點子】讓數字長出臉：把每個統計數字對應到一隻真正的動物。\n\n【執行】我看到的是 RIVERINE RABBIT（河兔）這張：直式海報，大片留白，上方有一塊由小照片排成的方格，一共五排，前四排各 20 張、最後一排 11 張，每張都是一隻野兔。方格下面一行字寫著「You are looking at every riverine rabbit left on the planet.」（你看到的是地球上僅存的每一隻河兔）；右下角寫著「To save the last 91 visit ewt.org.za」，旁邊是 EWT 的紅色腳印標誌。創意名單提到照片來自野生動物攝影師捐贈的圖片。其他動物的海報畫面我沒有看到，不描述。\n\n資料來源：\nhttps://www.dandad.org/work/d-ad-awards-archive/riverine-rabbit\nhttps://dandad.org/awards/professional/2012/outdoor-advertising/19200/the-last-ones-left\nhttps://www.adsoftheworld.com/campaigns/dugong\nhttps://www.lovethework.com/en/work/entries/riverine-rabbit-260375",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銀獅 Outdoor Silver Lion、Press類銀獅 Press Silver Lion｜代理商：TBWA\\HUNT\\LASCARIS JOHANNESBURG\n\n【背景】Endangered Wildlife Trust（EWT，瀕危野生動物信託）是南非的野生動物保育團體，這組廣告是為它的 Wild Dog Protection Programme（野犬保護計畫）做的，由約翰尼斯堡的 TBWA\\Hunt\\Lascaris 製作。官方報名分兩個類別：Press 類與戶外類，作品名包括 WILD DOG、DUGONG、RIVERINE RABBIT、WATTLED CRANE、NORTHERN WHITE RHINO。\n\n【洞察】作品說明提到：EWT 發現大家對它公布的保育統計數字已經麻木，不再有反應，而保育需要的經費因此受影響；說明裡的洞察是「每一個統計數字背後，都是一隻活生生的動物」。\n\n【點子】讓數字長出臉：把每個統計數字對應到一隻真正的動物。\n\n【執行】我看到的是 RIVERINE RABBIT（河兔）這張：直式海報，大片留白，上方有一塊由小照片排成的方格，一共五排，前四排各 20 張、最後一排 11 張，每張都是一隻野兔。方格下面一行字寫著「You are looking at every riverine rabbit left on the planet.」（你看到的是地球上僅存的每一隻河兔）；右下角寫著「To save the last 91 visit ewt.org.za」，旁邊是 EWT 的紅色腳印標誌。創意名單提到照片來自野生動物攝影師捐贈的圖片。其他動物的海報畫面我沒有看到，不描述。\n\n資料來源：\nhttps://www.dandad.org/work/d-ad-awards-archive/riverine-rabbit\nhttps://dandad.org/awards/professional/2012/outdoor-advertising/19200/the-last-ones-left\nhttps://www.adsoftheworld.com/campaigns/dugong\nhttps://www.lovethework.com/en/work/entries/riverine-rabbit-260375",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銀獅, Silver Lion, Press 類, Press, 公共服務與公益類, Public Awareness, 非營利, Fundraising Charities Appeals, Endangered Wildlife Trust, EWT, 瀕危野生動物信託, 保育, 野生動物保育, 瀕危動物, Endangered Species, 河兔, Riverine Rabbit, 野犬, Wild Dog, 儒艮, Dugong, 白犀牛, Northern White Rhino, 冠藍鶴, Wattled Crane, TBWA, TBWA\\HUNT\\LASCARIS, ⭐海報, Poster, 平面廣告, 戶外廣告, 攝影, 照片, 數字, 統計, 留白, 南非, South Africa, 約翰尼斯堡, Johannesburg",
   "category": "行銷案例",
   "references": [
@@ -281,7 +282,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "洞察與點子來自 D&AD 的「The Last Ones Left」說明；該頁是 2012 年 D&AD 的同組作品，說明未逐一描述海報，海報畫面與文字是看案例板。只看到 RIVERINE RABBIT 一張。讀稿的 91 是海報上寫的數字與方格張數。已搜爭議：搜「Endangered Wildlife Trust TBWA Hunt Lascaris Cannes 2011 posters controversy scam withdrawn」，沒有找到這組作品的爭議或撤獎報導。"
+  "note": "洞察與點子來自 D&AD 的「The Last Ones Left」說明；該頁是 2012 年 D&AD 的同組作品，說明未逐一描述海報，海報畫面與文字是看案例板。只看到 RIVERINE RABBIT 一張。讀稿的 91 是海報上寫的數字與方格張數。已搜爭議：搜「Endangered Wildlife Trust TBWA Hunt Lascaris Cannes 2011 posters controversy scam withdrawn」，沒有找到這組作品的爭議或撤獎報導。 2026-11-29 Opus 驗：【洞察】句的「D&AD」字樣被程式當成他獎，改成「作品說明」（來源網址保留）；事實抽查：D&AD The Last Ones Left 頁確有「統計數字容易被忽略」「每個數字背後都是一隻活生生的動物」「put faces to the figures」與募款目的，相符；案例板 91 張、標語都對。一句話改成直接講做法。",
+  "idea_one_liner_r0": "南非保育團體 EWT 把統計數字換成臉：海報排出 91 張照片，寫著這是地球上僅存的河兔"
  },
  {
   "id": "ltwm-04932",
@@ -319,7 +321,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：Ads of the World 與 lovethework 只有名單與類別，沒有創意說明；點子只能看畫面判斷，看不出「誰的戰爭」（是承受經期不適的人，還是身邊的人）也看不出三張的差別，所以一句話只寫看得到的。缺：官方或報導的創意說明，及 HERO-FRAN／MARCE 兩張畫面。搜尋時看到 Kitadol 另一支維京人電視廣告的報導（Adweek），是不同作品，未採用；同品牌別支廣告的爭議不算。已搜爭議：搜「Kitadol Y&R Santiago Hero medals Cannes 2011 controversy scam ad sexist」，沒有找到這組平面作品的爭議或撤獎報導。"
+  "note": "uncertain：Ads of the World 與 lovethework 只有名單與類別，沒有創意說明；點子只能看畫面判斷，看不出「誰的戰爭」（是承受經期不適的人，還是身邊的人）也看不出三張的差別，所以一句話只寫看得到的。缺：官方或報導的創意說明，及 HERO-FRAN／MARCE 兩張畫面。搜尋時看到 Kitadol 另一支維京人電視廣告的報導（Adweek），是不同作品，未採用；同品牌別支廣告的爭議不算。已搜爭議：搜「Kitadol Y&R Santiago Hero medals Cannes 2011 controversy scam ad sexist」，沒有找到這組平面作品的爭議或撤獎報導。 2026-11-29 Opus 驗：看過圖，描述相符；仍缺創意說明與另兩張圖，維持 uncertain。"
  },
  {
   "id": "ltwm-05213",

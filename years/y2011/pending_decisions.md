@@ -68,3 +68,12 @@
 - 參考：b025 04894 三個獎名（Greenbacks for Greenback／Never Settle for Less）是同一波活動，合成一筆；04897 只寫 CAN 一張、04896 RENFE 只寫綠色版；b024 BIG NOSE 影片版找不到文字說明；官方名與 in 檔標題不同（MARIO GALAXY 2、SPARK HOPE MATCHBOOK、SPREAD THE TED、STREET ART VIEW、ONLINE SCAMS TAKEN OFFLINE）；b026 04902 代理商 ONEVOICE（官方）／DDB UK；04910 D&AD 名 Rugby Tunnel；04911 F**K TREE 只靠案例板。
 - 圖不理想：沒圖 b025 04894；太小 b026 04907（480×360）；看不出點子 b025 04891、04900。待本機補。
 - 重複 0、撤獎 0。
+
+## 2026-11-30 雲端第 1 輪：b027–b030
+- 重複候選 1：b029 ltwm-04944 NATIONAL ANTHEM（影片類銀獅）與 ltwm-04945 DIESEL ISLAND（Cyber 攝影銅獅）是同一個 Diesel Island 點子；驗收員建議留 04944，04945 改重複、same_as 04944、獎項併過去（decision 沒改，待本機決定）。
+- 待核對 1：b029 04944 官方代理商欄只寫「Buenos Aires」，疑似被截斷；04945 官方代理商 Stink Digital、Ads of the World 寫 Santo。
+- 仍 uncertain 7：b027 04926 PROPOSAL PART 2（Triss，缺劇情、沒圖；官方同一筆含 PROPOSAL 與 PROPOSAL 2，合一件正確）；b028 04938 UNDERDOG（HBO GO，缺劇情）、04932 Kitadol（缺說明與另兩張圖）；b029 04940 Lukafe（缺說明）、04944、04945（無文字說明）；b030 05103 Carlos（缺網站玩法）、05125 Tennis（缺劇情）。
+- 驗收員補強：b029 04947 Saridon、b030 04952 Onida、04951 Oishi 看圖確認點子、拿掉 uncertain；b030 04957 Nomad 找到另兩張圖證實做法；b028 04934 福特 Lobo 一句話依畫面改寫；b027 04922 確認導演森本晃司。
+- 參考：b027 04917 CONCERT MILK 兩筆報名、05015 CENSORSHIP 三款都合成一件；b028 04934 in 檔 ltw_card dog-263565 是別件作品；b030 Tennis 官方代理商 DIAVIVA（製作公司）、Ads of the World 寫 JWT Milan；b030 Oishi、Citric 品牌欄照官方。
+- 圖不理想：沒圖 b027 04926；太小 b027 04922、b029 04949、b030 05125；b029 04945 用同系列別支圖板、04944 用 YouTube 縮圖；b030 05103 用 Vimeo 縮圖（可能過期）。待本機補。
+- 【爭議】0、撤獎 0。
