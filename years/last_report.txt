@@ -1,9 +1,10 @@
-*坎城雲端寫稿｜2011 第 4 輪（11/29 14:30）*
-• 這輪寫完並驗收：2011 b020–b026，共 7 批 70 件（收 69、不收 1）
-• 這輪寫到的作品（舉 5 件）：Levi's〈Rear View Girls〉、Snickers〈Focus Group〉、TV3〈Team Hoyt〉、Braun〈Hairmoticons〉、Lurpak〈Kitchen Odyssey〉
-• 2011 進度：已完成 26／52 批，剩 26 批
-• 待決新增：11 件（漏收候選 1：Snickers Lawn Game 同系列 Teen Driver／Flag；爭議確認 2：Levi's Rear View Girls 偽素人上線、Fake It All 用真人名義建假臉書，驗收員都建議不加；不收待決 1：Countdown Orchestra 查不到得獎；仍 uncertain 7，多為缺影片劇情或廣播缺音檔）
+*坎城雲端寫稿｜2011 第 5 輪（11/30 02:33）*
+• 這輪寫完並驗收：2011 b027–b033，共 7 批 70 件（全收）
+• 這輪寫到的作品（舉 5 件）：Reporters Without Borders〈Censorship Tells the Wrong Story〉、AT&T〈The Last Text〉、Tropicana〈Billboard Powered by Oranges〉、Gatorade〈Replay Season 2 & 3〉、FC St. Pauli〈The Anti Box〉
+• 2011 進度：已完成 33／52 批，剩 19 批
+• 待決新增：16 件（重複候選 1：Diesel Island 影片與網站兩筆；待核對 1：Diesel 代理商欄疑似被截斷；仍 uncertain 14，多為缺影片劇情，另有 4 件廣播缺劇本要轉寫音檔）；爭議 0、撤獎 0
 • 問題：
-  • 一位驗收員自報誤跑一次只讀不改的 git 查詢，違反「不碰 git」，沒改到任何檔；另一位寫手同樣誤打一次，被系統擋下；程式檢查沒掃到刪檔或自加標頭
-  • 多個參考網站擋爬蟲或連不上（adsspot、AdForum、Behance、Vimeo、Clios 等），1 件沒圖、約 10 張圖偏小或看不出點子，待本機補
-• 預計：照一天 14 批，2011 剩下約 2 天寫完（12/01 左右），隊伍裡沒有更早的年份，接著等本機做前置
+  • 多個參考網站擋爬蟲或連不上（adsspot、AdForum、Behance、Trend Hunter、Ads of the World 舊網址等），6 件沒圖、約 7 張圖偏小或看不出點子，待本機補
+  • 開工時雲端的本機分支是舊的，已重新對齊 GitHub 最新版（沒有強制覆蓋），不影響資料
+  • 程式檢查沒掃到刪檔或自加標頭，寫手和驗收員也都沒違規
+• 預計：照一天 14 批，2011 剩下約 1.5 天寫完（12/01 左右），接著寫 2010（輸入檔已備好）
