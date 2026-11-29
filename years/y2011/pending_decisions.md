@@ -59,3 +59,12 @@
 - 參考：04845、05179 GÖRTZ 17、04871 ANDES 只有單一說明來源；04870 Drive Dry 南非 ASA 投訴已被駁回（只寫 note）；04872 D&AD 名 SPLITTING AHMED；05106 Film Craft 同系列（卡片 210415）；代理商名稱以 official 為準（04848、04849、05179、04852、04873）。
 - 圖不理想：太小 b020 04847、b021 05008、b022 05097、b023 04871（都 480×360）；看不出點子 b020 04845、04903，b023 04870。待本機補。
 - 重複 0、撤獎 0。
+
+## 2026-11-29 雲端第 2 輪 b024–b026（Sonnet 寫、Opus 驗）
+- 不收待決 1：b024 ltwm-04884 THE COUNTDOWN ORCHESTRA（Jung von Matt／Konzerthaus Dortmund），有報名 2011 坎城但官方名單與報導都查不到得獅（不是撤獎）；同代理商得獎的 Concert Milk 已在 b027 04917，不用另補。寫手、驗收員都建議維持不收。
+- 【爭議】請確認 1：b026 ltwm-04913 FAKE IT ALL 用真人名義建立臉書假檔案，有倫理疑慮但查不到公開指控；驗收員建議不加【爭議】段，已寫 note。
+- 仍 uncertain 2：b024 04879 PHOTOGENIC、04881 LOVE STORY（都缺影片情節，要看片）。
+- 驗收員補強：b024 04880 TEAM HOYT 用 CCMA 新聞稿補來源、重寫、換圖、拿掉 uncertain；b025 04892 SUSHI TRAIN 從 Wayback 存檔找到完整做法、重寫換圖、拿掉 uncertain；b026 04912 PROFILE THE GOVERNOR 用創意總監作品頁與 Vimeo 說明補點子、換網站截圖、拿掉 uncertain。
+- 參考：b025 04894 三個獎名（Greenbacks for Greenback／Never Settle for Less）是同一波活動，合成一筆；04897 只寫 CAN 一張、04896 RENFE 只寫綠色版；b024 BIG NOSE 影片版找不到文字說明；官方名與 in 檔標題不同（MARIO GALAXY 2、SPARK HOPE MATCHBOOK、SPREAD THE TED、STREET ART VIEW、ONLINE SCAMS TAKEN OFFLINE）；b026 04902 代理商 ONEVOICE（官方）／DDB UK；04910 D&AD 名 Rugby Tunnel；04911 F**K TREE 只靠案例板。
+- 圖不理想：沒圖 b025 04894；太小 b026 04907（480×360）；看不出點子 b025 04891、04900。待本機補。
+- 重複 0、撤獎 0。
