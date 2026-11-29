@@ -36,7 +36,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 Selfstorming 與 Adweek 整理（Adweek 文章後半被付費牆擋住，只用可見部分）。已搜爭議：搜「Levi's Rear View Girls controversy／fake／withdrawn」；Selfstorming 與搜尋結果顯示影片起初以不具名、像素人惡作劇的方式上線，Salon、Adweek 批評手法隱晦、訊息有爭議，NBR 報導影片後來被 YouTube 下架但原因不明（NBR 打不開、Salon 付費牆，只見搜尋摘要，未寫入）。屬一般評論與手法討論，沒有造假、抄襲、撤獎指控，故不加【爭議】段，請驗收員確認是否同意。Adweek 稱模特兒是澳洲人、Selfstorming 稱紐西蘭人，讀稿採 Selfstorming。官方案例板只是影片單格，看不出點子，其他來源沒有更好的圖。"
+  "note": "官方全文需登入，內容依 Selfstorming 與 Adweek 整理（Adweek 文章後半被付費牆擋住，只用可見部分）。已搜爭議：搜「Levi's Rear View Girls controversy／fake／withdrawn」；Selfstorming 與搜尋結果顯示影片起初以不具名、像素人惡作劇的方式上線，Salon、Adweek 批評手法隱晦、訊息有爭議，NBR 報導影片後來被 YouTube 下架但原因不明（NBR 打不開、Salon 付費牆，只見搜尋摘要，未寫入）。屬一般評論與手法討論，沒有造假、抄襲、撤獎指控，故不加【爭議】段，請驗收員確認是否同意。Adweek 稱模特兒是澳洲人、Selfstorming 稱紐西蘭人，讀稿採 Selfstorming。官方案例板只是影片單格，看不出點子，其他來源沒有更好的圖。 2026-11-29 Opus 驗：重開 Selfstorming 核對模特兒姓名與國籍、藏鏡頭做法、不打品牌上線、事後代理商承認，皆符合。同意不加【爭議】：Salon／Adweek 批評的是隱藏品牌的手法與訊息，屬一般評論，沒有造假、成效不實、抄襲或撤獎指控；已回報主對話備查。"
  },
  {
   "id": "ltwm-04852",
@@ -185,20 +185,21 @@
   "awards_unverified": [],
   "idea_one_liner": "Ogilvy 為阿根廷猶太社區組織 AMIA，把 1994 年爆炸案 30 位罹難者做成真人大小立牌，放在他們事發前經過的街頭",
   "brand_display": "AMIA",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜媒體類銀獅 Media Silver Lion、媒體類銅獅 Media Bronze Lion｜代理商：OGILVY ARGENTINA, Buenos Aires\n\n【背景】1994 年 7 月 18 日，布宜諾斯艾利斯的猶太社區中心（AMIA）發生爆炸案，造成 85 人死亡、數百人受傷。\n\n【點子】Ogilvy 在給坎城的說明中寫道，目標是讓整個阿根廷社會理解：這是一場針對阿根廷的恐怖攻擊，不只是猶太社群的事。做法是把罹難者「放回」他們事發前的地方，讓每天在同一條街上走路的人撞見他們。\n\n【執行】Ogilvy Argentina 做了 30 個真人大小的人形立牌（silhouette），上面是罹難者的臉，放在布宜諾斯艾利斯市內各處，位置是罹難者在爆炸案當天抵達 AMIA 之前所在、經過的地點，廣告公司形容是「他們在失去生命前幾分鐘所在的確切位置」，也就是每天有成千上萬阿根廷人走過的街道。這項裝置是為 2010 年 7 月 18 日、爆炸案 16 週年的追悼活動製作，Ogilvy 以公益方式免費承接。\n\n資料來源：\nhttps://www.jta.org/?p=440197\nhttps://vimeo.com/23824448\nhttps://www.lovethework.com/en/work/entries/silhouettes-in-memoriam-247994",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 公益與公共意識訊息, Charities Public Health & Safety Public Awareness Messages, 銀獅, Silver Lion, 環境媒體大型類, Best Use of Ambient Media Large Scale, 銅獅, Bronze Lion, AMIA, 猶太社區中心, 猶太社群, Ogilvy, OGILVY ARGENTINA, 奧美, 公益, 紀念, 追悼, 爆炸案, 恐怖攻擊, 人形立牌, silhouette, 真人大小, 戶外裝置, 街頭裝置, 環境媒體, ambient, 阿根廷, Argentina, 布宜諾斯艾利斯, Buenos Aires, 記憶, 罹難者, 悲傷",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜媒體類銀獅 Media Silver Lion、媒體類銅獅 Media Bronze Lion｜代理商：OGILVY ARGENTINA, Buenos Aires\n\n【背景】1994 年 7 月 18 日，布宜諾斯艾利斯的猶太社區中心（AMIA）發生爆炸案，造成 85 人死亡、數百人受傷。\n\n【點子】Ogilvy 在給坎城的說明中寫道，目標是讓整個阿根廷社會理解：這是一場針對阿根廷的恐怖攻擊，不只是猶太社群的事。做法是把罹難者「放回」他們事發前的地方，讓每天在同一條街上走路的人撞見他們。\n\n【執行】Ogilvy Argentina 做了 30 個真人大小的人形立牌（silhouette），上面是罹難者的臉，放在布宜諾斯艾利斯市內各處，位置是罹難者在爆炸案當天抵達 AMIA 之前所在、經過的地點，廣告公司形容是「他們在失去生命前幾分鐘所在的確切位置」，也就是每天有成千上萬阿根廷人走過的街道。案例板照片裡，立牌是黑色人形、只有臉是罹難者的照片，站在地鐵出口、公車站、公園與街角，底座上的卡片用西班牙文寫著「ANTES DEL ATENTADO CYNTHIA ESTABA ACÁ. IGUAL QUE VOS.」（爆炸案之前，Cynthia 就在這裡，和你一樣）；另有一張地圖標出所有立牌的位置。阿根廷《Diario de Cuyo》2010 年 7 月 16 日報導，立牌在前一天放上街頭，其中一個立在市中心，紀念當年 21 歲、在猶太組織 DAIA 工作的法律系學生 Cristian Degtiar。這項裝置是為 2010 年 7 月 18 日、爆炸案 16 週年的追悼活動製作，Ogilvy 以公益方式免費承接。\n\n資料來源：\nhttps://www.jta.org/?p=440197\nhttps://vimeo.com/23824448\nhttps://www.lovethework.com/en/work/entries/silhouettes-in-memoriam-247994\nhttps://www.diariodecuyo.com.ar/noticias/amia-siluetas-para-recordar-las-victimas-905138.html",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 公益與公共意識訊息, Charities Public Health & Safety Public Awareness Messages, 銀獅, Silver Lion, 環境媒體大型類, Best Use of Ambient Media Large Scale, 銅獅, Bronze Lion, AMIA, 猶太社區中心, 猶太社群, Ogilvy, OGILVY ARGENTINA, 奧美, 公益, 紀念, 追悼, 爆炸案, 恐怖攻擊, 人形立牌, silhouette, 真人大小, 戶外裝置, 街頭裝置, 環境媒體, ambient, 阿根廷, Argentina, 布宜諾斯艾利斯, Buenos Aires, 記憶, 罹難者, 悲傷, 地圖",
   "category": "行銷案例",
   "references": [
    "https://www.jta.org/?p=440197",
    "https://vimeo.com/23824448",
-   "https://www.lovethework.com/en/work/entries/silhouettes-in-memoriam-247994"
+   "https://www.lovethework.com/en/work/entries/silhouettes-in-memoriam-247994",
+   "https://www.diariodecuyo.com.ar/noticias/amia-siluetas-para-recordar-las-victimas-905138.html"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://portal-assets.imgix.net/archive/2011/stitched/aa9f68664e0a83d1fef12d332376f93c.jpg",
+  "image_shows": "官方案例板：標題 SILHOUETTES IN MEMORIAM，左上大圖是女士在地鐵出口旁看著一個印有罹難者臉孔的黑色人形立牌，下方是各街角的立牌照片、底座卡片「ANTES DEL ATENTADO CYNTHIA ESTABA ACÁ. IGUAL QUE VOS.」特寫與標出地點的地圖，右上有 Context／Problem／The Idea／Results 英文說明",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 JTA 報導與 Vimeo 案例影片頁整理。同一件有兩張 lovethework 卡（247994 銀獅、247615 銅獅），報名名稱都是 SILHOUETTES IN MEMORIAM，JTA 稱作品為 Silhouettes of Memory。沒有可用的圖：官方縮圖只有 132×99，Vimeo 縮圖是爆炸現場的新聞畫面（不是作品），不用，image_url 留空，待本機補。官方代理商寫 OGILVY ARGENTINA, Buenos Aires，in 檔寫 OGILVY BUENOS AIRES，照官方。已搜爭議：搜「AMIA Silhouettes Ogilvy Cannes Lions controversy／fake／withdrawn／criticism」，沒有找到這件作品的爭議（搜到的是 Ogilvy 其他作品的撤獎案，與本件無關）。"
+  "note": "官方全文需登入，內容依 JTA 報導與 Vimeo 案例影片頁整理。同一件有兩張 lovethework 卡（247994 銀獅、247615 銅獅），報名名稱都是 SILHOUETTES IN MEMORIAM，JTA 稱作品為 Silhouettes of Memory。沒有可用的圖：官方縮圖只有 132×99，Vimeo 縮圖是爆炸現場的新聞畫面（不是作品），不用，image_url 留空，待本機補。官方代理商寫 OGILVY ARGENTINA, Buenos Aires，in 檔寫 OGILVY BUENOS AIRES，照官方。已搜爭議：搜「AMIA Silhouettes Ogilvy Cannes Lions controversy／fake／withdrawn／criticism」，沒有找到這件作品的爭議（搜到的是 Ogilvy 其他作品的撤獎案，與本件無關）。 2026-11-29 Opus 驗：在銅獅卡（247615）的 lovethework 頁找到官方案例板（3000×1944，已下載打開確認），補上圖與卡片文字、地點；用 Diario de Cuyo 核對 30 個立牌、紀念 16 週年，符合，並補寫 Cristian Degtiar 一例。案例板 Results 的出席率成長屬成效，未寫入。"
  },
  {
   "id": "ltwm-04847",
@@ -336,7 +337,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，沒有文字說明，【執行】依官方案例板畫面與 Laughing Squid、Ads of the World 整理（兩者都沒有寫 Radio 2 或看板安排的細節）。依作品畫面解讀，無文字說明：看板標語與第五張 Radio 2 廣告的關係（大叔等到廣告主買下版位才不再脫）是從畫面推出，讀稿只寫看得到的內容，【點子】段的「催促廣告主」是對標語的解讀，驗收員可決定是否保留。官方客戶寫 INTERBEST（in 檔 INTERVEST SNELWEGRECLAME）。已搜爭議：搜「Interbest male stripper billboard Y&R controversy／fake／withdrawn／plagiarism／complaints」，沒有找到這件作品的爭議（My Modern Met 稱得 Clio 金獎，單一來源，未寫入）。"
+  "note": "官方全文需登入，沒有文字說明，【執行】依官方案例板畫面與 Laughing Squid、Ads of the World 整理（兩者都沒有寫 Radio 2 或看板安排的細節）。依作品畫面解讀，無文字說明：看板標語與第五張 Radio 2 廣告的關係（大叔等到廣告主買下版位才不再脫）是從畫面推出，讀稿只寫看得到的內容，【點子】段的「催促廣告主」是對標語的解讀，驗收員可決定是否保留。官方客戶寫 INTERBEST（in 檔 INTERVEST SNELWEGRECLAME）。已搜爭議：搜「Interbest male stripper billboard Y&R controversy／fake／withdrawn／plagiarism／complaints」，沒有找到這件作品的爭議（My Modern Met 稱得 Clio 金獎，單一來源，未寫入）。 2026-11-29 Opus 驗：打開案例板看五個階段，畫面與讀稿描述相符；第五階段「PHEW...! THANKS, RADIO 2.」把「看板有人買才不再脫」的意思直接寫在畫面上，【點子】段的解讀保留。"
  },
  {
   "id": "ltwm-04844",
@@ -412,6 +413,6 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，只有官方案例板一個來源可讀：lovethework 頁面本身沒有文字，clios 連結 404，iF Design 頁 403 打不開，其他網站沒找到（搜尋摘要未寫入）。內容依案例板上的 Challenge／Solution 整理，案例板 Results 段（銷售成長、少用塑膠袋數）屬成效，未寫入。官方代理商 KEMPERTRAUTMANN，in 檔寫 THJNK HAMBURG，照官方。已搜爭議：搜「Görtz 17 shoelace box Converse Kempertrautmann controversy／plagiarism／fake／withdrawn」，沒有找到爭議。資料來源只有案例板一處（第二行為圖片網址），驗收員請看是否需要補。"
+  "note": "官方全文需登入，只有官方案例板一個來源可讀：lovethework 頁面本身沒有文字，clios 連結 404，iF Design 頁 403 打不開，其他網站沒找到（搜尋摘要未寫入）。內容依案例板上的 Challenge／Solution 整理，案例板 Results 段（銷售成長、少用塑膠袋數）屬成效，未寫入。官方代理商 KEMPERTRAUTMANN，in 檔寫 THJNK HAMBURG，照官方。已搜爭議：搜「Görtz 17 shoelace box Converse Kempertrautmann controversy／plagiarism／fake／withdrawn」，沒有找到爭議。資料來源只有案例板一處（第二行為圖片網址），驗收員請看是否需要補。 2026-11-29 Opus 驗：打開案例板核對 Challenge／Solution 原文與五色鞋帶畫面，讀稿相符；iF Design 頁仍 403，只有搜尋摘要可佐證（未寫入），維持單一來源，不影響可信度。"
  }
 ]

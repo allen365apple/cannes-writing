@@ -50,3 +50,12 @@
 - 參考：Victor 與 Einstein 同代理商同導演但產品不同，不算重複；04791 官方名 SPIT；04793 代理商以 official 為準。
 - 圖不理想：太小 b013 04780、b014 04860、b015 04790（都 480×360）；看不出點子 b014 04941、04863；b013 04781 為道具照。待本機補。
 - 重複 0、撤獎 0。
+
+## 2026-11-29 雲端第 2 輪 b020–b023（Sonnet 寫、Opus 驗）
+- 漏收候選 1：b021 ltwm-05107 LAWN GAME 的官方獎項紀錄併了同系列別支 TEEN DRIVER、FLAG（劇本銀獅），全年 in 檔沒有它們自己一筆；建議決定是否另收。
+- 【爭議】請確認 1：b020 ltwm-04845 REAR VIEW GIRLS 以不具名素人惡作劇方式上線，Salon、Adweek 批評手法隱晦；寫手、驗收員都判為一般評論、沒加【爭議】段，請確認。
+- 仍 uncertain 5：b021 05008 WOULD YOU RATHER（廣播缺逐字稿，needs_audio，https://www.youtube.com/watch?v=XdFpRBZQsjQ）、05090 BLIND MAN, NERD, BODY BUILDER（缺另兩張圖；名人對應只來自單一部落格）、05107 LAWN GAME（缺情節）；b022 05097 SCHOOL LAND（缺玩法與捐款機制）、05106 CLAYNATION INTERVIEW（缺短片內容）。
+- 驗收員補強：b020 04849 找到銅獅卡官方案例板補圖補文；b021 04857 LOGGINGS、04935 FOCUS GROUP 補到情節、拿掉 uncertain；05107 原一句話從圖推測已改寫；b022 04974 補 PATHOLOGICAL LIAR（併在同筆，不算重複）；b023 05130 DONATED SONGS 找到官方案例板補歌手名單與圖、拿掉 uncertain；04873 依 Shots 確認是 W+K 倫敦、導演 Martin Krejci。
+- 參考：04845、05179 GÖRTZ 17、04871 ANDES 只有單一說明來源；04870 Drive Dry 南非 ASA 投訴已被駁回（只寫 note）；04872 D&AD 名 SPLITTING AHMED；05106 Film Craft 同系列（卡片 210415）；代理商名稱以 official 為準（04848、04849、05179、04852、04873）。
+- 圖不理想：太小 b020 04847、b021 05008、b022 05097、b023 04871（都 480×360）；看不出點子 b020 04845、04903，b023 04870。待本機補。
+- 重複 0、撤獎 0。
