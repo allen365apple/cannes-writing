@@ -16,3 +16,5 @@
 - 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）。b024–b026 驗收員自報誤跑一次唯讀 git status（違反「不碰 git」，沒改檔）；b020 寫手自報誤打一次 git status，被系統擋下沒執行。開工時本機是分離 HEAD，已把本機 main 對齊 origin/main（沒 force push）。寫作中途多次 commit「寫作中暫存（未驗）」。
 - 2026-11-29 14:30 回報已寫進 years/last_report.txt。
 - 2026-11-30 02:09 開工：b027 b028 b029 b030 b031 b032 b033（雲端 2026-11-30 第 1 輪）
+- 2026-11-30 雲端第 1 輪收尾：寫完並驗完 b027–b033（7 批 70 件全收；不收 0、撤獎 0）。驗收員拿掉 uncertain 6 件（04947、04952、04951、04964、04968 等），補證 04957 Nomad 做法、修正 04934、04989 一句話。仍 uncertain 13 件（04926、04938、04932、04940、04944、04945、05103、05125、04962、04981、04987、04988、04991、05000 中除已補者；廣播 4 件缺劇本）。2011 累計 33／52 批。待決新增 15 件（重複候選 1：04944／04945 Diesel Island；待核對 1：04944 代理商欄疑截斷；仍 uncertain 13）；【爭議】0。圖：沒圖 6 件（04926、04975、04981、04987、04988、04991），偏小或不理想約 7 張，待本機補。連不上：adsspot、AdForum、Behance、Trend Hunter、MediaPost、LBB、Shots、One Show、Clio、exchange4media、lareclame、strategyonline、autoblog、WARC 全文、Ads of the World 舊網址 404、adeevee 網域無法解析、Vimeo／YouTube 讀不到內文、lovethework 頁多半沒內文。沒撞額度。
+- 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭。開工時本機是分離 HEAD、本機 main 是舊的無關歷史，已把本機 main 重設對齊 origin/main（沒 force push）。寫作中途多次 commit「寫作中暫存（未驗）」。

@@ -77,3 +77,12 @@
 - 參考：b027 04917 CONCERT MILK 兩筆報名、05015 CENSORSHIP 三款都合成一件；b028 04934 in 檔 ltw_card dog-263565 是別件作品；b030 Tennis 官方代理商 DIAVIVA（製作公司）、Ads of the World 寫 JWT Milan；b030 Oishi、Citric 品牌欄照官方。
 - 圖不理想：沒圖 b027 04926；太小 b027 04922、b029 04949、b030 05125；b029 04945 用同系列別支圖板、04944 用 YouTube 縮圖；b030 05103 用 Vimeo 縮圖（可能過期）。待本機補。
 - 【爭議】0、撤獎 0。
+
+## 2026-11-30 雲端第 1 輪：b031–b033
+- 仍 uncertain 6：b031 04962 DWARF DEPRESSION（看不出 Dwarf 的巧思、無文字說明）；b032 廣播 4 件缺劇本、要本機轉寫音檔（04981 FRIDGE、04987 PRINCE、04988 FEMALE VOICEOVER、04991 MLK & MANDELA；note 已附 lovethework 音檔網址）；b033 05000 GOLF（Viagra，缺劇情、要看影片）。
+- 參考（不算重複）：b032 04981 FRIDGE 官方獎項本就含 Rear Entry／Fridge／Dude 三座銀獅、清單沒另一筆 4 Pines；驗收員建議留一筆，轉寫後寫成整組。
+- 參考（不算爭議）：b033 05005 WOMEN FOR SALE，Ms. 雜誌只寫社會反應不一，驗收員建議不加【爭議】段；b031 04965 乳癌海報有批評但未撤獎；04972、04970 搜到的爭議都是同品牌別支。
+- 驗收員補強：b031 04964 COINCIDENCE 找到官方案例板上的創意說明、04968 WERU 看圖確認點子（獎座逐年減到零＋徵創意人），都拿掉 uncertain；b032 04989 一句話修正；b033 04994 刪推測句、05007 換大圖。
+- 參考：b032 04975 嫌疑人數字來源不一（採 WARC）；04987 品牌欄照官方；04989 官方名 GEGENPOL；b033 05004 片名與 Ads of the World 不同視為同一支。
+- 圖不理想：沒圖 b032 04975、04981、04987、04988、04991；b033 04999 DUTY CALLS 用遊戲選單縮圖。待本機補。
+- 【爭議】0、撤獎 0。

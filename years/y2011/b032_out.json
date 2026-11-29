@@ -43,7 +43,7 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片只有基本資料，內容依 WARC 案例摘要與 East London Advertiser 報導整理。兩篇對角色人數說法不同（WARC：六名嫌疑人、四人被控但非兇手；報導：五人皆有罪、一人無涉入），讀稿採 WARC 並寫「四人」。成效數字（造訪人數、理解比例）未寫入。官方 case board 為全黑圖、另一張只是片名字卡，沒有可用的圖，image_url 留空；YouTube 與其他來源找不到。已搜爭議：搜「Who Killed Deon controversy／criticism joint enterprise」，沒有針對這支作品的指控；共同犯罪制度本身受批評，不算作品爭議，未寫入。"
+  "note": "官方卡片只有基本資料，內容依 WARC 案例摘要與 East London Advertiser 報導整理。兩篇對角色人數說法不同（WARC：六名嫌疑人、四人被控但非兇手；報導：五人皆有罪、一人無涉入），讀稿採 WARC 並寫「四人」。成效數字（造訪人數、理解比例）未寫入。官方 case board 為全黑圖、另一張只是片名字卡，沒有可用的圖，image_url 留空；YouTube 與其他來源找不到。已搜爭議：搜「Who Killed Deon controversy／criticism joint enterprise」，沒有針對這支作品的指控；共同犯罪制度本身受批評，不算作品爭議，未寫入。 2026-11-29 Opus 驗：補找圖：另一張官方圖（conversion/15cfd4e7…）只有 480×360、片名字卡；IPA、WARC、地方報導頁都沒有可用圖，YouTube 找不到原片，仍沒圖，待本機補。"
  },
  {
   "id": "ltwm-04979",
@@ -122,7 +122,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "【需補】官方卡片、D&AD 頁面都沒有逐字稿，音檔雲端打不開；本機需轉寫後補寫點子與執行（官方作品名四支：Nelson Mandela、Martin Luther King、Oliver Tambo、Albertina Sisulu）。D&AD 頁面是 2012 年條目、只描述金恩那支，其餘三支的內容未寫。找不到可用的圖（case board 是同基金會 2012 年另一組平面作品，不是這支廣播，未用）。搜尋摘要提到的曼德拉審判講詞改寫未寫入。已搜爭議：搜 Mandela Foundation Grey radio Cannes controversy／withdrawn，沒有。"
+  "note": "【需補】官方卡片、D&AD 頁面都沒有逐字稿，音檔雲端打不開；本機需轉寫後補寫點子與執行（官方作品名四支：Nelson Mandela、Martin Luther King、Oliver Tambo、Albertina Sisulu）。D&AD 頁面是 2012 年條目、只描述金恩那支，其餘三支的內容未寫。找不到可用的圖（case board 是同基金會 2012 年另一組平面作品，不是這支廣播，未用）。搜尋摘要提到的曼德拉審判講詞改寫未寫入。已搜爭議：搜 Mandela Foundation Grey radio Cannes controversy／withdrawn，沒有。 2026-11-29 Opus 驗：補搜劇本／音檔（作品名＋代理商、YouTube、SoundCloud）仍找不到文字來源，維持 uncertain。音檔：https://www.lovethework.com/en/work/entries/martin-luther-king-255242、https://www.lovethework.com/work-awards/entries/255191、https://www.lovethework.com/work-awards/entries/255208、https://www.lovethework.com/work-awards/entries/255254（lovethework 條目頁內嵌，雲端頁面無內文、抓不到，請本機轉寫）。"
  },
  {
   "id": "ltwm-04981",
@@ -174,7 +174,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": true,
-  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫才能寫點子（音檔在 lovethework 條目頁，雲端打不開）。官方獎項寫 Radio 銀獅×3：Rear Entry（酒類）、Fridge（最佳劇本）、Rear Entry／Fridge／Dude（最佳劇本）；三支可能是同一系列，是否要併成一筆請主對話決定。搜尋摘要提到的太空啤酒（Space Beer）是另一波廣告，未寫入。找不到圖。已搜爭議：搜 4 Pines radio Cannes fake，沒有。"
+  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫才能寫點子（音檔在 lovethework 條目頁，雲端打不開）。官方獎項寫 Radio 銀獅×3：Rear Entry（酒類）、Fridge（最佳劇本）、Rear Entry／Fridge／Dude（最佳劇本）；三支可能是同一系列，是否要併成一筆請主對話決定。搜尋摘要提到的太空啤酒（Space Beer）是另一波廣告，未寫入。找不到圖。已搜爭議：搜 4 Pines radio Cannes fake，沒有。 2026-11-29 Opus 驗：補搜劇本／音檔（作品名＋代理商、YouTube、SoundCloud）仍找不到文字來源，維持 uncertain。音檔：https://www.lovethework.com/en/work/entries/fridge-254993、https://www.lovethework.com/work-awards/entries/dude-254531（lovethework 條目頁內嵌，雲端頁面無內文、抓不到，請本機轉寫）。 2026-11-29 Opus 驗：重複判斷：本筆的官方 awards 已含 REAR ENTRY、FRIDGE、REAR ENTRY／FRIDGE／DUDE 三座銀獅，2011 清單裡沒有另一筆 4 Pines，所以不是清單重複；三支是同一組廣播系列，建議本機轉寫後把這筆寫成整組（標題可留 FRIDGE），不另拆。補查：mumbrella 的 Space Beer 報導是 2012 年 6 月，確定是另一波，未寫入。"
  },
  {
   "id": "ltwm-04990",
@@ -212,7 +212,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "內容依官方案例板上的文字與照片整理；官方卡片、搜尋都沒有更多說明，所以「漢堡」由代理商所在地與俾斯麥像推得，案例板沒有明寫城市。案例板上的成效數字（認知度、媒體價值、ROI）未寫入。官方作品名 EQUIPPING THE MOST EXPOSED，與 in 檔一致。已搜爭議：搜 Grippostad C red scarf Bismarck controversy／fake／withdrawn，沒有。"
+  "note": "內容依官方案例板上的文字與照片整理；官方卡片、搜尋都沒有更多說明，所以「漢堡」由代理商所在地與俾斯麥像推得，案例板沒有明寫城市。案例板上的成效數字（認知度、媒體價值、ROI）未寫入。官方作品名 EQUIPPING THE MOST EXPOSED，與 in 檔一致。已搜爭議：搜 Grippostad C red scarf Bismarck controversy／fake／withdrawn，沒有。 2026-11-29 Opus 驗：事實抽查：看官方案例板核對 Challenge／Idea 文字（紅圍巾、34 公尺俾斯麥像、額外品牌標示）與讀稿相符；圖已打開確認。"
  },
  {
   "id": "ltwm-04989",
@@ -236,7 +236,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "德國 FC St. Pauli 在老看台用三個貨櫃疊成「反包廂」：陽台 26 席，沒香檳，改放啤酒桶座椅，還有送咖哩香腸的模型火車",
+  "idea_one_liner": "德國 FC St. Pauli 在老看台疊三個貨櫃做「反包廂」：26 席陽台沒香檳，座位下放自己的啤酒桶，還有送咖哩香腸的小火車",
   "brand_display": "FC St. Pauli",
   "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銀獅 Outdoor Silver Lion｜代理商：INTERPOL+-, Berlin\n\n【背景】足球俱樂部都在商業與文化之間拉扯。FC St. Pauli 預算是聯賽裡最少的之一，球迷以不從眾的態度聞名；2010／11 賽季升上德甲，正好是讓俱樂部用一個「包廂」向更廣的族群傳達價值的機會。\n\n【洞察】一般企業包廂在每個球場看起來都一樣：白色沙發、香檳、座位。\n\n【點子】做一個「反包廂」（Gegenpol，意思是對立的一極），是真正屬於球迷的包廂。\n\n【執行】Interpol+-（柏林）把三個貨櫃疊在球場舊區看台的鷹架上，外側加一座有 26 個座位、視野最好的陽台，位置在後側直看台。內部是向俱樂部與街區致敬，牆面貼滿一百年歷史的紀念物。陽台上沒有賽前香檳，改成座位下方放自己的啤酒桶；沒有三道菜的精緻餐飲，而是每隔十五分鐘停靠座位的咖哩香腸火車；沒有豪華軟墊座椅，而是每個座位都有螢幕可以看慢動作重播。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/gegenpol-255747\nhttps://portal-assets.imgix.net/archive/2011/stitched/6c744d0d654739db2634f7b7c497c58c.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 特殊搭建, Special Build, 銀獅, Silver Lion, FC St. Pauli, St. Pauli, 足球俱樂部, Football Club, 足球, Football, 球場, Stadium, 包廂, VIP Box, Corporate Box, 反包廂, Anti Box, Gegenpol, 貨櫃, Container, 貨櫃屋, 陽台, Terrace, 球迷, Fans, 啤酒桶, 咖哩香腸, Currywurst, 模型火車, 體驗, 裝置, 建築, INTERPOL+-, Interpol, 德國, Germany, 漢堡, Hamburg, 柏林, Berlin",
@@ -250,7 +250,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "內容依官方案例板整理。作品名在案例板寫 The Anti Box，官方報名名稱是 GEGENPOL（in 檔標題為 THE ANTI BOX），為同一件。案例板與官方卡片只有代理商自己的說明，沒有第三方報導，故讀稿全採案例板；案例板另有媒體報導與建築日邀請等，未寫入。taz 報導的「Welle」是另一個看台設計案，與本作無關，未用。已搜爭議：搜 Gegenpol／St. Pauli box controversy／fake／plagiarism，沒有。"
+  "note": "內容依官方案例板整理。作品名在案例板寫 The Anti Box，官方報名名稱是 GEGENPOL（in 檔標題為 THE ANTI BOX），為同一件。案例板與官方卡片只有代理商自己的說明，沒有第三方報導，故讀稿全採案例板；案例板另有媒體報導與建築日邀請等，未寫入。taz 報導的「Welle」是另一個看台設計案，與本作無關，未用。已搜爭議：搜 Gegenpol／St. Pauli box controversy／fake／plagiarism，沒有。 2026-11-29 Opus 驗：事實抽查：看官方案例板核對，26 席、三個貨櫃、啤酒桶在座位下（不是啤酒桶座椅）、每 15 分鐘停靠的咖哩香腸火車、每座位螢幕；一句話原寫「啤酒桶座椅」與板上不符，已改。",
+  "idea_one_liner_r0": "德國 FC St. Pauli 在老看台用三個貨櫃疊成「反包廂」：陽台 26 席，沒香檳，改放啤酒桶座椅，還有送咖哩香腸的模型火車"
  },
  {
   "id": "ltwm-04988",
@@ -288,7 +289,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": true,
-  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫（音檔在 lovethework 條目頁，雲端打不開）。bizcommunity 只列獎項。官方報名品牌為 INDEPENDENT NEWSPAPERS／CAREER TIMES。搜尋到的 Career Times 平面廣告（2011 年 11 月）是另一支，未用。找不到圖。已搜爭議：搜 Career Times Lowe Bull Cannes fake，沒有。"
+  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫（音檔在 lovethework 條目頁，雲端打不開）。bizcommunity 只列獎項。官方報名品牌為 INDEPENDENT NEWSPAPERS／CAREER TIMES。搜尋到的 Career Times 平面廣告（2011 年 11 月）是另一支，未用。找不到圖。已搜爭議：搜 Career Times Lowe Bull Cannes fake，沒有。 2026-11-29 Opus 驗：補搜劇本／音檔（作品名＋代理商、YouTube、SoundCloud）仍找不到文字來源，維持 uncertain。音檔：https://www.lovethework.com/en/work/entries/female-voiceover-255012（lovethework 條目頁內嵌，雲端頁面無內文、抓不到，請本機轉寫）。"
  },
  {
   "id": "ltwm-04976",
@@ -373,7 +374,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": true,
-  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫（音檔在 lovethework 條目頁，雲端打不開）。官方作品名 PRINCE、FAIRY 兩支，只寫成一件，其中 FAIRY 另有 lovethework 條目（fairy-254620）。campaign 頁上的 case board 是同品牌「Child Lock」平面海報（鴕鳥圖），不是這支廣播，未用。in 檔品牌欄寫 THJNK HAMBURG，官方代理商是 KEMPERTRAUTMANN，讀稿與【得獎】行照官方。找不到圖。已搜爭議：搜 Beate-Uhse.TV radio Cannes scam，沒有。"
+  "note": "【需補】沒有任何文字來源；官方卡片只有標題。需要音檔轉寫（音檔在 lovethework 條目頁，雲端打不開）。官方作品名 PRINCE、FAIRY 兩支，只寫成一件，其中 FAIRY 另有 lovethework 條目（fairy-254620）。campaign 頁上的 case board 是同品牌「Child Lock」平面海報（鴕鳥圖），不是這支廣播，未用。in 檔品牌欄寫 THJNK HAMBURG，官方代理商是 KEMPERTRAUTMANN，讀稿與【得獎】行照官方。找不到圖。已搜爭議：搜 Beate-Uhse.TV radio Cannes scam，沒有。 2026-11-29 Opus 驗：補搜劇本／音檔（作品名＋代理商、YouTube、SoundCloud）仍找不到文字來源，維持 uncertain。音檔：https://www.lovethework.com/en/work/entries/prince-254633、https://www.lovethework.com/en/work/entries/fairy-254620（lovethework 條目頁內嵌，雲端頁面無內文、抓不到，請本機轉寫）。"
  },
  {
   "id": "ltwm-04993",
