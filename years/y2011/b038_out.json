@@ -36,7 +36,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 頁只有基本資料，候選圖只有 120x90 縮圖不能用。內容依 Berghs 官方文章（轉推放大頭貼、追蹤者越多越大、Kutcher 當時最多人追蹤）、D&AD 與 Guldägget 條目整理；Adweek 頁面用 curl 與 WebFetch 都讀不到內文，未引用。成效數字（觸及人數、國家數、Google 搜尋筆數）與後續拜訪 Kutcher 不寫。圖：找不到案例圖板或作品畫面，只有影片字卡（Guldägget 頁面的圖），看不出點子，請驗收員決定是否換圖。官方獎項為 Cyber 銅獅（Viral Marketing）。已搜爭議：搜「Berghs Don't Tell Ashton controversy／fake／fraud／withdrawn」，沒有相關結果。"
+  "note": "官方 LTW 頁只有基本資料，候選圖只有 120x90 縮圖不能用。內容依 Berghs 官方文章（轉推放大頭貼、追蹤者越多越大、Kutcher 當時最多人追蹤）、D&AD 與 Guldägget 條目整理；Adweek 頁面用 curl 與 WebFetch 都讀不到內文，未引用。成效數字（觸及人數、國家數、Google 搜尋筆數）與後續拜訪 Kutcher 不寫。圖：找不到案例圖板或作品畫面，只有影片字卡（Guldägget 頁面的圖），看不出點子，請驗收員決定是否換圖。官方獎項為 Cyber 銅獅（Viral Marketing）。已搜爭議：搜「Berghs Don't Tell Ashton controversy／fake／fraud／withdrawn」，沒有相關結果。 2026-11-30 Opus 驗：找 D&AD 條目圖（實為別件作品）、Guldägget、Berghs 頁都沒有作品畫面，暫留片頭字卡，請本機換圖（例如案例影片中拼貼完成的畫面）。"
  },
  {
   "id": "ltwm-05064",
@@ -112,7 +112,7 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 頁只有基本資料；Ads of the World 只有基本資料與創意名單，沒有說明。內容主要依官方案例板文字（挑戰、解決方式）與畫面整理，來源只有案例板這一份，沒有第二份獨立報導。成效（61 位客戶、租片增加 16%）不寫。圖板上的送達物件案例板文字寫 movie，沒說是 DVD，所以讀稿寫「電影」。已搜爭議：搜「Cine 24 Horas We deliver your download fake／fraud／controversy／withdrawn Cannes」，沒有相關結果；一句話中「再問要不要改租片」是依案例板結尾訊息整理。"
+  "note": "官方 LTW 頁只有基本資料；Ads of the World 只有基本資料與創意名單，沒有說明。內容主要依官方案例板文字（挑戰、解決方式）與畫面整理，來源只有案例板這一份，沒有第二份獨立報導。成效（61 位客戶、租片增加 16%）不寫。圖板上的送達物件案例板文字寫 movie，沒說是 DVD，所以讀稿寫「電影」。已搜爭議：搜「Cine 24 Horas We deliver your download fake／fraud／controversy／withdrawn Cannes」，沒有相關結果；一句話中「再問要不要改租片」是依案例板結尾訊息整理。 2026-11-30 Opus 驗：已開案例板確認文字與畫面描述；只靠案例板一份來源，但案例板是官方報名資料、內容具體，維持收、不標 uncertain。"
  },
  {
   "id": "ltwm-05069",
@@ -135,7 +135,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Hot Wheels 的加油站海報，加油機變成大糖果罐與大檸檬水壺，孩子愛吃的點心成了玩具車的燃料",
+  "idea_one_liner": "Hot Wheels 的加油站海報，把加油機換成大糖果罐與檸檬水壺，把孩子愛吃的點心比成孩子的燃料",
   "brand_display": "Hot Wheels",
   "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：OGILVY GUATEMALA\n\n【背景】這組平面作品沒有找到官方文字說明。以下依作品畫面與創意總監之一 Miguel Mayen 的作品集整理。\n\n【點子】海報上，加油站的加油機被孩子愛吃的點心取代：一張是 1 號機位放著裝滿彩色軟糖的大玻璃罐、3 號機位放著裝滿檸檬水的大水壺與冰飲杯，另一張是 2 號機位放著裝滿巧克力餅乾的大罐子、3 號機位放著牛奶盒與一大杯牛奶。畫面右下角是 Hot Wheels 的標誌。Miguel Mayen 的作品集把這組作品放在 childs-fuel（孩子的燃料）這個連結下，附的文字只有一句：「Don't give them the sugar! It's almost nap time.」（別給他們糖，快到午睡時間了）。意思看起來是把糖與點心比成孩子的燃料，孩子吃了就精力充沛，想拿起玩具車玩。\n\n【執行】兩張海報分別以白天與夜晚的加油站為場景，主角是放大的點心與飲料。官方報名作品名稱是 Lemonade and Candies（檸檬水與糖果）和 Milk and Cookies（牛奶與餅乾）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/lemonade-and-candies-255369\nhttps://www.lovethework.com/en/work/entries/milk-and-cookies-255370\nhttps://www.adsoftheworld.com/campaigns/lemonade-and-candies\nhttps://www.miguelmayen.com/#/childs-fuel/",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Outdoor類, 戶外類, Entertainment Retail Restaurants Publications, 銅獅, Bronze Lion, Hot Wheels, 風火輪, Mattel, La Juguetería, Ogilvy Guatemala, Ogilvy, 玩具, 玩具車, 兒童, 孩子, 平面廣告, 戶外廣告, 海報, 系列海報, 加油站, 加油機, 燃料, 視覺雙關, 糖果, 軟糖, 檸檬水, 餅乾, 牛奶, 點心, 零食, 瓜地馬拉, Guatemala, 中美洲, 幽默",
@@ -152,7 +152,8 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無官方文字說明；Ads of the World 與 LTW 都只有基本資料與創意名單。Miguel Mayen 作品集頁面只有一句文案與連結名稱 childs-fuel，是否就是這組作品的標語無法確認，讀稿已用「看起來」處理。兩件官方作品名（Lemonade and Candies、Milk and Cookies）合併成一筆，兩張圖都看過；image_url 用檸檬水與糖果那張，牛奶與餅乾那張列在 references。搜尋沒有找到任何文字報導。已搜爭議：搜「Hot Wheels Lemonade and Candies Ogilvy controversy／fake／plagiarism／withdrawn」，沒有相關結果。"
+  "note": "依作品畫面解讀，無官方文字說明；Ads of the World 與 LTW 都只有基本資料與創意名單。Miguel Mayen 作品集頁面只有一句文案與連結名稱 childs-fuel，是否就是這組作品的標語無法確認，讀稿已用「看起來」處理。兩件官方作品名（Lemonade and Candies、Milk and Cookies）合併成一筆，兩張圖都看過；image_url 用檸檬水與糖果那張，牛奶與餅乾那張列在 references。搜尋沒有找到任何文字報導。已搜爭議：搜「Hot Wheels Lemonade and Candies Ogilvy controversy／fake／plagiarism／withdrawn」，沒有相關結果。 2026-11-30 Opus 驗：一句話改成貼近作品集連結名 childs-fuel（孩子的燃料）的說法，仍屬依畫面解讀；作品集文案是否為標語仍無法確認，讀稿維持「看起來」。已開圖確認畫面描述正確。",
+  "idea_one_liner_r0": "Hot Wheels 的加油站海報，加油機變成大糖果罐與大檸檬水壺，孩子愛吃的點心成了玩具車的燃料"
  },
  {
   "id": "ltwm-05063",
@@ -215,7 +216,7 @@
   "awards_unverified": [],
   "idea_one_liner": "荷蘭啤酒 Bavaria 賣一款橘色洋裝，再讓穿著洋裝的女生組成快閃團，到荷蘭隊練習賽與世界盃看台現身",
   "brand_display": "Bavaria",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜Promo & Activation類銅獅 Promo & Activation Bronze Lion｜代理商：SELMORE CREATIVE AGENCY, Amsterdam\n\n【背景】Bavaria 是荷蘭的小啤酒品牌。2010 年世界盃前，荷蘭人把全國染成代表國家的橘色，各種促銷多到氾濫，周邊商品又多半針對男性。WARC 的案例說明指出，Bavaria 想在這些促銷裡脫穎而出，同時打動愛喝啤酒的男生與注重時尚的女生。\n\n【點子】推出一件橘色洋裝，名叫 DutchDress。它被當成時尚單品販售，而不是一般的紀念品，讓品牌有一樣吸引女生、又符合足球氣氛的東西。\n\n【執行】Selmore 讓穿著 DutchDress 的女生組成快閃團，到荷蘭隊的練習賽現場出現。到了世界盃期間，同樣的做法移到南非的球場，女生們穿著橘色洋裝出現在觀眾席。案例影片的畫面是一張荷蘭報紙的照片，一群穿橘色洋裝的女生在看台上歡呼，照片說明寫著「Bavariameisjes in actie」（Bavaria 女孩行動中）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/bavaria-dutchdress-246122\nhttps://www.warc.com/content/article/bavaria_dutchdress/95729\nhttps://www.dutchnews.nl/2010/06/bavaria_beer_dresses_banned_fr/",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜Promo & Activation類銅獅 Promo & Activation Bronze Lion｜代理商：SELMORE CREATIVE AGENCY, Amsterdam\n\n【背景】Bavaria 是荷蘭的小啤酒品牌。2010 年世界盃前，荷蘭人把全國染成代表國家的橘色，各種促銷多到氾濫，周邊商品又多半針對男性。WARC 的案例說明指出，Bavaria 想在這些促銷裡脫穎而出，同時打動愛喝啤酒的男生與注重時尚的女生。\n\n【點子】推出一件橘色洋裝，名叫 DutchDress。它被當成時尚單品販售，而不是一般的紀念品，讓品牌有一樣吸引女生、又符合足球氣氛的東西。\n\n【執行】Selmore 讓穿著 DutchDress 的女生組成快閃團，到荷蘭隊的練習賽現場出現。到了世界盃期間，同樣的做法移到南非的球場，女生們穿著橘色洋裝出現在觀眾席。案例影片的畫面是一張荷蘭報紙的照片，一群穿橘色洋裝的女生在看台上歡呼，照片說明寫著「Bavariameisjes in actie」（Bavaria 女孩行動中）。DutchNews 報導，在約翰尼斯堡的荷蘭對丹麥一戰，36 位穿這款洋裝的女生被請出球場，報導引述荷蘭《電訊報》說是 FIFA 為保護主要啤酒贊助商 Budweiser 下的指示；Bavaria 事後承認，是品牌出錢讓這些女生前往。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/bavaria-dutchdress-246122\nhttps://www.warc.com/content/article/bavaria_dutchdress/95729\nhttps://www.dutchnews.nl/2010/06/bavaria_beer_dresses_banned_fr/",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Promo & Activation類, 品牌體驗與活化類, Best Use of Guerilla Marketing, 游擊行銷, 銅獅, Bronze Lion, Bavaria, 啤酒, Beer, Selmore Creative Agency, Selmore, 洋裝, 橘色洋裝, DutchDress, 橘色, 世界盃, World Cup, 足球, Football, 快閃, Flash Mob, 球場, 看台, 女性, 時尚, 製作物, 荷蘭, Netherlands, 阿姆斯特丹, Amsterdam, 南非, South Africa",
   "category": "行銷案例",
   "references": [
@@ -228,7 +229,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 頁只有基本資料，候選圖只有 132x99 縮圖不能用，改用 in 檔 links 內官方案例影片（Selmore 頻道）的 YouTube 縮圖，只是影片一格，看得出是洋裝與看台。內容依 WARC 案例摘要與 DutchNews 報導整理。成效（銷量 41%、知名度）不寫。需驗收員留意：2010 年世界盃荷蘭對丹麥比賽中，36 位穿 Bavaria 橘色洋裝的女生被球場請出，三位荷蘭女生被問話三小時，FIFA 以保護贊助商 Budweiser 為由處理，Bavaria 後來承認女生是受雇前往，DutchNews 與其他報導都有寫。這是策略性的埋伏行銷衝突，不是造假、抄襲或撤獎，依規則卡不寫【爭議】，也因屬活動之後的結果而未寫入讀稿，請驗收員決定。已搜爭議：搜「Bavaria Dutchdress ... ambush」，只有上述 FIFA 事件，無造假或撤獎。"
+  "note": "官方 LTW 頁只有基本資料，候選圖只有 132x99 縮圖不能用，改用 in 檔 links 內官方案例影片（Selmore 頻道）的 YouTube 縮圖，只是影片一格，看得出是洋裝與看台。內容依 WARC 案例摘要與 DutchNews 報導整理。成效（銷量 41%、知名度）不寫。需驗收員留意：2010 年世界盃荷蘭對丹麥比賽中，36 位穿 Bavaria 橘色洋裝的女生被球場請出，三位荷蘭女生被問話三小時，FIFA 以保護贊助商 Budweiser 為由處理，Bavaria 後來承認女生是受雇前往，DutchNews 與其他報導都有寫。這是策略性的埋伏行銷衝突，不是造假、抄襲或撤獎，依規則卡不寫【爭議】，也因屬活動之後的結果而未寫入讀稿，請驗收員決定。已搜爭議：搜「Bavaria Dutchdress ... ambush」，只有上述 FIFA 事件，無造假或撤獎。 2026-11-30 Opus 驗：抽查 WARC（今日可開，內容與讀稿一致）與 DutchNews（36 人、荷蘭對丹麥、FIFA 為 Budweiser、Bavaria 承認付錢）。判斷：被請出場與承認受雇是埋伏行銷與 FIFA 贊助權的衝突，不是造假、抄襲、成效不實或撤獎，依規則卡不列【爭議】；但它是活動現場發生的事、不是成效，已以中性一句寫入【執行】。 WARC 網址：程式檢查的 urllib 被重設連線，curl 開啟正常（200、有內文），保留。"
  },
  {
   "id": "ltwm-05065",
@@ -327,9 +328,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "ESPN 讓球星到電視台辦公室做雜事：冰球選手被主播當間諜、足球員因影印吃黃牌、格鬥冠軍在八角籠遞便利貼",
+  "idea_one_liner": "ESPN 讓球星到電視台辦公室上班：冰球選手被主播當間諜、足球員踢影印機吐出黃牌、格鬥冠軍在八角籠遞便利貼",
   "brand_display": "ESPN",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜影片類銅獅 Film Bronze Lion｜代理商：WIEDEN+KENNEDY, New York\n\n【背景】「This is SportsCenter」是 ESPN 為體育新聞節目 SportsCenter 做的長壽電視廣告系列，由 Wieden+Kennedy 紐約辦公室製作。Wikipedia 說明，這些短片是帶點冷面幽默、像紀錄片的風格，常讓知名運動員出現在 ESPN 園區裡，有時還在做瑣碎的雜事。\n\n【點子】讓職業運動員像普通員工一樣在 ESPN 辦公室上班，用他們在場上的身分去鬧出辦公室笑話。\n\n【執行】2011 年得獎的是三支短片。Spy（間諜）裡，冰球選手 Alexander Ovechkin 在翻文件，主播 Steve Levy 半開玩笑說他是俄羅斯間諜，接著隊友 Semyon Varlamov 從天花板開口把他拉上去。Copier（影印機）裡，美國足球員 Landon Donovan 在 ESPN 辦公室操作影印機，案例圖上他穿著球衣站在影印機前，畫面字幕是「ESPN OFFICES」；Maxim 的介紹寫道，他因為影印得很糟而拿到黃牌。Octagon（八角籠）裡，UFC 量級冠軍 Georges St-Pierre 與 ESPN 主播 John Anderson 演出 15 秒短劇，Maxim 描述他在「一點也不嚇人」的八角籠裡遞給觀眾便利貼，但你也可能吃到一腳。\n\n資料來源：\nhttps://en.wikipedia.org/wiki/This_is_SportsCenter\nhttps://www.maxim.com/entertainment/best-sportscenter-commercials-every-major-sport/\nhttps://mmapayout.com/2010/11/20/gsp-in-espn-commercial/\nhttps://bleacherreport.com/articles/997216-this-is-sportscenter-the-5-best-commercials-of-2011",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜影片類銅獅 Film Bronze Lion｜代理商：WIEDEN+KENNEDY, New York\n\n【背景】「This is SportsCenter」是 ESPN 為體育新聞節目 SportsCenter 做的長壽電視廣告系列，由 Wieden+Kennedy 紐約辦公室製作。Wikipedia 說明，這些短片是帶點冷面幽默、像紀錄片的風格，常讓知名運動員出現在 ESPN 園區裡，有時還在做瑣碎的雜事。\n\n【點子】讓職業運動員像普通員工一樣在 ESPN 辦公室上班，用他們在場上的身分去鬧出辦公室笑話。\n\n【執行】2011 年得獎的是三支短片。Spy（間諜）裡，冰球選手 Alexander Ovechkin 在翻文件，主播 Steve Levy 半開玩笑說他是俄羅斯間諜，接著隊友 Semyon Varlamov 從天花板開口把他拉上去。Copier（影印機）裡，美國足球員 Landon Donovan 在 ESPN 辦公室操作影印機，案例圖上他穿著球衣站在影印機前，畫面字幕是「ESPN OFFICES」；Wikipedia 描述，影印機不動時他踢了一腳，機器吐出來的不是影印紙，而是一張黃牌；Maxim 也形容他是因為「影印出錯」而吃到黃牌。Octagon（八角籠）裡，UFC 量級冠軍 Georges St-Pierre 與 ESPN 主播 John Anderson 演出 15 秒短劇，Maxim 描述他在「一點也不嚇人」的八角籠裡遞給觀眾便利貼，但你也可能吃到一腳。\n\n資料來源：\nhttps://en.wikipedia.org/wiki/This_is_SportsCenter\nhttps://www.maxim.com/entertainment/best-sportscenter-commercials-every-major-sport/\nhttps://mmapayout.com/2010/11/20/gsp-in-espn-commercial/\nhttps://bleacherreport.com/articles/997216-this-is-sportscenter-the-5-best-commercials-of-2011",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Film類, 影片類, 銅獅, Bronze Lion, ESPN, SportsCenter, This is SportsCenter, Wieden+Kennedy, Wieden+Kennedy New York, W+K, 體育, 運動, 電視台, 辦公室, 辦公室喜劇, 影印機, 冰球, Ice Hockey, Alexander Ovechkin, 足球, Soccer, Landon Donovan, 格鬥, UFC, MMA, Georges St-Pierre, 八角籠, Octagon, 間諜, 黃牌, 便利貼, 電視廣告, 系列廣告, 名人, 球星, 幽默, 冷面笑匠, 美國, United States, 紐約, New York",
   "category": "行銷案例",
   "references": [
@@ -345,7 +346,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 頁（三個條目）我沒有逐頁打開；內容依 Wikipedia、Maxim、MMAPayout、Bleacher Report、MLS Soccer 等報導整理，這些網頁只有簡短描述，沒有逐秒劇情，所以三支短片只寫到能確認的部分，缺的是 Copier 與 Octagon 的完整劇情與 Octagon 的確切播出年份（MMAPayout 報導日期為 2010-11，比 2011 坎城早）。Copier 的 Wikipedia 描述（踢影印機、黃牌、紅牌）與 Maxim 略有不同，讀稿只用 Maxim 的黃牌說法。官方報名作品名為 SPY - OVECHKIN、OCTAGON - ST. PIERRE、COPIER - LANDON DONOVAN，已確認一個獎項對應三支短片。已搜爭議：搜「ESPN SportsCenter Cannes 2011 Ovechkin Donovan St-Pierre controversy／withdrawn／fake」，沒有相關結果。圖為 case board 的單格畫面，只代表一支。"
+  "note": "官方 LTW 頁（三個條目）我沒有逐頁打開；內容依 Wikipedia、Maxim、MMAPayout、Bleacher Report、MLS Soccer 等報導整理，這些網頁只有簡短描述，沒有逐秒劇情，所以三支短片只寫到能確認的部分，缺的是 Copier 與 Octagon 的完整劇情與 Octagon 的確切播出年份（MMAPayout 報導日期為 2010-11，比 2011 坎城早）。Copier 的 Wikipedia 描述（踢影印機、黃牌、紅牌）與 Maxim 略有不同，讀稿只用 Maxim 的黃牌說法。官方報名作品名為 SPY - OVECHKIN、OCTAGON - ST. PIERRE、COPIER - LANDON DONOVAN，已確認一個獎項對應三支短片。已搜爭議：搜「ESPN SportsCenter Cannes 2011 Ovechkin Donovan St-Pierre controversy／withdrawn／fake」，沒有相關結果。圖為 case board 的單格畫面，只代表一支。 2026-11-30 Opus 驗：Copier 依 Wikipedia（影印機故障、踢一腳、吐出黃牌）與 Maxim（因影印吃黃牌）改寫，兩者一致，紅牌屬續集未寫；一句話改寫。抽查 Maxim、Wikipedia、Bleacher Report：Ovechkin 間諜梗、Varlamov 從天花板、GSP 便利貼皆對得上。Octagon 年份：MMAPayout 2010-11 播出，落在 2011 坎城報名期內，無問題。",
+  "idea_one_liner_r0": "ESPN 讓球星到電視台辦公室做雜事：冰球選手被主播當間諜、足球員因影印吃黃牌、格鬥冠軍在八角籠遞便利貼"
  },
  {
   "id": "ltwm-05059",

@@ -94,3 +94,11 @@
 - 參考：b034 DOGGELGANGER 與紐約舊點子相似只是評論、非抄襲指控；AMF 只有 2 個來源；REVENGE ON CALLCENTERS 兩座直效銅獅併一筆；WAVE SOUND 只寫紐約版；b035 DARTH VADER 的 D&AD 條目含 Yoda 版、官方只有 Vader；b036 05034 Dead Space 2 的 Film「Making of」與 Cyber 主片併一筆；b037 05049 官方名 Junk Food Packaging。
 - 圖不理想：沒圖 b035 05031；太小 b034 05021、b036 05037；看不出點子 b035 05028 DARTH VADER（看不到 Vader）、b036 05047 RIDE；b036 05034 用非官方 YouTube 截圖；b034 PROMISE KEEPER 用 One Show 圖。待本機補。
 - 重複 0、撤獎 0。
+
+## 2026-11-30 雲端第 2 輪：b038–b040（Sonnet 寫、Opus 驗）
+- 【爭議】請確認 1：b038 Bavaria（2010 世界盃橘洋裝女生被請出球場，品牌承認付錢請人），驗收員判為埋伏行銷與 FIFA 贊助權衝突、非造假抄襲撤獎，沒加【爭議】段，只在【執行】用一句中性描述，請確認。
+- 仍 uncertain 3：b039 05082 SLEEP WELL（Sunrise，缺劇情與音效說明、沒圖）；b040 05093 SAUSAGEFLAN（Ayudin，缺劇情）、05100 NO EXPERT（Panasonic，缺劇情）。
+- 驗收員補強：b038 ESPN Copier 依 Wikipedia／Maxim 改寫、Hot Wheels 一句話改寫（作品集文案是否為標語仍無法確認）；b039 05073 Domino's 補執行長道歉段落與圖、05088 Video Centro 看圖補解讀、拿掉 uncertain；b040 05094 Rolling Stone 找到五張圖補齊畫面、拿掉 uncertain，05095 WMF 一句話改寫。
+- 參考：b038 Octagon 2010-11 播出，在 2011 報名期內；Cine 24 Horas 只靠官方案例板；b039 05075 D&AD 標 2012、以官方 2011 為準；05080 M&M's 三座銅獅、05074 Penguin 三支合一件；b040 05096 官方名 FOOTPRINTS、05098 官方名 SPOTS V STRIPES；代理商以官方為準（05108 JWT Mumbai、05100 Campaign Palace Sydney、05099 CHI & Partners、05088 Tribu DDB）。
+- 圖不理想：沒圖 b039 05082；太小 b040 05091（480×360）；看不出點子 b038 Don't Tell Ashton（片頭字卡）、b039 05087 Jumbled；b039 05088 RUSSEL 那張沒圖。待本機補。
+- 重複 0、撤獎 0。
