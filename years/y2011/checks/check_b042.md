@@ -25,7 +25,6 @@
 - 沒有圖
 
 ## b042 ltwm-05134 MAKE A BETTER ONE YOURSELF, THEN!
-- 疑似成效／其他獎：【執行】Clios 的得獎頁把這支作品列在整合活動（Integrated Campaign）類，報名單位是 Hasan & Partners
 - uncertain：a better one yourself controversy／fake／withdrawn，只搜到 Kiasma 後來的募款爭議（與這支作品無關，不算）。
 - 沒有圖
 
