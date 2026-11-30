@@ -102,3 +102,12 @@
 - 參考：b038 Octagon 2010-11 播出，在 2011 報名期內；Cine 24 Horas 只靠官方案例板；b039 05075 D&AD 標 2012、以官方 2011 為準；05080 M&M's 三座銅獅、05074 Penguin 三支合一件；b040 05096 官方名 FOOTPRINTS、05098 官方名 SPOTS V STRIPES；代理商以官方為準（05108 JWT Mumbai、05100 Campaign Palace Sydney、05099 CHI & Partners、05088 Tribu DDB）。
 - 圖不理想：沒圖 b039 05082；太小 b040 05091（480×360）；看不出點子 b038 Don't Tell Ashton（片頭字卡）、b039 05087 Jumbled；b039 05088 RUSSEL 那張沒圖。待本機補。
 - 重複 0、撤獎 0。
+
+## 2026-12-01 雲端第 1 輪：b041–b044（Sonnet 寫、Opus 驗）
+- 不收請確認 1：b042 ltwm-05129 BigC〈THE FIRE WORKS DISCOUNT COUPON〉，寫手與驗收員都找不到任何作品內容（官方頁無內文、沒圖），暫判不收。影片在 https://www.youtube.com/watch?v=dy7O8hSQ9iI，建議本機看片後決定是否改收。
+- in 檔待更正 1：b044 ltwm-05159 的 in 檔 title「THIAGO-UNICEF THE BICYCLE CAP」與 links 指向別支作品（Ogilvy 巴西 UNICEF Thiago）；稿照官方 THE BICYCLE CAP（peSeta、Leo Burnett Iberia）寫，title 沒改，請決定是否更正 title 與 links。
+- 仍 uncertain 10：b041 05115 CELEBRATIONS（找不到資料寫明片名，疑為 Warburtons 貨車戲仿）、05116 TOAST MEN、05120 CHAIN MAIL、05123 SHOWER LIKE A MAN、05124 WHOEVER YOU ARE（缺影片劇情）；b042 05127 WHERE IS YOUR LINE?（缺互動玩法）、05128 SELLEYS 3 IN 1（缺劇情）、05132 波蘭癌症康復者聯盟、05134 Kiasma（缺活動內容）；b043 05150 TESTIMONY OF A SNAIL（缺旁白內容）。
+- 驗收員補強：b041 05122 PELE 確認即 Vivo「1284」、補寫拿掉 uncertain；b044 05162 BIG ALICE 依 QMI 案例頁確認即 Look, Alice!（羅馬 Parco Leonardo）、換現場照、拿掉 uncertain；b042 05131 Speedsale 刪掉搜尋摘要內容、依 Guldägget 原頁重寫；b043 05143 Aflac 新配音員身分依 Adweek 更正。
+- 參考：b041 05117 SANTEC in 檔 agency 與官方不同，依官方 Serviceplan Munich；b043 CLEAR 官方名 UNBEATABLE BRANDED DRAMA、Prince 官方名 2010 PRINCE'S HAPPY ADVENTURE；Stihl 只看到 Samurai 一幅；SNCF、Prince、Dole 來源偏薄；b044 TELSTRA 捐贈數字關係未確認。
+- 圖不理想：沒圖 b042 05131、05132、05134；太小 b041 05110（官方板只有片尾字卡）、b042 05127、05135（480×360）；b043 05143 Aflac 用 Vimeo 縮圖、可能過期。待本機補。
+- 【爭議】0、重複 0、撤獎 0。
