@@ -1,10 +1,10 @@
-*坎城雲端寫稿｜2011 第 6 輪（11/30 14:36）*
-• 這輪寫完並驗收：2011 b034–b040，共 7 批 70 件（全收）
-• 這輪寫到的作品（舉 5 件）：Pedigree〈Doggelganger〉、Domino's〈Show Us Your Pizza〉、Bolthouse Farms〈Eat 'Em Like Junk Food〉、Corona〈Save the Beach Hotel〉、CoppaFeel!〈Boob Hijack〉
-• 2011 進度：已完成 40／52 批，剩 12 批
-• 待決新增：10 件（爭議請確認 2：Berlitz 有匿名留言說是假稿但查無撤獎、Bavaria 世界盃橘洋裝埋伏行銷；仍 uncertain 8，多為缺影片劇情）；重複 0、撤獎 0
+*坎城雲端寫稿｜2011 第 7 輪（12/01 02:32）*
+• 這輪寫完並驗收：2011 b041–b047，共 7 批 70 件（收 69、暫不收 1）
+• 這輪寫到的作品（舉 5 件）：KLM〈KLM Surprise〉、Vivo〈Pelé 1284〉、Hi-Tec〈Walk on Water〉、Westpac〈Impulse Saver〉、Heinz〈Happy Birthday〉
+• 2011 進度：已完成 47／52 批，剩 5 批
+• 待決新增：17 件（暫不收請確認 1：BigC 優惠券找不到作品內容，要看片；改收請確認 1：R/GA Social Media Hell；輸入檔標題指到別支 1：The Bicycle Cap；爭議 1：Hi-Tec 假新聞式影片、品牌先否認後承認；疑似重複 1：DirecTV Hot House／Robots 同一座銅獅；仍 uncertain 12，多為缺影片劇情）；撤獎 0
 • 問題：
-  • 多個參考網站擋爬蟲或連不上（Behance、Trend Hunter、AdForum、Adweek、Campaign Brief 等），2 件沒圖、約 7 張圖偏小或看不出點子，待本機補
-  • 開工時雲端的本機分支又是舊的，已改用 GitHub 最新版重新開工（沒有強制覆蓋），不影響資料
+  • 多個參考網站擋爬蟲或連不上（Behance、AdForum、Trend Hunter、LBB、YouTube 內文等），3 件沒圖、約 10 張圖偏小或看不出點子，待本機補
+  • 開工時雲端的本機分支又停在舊位置，已切回 GitHub 最新版再開工（沒有強制覆蓋），不影響資料
   • 程式檢查沒掃到刪檔或自加標頭，寫手和驗收員也都沒違規
-• 預計：照一天 14 批，2011 剩下約 1 天寫完（12/01 左右），接著寫 2010（輸入檔已備好）
+• 預計：2011 剩 5 批，下一輪（12/01 14:00）就能寫完，接著寫 2010（輸入檔已備好，53 批）

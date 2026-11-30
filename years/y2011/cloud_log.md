@@ -24,3 +24,6 @@
 - 問題：兩組程式檢查都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭、沒跳過檢查。開工時本機又是分離 HEAD、本機 main 是舊的無關歷史，已改名為 tmp_old_local_main 並新開 main 追蹤 origin/main（沒 force push）。中途多次 commit「寫作中暫存（未驗）」。
 - 2026-11-30 14:36 回報已寫進 years/last_report.txt。
 - 2026-12-01 02:09 開工：b041 b042 b043 b044 b045 b046 b047（雲端 2026-12-01 第 1 輪）
+- 2026-12-01 02:32 雲端 2026-12-01 第 1 輪收尾：寫完並驗完 b041–b047（7 批 70 件；收 69、不收 1：b042 05129 BigC 找不到作品內容，待本機看片；撤獎 0）。驗收員拿掉 uncertain 3 件（05122 PELE、05162 BIG ALICE、05188 Heinz），b045 05170 SOCIAL MEDIA HELL 由不收改收（對上官方 Cyber 銅獅 SXSW）。仍 uncertain 12 件（05115、05116、05120、05123、05124、05127、05128、05132、05134、05150、05170、05200，多為缺影片劇情）。2011 累計 47／52 批。待決新增 17 件（不收確認 1、改收確認 1、in 檔 title 待更正 1（05159）、【爭議】1（05173 Hi-Tec）、疑似重複 1（05187／05191 DirecTV）、仍 uncertain 12）。圖：沒圖 3 件（05131、05132、05134），偏小或看不出點子約 10 張，待本機補。連不上：Behance、adsspot、AdForum、Trend Hunter、LBB、Shots、Adrants、luerzersarchive、archello、bestadsontv（403）、scaryideas（522）、Campaign Brief Asia（404）、Japan Times（402）、Ads of the World 部分舊網址（404／405、一度 AWS 人機驗證）、YouTube／Vimeo 內文、lovethework 頁沒內文。沒撞額度。
+- 問題：兩組程式檢查都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭、沒跳過檢查。開工時本機又是分離 HEAD，已切回 main 並對齊 origin/main（沒 force push）。中途多次 commit「寫作中暫存（未驗）」「驗收中暫存（未驗完）」。
+- 2026-12-01 02:32 回報已寫進 years/last_report.txt。
