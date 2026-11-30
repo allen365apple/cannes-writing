@@ -86,3 +86,11 @@
 - 參考：b032 04975 嫌疑人數字來源不一（採 WARC）；04987 品牌欄照官方；04989 官方名 GEGENPOL；b033 05004 片名與 Ads of the World 不同視為同一支。
 - 圖不理想：沒圖 b032 04975、04981、04987、04988、04991；b033 04999 DUTY CALLS 用遊戲選單縮圖。待本機補。
 - 【爭議】0、撤獎 0。
+
+## 2026-11-30 雲端第 2 輪：b034–b037（Sonnet 寫、Opus 驗）
+- 【爭議】請確認 1：b037 ltwm-05055 Berlitz（FP7 Bahrain），CampaignME 只有匿名留言稱 FP7 參賽多為 scam、此件已被撤下；查無坎城撤獎，官方頁仍列銅獅。寫手、驗收員都沒加【爭議】段，請決定。
+- 仍 uncertain 5：b034 05012 NAILS（3M，缺創意說明，只寫畫面）、05021 THE CRYING INVOICE（缺裝置運作方式，圖 480×360）；b035 05023 PRESENTATION（缺劇情；與 DVD 是同一座銅獅下兩支影片，非重複）、05031 HURTS DON'T LET GO（缺互動機制、沒圖）；b037 05051 Block Project（缺影片內容）。
+- 驗收員補強：b035 05031 brand 由 Royal College of Art 改為官方 RCA（in 檔誤認），補作者與朗讀者；b036 05038、05039 看圖確認巧思、改寫、拿掉 uncertain；05047 RIDE 刪讀稿誤寫的「入圍」；b037 05054、05052 補圖與 D&AD 說明、拿掉 uncertain；05049 修正引文與來源歸屬。
+- 參考：b034 DOGGELGANGER 與紐約舊點子相似只是評論、非抄襲指控；AMF 只有 2 個來源；REVENGE ON CALLCENTERS 兩座直效銅獅併一筆；WAVE SOUND 只寫紐約版；b035 DARTH VADER 的 D&AD 條目含 Yoda 版、官方只有 Vader；b036 05034 Dead Space 2 的 Film「Making of」與 Cyber 主片併一筆；b037 05049 官方名 Junk Food Packaging。
+- 圖不理想：沒圖 b035 05031；太小 b034 05021、b036 05037；看不出點子 b035 05028 DARTH VADER（看不到 Vader）、b036 05047 RIDE；b036 05034 用非官方 YouTube 截圖；b034 PROMISE KEEPER 用 One Show 圖。待本機補。
+- 重複 0、撤獎 0。
