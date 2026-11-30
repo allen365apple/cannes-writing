@@ -111,3 +111,13 @@
 - 參考：b041 05117 SANTEC in 檔 agency 與官方不同，依官方 Serviceplan Munich；b043 CLEAR 官方名 UNBEATABLE BRANDED DRAMA、Prince 官方名 2010 PRINCE'S HAPPY ADVENTURE；Stihl 只看到 Samurai 一幅；SNCF、Prince、Dole 來源偏薄；b044 TELSTRA 捐贈數字關係未確認。
 - 圖不理想：沒圖 b042 05131、05132、05134；太小 b041 05110（官方板只有片尾字卡）、b042 05127、05135（480×360）；b043 05143 Aflac 用 Vimeo 縮圖、可能過期。待本機補。
 - 【爭議】0、重複 0、撤獎 0。
+
+## 2026-12-01 雲端第 1 輪：b045–b047（Sonnet 寫、Opus 驗）
+- 改收請確認 1：b045 ltwm-05170 R/GA〈SOCIAL MEDIA HELL〉，寫手原判不收（in 檔無官方獎項），驗收員查到 lovethework 卡片 251603 標銅獅、對上官方 Cyber 銅獅（產品 GAME、作品名 SXSW），官方縮圖即此網站首頁，改為收、仍 uncertain（只有兩篇短文來源）。請確認。
+- 【爭議】請確認 1：b045 ltwm-05173 Hi-Tec〈WALK ON WATER〉（Liquid Mountaineering），影片被當成真新聞，品牌先對記者否認後承認；驗收員判為對媒體不實陳述，保留【爭議】段。
+- 疑似重複 1：b046 ltwm-05187 HOT HOUSE 與 b047 ltwm-05191 ROBOTS，官方名單同一座 Film 銅獅（DirecTV、Grey New York，含 LOVE MATCH），是同組廣告不同支；decision 未改，請決定是否併一筆。（05169 THE SOCIAL INTERVIEW 與 SXSW 判定非重複，SXSW 屬於 05170，05169【得獎】行已改單座。）
+- 仍 uncertain 2：b045 05170 SOCIAL MEDIA HELL（無官方案例）；b047 05200 Srisawad MOTORCYCLE（劇情只有 selfstorming 單一來源，要看片確認）。
+- 驗收員補強：b047 05188 Heinz HAPPY BIRTHDAY 補到創意總監作品頁、HEINZsoup 部落格、Rattling Stick 分鏡，重寫並拿掉 uncertain；b046 05187 awards 改官方細項 Commercial Public Services；b045 05174 換 TMB 原片 1280×720 畫面；05172 修 404 網址；05191、05187 刪第一人稱句。
+- 參考：b046 05185 CNN Türk 只看到 Sarkozy 一張；05177 Doritos 作品集寫銀獅、官方銅獅，依官方；05182 ANTA、05183 Bounce 不同類別作品名不同；b047 只看到系列其中一張：Billboard、Dank、Decolgen、Sammy-400、IT Works、Maximidia；Billboard 官方五件含 Jimi Hendrix；Sammy-400 官方名 BATMAN/JOKER；Maximidia 官方廣告主 Meio & Mensagem。
+- 圖不理想：b045 05172 Mac & Jinx 只是片頭字卡、05169 員工對鏡頭說話看不出點子、05170 360×225 偏小；b047 Heinz、Robots、Motorcycle 只是影片畫面。待本機補。
+- 不收 0、撤獎 0。
