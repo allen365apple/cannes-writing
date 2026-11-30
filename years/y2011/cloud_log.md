@@ -20,3 +20,6 @@
 - 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭。開工時本機是分離 HEAD、本機 main 是舊的無關歷史，已把本機 main 重設對齊 origin/main（沒 force push）。寫作中途多次 commit「寫作中暫存（未驗）」。
 - 2026-11-30 02:33 回報已寫進 years/last_report.txt。
 - 2026-11-30 14:09 開工：b034 b035 b036 b037 b038 b039 b040（雲端 2026-11-30 第 2 輪）
+- 2026-11-30 14:36 雲端 2026-11-30 第 2 輪收尾：寫完並驗完 b034–b040（7 批 70 件全收；不收 0、撤獎 0）。驗收員拿掉 uncertain 6 件（05038、05039、05052、05054、05088、05094），補 05073 Domino's 道歉段落、05031 brand 改官方 RCA、刪 05047 誤寫「入圍」、改寫 ESPN Copier。仍 uncertain 8 件（05012、05021、05023、05031、05051、05082、05093、05100，多為缺影片劇情）。2011 累計 40／52 批。待決新增 10 件（【爭議】請確認 2：05055 Berlitz 匿名 scam 留言、b038 Bavaria 世界盃埋伏行銷；仍 uncertain 8）；重複 0。圖：沒圖 2 件（05031、05082），偏小或看不出點子約 7 張，待本機補。連不上：Behance、Trend Hunter、adsspot、AdForum、Adweek、Campaign Brief（404）、adeevee、Latin Spots、Exchange4media、markt-kom、lbbonline、YouTube／Vimeo 內文、lovethework 頁沒內文、forsman.com、cannes2011.grey.com 網域解析失敗。沒撞額度。
+- 問題：兩組程式檢查都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭、沒跳過檢查。開工時本機又是分離 HEAD、本機 main 是舊的無關歷史，已改名為 tmp_old_local_main 並新開 main 追蹤 origin/main（沒 force push）。中途多次 commit「寫作中暫存（未驗）」。
+- 2026-11-30 14:36 回報已寫進 years/last_report.txt。

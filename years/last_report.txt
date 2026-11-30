@@ -1,10 +1,10 @@
-*坎城雲端寫稿｜2011 第 5 輪（11/30 02:33）*
-• 這輪寫完並驗收：2011 b027–b033，共 7 批 70 件（全收）
-• 這輪寫到的作品（舉 5 件）：Reporters Without Borders〈Censorship Tells the Wrong Story〉、AT&T〈The Last Text〉、Tropicana〈Billboard Powered by Oranges〉、Gatorade〈Replay Season 2 & 3〉、FC St. Pauli〈The Anti Box〉
-• 2011 進度：已完成 33／52 批，剩 19 批
-• 待決新增：16 件（重複候選 1：Diesel Island 影片與網站兩筆；待核對 1：Diesel 代理商欄疑似被截斷；仍 uncertain 14，多為缺影片劇情，另有 4 件廣播缺劇本要轉寫音檔）；爭議 0、撤獎 0
+*坎城雲端寫稿｜2011 第 6 輪（11/30 14:36）*
+• 這輪寫完並驗收：2011 b034–b040，共 7 批 70 件（全收）
+• 這輪寫到的作品（舉 5 件）：Pedigree〈Doggelganger〉、Domino's〈Show Us Your Pizza〉、Bolthouse Farms〈Eat 'Em Like Junk Food〉、Corona〈Save the Beach Hotel〉、CoppaFeel!〈Boob Hijack〉
+• 2011 進度：已完成 40／52 批，剩 12 批
+• 待決新增：10 件（爭議請確認 2：Berlitz 有匿名留言說是假稿但查無撤獎、Bavaria 世界盃橘洋裝埋伏行銷；仍 uncertain 8，多為缺影片劇情）；重複 0、撤獎 0
 • 問題：
-  • 多個參考網站擋爬蟲或連不上（adsspot、AdForum、Behance、Trend Hunter、Ads of the World 舊網址等），6 件沒圖、約 7 張圖偏小或看不出點子，待本機補
-  • 開工時雲端的本機分支是舊的，已重新對齊 GitHub 最新版（沒有強制覆蓋），不影響資料
+  • 多個參考網站擋爬蟲或連不上（Behance、Trend Hunter、AdForum、Adweek、Campaign Brief 等），2 件沒圖、約 7 張圖偏小或看不出點子，待本機補
+  • 開工時雲端的本機分支又是舊的，已改用 GitHub 最新版重新開工（沒有強制覆蓋），不影響資料
   • 程式檢查沒掃到刪檔或自加標頭，寫手和驗收員也都沒違規
-• 預計：照一天 14 批，2011 剩下約 1.5 天寫完（12/01 左右），接著寫 2010（輸入檔已備好）
+• 預計：照一天 14 批，2011 剩下約 1 天寫完（12/01 左右），接著寫 2010（輸入檔已備好）
