@@ -149,7 +149,7 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "YouTube 與 Luerzer's 取不到內容，影片橋段沒有文字來源；D&AD 與 Ads of the World 只有概念、做法與遊戲說明，所以讀稿未寫劇情。D&AD 的條目同時涵蓋 Darth Vader 與 Yoda 兩支影片，官方報名只有 DARTH VADER。圖只有 YouTube sddefault 預覽圖（640×480，maxres 不存在）、看不到主角，請驗收員評估是否需補圖。搜尋摘要中的價格、播放數、Project GAGA 均未寫入。已搜爭議：搜「TomTom Darth Vader viral Pool controversy withdrawn fake」，結果只有無關的假 Vader 影片與 TomTom 愚人節活動，沒有這支的爭議。"
+  "note": "YouTube 與 Luerzer's 取不到內容，影片橋段沒有文字來源；D&AD 與 Ads of the World 只有概念、做法與遊戲說明，所以讀稿未寫劇情。D&AD 的條目同時涵蓋 Darth Vader 與 Yoda 兩支影片，官方報名只有 DARTH VADER。圖只有 YouTube sddefault 預覽圖（640×480，maxres 不存在）、看不到主角，請驗收員評估是否需補圖。搜尋摘要中的價格、播放數、Project GAGA 均未寫入。已搜爭議：搜「TomTom Darth Vader viral Pool controversy withdrawn fake」，結果只有無關的假 Vader 影片與 TomTom 愚人節活動，沒有這支的爭議。 2026-11-30 Opus 驗：補圖嘗試：YouTube 其他影格（sd1～sd3）都是同一位錄音師、看不到 Vader；D&AD 條目圖是無關網頁截圖。圖維持現狀，畫面至少交代「錄音室」的前提，建議本機看片後補 Vader 畫面。"
  },
  {
   "id": "ltwm-05023",
@@ -186,7 +186,7 @@
   "text_source_level": 4,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺影片劇情與創意說明。官方頁、YouTube 頁、Del Campo Saatchi 與 Ads of the World 相關頁都沒有文字內容，本機可能需要看影片或找 Adforum 條目補寫；官方報名同時有 PRESENTATION 與 DVD 兩支，是否同一點子的不同版本待確認。一句話只描述截圖畫面。已搜爭議：搜「Norte beer Presentation Del Campo Saatchi controversy withdrawn Cannes 2011」，結果只有 Norte 其他作品，沒有這支的爭議。"
+  "note": "uncertain：缺影片劇情與創意說明。官方頁、YouTube 頁、Del Campo Saatchi 與 Ads of the World 相關頁都沒有文字內容，本機可能需要看影片或找 Adforum 條目補寫；官方報名同時有 PRESENTATION 與 DVD 兩支，是否同一點子的不同版本待確認。一句話只描述截圖畫面。已搜爭議：搜「Norte beer Presentation Del Campo Saatchi controversy withdrawn Cannes 2011」，結果只有 Norte 其他作品，沒有這支的爭議。 2026-11-30 Opus 驗：打開 DVD 卡（dvd-266421）的官方圖：另一場景，玄關裡一男一女對話，字幕「It's my dad's birthday.」。PRESENTATION 與 DVD 是官方同一座銅獅底下的兩支影片（同一個報名系列），in 檔只有這一筆，不是清單重複，不需改 decision；兩支是否同一點子仍無文字來源。維持 uncertain，缺兩支影片的劇情與創意說明。"
  },
  {
   "id": "ltwm-05031",
@@ -194,7 +194,7 @@
   "tier": "BRONZE",
   "categories": [],
   "title": "HURTS DON’T LET GO",
-  "brand": "ROYAL COLLEGE OF ART",
+  "brand": "RCA",
   "agency": "SONY MUSIC ENTERTAINMENT LONDON",
   "links": [
    "https://adsspot.me/media/tv-commercials/rca-hurts-dont-let-go-50b3323fba74"
@@ -209,21 +209,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "英國樂團 Hurts 為專輯《Happiness》，在 Spotify 做了互動有聲小說《Don't Let Go》",
+  "idea_one_liner": "英國樂團 Hurts 為首張專輯《Happiness》，請作家 Joe Stretch 寫、演員 Anna Friel 朗讀，在 Spotify 推出互動有聲小說",
   "brand_display": "Hurts（RCA）",
-  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：SONY MUSIC ENTERTAINMENT UK CREATIVE, London\n\n【背景】Hurts 是英國樂團，專輯《Happiness》由 RCA 發行；這個案子由 Sony Music Entertainment UK 的創意團隊負責。\n\n【執行】官方報名作品名稱為「HURTS DON'T LET GO - AN INTERACTIVE AUDIO NOVEL ON SPOTIFY」（Hurts〈Don't Let Go〉：Spotify 上的互動有聲小說），得獎項目是 Cyber 類的最佳文案。可讀的來源只有官方頁與報名標題，沒有找到能打開的說明頁，所以互動方式、作者與章節規則都沒有寫入。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/hurts-dont-let-go-253592\nhttps://www.lovethework.com/en/work/campaigns/hurts-happiness-251763",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 最佳文案, Best Copywriting, 銅獅, Bronze Lion, Hurts, RCA, Royal College of Art, Sony Music, Sony Music Entertainment UK, Happiness, 專輯, 音樂, 專輯宣傳, Spotify, 互動, 有聲小說, Audio Novel, 互動小說, 文案, 英國, United Kingdom, 音樂串流, 平台",
+  "full_text": "【得獎】2011 坎城獅子獎（Cannes Lions 2011）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：SONY MUSIC ENTERTAINMENT UK CREATIVE, London\n\n【背景】Hurts 是英國樂團，2010 年發行首張專輯《Happiness》，唱片公司是 Sony 旗下的 RCA；這個案子由 Sony Music Entertainment UK 的創意團隊負責。\n\n【點子】不只發專輯，而是在音樂串流平台 Spotify 上推出一部「互動有聲小說」《Don't Let Go》。依 Wikipedia 的 Joe Stretch 條目，這部作品由英國小說家 Joe Stretch 寫成、演員 Anna Friel 朗讀，是第一部出現在 Spotify 的互動有聲小說，用來配合 Hurts 首張專輯的發行。\n\n【執行】官方報名作品名稱為「HURTS DON'T LET GO - AN INTERACTIVE AUDIO NOVEL ON SPOTIFY」（Hurts〈Don't Let Go〉：Spotify 上的互動有聲小說），得獎項目是 Cyber 類的最佳文案。聽眾怎麼在 Spotify 上「互動」、章節怎麼接續，沒有找到能打開的說明頁，所以沒有寫入。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/hurts-dont-let-go-253592\nhttps://www.lovethework.com/en/work/campaigns/hurts-happiness-251763\nhttps://en.wikipedia.org/wiki/Joe_Stretch",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2011, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 最佳文案, Best Copywriting, 銅獅, Bronze Lion, Hurts, RCA, Sony Music, Sony Music Entertainment UK, Happiness, 專輯, 音樂, 專輯宣傳, Spotify, 互動, 有聲小說, Audio Novel, 互動小說, 文案, 英國, United Kingdom, 音樂串流, 平台",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/hurts-dont-let-go-253592",
-   "https://www.lovethework.com/en/work/campaigns/hurts-happiness-251763"
+   "https://www.lovethework.com/en/work/campaigns/hurts-happiness-251763",
+   "https://en.wikipedia.org/wiki/Joe_Stretch"
   ],
   "image_url": "",
   "image_shows": "",
   "text_source_level": 4,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺互動機制與創作說明。官方頁沒有內文，Behance、Adsspot 被擋（403/405），D&AD 沒找到；搜尋摘要提到作者、旁白與章節規則，但沒有打開的頁面佐證，未寫入。本件沒有找到可用圖（官方縮圖只有 120×90，lovethework 頁面是占位圖示），image_url 留空。官方 brand 為 RCA、in 檔 brand 寫 Royal College of Art，疑似是唱片公司 RCA 被誤認，待驗收員確認。已搜爭議：搜「Hurts Don't Let Go Spotify interactive novel controversy fraud withdrawn」，結果只有無關的 Spotify 串流詐欺新聞，沒有這支的爭議。"
+  "note": "uncertain：缺互動機制與創作說明。官方頁沒有內文，Behance、Adsspot 被擋（403/405），D&AD 沒找到；搜尋摘要提到作者、旁白與章節規則，但沒有打開的頁面佐證，未寫入。本件沒有找到可用圖（官方縮圖只有 120×90，lovethework 頁面是占位圖示），image_url 留空。官方 brand 為 RCA、in 檔 brand 寫 Royal College of Art，疑似是唱片公司 RCA 被誤認，待驗收員確認。已搜爭議：搜「Hurts Don't Let Go Spotify interactive novel controversy fraud withdrawn」，結果只有無關的 Spotify 串流詐欺新聞，沒有這支的爭議。 2026-11-30 Opus 驗：brand 改為官方的 RCA（Sony 旗下唱片公司，in 檔的 Royal College of Art 是誤認；tags 裡的 Royal College of Art 一併拿掉）。補 Wikipedia：Joe Stretch 撰寫、Anna Friel 朗讀、2010 年、Spotify 首部互動有聲小說。搜尋摘要另有「每章是一首曲目、在搜尋欄輸入代碼選結局、11 種結局」說法，來源 Behance 403、LSN 只有標題，未寫入。仍 uncertain，缺互動機制的可讀來源；仍無圖。",
+  "idea_one_liner_r0": "英國樂團 Hurts 為專輯《Happiness》，在 Spotify 做了互動有聲小說《Don't Let Go》"
  },
  {
   "id": "ltwm-05026",
