@@ -28,3 +28,6 @@
 - 問題：兩組程式檢查都沒掃到違規（無 rm、無自加標頭）；寫手、驗收員都自報沒用 git、rm、自加標頭、沒跳過檢查。開工時本機又是分離 HEAD，已切回 main 並對齊 origin/main（沒 force push）。中途多次 commit「寫作中暫存（未驗）」「驗收中暫存（未驗完）」。
 - 2026-12-01 02:32 回報已寫進 years/last_report.txt。
 - 2026-12-01 14:09 開工：b048 b049 b050 b051 b052（雲端 2026-12-01 第 2 輪；另取 2010 b001 b002）
+- 2026-12-01 14:30 雲端 2026-12-01 第 2 輪收尾：寫完並驗完 b048–b052（5 批 49 件全收；b052 只有 9 件；不收 0、撤獎 0）。2011 全部 52／52 批寫完驗完，等本機收尾。驗收員拿掉 uncertain 3 件（b049 Febreze、b050 Lynx ANGEL AMBUSH、另修 Telmex「免費」→「不用多付錢」、Diamond Coffee 6 個學生等）。仍 uncertain 23 件（b048 3、b049 6、b050 1、b051 廣播 7、b052 5；廣播 11 件缺腳本需轉錄）。待決新增 28 件（漏收候選 1：Lynx Media 類條目；不收建議 1：b051 三件廣播，驗收員不同意；in 檔 title 拼錯 2：MUGNE、PUBLICIS ISNGAPORE；重複候選 1：b052 THEODORE 與 2012 同名平面版；仍 uncertain 23）。圖：沒圖 12 件（b049 Telmex、b051 廣播 7、b052 廣播 4），看不出點子 3 件，待本機補。連不上：adsoftheworld 舊網址（404／405）、adsspot 403、adeevee、shots 403、trendhunter 403、exchange4media 403、forsman 404、clios 404、adland 空頁、YouTube／Vimeo、lovethework 頁沒內文。沒撞額度。
+- 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）。b049 寫手自報跑了一次唯讀 git status（沒改檔）。開工時本機又是分離 HEAD、本機 main 是舊的無關歷史，已改名為 tmp_old_local_main_1201 並新開 main 追蹤 origin/main（沒 force push）。中途多次 commit「寫作中暫存（未驗）」「驗收中暫存（未驗完）」。
+- 2026-12-01 14:30 回報已寫進 years/last_report.txt。

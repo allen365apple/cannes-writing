@@ -1,10 +1,11 @@
-*坎城雲端寫稿｜2011 第 7 輪（12/01 02:32）*
-• 這輪寫完並驗收：2011 b041–b047，共 7 批 70 件（收 69、暫不收 1）
-• 這輪寫到的作品（舉 5 件）：KLM〈KLM Surprise〉、Vivo〈Pelé 1284〉、Hi-Tec〈Walk on Water〉、Westpac〈Impulse Saver〉、Heinz〈Happy Birthday〉
-• 2011 進度：已完成 47／52 批，剩 5 批
-• 待決新增：17 件（暫不收請確認 1：BigC 優惠券找不到作品內容，要看片；改收請確認 1：R/GA Social Media Hell；輸入檔標題指到別支 1：The Bicycle Cap；爭議 1：Hi-Tec 假新聞式影片、品牌先否認後承認；疑似重複 1：DirecTV Hot House／Robots 同一座銅獅；仍 uncertain 12，多為缺影片劇情）；撤獎 0
+*坎城雲端寫稿｜2011 第 8 輪＋2010 第 1 輪（12/01 14:30）*
+• 這輪寫完並驗收：2011 b048–b052＋2010 b001–b002，共 7 批 69 件（全收）
+• 這輪寫到的作品（舉 5 件）：Volkswagen〈The Fun Theory〉、Best Buy〈Twelpforce〉、Lynx〈Angel Ambush〉、Kia〈Lie Detector〉、Faktum〈When I Grow Up〉
+• 2011 進度：52／52 批全部寫完驗完，等本機收尾
+• 2010 進度：已完成 2／53 批，剩 51 批
+• 待決新增：33 件（漏收候選 1：Lynx 另有 Media 類條目；疑似重複 1：THEODORE 廣播與 2012 同名平面版；不收建議 1：3 件廣播，驗收員不同意；輸入檔標題拼錯 2；仍 uncertain 28，多為廣播缺腳本、影片缺劇情）
 • 問題：
-  • 多個參考網站擋爬蟲或連不上（Behance、AdForum、Trend Hunter、LBB、YouTube 內文等），3 件沒圖、約 10 張圖偏小或看不出點子，待本機補
+  • 多個參考網站擋爬蟲或沒內文（adsspot、Ads of the World 舊網址、LBB、Trend Hunter、YouTube 等），16 件沒圖（多是廣播），待本機補
+  • 2011 b049 寫手跑了一次只讀的 git 指令（沒改任何檔）；程式檢查沒掃到刪檔或自加標頭
   • 開工時雲端的本機分支又停在舊位置，已切回 GitHub 最新版再開工（沒有強制覆蓋），不影響資料
-  • 程式檢查沒掃到刪檔或自加標頭，寫手和驗收員也都沒違規
-• 預計：2011 剩 5 批，下一輪（12/01 14:00）就能寫完，接著寫 2010（輸入檔已備好，53 批）
+• 預計：照一天 14 批，2010 剩下約 4 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置
