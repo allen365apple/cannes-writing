@@ -1,11 +1,9 @@
-*坎城雲端寫稿｜2011 第 8 輪＋2010 第 1 輪（12/01 14:30）*
-• 這輪寫完並驗收：2011 b048–b052＋2010 b001–b002，共 7 批 69 件（全收）
-• 這輪寫到的作品（舉 5 件）：Volkswagen〈The Fun Theory〉、Best Buy〈Twelpforce〉、Lynx〈Angel Ambush〉、Kia〈Lie Detector〉、Faktum〈When I Grow Up〉
-• 2011 進度：52／52 批全部寫完驗完，等本機收尾
-• 2010 進度：已完成 2／53 批，剩 51 批
-• 待決新增：33 件（漏收候選 1：Lynx 另有 Media 類條目；疑似重複 1：THEODORE 廣播與 2012 同名平面版；不收建議 1：3 件廣播，驗收員不同意；輸入檔標題拼錯 2；仍 uncertain 28，多為廣播缺腳本、影片缺劇情）
+*坎城雲端寫稿｜2010 第 2 輪（12/02 02:00）*
+• 這輪寫完並驗收：2010 b003–b009，共 7 批 70 件（全收）
+• 這輪寫到的作品（舉 5 件）：Nike〈LIVESTRONG Chalkbot〉、Canon〈EOS Photochains〉、Dos Equis〈最有趣的男人〉、Canal+〈The Closet〉、Strepsils〈Shouts〉
+• 2010 進度：已完成 9／53 批，剩 44 批
+• 待決新增：12 件（重複候選 2：HBO Imagine 與立方體裝置、Roca 展館 MOMENTUMS；uncertain 8，多為廣播缺音檔、影片缺劇情；Nike LIVESTRONG 阿姆斯壯禁藥要不要加爭議段 1；Car One〈Inheritance〉寫手判不收、驗收員找到來源改收，請確認 1）
 • 問題：
-  • 多個參考網站擋爬蟲或沒內文（adsspot、Ads of the World 舊網址、LBB、Trend Hunter、YouTube 等），16 件沒圖（多是廣播），待本機補
-  • 2011 b049 寫手跑了一次只讀的 git 指令（沒改任何檔）；程式檢查沒掃到刪檔或自加標頭
-  • 開工時雲端的本機分支又停在舊位置，已切回 GitHub 最新版再開工（沒有強制覆蓋），不影響資料
-• 預計：照一天 14 批，2010 剩下約 4 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置
+  • 多個參考網站擋爬蟲或沒內文（adsspot、adforum、LBB、Trend Hunter、vimeo、YouTube 等），4 件沒圖（2 件是廣播），待本機補
+  • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、git、自加標頭
+• 預計：照一天 14 批，2010 剩下約 3 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置
