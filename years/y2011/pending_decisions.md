@@ -128,3 +128,13 @@
 - 圖不理想：沒圖 4 件（四件廣播），待本機補。
 - 參考：HANDS 另一條目 hand-263777 是 Contrapunto BBDO 國際特赦組織〈HAND〉，清單配錯，不是重複。
 - 【爭議】0、不收 0、撤獎 0。
+
+## 2026-12-01 雲端第 2 輪：b048–b051（Sonnet 寫、Opus 驗）
+- 漏收候選 1：b050 Lynx〈ANGEL AMBUSH〉lovethework 另有 Media 類條目（lynx-angel-ambush-219598，只在搜尋結果看到），全年清單和 official.awards 都沒有，請決定是否補。
+- 不收建議（驗收員不同意）1：b051 寫手建議找不到音檔時 SISTER-IN-LAW（Dovre）、BRIDGE（Craftsman）、DRAGOSTEA（Motorola）改不收；驗收員認為規則是所有來源都找不到內容才不收，BRIDGE 的 lovethework 條目似有腳本，建議本機找音檔或腳本補寫。
+- 輸入檔標題拼錯 2（不改 in 檔，稿依官方）：b048 MUGNE→MUGEN、PUBLICIS ISNGAPORE→PUBLICIS SINGAPORE。
+- 仍 uncertain 18：缺劇情 b049 REACTIONS、MUMS、YAY、TENNIS、LETHAL WEAPON 3，b050 05228 Embratel BEDROOM；b049 Telmex HIGH SPEEDS 只有 WARC 一個文字來源；平面只看到一張、無文字說明 b048 05206 Marca、05205 TVN、05207 Mercado（肖像身分不明）；b051 廣播 7 件缺腳本／音檔（CONDITION、CHUCK、DRAGOSTEA、A FEW GOOD MEN、SISTER-IN-LAW、BRIDGE、INEQUALITY，needs_audio）。
+- 圖不理想：沒圖 b049 Telmex、b051 廣播 7 件；看不出點子 b049 MUMS、TENNIS、LETHAL WEAPON 3；b050 ANGEL AMBUSH 用 YouTube 截圖。待本機補。
+- 參考：TENNIS／HAKA、LETHAL WEAPON 3／GLADIATOR 是同一獎項報名的兩支，全年沒有另一件，不算重複；b049 Diamond Coffee、Febreze、b050 BLUE, RED 的 in 檔候選圖是別件作品，已換圖。
+- 違規：b049 寫手自報跑了一次唯讀 git status（沒改檔）。
+- 【爭議】0、重複 0、不收 0、撤獎 0。

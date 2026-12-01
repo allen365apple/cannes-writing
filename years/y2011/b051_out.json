@@ -34,7 +34,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 case board 為主，輔以 Americas Quarterly 報導。案例板與報導的成效（曝光、人數）未寫入；請願人數未寫入。已搜爭議：搜「I Swim With Marcos／Swim Across the Continents controversy fake fraud withdrawn」，沒找到相關爭議（搜尋結果只有其他年份的無關事件）。adeevee 連結回應空白、其他來源 adsoftheworld 404／405（WebFetch 讀不到）。"
+  "note": "官方 case board 為主，輔以 Americas Quarterly 報導。案例板與報導的成效（曝光、人數）未寫入；請願人數未寫入。已搜爭議：搜「I Swim With Marcos／Swim Across the Continents controversy fake fraud withdrawn」，沒找到相關爭議（搜尋結果只有其他年份的無關事件）。adeevee 連結回應空白、其他來源 adsoftheworld 404／405（WebFetch 讀不到）。 2026-12-01 Opus 驗：打開案例板與 Americas Quarterly 核對：5/15 從巴紐出發、各段路線、自由女神像到 Gantry Plaza、2010/9/15 把書交給潘基文（案例板寫書，報導寫 20 萬人連署，讀稿依案例板）都對得上，通過。"
  },
  {
   "id": "ltwm-05244",
@@ -73,7 +73,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，只看到 Runner 一張的畫面，另兩張沒有取得；adsoftheworld 的作品頁只有名稱與製作名單，沒有創意說明。已搜爭議：搜「MS Waikato Colenso BBDO never know what will go next controversy fake withdrawn complaint」，沒找到相關爭議。"
+  "note": "依作品畫面解讀，只看到 Runner 一張的畫面，另兩張沒有取得；adsoftheworld 的作品頁只有名稱與製作名單，沒有創意說明。已搜爭議：搜「MS Waikato Colenso BBDO never know what will go next controversy fake withdrawn complaint」，沒找到相關爭議。 2026-12-01 Opus 驗：打開圖核對：木塊人形、標語與小字都對得上，通過。"
  },
  {
   "id": "ltwm-05246",
@@ -111,7 +111,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "只有 D&AD 檔案的概念說明（已打開）；腳本與音檔本次沒取得，所以一句話與讀稿只寫概念，台詞與情節不寫。D&AD 頁面稱此為性能的「缺點」切入，語意雙關的細節待音檔確認。已搜爭議：搜「Subaru WRX Condition radio DDB Toronto controversy complaint withdrawn」，沒找到相關爭議。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。"
+  "note": "只有 D&AD 檔案的概念說明（已打開）；腳本與音檔本次沒取得，所以一句話與讀稿只寫概念，台詞與情節不寫。D&AD 頁面稱此為性能的「缺點」切入，語意雙關的細節待音檔確認。已搜爭議：搜「Subaru WRX Condition radio DDB Toronto controversy complaint withdrawn」，沒找到相關爭議。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。 2026-12-01 Opus 驗：重開 D&AD 核對：「跑車廣告都講速度」「come too soon」「tongue-in-cheek」對得上；製作名單 D&AD 頁沒列，出自 sostav，通過。仍缺音檔。"
  },
  {
   "id": "ltwm-05254",
@@ -148,7 +148,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "只有製作名單，沒有腳本、音檔或任何說明（adsspot 403、lovethework 全文需登入）；一句話只能寫品牌與作品名，不能寫點子。需本機音檔轉寫後補寫點子與執行；若音檔也找不到，建議改不收。已搜爭議：搜「Dovre Sister-in-law radio Futatsu controversy fake withdrawn」，沒找到相關內容。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。"
+  "note": "只有製作名單，沒有腳本、音檔或任何說明（adsspot 403、lovethework 全文需登入）；一句話只能寫品牌與作品名，不能寫點子。需本機音檔轉寫後補寫點子與執行；若音檔也找不到，建議改不收。已搜爭議：搜「Dovre Sister-in-law radio Futatsu controversy fake withdrawn」，沒找到相關內容。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。 2026-12-01 Opus 驗：補搜：lovethework 有 Dovre fireplace 活動頁（說明是提升挪威最老壁爐品牌的知名度），沒有腳本或音檔，仍 uncertain。"
  },
  {
   "id": "ltwm-05247",
@@ -229,7 +229,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明（adsoftheworld 只有名單、官方卡片只有標題）；只看到 Animals 一張，People 沒取得。官方 awards 有兩筆 Press 美術指導銅獅（PEOPLE；ANIMALS＋PEOPLE），讀稿的獎項行照官方 award_line。已搜爭議：搜「Corbis Leo Burnett Lisbon animals people collage ad controversy plagiarism fake withdrawn」，沒找到相關爭議。"
+  "note": "依作品畫面解讀，無文字說明（adsoftheworld 只有名單、官方卡片只有標題）；只看到 Animals 一張，People 沒取得。官方 awards 有兩筆 Press 美術指導銅獅（PEOPLE；ANIMALS＋PEOPLE），讀稿的獎項行照官方 award_line。已搜爭議：搜「Corbis Leo Burnett Lisbon animals people collage ad controversy plagiarism fake withdrawn」，沒找到相關爭議。 2026-12-01 Opus 驗：打開圖核對：動物拼貼與兩句標語、VMI／corbis 標誌都對得上，通過。"
  },
  {
   "id": "ltwm-05252",
@@ -384,6 +384,6 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "只有製作名單；腳本與音檔未取得（adsspot 403）。已搜爭議：搜「Craftsman Bridge radio Y&R Chicago controversy fake withdrawn Cannes 2011」，沒找到相關爭議。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。"
+  "note": "只有製作名單；腳本與音檔未取得（adsspot 403）。已搜爭議：搜「Craftsman Bridge radio Y&R Chicago controversy fake withdrawn Cannes 2011」，沒找到相關爭議。雲端沒有轉寫工具，需本機補音檔逐字稿；找不到影像圖（ytimg 只有品牌字卡或預設圖，不算作品）。 2026-12-01 Opus 驗：補搜：搜尋摘要稱 lovethework 條目 254553 附腳本（男子造一座通往不了哪裡的橋，扣 Craftsman 終身保固），但打開該頁沒看到腳本，未寫入；內容存在、只是雲端讀不到，不建議改不收，需本機看 lovethework 全文或找音檔。"
  }
 ]
