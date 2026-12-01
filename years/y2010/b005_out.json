@@ -67,7 +67,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「HBO Imagine BBDO controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控、撤獎或抄襲報導（結果出現的 BBDO 爭議屬別的客戶案子，未寫入）。官方報名名稱 IMAGINE 指整體活動（Promo & Activation 金獅），官方別的獎項用的作品名是 THE AFFAIR、HBO IMAGINE、WWW.HBOIMAGINE.COM，讀稿以整體活動寫。與同批 ltwm-04257 CUBE FILM INSTALLATION（立方體是同一活動的一部分）內容重疊，請主對話決定是否併為一筆，這裡未改 decision。官方案例頁全文需登入，以案例板、Directnewideas、Tubefilter、NextTV、Ads of the World 整理；案例板上的成效數字與媒體評語未寫入。搜尋摘要未寫入。"
+  "note": "已搜爭議：搜「HBO Imagine BBDO controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控、撤獎或抄襲報導（結果出現的 BBDO 爭議屬別的客戶案子，未寫入）。官方報名名稱 IMAGINE 指整體活動（Promo & Activation 金獅），官方別的獎項用的作品名是 THE AFFAIR、HBO IMAGINE、WWW.HBOIMAGINE.COM，讀稿以整體活動寫。與同批 ltwm-04257 CUBE FILM INSTALLATION（立方體是同一活動的一部分）內容重疊，請主對話決定是否併為一筆，這裡未改 decision。官方案例頁全文需登入，以案例板、Directnewideas、Tubefilter、NextTV、Ads of the World 整理；案例板上的成效數字與媒體評語未寫入。搜尋摘要未寫入。 2026-12-01 Opus 驗：疑似重複判斷：CUBE FILM INSTALLATION（04257）是本活動的戶外部分，立方體放的《The Affair》就是本件 Film 類報名的作品，屬同一場行動的不同報名；建議保留本件、04257 改 重複 並把戶外金獅等獎項併入，交主對話決定。"
  },
  {
   "id": "ltwm-04257",
@@ -124,7 +124,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「HBO Cube film installation BBDO controversy／fake／withdrawn」，沒有針對此作品的指控或撤獎。與同批 ltwm-04182 IMAGINE（整體活動，立方體是其一部分）內容重疊，請主對話決定是否併為一筆，這裡未改 decision。第二支短片名稱各來源不同（Art Heist、Heist、The Heist），讀稿用案例板的 Art Heist 並註明。立方體展出城市與地點依 NextTV、Tubefilter、案例板整理。"
+  "note": "已搜爭議：搜「HBO Cube film installation BBDO controversy／fake／withdrawn」，沒有針對此作品的指控或撤獎。與同批 ltwm-04182 IMAGINE（整體活動，立方體是其一部分）內容重疊，請主對話決定是否併為一筆，這裡未改 decision。第二支短片名稱各來源不同（Art Heist、Heist、The Heist），讀稿用案例板的 Art Heist 並註明。立方體展出城市與地點依 NextTV、Tubefilter、案例板整理。 2026-12-01 Opus 驗：疑似重複判斷：與 04182 IMAGINE 同一場活動（立方體是其戶外部分），建議 decision 改 重複、same_as ltwm-04182，未自行修改。"
  },
  {
   "id": "ltwm-04177",
@@ -294,7 +294,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：官方報名名稱是 LAMP（Cyber 銀獅，Banners and Other Rich Media），in 檔作品名是 UNBOX THE BANNER。讀稿依 D&AD 對「Unbox the Banner」三個橫幅的說明，找不到任何打開過的頁面證實 LAMP 就是其中的燈具橫幅（lovethework 頁只有標題、代理商、獎項），所以不確定寫的是官方報名的那一支；缺 LAMP 這個橫幅的專屬說明與畫面。已搜爭議：搜「IKEA Unbox the Banner Grabarz controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控。圖：官方候選圖 480×360 體檢標 ✗ 太小，依規則未採用，D&AD 與其他頁面也沒找到可用大圖，image_url 留空（480×360 那張內容是對的作品，主對話可決定是否放寬使用：https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2010/cyber/high/02547.jpg）。搜尋摘要未寫入。"
+  "note": "uncertain：官方報名名稱是 LAMP（Cyber 銀獅，Retails & E-Commerce, incl. Restaurants），in 檔作品名是 UNBOX THE BANNER。讀稿依 D&AD 對「Unbox the Banner」三個橫幅的說明，找不到任何打開過的頁面證實 LAMP 就是其中的燈具橫幅（lovethework 頁只有標題、代理商、獎項），所以不確定寫的是官方報名的那一支；缺 LAMP 這個橫幅的專屬說明與畫面。已搜爭議：搜「IKEA Unbox the Banner Grabarz controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控。圖：官方候選圖 480×360 體檢標 ✗ 太小，依規則未採用，D&AD 與其他頁面也沒找到可用大圖，image_url 留空（480×360 那張內容是對的作品，主對話可決定是否放寬使用：https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2010/cyber/high/02547.jpg）。搜尋摘要未寫入。 2026-12-01 Opus 驗：再搜「IKEA Grabarz Unbox the banner lamp」，仍沒有頁面證實 LAMP 是三個橫幅之一（Ads of the World 的 lamp／unbox 頁回 405），維持 uncertain、image 留空；也修正 note 裡的獎項分類。"
  },
  {
   "id": "ltwm-04706",
@@ -331,7 +331,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺這支短片的文字說明與劇情。官方 lovethework 頁只有標題、代理商與獎項；culturepub 只有片名、國家、年份與標籤；YouTube 頁面抓取失敗（Cannes 影片頁 Header overflow、AD STARS 頁同樣失敗）。搜尋摘要有提到廚房、少女與「在日常生活中測試」之類的敘述，但依規則未寫入。圖：官方 case board 只是片名字卡，故改用 AD STARS 上傳的同一支短片之 YouTube 縮圖（i.ytimg.com，maxresdefault），影格是此片，但不是官方上傳版本，也未打開該 YouTube 頁面。已搜爭議：搜「IKEA Sunny Beach test film Hjaltelin Stahl controversy／fake／withdrawn／banned」，沒有針對此作品的指控。本機若有逐字稿或可看影片的工具，建議補寫劇情。"
+  "note": "uncertain：缺這支短片的文字說明與劇情。官方 lovethework 頁只有標題、代理商與獎項；culturepub 只有片名、國家、年份與標籤；YouTube 頁面抓取失敗（Cannes 影片頁 Header overflow、AD STARS 頁同樣失敗）。搜尋摘要有提到廚房、少女與「在日常生活中測試」之類的敘述，但依規則未寫入。圖：官方 case board 只是片名字卡，故改用 AD STARS 上傳的同一支短片之 YouTube 縮圖（i.ytimg.com，maxresdefault），影格是此片，但不是官方上傳版本，也未打開該 YouTube 頁面。已搜爭議：搜「IKEA Sunny Beach test film Hjaltelin Stahl controversy／fake／withdrawn／banned」，沒有針對此作品的指控。本機若有逐字稿或可看影片的工具，建議補寫劇情。 2026-12-01 Opus 驗：官方 case board 打開確認只是片名字卡，維持用 YouTube 影格。再搜仍找不到可打開的劇情文字（lovethework 活動頁需 JS、WARC 只有標題），維持 uncertain：缺劇情與 IKEA 要傳達的訊息。"
  },
  {
   "id": "ltwm-04526",
@@ -393,7 +393,7 @@
   "awards_unverified": [],
   "idea_one_liner": "杜拜 IKEA 做可變尺寸的網頁橫幅，用滑鼠拖拉改變大小，橫幅內的家具隨之重新排列，說明任何空間都有解法",
   "brand_display": "IKEA",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：MEMAC OGILVY & MATHER, Dubai\n\n【背景】IKEA 想傳達的訊息是：無論住的空間多大、多小，IKEA 都有適合的設計與家具解決方案。\n\n【點子】讓廣告本身就是一個「空間」。橫幅的大小可以被使用者改變，就像換一個房間尺寸，裡面的家具要怎麼擺也跟著變。\n\n【執行】MEMAC Ogilvy & Mather（杜拜）做了一則尺寸可變的 Flash 橫幅，放在杜拜 Time Out 網站頁面頂端。橫幅上標示寬 7.28 公尺、高 0.90 公尺，文字是「SMART SOLUTIONS FOR ANY SPACE.（任何空間的聰明解法）」，下方小字寫「Click and drag to resize this banner.（按住拖曳來改變這個橫幅的大小）」，右下角有一個四向箭頭的把手。使用者拖動把手，指定橫幅要多大，橫幅就跟著改變成那個尺寸，並依新的空間重新安排其中的 IKEA 家具。\n\n資料來源：\nhttps://gorgeousbutreal.com/2010/05/26/ikea-resize-a-room/\nhttp://cargocollective.com/favela/IKEA-Resize-a-room\nhttps://www.lovethework.com/work-awards/entries/resize-a-room-278694",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：MEMAC OGILVY & MATHER, Dubai\n\n【背景】IKEA 想傳達的訊息是：無論住的空間多大、多小，IKEA 都有適合的設計與家具解決方案。\n\n【點子】讓廣告本身就是一個「空間」。橫幅的大小可以被使用者改變，就像換一個房間尺寸，裡面的家具要怎麼擺也跟著變。\n\n【執行】MEMAC Ogilvy & Mather（杜拜）做了一則尺寸可變的 Flash 橫幅，放在杜拜 Time Out 網站頁面頂端。橫幅上標示寬 7.28 公尺、高 0.90 公尺，文字是「SMART SOLUTIONS FOR ANY SPACE.（任何空間的聰明解法）」，下方小字寫「Click and drag to resize this banner.（按住拖曳來改變這個橫幅的大小）」，右下角有一個四向箭頭的把手。使用者拖動把手，指定橫幅要多大，橫幅就跟著改變成那個尺寸，並依新的空間換上不同的 IKEA 家具擺設。作品集的逐格畫面中，橫幅拉成寬 5.00、高 4.00 公尺時，裡面是 L 型紅沙發、圓形地毯與玻璃餐桌的俯視擺設；拉成寬 5.00、高 3.00 公尺時，則換成藍色三人沙發、方形地毯與木頭餐桌。\n\n資料來源：\nhttps://gorgeousbutreal.com/2010/05/26/ikea-resize-a-room/\nhttp://cargocollective.com/favela/IKEA-Resize-a-room\nhttps://www.lovethework.com/work-awards/entries/resize-a-room-278694",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber, Cyber類, 銅獅, Bronze Lion, 橫幅廣告, Banner, Rich Media, 互動橫幅, IKEA, 宜家, MEMAC Ogilvy & Mather, Ogilvy, 家具零售, 家具, 居家空間, 小空間, 可變尺寸, 拖曳互動, Flash, 網站廣告, Time Out Dubai, 杜拜, Dubai, 阿拉伯聯合大公國, UAE, Resize a Room",
   "category": "行銷案例",
   "references": [
@@ -401,12 +401,12 @@
    "http://cargocollective.com/favela/IKEA-Resize-a-room",
    "https://www.lovethework.com/work-awards/entries/resize-a-room-278694"
   ],
-  "image_url": "https://payload.cargocollective.com/1/6/215851/3422159/ikea_1_930.jpg",
-  "image_shows": "橫幅在 Time Out Dubai 頁面頂端的示意圖：木地板底色，寫著 SMART SOLUTIONS FOR ANY SPACE. 與 Click and drag to resize this banner.，標示寬 7.28m、高 0.90m，右下角有拖曳把手",
+  "image_url": "https://payload.cargocollective.com/1/6/215851/3422159/ikea_5_930.jpg",
+  "image_shows": "Favela 作品集的橫幅畫面：Time Out Dubai 頁面上被拉成 5.00m×4.00m 的橫幅，裡面是木地板上 L 型紅沙發、藍色圓形地毯、玻璃餐桌的俯視擺設，右下角有拖曳把手",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「IKEA Resize-A-Room controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控或撤獎。官方頁無說明文字，內容依 Gorgeous But Real（尺寸可變 Flash 橫幅）、Favela 作品集（使用者指定空間、橫幅依此改變）與圖上文字整理；「拖曳後家具重新排列」的細節只有圖與兩頁的簡述支持，家具實際如何重排缺逐格畫面，建議驗收員確認。點擊率等成效未寫入。官方圖片候選 480×360 太小，改用 Favela 作品集的橫幅示意圖（900×450，非官方 case board）。"
+  "note": "已搜爭議：搜「IKEA Resize-A-Room controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控或撤獎。官方頁無說明文字，內容依 Gorgeous But Real（尺寸可變 Flash 橫幅）、Favela 作品集（使用者指定空間、橫幅依此改變）與圖上文字整理；「拖曳後家具重新排列」的細節只有圖與兩頁的簡述支持，家具實際如何重排缺逐格畫面，建議驗收員確認。點擊率等成效未寫入。官方圖片候選 480×360 太小，改用 Favela 作品集的橫幅示意圖（900×450，非官方 case board）。 2026-12-01 Opus 驗：打開 Favela 作品集逐格圖確認：不同尺寸會換成不同的家具俯視擺設，「家具重新排列」成立，讀稿補兩格的具體畫面；圖改用看得出點子的 5.00×4.00 那格（原 ikea_1 只有起始畫面）。"
  },
  {
   "id": "ltwm-04636",
@@ -429,9 +429,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "德國 IKEA 為 BILLY 書櫃三十週年做臉書應用程式，用書櫃排成字母與數字，讓網友把動態文字訊息貼給朋友",
+  "idea_one_liner": "德國 IKEA 為 BILLY 書櫃三十週年做臉書應用程式，把書在書櫃裡排成字母，網友打字就拼成書櫃動態訊息，貼給朋友",
   "brand_display": "IKEA",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜設計類銅獅 Design Bronze Lion｜代理商：OGILVY FRANKFURT\n\n【背景】2010 年是 IKEA 德國的 BILLY 書櫃上市三十週年。案例板寫的任務，是做一個能讓 IKEA 顧客投入、有興趣的線上活動；三十年對一件家具來說相當長。\n\n【點子】「Content changes. BILLY stays the same.（內容會變，BILLY 不變）」。三十年來 BILLY 一直是同一個書櫃，但放在上面的東西不同；那就拿 BILLY 本身來傳遞訊息。\n\n【執行】Ogilvy Frankfurt 做了名為 BILLYGRAM 的臉書應用程式。使用者輸入一段文字，應用程式會把每個字母、數字和標點用 BILLY 書櫃拼出來，組成動畫，網友可以把這則訊息貼到朋友的塗鴉牆上。案例板上排滿了用書櫃排出的字型：每個書櫃格子裡的書本排列成一個字元，照片裡還有穿黃色 IKEA 制服的員工爬進書櫃擺書。收到訊息的人在臉書上看到的是黃色對話框裡用書櫃拼成的字，IKEA 的員工則負責把動畫訊息「解碼」。\n\n資料來源：\nhttps://www.adsoftheworld.com/media/digital/ikea_facebook_billygram\nhttps://www.directnewideas.com/magazine/ogilvy_frankfurt_ikea_billygram/?id=341",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜設計類銅獅 Design Bronze Lion｜代理商：OGILVY FRANKFURT\n\n【背景】2010 年是 IKEA 德國的 BILLY 書櫃上市三十週年。案例板寫的任務，是做一個能讓 IKEA 顧客投入、有興趣的線上活動；三十年對一件家具來說相當長。\n\n【點子】「Content changes. BILLY stays the same.（內容會變，BILLY 不變）」。三十年來 BILLY 一直是同一個書櫃，但放在上面的東西不同；那就拿 BILLY 本身來傳遞訊息。\n\n【執行】Ogilvy Frankfurt 做了名為 BILLYGRAM 的臉書應用程式。使用者輸入一段文字，應用程式會把每個字母、數字和標點用 BILLY 書櫃拼出來，組成動畫，網友可以把這則訊息貼到朋友的塗鴉牆上。案例板上排滿了用書櫃排出的字型：每個書櫃格子裡的書本排列成一個字元，照片裡還有穿黃色 IKEA 制服的員工爬進書櫃擺書。收到訊息的人在臉書上看到的是黃色對話框裡用書櫃拼成的字，案例板圖說寫，動畫訊息由 IKEA 員工「解碼」，畫面上可見穿制服的員工在書櫃間擺書。\n\n資料來源：\nhttps://www.adsoftheworld.com/media/digital/ikea_facebook_billygram\nhttps://www.directnewideas.com/magazine/ogilvy_frankfurt_ikea_billygram/?id=341",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Design, 設計類, Typography, 字體設計, 銅獅, Bronze Lion, IKEA, 宜家, IKEA Germany, Ogilvy Frankfurt, Ogilvy, 家具零售, BILLY, 書櫃, 三十週年, 臉書, Facebook, Facebook App, 應用程式, 字型, 動態文字, 書櫃字母, 訊息, 社群互動, 德國, Germany, 法蘭克福, Billygram",
   "category": "行銷案例",
   "references": [
@@ -443,6 +443,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「IKEA Billygram Ogilvy Frankfurt controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控或撤獎。內容依案例板與 Ads of the World 整理；案例板上的貼文數與討論度屬成效，未寫入。官方 lovethework 頁沒打開；來源為案例板、Ads of the World、Directnewideas，頁面上的貼文數屬成效，未寫入。"
+  "note": "已搜爭議：搜「IKEA Billygram Ogilvy Frankfurt controversy／fake／withdrawn／plagiarism」，沒有針對此作品的指控或撤獎。內容依案例板與 Ads of the World 整理；案例板上的貼文數與討論度屬成效，未寫入。官方 lovethework 頁沒打開；來源為案例板、Ads of the World、Directnewideas，頁面上的貼文數屬成效，未寫入。 2026-12-01 Opus 驗：打開官方案例板核對：每個字元是一座 BILLY 書櫃裡的書排出來的，一句話改成「把書在書櫃裡排成字母」，員工解碼一句改照圖說寫。",
+  "idea_one_liner_r0": "德國 IKEA 為 BILLY 書櫃三十週年做臉書應用程式，用書櫃排成字母與數字，讓網友把動態文字訊息貼給朋友"
  }
 ]
