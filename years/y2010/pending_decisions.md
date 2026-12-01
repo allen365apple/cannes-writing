@@ -14,3 +14,14 @@
 - b003 ltwm-04170 LIVESTRONG：阿姆斯壯禁藥事件屬代言人事後醜聞，只寫 note、沒加【爭議】段；要不要補請決定。
 - b004 ltwm-04174 Diesel BE STUPID：英國 ASA、澳洲禁播海報，依規則只寫 note。
 - 參考：b003 04642 UNDERWATER CAMERA 與 2011 巴西同名作品不算重複；04290、04385、04183、04186 驗收員已補來源拿掉 uncertain。
+
+## 2026-12-02 雲端第 1 輪：b007–b009
+- b008 ltwm-04204 INHERITANCE（Car One）：寫手判不收（找不到劇情），驗收員找到 shots.net 專訪後改成「收」、仍 uncertain，缺逐段劇情，建議本機看片補寫；請確認收／不收。官方銀獅作品名 BLUEBERRIES 是另一支。
+- b007 ltwm-04194 RITUALS：【得獎】行照官方保留同展館 MOMENTUMS 的銀獅；清單若另有 MOMENTUMS 一筆，請決定要不要併（重複候選）。
+- b007 ltwm-04491 YOU'RE RIGHT：官方名 CHECK 與 YOU'RE RIGHT 是同一筆報名，不用合併；仍 uncertain，缺劇情。
+- b007 ltwm-04495 BRAND JOURNALISM：已補來源拿掉 uncertain，但沒圖，待本機補。
+- b008 ltwm-04205 POLLOCK、ltwm-04203 UNIVERSE DIORAMA：廣播，仍 uncertain，缺音檔，也沒圖。
+- b009 ltwm-04209 CAMERA MAN：仍 uncertain，缺概念說明（讀稿依畫面）。
+- b009 ltwm-04210 DOS EQUIS：Adweek 證實 2010 金獅；仍 uncertain，缺 ICE FISHING、TREASURE CHEST 與廣播各支內容。
+- 圖偏小：04200 HANDWRITING（400×400）、04207 UNIQLO CALENDAR（550×398）、04198 用 YouTube 480×360。
+- 【爭議】0、撤獎 0、違規 0。
