@@ -121,3 +121,10 @@
 - 參考：b046 05185 CNN Türk 只看到 Sarkozy 一張；05177 Doritos 作品集寫銀獅、官方銅獅，依官方；05182 ANTA、05183 Bounce 不同類別作品名不同；b047 只看到系列其中一張：Billboard、Dank、Decolgen、Sammy-400、IT Works、Maximidia；Billboard 官方五件含 Jimi Hendrix；Sammy-400 官方名 BATMAN/JOKER；Maximidia 官方廣告主 Meio & Mensagem。
 - 圖不理想：b045 05172 Mac & Jinx 只是片頭字卡、05169 員工對鏡頭說話看不出點子、05170 360×225 偏小；b047 Heinz、Robots、Motorcycle 只是影片畫面。待本機補。
 - 不收 0、撤獎 0。
+
+## 2026-12-01 雲端第 2 輪：b052（Sonnet 寫、Opus 驗）
+- 疑似重複候選 1：b052 THEODORE（廣播）另有同名平面系列（Theodore、Tiffany、Billy，adsoftheworld 2012 年 6 月刊出）；若 2012 清單有這組，是同一點子不同版本，請決定是否合併。
+- 仍 uncertain 5：b052 廣播 4 件 THEODORE、BRIAN JOHNSON（91 FM）、SFX、WHAT ISN'T COMING（frank.net，note 無音檔網址，本機要另找）缺腳本，needs_audio，建議本機轉錄後補寫（BRIAN JOHNSON、SFX 一句話留有「需轉錄音檔後補寫」字樣，補寫時一併換掉）；PRICE（雪鐵龍 Jumper）價格標被擋與標語關係無文字說明。
+- 圖不理想：沒圖 4 件（四件廣播），待本機補。
+- 參考：HANDS 另一條目 hand-263777 是 Contrapunto BBDO 國際特赦組織〈HAND〉，清單配錯，不是重複。
+- 【爭議】0、不收 0、撤獎 0。

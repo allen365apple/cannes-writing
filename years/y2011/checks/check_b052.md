@@ -1,23 +1,23 @@
-# 2011 程式檢查 b052（2026-12-01 06:17）
+# 2011 程式檢查 b052（2026-12-01 06:20）
 
 共 9 件，被標 5 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
 
 ## b052 ltwm-05260 BRIAN JOHNSON
-- uncertain：M JWT Brian Johnson radio controversy/fake/withdrawn，沒有相關結果（只出現 AC/DC 主唱的新聞，無關）。
+- uncertain：ethework work-awards 條目與 campaign 頁重新打開，仍無腳本；adsspot 仍 403；搜尋找不到腳本，維持 uncertain。
 - 沒有圖
 
 ## b052 ltwm-05261 WHAT ISN’T COMING: 2012, MALL, STAR JUMPS
-- uncertain：rank.net What isn't coming radio FoxP2 controversy/fake/withdrawn/banned，沒有相關結果。
+- uncertain：AD 頁重新打開核對，只有一句說明，相符；lovethework star-jumps 與 campaigns/life-cover-282015 頁皆無腳本。
 - 沒有圖
 
 ## b052 ltwm-05264 THEODORE
-- uncertain：cFlurry 廣告的批評，不算）。Adsoftheworld 把此組列為 2012 年 6 月刊出、官方列 2011，年份來源不一致，以官方 2011 為準。
+- uncertain：s，換成同組的 lovethework tiffany、billy 條目（都只有 metadata）。平面版若在 2012 得獎，屬同點子不同版本，回報主對話。
 - 沒有圖
 
 ## b052 ltwm-05265 SFX
-- uncertain：SFX Ogilvy Bangkok radio Cannes controversy/fake/scam，沒有相關結果（出現的奧美越南退獎是別件作品，不算）。
+- uncertain：ethework work-awards 條目與 campaign 頁重新打開，仍無腳本；adsspot 仍 403；搜尋找不到腳本，維持 uncertain。
 - 沒有圖
 
 ## b052 ltwm-13756 PRICE
-- uncertain：nnes Lions 2011 outdoor controversy/fake/scam，沒有相關結果（出現的 Kia／Moma 撤獎案是別的代理商，不算）。
+- uncertain：不推測雙關）；Adsoftheworld 列 1 個 media asset，是單張不是系列。仍 uncertain：價格為何被擋、標語與畫面的關係無文字說明。
 
