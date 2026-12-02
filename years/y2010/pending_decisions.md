@@ -38,3 +38,11 @@
 - 參考：b010 04221 REPLACEMENT 驗收員補到劇情、拿掉 uncertain（台詞出自網友整理，非官方）；b012 04578 ORIGINAL PARTS 拿掉 uncertain（仍缺 PORCUPINE 一張）；b011 04224 另一 LTW entry 是 PR Technique 入圍，不影響。
 - 圖偏小／弱：04296 VERBATIM（684×391）、NONJA（480×360）、GOING WEST 改用 YouTube 截圖。
 - 【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-02 雲端第 2 輪：b014–b016
+- b014 ltwm-04252 DIAL（Cultura Inglesa 廣播）：寫手原本問要不要先不收；驗收員找到 Clube de Criação 報導補齊做法（播英文歌時譯文同步顯示在車用收音機螢幕），已拿掉 uncertain，建議照收。沒圖（官方 case board 只是片頭字卡），也沒音檔，待本機補圖。請確認收。
+- b016 ltwm-04331 STANISLAV（荷蘭司法部）：【爭議】候選。上線後有使用者反映影片用到設為不公開的資料、個資經第三方伺服器，司法部承認「不該這樣進行」。屬隱私處理失誤，不在規則卡爭議清單內，目前只寫 note；要不要加【爭議】段請決定。
+- b016 ltwm-04432 ROLLERCOASTER：仍 uncertain，缺概念說明（讀稿依畫面）。
+- 圖：沒圖 04252、04265 BABY ELEPHANT、04267 LIVE AND UNEDITED、04331 STANISLAV，待本機補；MONOPOLY CITY STREETS 只有 480×360；04260 MONKEY 官方 case board 模糊，官方 YouTube 縮圖（480×360）看得到黑猩猩，要不要換請決定；04333 EARTH FM 480×360。
+- 參考：b016 04264 Dixons 仍缺 SANDALS 文案；04267 代理商照官方 Mindshare；04423 LOVE CODE 的 MRM 屬麥肯世界集團，無衝突；04269 標籤「奧美」改「李奧貝納」。
+- 重複 0、撤獎 0、違規 0。
