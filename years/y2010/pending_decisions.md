@@ -25,3 +25,16 @@
 - b009 ltwm-04210 DOS EQUIS：Adweek 證實 2010 金獅；仍 uncertain，缺 ICE FISHING、TREASURE CHEST 與廣播各支內容。
 - 圖偏小：04200 HANDWRITING（400×400）、04207 UNIQLO CALENDAR（550×398）、04198 用 YouTube 480×360。
 - 【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-02 雲端第 2 輪：b010–b013
+- b010 ltwm-04226 INVOCATION：寫手標 decision 重複、same_as ltwm-04426（SOS Mata Atlântica〈PEE IN THE SHOWER〉）。驗收員核對 Sostav 與 B9 的製作名單逐項相同，判斷重複成立；Film Craft 金獅已併入 04426【得獎】行。請確認。
+- b013 SOUNDS OF HAMBURG：官方【得獎】行的兩座公關金獅屬同客戶另一件作品 CONCERT FOR THE PEOPLE（2010 清單沒有另一筆）。目前讀稿兩件合寫；要維持合併還是拆一筆，請決定。
+- b010 ltwm-04568 MUSEUM OF POWER：仍 uncertain，缺網站內容與展品說明；圖只有 480×360。
+- b011 ltwm-04231 Vonage RATTLE, KAREN：仍 uncertain，缺三支片劇情，建議本機看片補寫。
+- b011 ltwm-04615 Audi BANANA SQUID：仍 uncertain，缺廣告原意（依畫面解讀）。
+- b012 ltwm-04649 A SALARYMAN'S LIFE、ltwm-04688 LETTER、ltwm-04610 FAMILY PORTRAIT：廣播，仍 uncertain，缺音檔，也沒圖。另：04649 的 in 檔 ltw_card_urls 混入 LETTER 的連結（in 檔問題，稿不受影響）。
+- b013 ltwm-04242 PIANO（Match.com）：驗收員判斷與 Mother London〈Accidental Duet〉同一支，已補進讀稿；仍 uncertain，缺逐段劇情。
+- b013 ltwm-04246 EMERGENCY CALL：廣播，仍 uncertain，缺音檔，也沒圖。
+- 參考：b010 04221 REPLACEMENT 驗收員補到劇情、拿掉 uncertain（台詞出自網友整理，非官方）；b012 04578 ORIGINAL PARTS 拿掉 uncertain（仍缺 PORCUPINE 一張）；b011 04224 另一 LTW entry 是 PR Technique 入圍，不影響。
+- 圖偏小／弱：04296 VERBATIM（684×391）、NONJA（480×360）、GOING WEST 改用 YouTube 截圖。
+- 【爭議】0、撤獎 0、違規 0。

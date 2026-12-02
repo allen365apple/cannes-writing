@@ -236,7 +236,7 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方案例頁只有基本資料，內容主要依官方案例板上的英文說明（挑戰與解法）整理，沒有找到能打開的其他報導，所以來源只有案例板，【執行】只寫板上看得到的內容。另一個 lovethework entry（269328）頁面只有基本資料，並標示該 entry 為 PR Technique 類入圍，in 檔官方獎項為 PR 類 Automotive and Transport 金獅，以 in 檔為準，交驗收員確認。板上的成效數字不寫。已搜爭議：搜「Carwinism Audi Prime PR controversy fake withdrawn」，沒有此案爭議（結果是 Audi 其他廣告的爭議，不算）。"
+  "note": "官方案例頁只有基本資料，內容主要依官方案例板上的英文說明（挑戰與解法）整理，沒有找到能打開的其他報導，所以來源只有案例板，【執行】只寫板上看得到的內容。另一個 lovethework entry（269328）頁面只有基本資料，並標示該 entry 為 PR Technique 類入圍，in 檔官方獎項為 PR 類 Automotive and Transport 金獅，以 in 檔為準，交驗收員確認。板上的成效數字不寫。已搜爭議：搜「Carwinism Audi Prime PR controversy fake withdrawn」，沒有此案爭議（結果是 Audi 其他廣告的爭議，不算）。 2026-12-02 Opus 驗：LTW 269328 已打開：是同一件 CARWINISM 另報 PR > Technique 類、只入圍（Shortlisted），不是獲獎，【得獎】行照官方 PR 金獅（Automotive and Transport）即可，不用改。案例板已開圖核對挑戰、解法與三行算式，相符。"
  },
  {
   "id": "ltwm-04231",
@@ -275,7 +275,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "缺文字來源：官方頁、Ads of the World 只有基本資料與工作人員，找不到打開得了的影片說明（The Inspiration Room 會跳轉到不明網域、AdsSpot 403，未使用）。搜尋摘要有提到三支影片的簡述，但未打開頁面，未寫入。需要本機看影片補寫。官方 entry_titles 是 KAREN、RATTLE、DINNER PLANS 三件，in 檔標題為 RATTLE, KAREN。已搜爭議：搜「Vonage Rattle Karen TBWA Cannes Gold controversy fake」，沒有此作品的爭議（結果是 2025 年坎城整體風波，不相干）。"
+  "note": "缺文字來源：官方頁、Ads of the World 只有基本資料與工作人員，找不到打開得了的影片說明（The Inspiration Room 會跳轉到不明網域、AdsSpot 403，未使用）。搜尋摘要有提到三支影片的簡述，但未打開頁面，未寫入。需要本機看影片補寫。官方 entry_titles 是 KAREN、RATTLE、DINNER PLANS 三件，in 檔標題為 RATTLE, KAREN。已搜爭議：搜「Vonage Rattle Karen TBWA Cannes Gold controversy fake」，沒有此作品的爭議（結果是 2025 年坎城整體風波，不相干）。 2026-12-02 Opus 驗：開圖確認：客廳裡一男站地上，天花板上倒站一男、倒掛家具，地上有玩具與嬰兒用品，與讀稿相符。再搜仍無打得開的劇情來源：The Inspiration Room 那篇題為「Vonage High Quality Sound On Top」，網域已被轉到無關網站，Wayback 連不上，AdsSpot 403，維持 uncertain，缺三支影片的劇情。"
  },
  {
   "id": "ltwm-04400",
@@ -354,7 +354,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明：官方頁、Ads of the World 兩處都只有基本資料與工作人員名單，沒有廣告說明或標語。這個視覺為何與 quattro 有關（可能是抓地力的雙關）沒有來源，所以讀稿沒寫、一句話也只描述畫面；請本機或驗收員補查廣告原意。作品名為 BANANA SQUID，畫面與名稱吻合。已搜爭議：搜「Audi Banana Squid DDB Istanbul controversy plagiarism」，沒有此作品的爭議；結果有 DDB 另一個土耳其客戶 2019 年抄襲 Audi 瑞典廣告的新聞，不同作品，不算、未寫入。"
+  "note": "依作品畫面解讀，無文字說明：官方頁、Ads of the World 兩處都只有基本資料與工作人員名單，沒有廣告說明或標語。這個視覺為何與 quattro 有關（可能是抓地力的雙關）沒有來源，所以讀稿沒寫、一句話也只描述畫面；請本機或驗收員補查廣告原意。作品名為 BANANA SQUID，畫面與名稱吻合。已搜爭議：搜「Audi Banana Squid DDB Istanbul controversy plagiarism」，沒有此作品的爭議；結果有 DDB 另一個土耳其客戶 2019 年抄襲 Audi 瑞典廣告的新聞，不同作品，不算、未寫入。 2026-12-02 Opus 驗：開圖確認畫面與讀稿相符；再搜 Audi quattro Banana Squid DDB Istanbul 仍只有名單、沒有說明，維持 uncertain（「吸盤在滑溜香蕉皮上也抓得住＝quattro 抓地力」只是推測，未寫入）。"
  },
  {
   "id": "ltwm-04676",
@@ -378,7 +378,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Audi 的黑白影片拍夜間城市與道路，用燈泡象徵能源，指引擎停下來時省下的能源",
+  "idea_one_liner": "Audi 英國為 Economy Drive 拍黑白影片，用一顆燈泡代表車子停下、引擎自動熄火時省下的能源",
   "brand_display": "Audi",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片工藝類銅獅 Film Craft Bronze Lion｜代理商：THE MILL, London\n\n【背景】這支影片由 Stink 旗下的導演 Ne-o 為 Audi UK 拍攝，廣告公司是 BBH London；The Mill London 負責後製。\n\n【點子】影片用一顆燈泡當作能源的比喻，據 Motionographer 的介紹，燈泡代表的是「汽車引擎停下來時所省下的能源」。\n\n【執行】影片是黑白畫面，有電影感的鏡頭，也有較貼近人的小片段，並用光影在環境上的變化強化「光」這個主題。官方圖板的畫面是黑白夜景：高樓、橋與一條蜿蜒的高速公路，路上布滿車燈光點。結尾的影像從燈泡一格格閃動，接到 Audi 的車內燈與車頭燈。創意人員是 Paul Yull 與 Adi Birkinshaw，攝影指導 Joost Van Gelder，剪輯 Tim Thornton-Allan。因為官方獎項是影片工藝類的特效與電腦繪圖，The Mill 在畫面上具體做了什麼，來源沒有說明。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/economy-drive-268198\nhttps://motionographer.com/2009/07/31/ne-o-lights-up-the-night-for-audi\nhttps://cdn.filespin.io/api/v1/conversion/8caa752ac0ef47a98d44f0aa406560d0",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片工藝類, Film Craft, 銅獅, Bronze Lion, 特效與電腦繪圖, Special Effects & Computer Graphics, Audi, 奧迪, Audi UK, The Mill, The Mill London, 後製, Post Production, 視覺特效, VFX, BBH London, BBH, Stink, Ne-o, 汽車, 車廠, 燈泡, Light Bulb, 能源, 節能, 省油, 引擎熄火, 黑白, 夜景, 城市, 高速公路, 車燈, 影片, 電視廣告, TVC, 英國, United Kingdom, 倫敦, London",
@@ -393,6 +393,7 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方案例頁只有基本資料，內容依 Motionographer 的介紹與官方圖板畫面整理，來源只有一篇有內文，特效手法沒有說明所以不寫。創意人員來自 Motionographer（名單可能與官方有出入）。搜尋摘要提到「燈泡代表車子、車停時燈泡變暗」，未打開來源，未寫入。已搜爭議：搜「Audi Economy Drive The Mill lightbulbs controversy fake complaint」，沒有此作品的爭議（結果是 Audi 不相關的訴訟）。"
+  "note": "官方案例頁只有基本資料，內容依 Motionographer 的介紹與官方圖板畫面整理，來源只有一篇有內文，特效手法沒有說明所以不寫。創意人員來自 Motionographer（名單可能與官方有出入）。搜尋摘要提到「燈泡代表車子、車停時燈泡變暗」，未打開來源，未寫入。已搜爭議：搜「Audi Economy Drive The Mill lightbulbs controversy fake complaint」，沒有此作品的爭議（結果是 Audi 不相關的訴訟）。 2026-12-02 Opus 驗：一句話改寫成有主詞、講清楚燈泡比喻（舊句存 r0）；Motionographer 原文核對：bulb 代表「the energy saved by the car's engine stopping」，相符。結尾燈泡一格格閃到車燈的描述出自該頁讀者留言，保留但屬畫面描述。",
+  "idea_one_liner_r0": "Audi 的黑白影片拍夜間城市與道路，用燈泡象徵能源，指引擎停下來時省下的能源"
  }
 ]
