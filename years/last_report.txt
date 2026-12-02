@@ -1,9 +1,9 @@
-*坎城雲端寫稿｜2010 第 2 輪（12/02 02:00）*
-• 這輪寫完並驗收：2010 b003–b009，共 7 批 70 件（全收）
-• 這輪寫到的作品（舉 5 件）：Nike〈LIVESTRONG Chalkbot〉、Canon〈EOS Photochains〉、Dos Equis〈最有趣的男人〉、Canal+〈The Closet〉、Strepsils〈Shouts〉
-• 2010 進度：已完成 9／53 批，剩 44 批
-• 待決新增：12 件（重複候選 2：HBO Imagine 與立方體裝置、Roca 展館 MOMENTUMS；uncertain 8，多為廣播缺音檔、影片缺劇情；Nike LIVESTRONG 阿姆斯壯禁藥要不要加爭議段 1；Car One〈Inheritance〉寫手判不收、驗收員找到來源改收，請確認 1）
+*坎城雲端寫稿｜2010 第 2 輪（12/02 14:00）*
+• 這輪寫完並驗收：2010 b010–b016，共 7 批 70 件（收 69、重複 1）
+• 這輪寫到的作品（舉 5 件）：PUMA〈Hardchorus〉、Philips〈The Gift〉、Coca-Cola〈The Swap〉、Match.com〈Piano〉、安特衛普動物園〈Baby Elephant〉
+• 2010 進度：已完成 16／53 批，剩 37 批
+• 待決新增：13 件（重複候選 1：INVOCATION 併入 PEE IN THE SHOWER；SOUNDS OF HAMBURG 要不要拆一筆 1；爭議候選 1：荷蘭司法部 STANISLAV 個資處理失誤；DIAL 收不收 1；uncertain 9，多為廣播缺音檔、影片缺劇情）
 • 問題：
-  • 多個參考網站擋爬蟲或沒內文（adsspot、adforum、LBB、Trend Hunter、vimeo、YouTube 等），4 件沒圖（2 件是廣播），待本機補
+  • 多個參考網站擋爬蟲或沒內文（adsspot、adforum、Ad Age、LBB、Trend Hunter、Behance、vimeo、YouTube 等），8 件沒圖（5 件是廣播），待本機補
   • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、git、自加標頭
 • 預計：照一天 14 批，2010 剩下約 3 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置
