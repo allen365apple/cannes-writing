@@ -55,3 +55,13 @@
 - 圖：沒圖 04522、04274、04276、04396、04621、04591，待本機補；04280 只有 480×360；b018 Selinah、VHA、Wake Up、Transpirateur 偏小；04286、04287、04681 圖只是影片截圖。
 - 參考：b020 04640 MOB THE RAINBOW 驗收員判斷仍屬 2010 原版；04559、04537、04488 年份差異屬刊出年／D&AD 年不同，不衝突；04291、04289、04293、04381 資料偏薄但內容正確。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-03 雲端第 1 輪：b021–b023
+- b023 ltwm-04542 BABY：官方 case board 只是得來速空景，看不出點子；網友上傳的 YouTube 縮圖（OtWRCIkFl00）看得到車內睡著的嬰兒。目前照規則留 case board，要不要換請決定。
+- b022 ltwm-04312 SOUND IMPRESSIONS、ltwm-04306 NEW KID、ltwm-04345 ANTI-ROCK STAR：仍 uncertain，缺影片內容，建議本機看片補寫；04312 圖只有 480×360、看不出點子。
+- b023 ltwm-04551 JOE AND FRANK、ltwm-04542 BABY：仍 uncertain，缺劇情；ltwm-04380 TECHY TYPES：仍 uncertain，缺這支本身的內容。
+- b023 ltwm-04320 BOOK HAPPY MEAL：仍 uncertain，缺做法說明，也沒圖。
+- b023 ltwm-04539 A LITTLE BIT FANCY：廣播，仍 uncertain，缺音檔，也沒圖。
+- 圖：沒圖 04320、04539；04318、04298 偏小。
+- 參考：b021 04297 TIDE 的 Press 四件與 MAGTTRACTION 同一筆、讀稿已一起寫；04299 照官方銀獅；04304、04313、04305、04307、04639 驗收員已拿掉 uncertain。04321 Cat Sitter、04380 EVERYBODY 都在同一筆官方報名內，不算重複。
+- 重複 0、【爭議】0、撤獎 0、違規 0。

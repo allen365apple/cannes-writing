@@ -86,9 +86,9 @@
   "image_url": "https://cdn.filespin.io/api/v1/conversion/d7319de2721343afb7a396d0f60e09d9",
   "image_shows": "案例板：深色背景下的小女孩臉部特寫，藍眼睛、嘴微張，右上角有坎城獅子標誌",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入。點子的描述只來自 D&AD 作品頁的簡述（影片回文、倒放、換旁白），沒有打開影片本身，故 uncertain。Cyber 銀獅的網頁形式沒查到文字說明，未寫。搜尋結果中的 Marketing Week 報導因 403 無法打開，未寫入。已搜爭議：搜「Barnardo's Turn Around BBH controversy／withdrawn／complaint」，只有其他年份的 Barnardo's 事件，與本作無關。"
+  "note": "官方全文需登入。點子的描述只來自 D&AD 作品頁的簡述（影片回文、倒放、換旁白），沒有打開影片本身，故 uncertain。Cyber 銀獅的網頁形式沒查到文字說明，未寫。搜尋結果中的 Marketing Week 報導因 403 無法打開，未寫入。已搜爭議：搜「Barnardo's Turn Around BBH controversy／withdrawn／complaint」，只有其他年份的 Barnardo's 事件，與本作無關。 2026-12-02 Opus 驗：D&AD 作品頁的說明已寫清楚做法（影片回文：同一串鏡頭倒放、換旁白，呈現 Barnardo's 介入後人生翻轉），點子成立，拿掉 uncertain；Cyber 類的網路版做法仍無說明，讀稿未寫。"
  },
  {
   "id": "ltwm-04312",
@@ -164,7 +164,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板（圖上英文說明）與 popsop 報導整理。價格各來源不同（案例板 180 美元，popsop 與 Japan Times 摘要為 1 萬 5 千日圓），讀稿兩者並列。官方報名類別為設計類（銷售點）銀獅；lovethework 頁面標示的分類是 Corporate or Brand Identity，以 in 檔為準。案例板上的成效數字未寫入。已搜爭議：搜「Sony Wall Sale jeans Hakuhodo controversy／fake／withdrawn」，沒有爭議紀錄。"
+  "note": "官方全文需登入，內容依官方案例板（圖上英文說明）與 popsop 報導整理。價格各來源不同（案例板 180 美元，popsop 與 Japan Times 摘要為 1 萬 5 千日圓），讀稿兩者並列。官方報名類別為設計類（銷售點）銀獅；lovethework 頁面標示的分類是 Corporate or Brand Identity，以 in 檔為準。案例板上的成效數字未寫入。已搜爭議：搜「Sony Wall Sale jeans Hakuhodo controversy／fake／withdrawn」，沒有爭議紀錄。 2026-12-02 Opus 驗：事實抽查：popsop 確認 120 條、每條 1 萬 5 千日圓、2009 年 9 月 24 日在 Sony 大樓牆上販售、登山裝備人員送貨、收入捐作世界遺產修復，與讀稿一致；價格兩說並列屬活動前背景，保留。"
  },
  {
   "id": "ltwm-04315",
@@ -203,7 +203,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板、Ads of the World、Publishing Perspectives 與 Adweek 整理。Ads of the World 頁面日期寫 2016 年，應為收錄日期，其餘來源與案例板都是 2009 年法蘭克福書展。已搜爭議：搜「Eichborn Flyvertising controversy／fake／animal cruelty／withdrawn」，沒有造假、撤獎；只有 Adweek、Gizmodo 等的輕度負評，屬一般評論，屬一般評論，不算【爭議】，讀稿未寫（Adweek 評論提到蒼蠅飛不太起來、一直停到人身上，另有評論說蒼蠅讓人討厭）。案例板上的觀看次數等成效未寫入。"
+  "note": "官方全文需登入，內容依官方案例板、Ads of the World、Publishing Perspectives 與 Adweek 整理。Ads of the World 頁面日期寫 2016 年，應為收錄日期，其餘來源與案例板都是 2009 年法蘭克福書展。已搜爭議：搜「Eichborn Flyvertising controversy／fake／animal cruelty／withdrawn」，沒有造假、撤獎；只有 Adweek、Gizmodo 等的輕度負評，屬一般評論，不算【爭議】，讀稿未寫（Adweek 評論提到蒼蠅飛不太起來、一直停到人身上，另有評論說蒼蠅讓人討厭）。案例板上的觀看次數等成效未寫入。 2026-12-02 Opus 驗：事實抽查：Publishing Perspectives 確認 200 隻蒼蠅、橫幅用蠟固定、數小時後脫落，與讀稿一致；note 重複字已修。"
  },
  {
   "id": "ltwm-04313",
@@ -227,21 +227,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "美的（Midea）監視攝影機平面系列，只看到一幅：蒙面小偷在空舞台上，推著罩玻璃罩的花瓶",
+  "idea_one_liner": "美的監視攝影機的平面廣告，把偷車、撬保險箱、偷古董花瓶的小偷，都放到打光的劇院舞台上，一舉一動都被看見",
   "brand_display": "美的 Midea",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銀獅 Press Silver Lion｜代理商：OGILVY SHANGHAI\n\n【執行】這組作品是奧美上海為中國家電品牌美的（Midea）的監視攝影機做的平面廣告，官方報名作品是 Antique、Safe、Car 三幅。我只看到一幅畫面：一個全身黑衣、戴頭罩的人踮著腳，站在空蕩的劇院舞台上，一手推著放在木桌上、罩著玻璃罩的花瓶，後方是整面垂掛的布幕；畫面右上角有一台監視攝影機與美的標誌、網址 www.midea-control.com。\n\n我找不到說明這組作品點子的文字，也沒看到另外兩幅，所以不推測它的巧思。創作團隊包括執行創意總監 Kevin Lee、文案 Kit Ong、攝影 Keno Zhao。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/car-b963f414-cbf6-470b-8cfa-0efb0f14815f\nhttps://www.lovethework.com/work-awards/entries/antique-285332",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銀獅 Press Silver Lion｜代理商：OGILVY SHANGHAI\n\n【背景】這組作品是奧美上海為中國家電品牌美的（Midea）的監視攝影機做的平面廣告，官方報名作品是 Antique、Safe、Car 三幅。\n\n【點子】裝了監視攝影機，小偷做的每件事都像在舞台上演出：海報把作案現場直接換成一座打光的劇院舞台。\n\n【執行】三幅都是同一個構圖：空蕩的劇院舞台，兩側與後方垂著大片布幕，舞台中央打著光，只有一個小偷正在作案；畫面角落是一台監視攝影機的圖、美的標誌與網址 www.midea-control.com。Car 那幅，一名年輕男子蹲在一輛黑色轎車旁，正在撬車門；Safe 那幅，一名男子跪在地上，耳朵貼著一個打開門的保險箱；Antique 那幅，一個全身黑衣、戴頭罩的人踮著腳，正要掀開木桌上罩著青花瓷瓶的玻璃罩。創作團隊包括執行創意總監 Kevin Lee、文案 Kit Ong、攝影 Keno Zhao。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/car-b963f414-cbf6-470b-8cfa-0efb0f14815f\nhttps://image.adsoftheworld.com/dcpzfh68k9xdd6x9hajhumk0ccak\nhttps://image.adsoftheworld.com/ohyme5m4jh953v8e78b03cdjglq1\nhttps://image.adsoftheworld.com/hwsy2tnwa5bl47tcnfc7jkuzi3t9\nhttps://www.lovethework.com/work-awards/entries/antique-285332",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銀獅, Silver Lion, 家電與家具, Home Appliances & Furnishings, 美的, Midea, 奧美, OGILVY SHANGHAI, Ogilvy, 上海, 中國, China, 家電, 監視攝影機, Security Camera, 安全, 平面廣告, 小偷, 蒙面, 舞台, 劇院, 布幕, 花瓶, 玻璃罩, 展示桌, 古董, 保險箱, 汽車",
   "category": "行銷案例",
   "references": [
    "https://www.adsoftheworld.com/campaigns/car-b963f414-cbf6-470b-8cfa-0efb0f14815f",
+   "https://image.adsoftheworld.com/dcpzfh68k9xdd6x9hajhumk0ccak",
+   "https://image.adsoftheworld.com/ohyme5m4jh953v8e78b03cdjglq1",
+   "https://image.adsoftheworld.com/hwsy2tnwa5bl47tcnfc7jkuzi3t9",
    "https://www.lovethework.com/work-awards/entries/antique-285332"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/a281b5772d26e17209dd39a1bb1e4675.jpg",
   "image_shows": "平面廣告：黑衣蒙面的人在空舞台上推著罩玻璃罩的花瓶，後方是布幕，右上角有監視攝影機與美的標誌",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明；官方作品名是 ANTIQUE、SAFE、CAR 三幅，只看到一幅（候選圖只有一張），缺另外兩幅與創意說明，故 uncertain。lovethework 頁面只有獎項資料。已搜爭議：搜「Midea Ogilvy Shanghai security camera Antique Safe Car controversy／plagiarism／withdrawn」，沒有相關結果（搜到的 Little Swan 圖片抄襲事件是另一件事，與本作無關）。"
+  "note": "依作品畫面解讀，無文字說明；官方作品名是 ANTIQUE、SAFE、CAR 三幅，只看到一幅（候選圖只有一張），缺另外兩幅與創意說明，故 uncertain。lovethework 頁面只有獎項資料。已搜爭議：搜「Midea Ogilvy Shanghai security camera Antique Safe Car controversy／plagiarism／withdrawn」，沒有相關結果（搜到的 Little Swan 圖片抄襲事件是另一件事，與本作無關）。 2026-12-02 Opus 驗：依作品畫面解讀，無文字說明：打開 Ads of the World 頁的三幅作品圖（車、保險箱、古董），三幅都是「小偷在打光的空舞台上作案」，巧思看得出來，拿掉 uncertain；「像在舞台上演出」是依畫面的解讀。",
+  "idea_one_liner_r0": "美的（Midea）監視攝影機平面系列，只看到一幅：蒙面小偷在空舞台上，推著罩玻璃罩的花瓶"
  },
  {
   "id": "ltwm-04305",
@@ -272,21 +276,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "阿根廷醫院 Hospital Alemán 的兒童方案廣告，白色母子像旁各有彩色想法泡泡，標語說孩子看事情不一樣",
+  "idea_one_liner": "阿根廷 Hospital Alemán 兒童方案的海報：大人看到積木、狗、床，孩子看到的卻是糖果、木馬、彈跳床",
   "brand_display": "Hospital Alemán",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銀獅 Outdoor Silver Lion、Press類銅獅 Press Bronze Lion｜代理商：DEL CAMPO/NAZCA SAATCHI & SAATCHI, Buenos Aires\n\n【執行】這組作品是 Del Campo/Nazca Saatchi & Saatchi 為阿根廷 Hospital Alemán 的 Kinder Plan 做的平面廣告，官方報名作品是 Candy、Horse、Trampoline 三幅。我只看到 Trampoline 這一幅：整個畫面是淺色背景加上白色立體雕塑感的一位母親和一個男孩，只有兩個灰色圓形想法泡泡裡是彩色的物品，男孩旁的泡泡是藍色邊的彈跳床，母親旁的泡泡是一張藍色邊的床。右側是標語「KIDS SEE DIFFERENTLY」（孩子看事情不一樣）與醫院、Kinderplan 標誌。\n\n另兩幅（Candy、Horse）我沒有看到畫面，不寫。創作團隊包括插畫 Pablo Romanos、攝影 Sisso Chouela、3D 製作 Estilo 3D。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/candy-fbb19fff-8b9e-4542-829e-1755509a0525\nhttps://www.lovethework.com/work-awards/entries/trampoline-287534",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銀獅 Outdoor Silver Lion、Press類銅獅 Press Bronze Lion｜代理商：DEL CAMPO/NAZCA SAATCHI & SAATCHI, Buenos Aires\n\n【背景】這組作品是 Del Campo/Nazca Saatchi & Saatchi 為阿根廷德國醫院（Hospital Alemán）的兒童醫療方案 Kinderplan 做的平面廣告，官方報名作品是 Candy、Horse、Trampoline 三幅。\n\n【點子】同一樣東西，大人和小孩看到的完全不同；孩子眼中好玩的東西，在大人眼中可能是危險。標語「KIDS SEE DIFFERENTLY」（孩子看事情不一樣）。\n\n【執行】三幅都是全白、像雕塑一樣的大人與小孩，只有兩人頭旁的圓形泡泡裡有彩色的物品，代表各自看到的東西。Candy：母親抱著嬰兒，母親的泡泡裡是兩塊紅色積木，嬰兒的泡泡裡卻是兩顆紅色糖果；Horse：父親的泡泡裡是一隻羅威那犬，身旁小女孩的泡泡裡是一匹搖搖木馬；Trampoline：母親的泡泡裡是一張床，男孩的泡泡裡是一張彈跳床。右上角是標語與醫院、Kinderplan 的標誌。創作團隊包括插畫 Pablo Romanos、攝影 Sisso Chouela、3D 製作 Estilo 3D。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/candy-fbb19fff-8b9e-4542-829e-1755509a0525\nhttps://image.adsoftheworld.com/c2lumkvt0mh2ar6it14pu7hy6pcb\nhttps://image.adsoftheworld.com/kt6y52v2v94rwxmj4wszfwbecdcj\nhttps://portal-assets.imgix.net/archive/2010/stitched/9c1fc65460cf2a11d8a455640ccf1574.jpg\nhttps://www.lovethework.com/work-awards/entries/trampoline-287534",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銀獅, Silver Lion, Press類, Press, 銅獅, Bronze Lion, 公共服務, Commercial Public Services, 健康醫療, Healthcare & Prescription Drugs, Hospital Alemán, Hospital Aleman, Kinder Plan, Kinderplan, DEL CAMPO/NAZCA SAATCHI & SAATCHI, Saatchi & Saatchi, 布宜諾斯艾利斯, Buenos Aires, 阿根廷, Argentina, 醫院, 兒童, 親子, 平面廣告, 想法泡泡, 白色雕塑, 3D, 彈跳床, 床, 孩子的視角",
   "category": "行銷案例",
   "references": [
    "https://www.adsoftheworld.com/campaigns/candy-fbb19fff-8b9e-4542-829e-1755509a0525",
+   "https://image.adsoftheworld.com/c2lumkvt0mh2ar6it14pu7hy6pcb",
+   "https://image.adsoftheworld.com/kt6y52v2v94rwxmj4wszfwbecdcj",
+   "https://portal-assets.imgix.net/archive/2010/stitched/9c1fc65460cf2a11d8a455640ccf1574.jpg",
    "https://www.lovethework.com/work-awards/entries/trampoline-287534"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/9c1fc65460cf2a11d8a455640ccf1574.jpg",
   "image_shows": "平面廣告：白色雕塑感的母親與男孩，旁邊各有一個灰色圓泡泡，裡面是彩色的彈跳床與床，右側標語 KIDS SEE DIFFERENTLY 與 Hospital Alemán Kinderplan 標誌",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明；只看到 Trampoline 一幅，Candy、Horse 兩幅沒有畫面，且不知道泡泡所指的現實情境，故 uncertain。adeevee 頁面空白、Ads of the World 只有 Candy 的製作名單。搜尋摘要有提到這個系列全白、只有想法泡泡內物件有顏色（未寫入）。官方代理商寫 Del Campo/Nazca Saatchi & Saatchi，與 in 檔品牌欄的 Saatchi & Saatchi Buenos Aires 略有差異。已搜爭議：搜「Hospital Aleman Kinder Plan Saatchi controversy／plagiarism／withdrawn」，沒有相關結果。"
+  "note": "依作品畫面解讀，無文字說明；只看到 Trampoline 一幅，Candy、Horse 兩幅沒有畫面，且不知道泡泡所指的現實情境，故 uncertain。adeevee 頁面空白、Ads of the World 只有 Candy 的製作名單。搜尋摘要有提到這個系列全白、只有想法泡泡內物件有顏色（未寫入）。官方代理商寫 Del Campo/Nazca Saatchi & Saatchi，與 in 檔品牌欄的 Saatchi & Saatchi Buenos Aires 略有差異。已搜爭議：搜「Hospital Aleman Kinder Plan Saatchi controversy／plagiarism／withdrawn」，沒有相關結果。 2026-12-02 Opus 驗：依作品畫面解讀，無文字說明：打開 Ads of the World 頁的 Candy、Horse 兩幅，加上原本的 Trampoline，三幅的對比（積木／糖果、狗／木馬、床／彈跳床）看得出來，拿掉 uncertain；「孩子眼中好玩的東西可能是危險」是依畫面與標語的解讀。代理商照官方 Del Campo/Nazca Saatchi & Saatchi，與 in 檔 agency 欄的 Saatchi & Saatchi Buenos Aires 是同一家的全名與簡稱，不衝突。",
+  "idea_one_liner_r0": "阿根廷醫院 Hospital Alemán 的兒童方案廣告，白色母子像旁各有彩色想法泡泡，標語說孩子看事情不一樣"
  },
  {
   "id": "ltwm-04306",
@@ -362,13 +370,16 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "VH1 用插畫畫一位歌手：唱片升到銀、金，她也從清新變成滿身刺青、吊點滴、握酒瓶，點出成名的代價",
+  "idea_one_liner": "音樂電視台 VH1 的插畫：藍調、流行天后、拉丁情歌手每拿到銀唱片、金唱片，各自曲風的刻板形象就誇張一級",
   "brand_display": "VH1",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銀獅 Press Silver Lion×2｜代理商：Y&R, New York\n\n【執行】這組平面作品是 Y&R 紐約為音樂電視台 VH1 做的插畫，官方報名作品是 Rapper、Latino、Blues、Pop Diva 四幅，插畫師是 Eamo，標誌寫著「The Wonderful World of VH1」。我只看到一幅（畫面看起來是 Pop Diva）：由左到右三格，同一位藍髮、手握麥克風的女歌手，腳下各有一張唱片。左格是剛出道的樣子，穿綠長褲，腳下是藍色封套的黑膠唱片；中格腳下變成銀色唱片，她多了刺青、網襪和菸，髮型加了高高的髮髻；右格腳下是金色唱片，她身旁多了點滴架、手握酒瓶、地上有針筒和一灘嘔吐物，人更憔悴。\n\n依畫面看，作品用「唱片等級往上、人卻一路往下」的對比，講的是成名之後的失控。其他三幅我沒有看到畫面，不寫。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/rapper-6d448d02-ea6d-4ee9-b23b-c4304ccb2f48\nhttps://www.lovethework.com/work-awards/entries/pop-diva-283719",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銀獅 Press Silver Lion×2｜代理商：Y&R, New York\n\n【點子】每種音樂類型都有自己的刻板印象。這組插畫讓同一位歌手分成三格，腳下的唱片從剛出道的黑膠、到銀唱片、再到金唱片，越紅，那個曲風的招牌形象就越誇張。\n\n【執行】這組平面作品是 Y&R 紐約為音樂電視台 VH1 做的插畫，左上角標誌寫著「The Wonderful World of VH1」，官方報名作品是 Rapper、Latino、Blues、Pop Diva 四幅，插畫師是 Eamo。每幅都是三格，下方依序是藍色封套的黑膠、銀唱片、金唱片。Pop Diva：藍髮女歌手從穿綠長褲的清新模樣，到滿身刺青、穿網襪、叼菸，最後身旁多了點滴架，手握酒瓶，地上有針筒和一灘嘔吐物。Blues：坐在搖椅上彈吉他的老藍調歌手，身旁的狗從健康、到戴眼罩裝義肢、最後只剩一座寫著狗名的墳；他自己也從兩眼正常，到戴眼罩、最後戴墨鏡坐輪椅，身後的墓碑從「MOM」一座變成爸爸、兄弟、姊妹一整排。Latino：拿著玫瑰和麥克風、白襯衫敞開的拉丁情歌手，腳邊從空無一物，到堆滿泰迪熊，最後堆滿女性內衣，他留起長髮、胸毛濃密，身後還多了一匹白馬。Rapper 一幅沒有看到畫面。\n\n資料來源：\nhttps://www.adsoftheworld.com/campaigns/rapper-6d448d02-ea6d-4ee9-b23b-c4304ccb2f48\nhttps://image.adsoftheworld.com/yz4rhv1w6qxp6zuyym5vl5k77ot8\nhttps://image.adsoftheworld.com/i7fn2iwxuj06uhyvwp3vw8sv8mpo\nhttps://image.adsoftheworld.com/svry7qjjmckjpo2k9dx2iqjgxgzu\nhttps://www.lovethework.com/work-awards/entries/pop-diva-283719",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銀獅, Silver Lion, 出版品與媒體, Publications & Media, 插畫, Illustration, VH1, The Wonderful World of VH1, Y&R, Y&R New York, 紐約, 美國, United States, 電視台, 音樂頻道, 音樂, 歌手, 流行天后, Pop Diva, 金唱片, 銀唱片, 黑膠唱片, 刺青, 點滴, 酒瓶, 針筒, 成名, 諷刺, 黑色幽默, 平面廣告, Eamo",
   "category": "行銷案例",
   "references": [
    "https://www.adsoftheworld.com/campaigns/rapper-6d448d02-ea6d-4ee9-b23b-c4304ccb2f48",
+   "https://image.adsoftheworld.com/yz4rhv1w6qxp6zuyym5vl5k77ot8",
+   "https://image.adsoftheworld.com/i7fn2iwxuj06uhyvwp3vw8sv8mpo",
+   "https://image.adsoftheworld.com/svry7qjjmckjpo2k9dx2iqjgxgzu",
    "https://www.lovethework.com/work-awards/entries/pop-diva-283719"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/35919a19d855ff61831688e926aec7fc.jpg",
@@ -376,7 +387,8 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明（Ads of the World 與 lovethework 頁面只有作品名與製作名單）；只看到 Pop Diva 一幅，另三幅沒有畫面。Ads of the World 這組的標題是「Rapper, Latino, Diva, Blues guy」，刊出日 2010 年 3 月。官方獎項是 Press 類銀獅 ×2（出版品與媒體、插畫）。已搜爭議：搜「Wonderful World of VH1 print Y&R controversy／plagiarism／withdrawn」，沒有相關結果。"
+  "note": "依作品畫面解讀，無文字說明（Ads of the World 與 lovethework 頁面只有作品名與製作名單）；只看到 Pop Diva 一幅，另三幅沒有畫面。Ads of the World 這組的標題是「Rapper, Latino, Diva, Blues guy」，刊出日 2010 年 3 月。官方獎項是 Press 類銀獅 ×2（出版品與媒體、插畫）。已搜爭議：搜「Wonderful World of VH1 print Y&R controversy／plagiarism／withdrawn」，沒有相關結果。 2026-12-02 Opus 驗：依作品畫面解讀，無文字說明：打開 Ads of the World 頁的三幅（Blues、Pop Diva、Latino），三幅都不是只講「成名的代價」，而是每個曲風的刻板形象隨唱片等級越來越誇張，一句話與讀稿依此改寫；Rapper 一幅仍沒看到。",
+  "idea_one_liner_r0": "VH1 用插畫畫一位歌手：唱片升到銀、金，她也從清新變成滿身刺青、吊點滴、握酒瓶，點出成名的代價"
  },
  {
   "id": "ltwm-04345",
