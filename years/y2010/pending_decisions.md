@@ -46,3 +46,12 @@
 - 圖：沒圖 04252、04265 BABY ELEPHANT、04267 LIVE AND UNEDITED、04331 STANISLAV，待本機補；MONOPOLY CITY STREETS 只有 480×360；04260 MONKEY 官方 case board 模糊，官方 YouTube 縮圖（480×360）看得到黑猩猩，要不要換請決定；04333 EARTH FM 480×360。
 - 參考：b016 04264 Dixons 仍缺 SANDALS 文案；04267 代理商照官方 Mindshare；04423 LOVE CODE 的 MRM 屬麥肯世界集團，無衝突；04269 標籤「奧美」改「李奧貝納」。
 - 重複 0、撤獎 0、違規 0。
+
+## 2026-12-03 雲端第 1 輪：b017–b020
+- b017 ltwm-04276 BATTLE、ltwm-04274 OPERATION、ltwm-04396 SKA、ltwm-04621 SECONDS：廣播，仍 uncertain，缺音檔／文字稿，也沒圖，建議本機用 whisper 補寫。04274 曾有「因公益退出比賽」說法，驗收員查實是當年 Radio 全場大獎未頒、公益作品不競逐全場大獎，非撤獎，金獅照官方。
+- b018 A PEACE OF MIND（缺劇情）、VHA（缺橫幅玩法）、WAKE UP & STAY ALERT（只有一篇新聞稿）、LE TRANSPIRATEUR（缺遊戲規則）、DESTINY（缺劇情）：仍 uncertain，建議本機看片補寫。
+- b019 ltwm-04286 BRAVEHEART、ltwm-04287 FEAR OF NOT FLYING：仍 uncertain，缺單支情節；ltwm-04591 NEVILLE：廣播，仍 uncertain，音檔網址在 note。
+- b019 ltwm-04522 DOLLAR HOLIDAY：Adweek 說電子賀卡、NRN 說實體賀卡，讀稿只寫「賀卡」，驗收員認可。
+- 圖：沒圖 04522、04274、04276、04396、04621、04591，待本機補；04280 只有 480×360；b018 Selinah、VHA、Wake Up、Transpirateur 偏小；04286、04287、04681 圖只是影片截圖。
+- 參考：b020 04640 MOB THE RAINBOW 驗收員判斷仍屬 2010 原版；04559、04537、04488 年份差異屬刊出年／D&AD 年不同，不衝突；04291、04289、04293、04381 資料偏薄但內容正確。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
