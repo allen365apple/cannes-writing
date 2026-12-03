@@ -79,3 +79,13 @@
 - 圖：沒圖 04325 PLEASURE OF MIXING（廣播）、04362 LIFE AND ROLL，待本機補；04402 LAST CALL 官方 case board 只是黑底字卡，改用 LTW 另一筆的案例板；04531 TEAMGEIST 圖偏小；04335、04355 圖看不出點子。
 - 參考：b024 04553 TO ARTHUR 官方代理商是 Partizan，報導說創意是 Saatchi & Saatchi，【得獎】行照官方；b025 04344 品牌是 NBC，實際頻道是法國 13ème Rue；b027 04362 代理商官方寫 DIAVIVA，Ads of the World 寫 BBDO Milan。程式把 04332 VIRTUAL STRIKE 的 WARC 網址標成壞掉，但實際打開正常。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-03 雲端第 2 輪：b028–b030
+- b028 ltwm-04367 PHONEBOOK RIDE! RIDE!（講談社）：仍 uncertain，缺故事與互動方式；圖只有 480×360 縮圖。
+- b028 ltwm-04375 WORKING LESS（HBF）：仍 uncertain，缺影片劇情；圖是影片畫面，看不出點子。
+- b029 ltwm-04456 BUS, BILLBOARD（ING Direct）：仍 uncertain，已確認是「客戶被綁在公車車身上」這支，但影片逐段內容查不到；圖只是影片截圖，看不出點子，待換。
+- b029 ltwm-04390 GO BACK（Suplicy 咖啡）：仍 uncertain，沒有文字來源，讀稿依畫面解讀；MEETING、CLASS 兩張沒看到。
+- b030 ltwm-04406 GARY'S LADDER（Craftsman 廣播）：仍 uncertain，缺劇本，音檔連結在 note，建議本機用 whisper 轉寫。
+- 圖：沒圖 04382 BEAUTY IN EVERY LETTER（官方候選 404）、04403 Chum 三支廣播、04405 I'M HERE（只有 480×360 截圖）、04406，待本機補；04394 BREATHE 圖太暗、看不出點子，待換。
+- 參考：b028 04376 NEENAH 官方作品名是 Walrus，Ads of the World 寫 Seal，稿只寫官方名單上的動物，沒寫錯支；b029 04386 Karana 用的圖是 LUXURY BED，在同一筆 Press 報名名單裡、點子相同，驗收員認可；b030 04449 WOMAN 判定就是 Asphaltisation 系列（同客戶、同代理商、同年、同標語）；04404 Kit Kat 的 CHAIR／CHAIRS 當同一個行動；04405 報名的是 Great Works 做的網站。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
