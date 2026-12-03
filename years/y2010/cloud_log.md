@@ -18,3 +18,4 @@
 - 2026-12-04 02:10 開工：b031 b032 b033 b034 b035 b036 b037（雲端 2026-12-04 第 1 輪）
 - 2026-12-04 雲端 2026-12-04 第 1 輪收尾：寫完並驗完 b031–b037（7 批 70 件：收 66、不收 4〔b033 04434 SCREEN OFF、04435 INTERBANK、04436 BUCKET、04437 WAGON WHEELS，in 檔沒有官方獎項資料、來源都指向 2011 年得獎，疑年份錯置，不是撤獎〕、重複 0、撤獎 0、【爭議】0）。驗收員改稿多件（修一句話主詞與逗號、更正 Orange GOLDSPOTS 寫反的劇情、Downy 畫面、Sanoyas 日文拼字、Citroën 標語原文），拿掉 uncertain 10 件。仍 uncertain 12 件。待決新增 21 件（uncertain 12、不收待決 4、【爭議】候選 2、重複候選 1、in 檔標題對不上 2）。沒圖 04460、04470；小圖或看不出點子 Seer、04425、04439、04451、13753、04450、04465、04475。2010 累計 37／53 批。連不上：adsspot、AdForum、Ads of the World 多數頁、LBB、Behance、Trendhunter、marketingmag、Lürzer's、bestadsontv、The Drum、YouTube／Vimeo；lovethework 卡片沒內文。沒撞額度。
 - 問題：程式檢查兩組都沒掃到違規；寫手、驗收員都自報沒用 rm、git、自加標頭、沒改 in 檔。
+- 2026-12-04 02:55 回報已寫進 years/last_report.txt。
