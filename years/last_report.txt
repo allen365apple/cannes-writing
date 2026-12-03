@@ -1,9 +1,9 @@
-*坎城雲端寫稿｜2010 第 3 輪（12/03 02:00）*
-• 這輪寫完並驗收：2010 b017–b023，共 7 批 70 件（全收）
-• 這輪寫到的作品（舉 5 件）：Yellow Pages〈Yellow Chocolate〉、3M〈Cushion Wrap〉、班加羅爾交通警察〈Talk Them Dead〉、Lidl〈The Marathon for Water〉、MySpace〈Fan Video〉
-• 2010 進度：已完成 23／53 批，剩 30 批
-• 待決新增：21 件（uncertain 20，其中 6 件是廣播缺音檔、其餘缺影片劇情；換圖 1：麥當勞〈Baby〉；重複候選 0、爭議 0）
+*坎城雲端寫稿｜2010 第 4 輪（12/03 14:10）*
+• 這輪寫完並驗收：2010 b024–b030，共 7 批 70 件（收 68、不收 2）
+• 這輪寫到的作品（舉 5 件）：Evian〈Rollerbabies〉、Guinness〈The Man Who Walked Around the World〉、Weetabix〈Steeplechase〉、Kit Kat〈Kit Kat Chair〉、Absolut〈I'm Here〉
+• 2010 進度：已完成 30／53 批，剩 23 批
+• 待決新增：18 件（uncertain 15、不收待確認 2〔A Mate From the Past、Recruitment 2009，都是找不到內容，不是撤獎〕、選件標題配錯 1〔smart Evil Costs〕；重複 0、爭議 0）
 • 問題：
-  • 多個參考網站擋爬蟲或沒內文（adsspot、Ad Age、Trend Hunter、LBB、YouTube 等），8 件沒圖（6 件是廣播），待本機補
+  • 很多參考網站擋爬蟲或沒內文（adsspot、AdForum、Ad Age、LBB、Trend Hunter、YouTube、Vimeo 等），7 件沒圖（含 4 件廣播），1 張圖太暗，待本機補
   • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、git、自加標頭
-• 預計：照一天 14 批，2010 剩下約 2～3 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置
+• 預計：照一天 14 批，2010 剩下約 2 天寫完（12/05 左右），之後隊伍裡沒有下一年，等本機做前置

@@ -14,3 +14,4 @@
 - 2026-12-03 14:10 開工：b024 b025 b026 b027 b028 b029 b030（雲端 2026-12-03 第 2 輪）
 - 2026-12-03 雲端 2026-12-03 第 2 輪收尾：寫完並驗完 b024–b030（7 批 70 件：收 68、不收 2〔b024 04329 A MATE FROM THE PAST、b027 04365 RECRUITMENT 2009，都是找不到作品內容，不是撤獎，驗收員建議維持不收〕、重複 0、撤獎 0、【爭議】0）。驗收員改稿多件（看圖講出平面巧思、刪讀稿裡的得獎句與寫稿說明句、修正 STEEPLECHASE 與 Chum MAIL MAN 事實），拿掉 uncertain 3 件（04328 FLOOD、04569 EVIL COSTS、04372 HELLMANN'S）。仍 uncertain 15 件。待決新增 18 件（uncertain 15、不收待決 2、in 檔標題配錯 1〔04569 EVIL COSTS〕）。沒圖 7 件（04325、04362、04382、04403、04405、04406，另 04329 為不收件），04394 圖太暗待換。2010 累計 30／53 批。連不上：adsspot、AdForum、Ad Age、Campaign、LBB、TrendHunter、Behance、adeevee、bestadsontv、Strategy Online、lareclame、clios、MediaPost、Autoblog、marketingmag、ifdesign、MoMA、emerce、WARC 部分頁、YouTube／Vimeo；lovethework 卡片沒內文。沒撞額度。
 - 問題：程式檢查兩組都沒掃到違規；寫手、驗收員都自報沒用 rm、git、自加標頭、沒改 in 檔。
+- 2026-12-03 14:33 回報已寫進 years/last_report.txt。
