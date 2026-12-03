@@ -89,3 +89,11 @@
 - 圖：沒圖 04382 BEAUTY IN EVERY LETTER（官方候選 404）、04403 Chum 三支廣播、04405 I'M HERE（只有 480×360 截圖）、04406，待本機補；04394 BREATHE 圖太暗、看不出點子，待換。
 - 參考：b028 04376 NEENAH 官方作品名是 Walrus，Ads of the World 寫 Seal，稿只寫官方名單上的動物，沒寫錯支；b029 04386 Karana 用的圖是 LUXURY BED，在同一筆 Press 報名名單裡、點子相同，驗收員認可；b030 04449 WOMAN 判定就是 Asphaltisation 系列（同客戶、同代理商、同年、同標語）；04404 Kit Kat 的 CHAIR／CHAIRS 當同一個行動；04405 報名的是 Great Works 做的網站。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-04 雲端第 1 輪：b031–b033
+- b033 ltwm-04436 BUCKET（Air Wick）、ltwm-04435 INTERBANK、ltwm-04434 SCREEN OFF（UNICEF）、ltwm-04437 WAGON WHEELS：寫成「不收」，原因是 in 檔沒有 official 官方獎項資料，來源（含 Sostav 的 2011 坎城名單）都指向 2011 年得獎，找不到 2010 年得獎證據（不是撤獎）。建議：確認是否 in 檔年份錯置；是的話 2010 不收、移到 2011 年清單（2011 現有 in 檔沒有這 4 件）。
+- b031 ltwm-04414、ltwm-04417、ltwm-04419（Bridge、Software Engineer、Dove Man 等）：仍 uncertain，缺劇情或唱詞；Dove Man 已確認是 2010 影片類銀獅（不是入圍），但「就是 Manthem 那支」是推定。建議本機看片補寫。
+- b032 ltwm-04428 ALWAYS A WOMAN：仍 uncertain，缺逐段場景，建議本機看片補寫。
+- 圖：b031 Seer、b032 04425、b033 04439 都只有 480×360，待換大圖。
+- 參考：b032 04655 SOAP 官方品牌是 SPIEGEL ONLINE，in 檔寫 MTV，稿照官方；b031 Yes, Virginia 的 in 標題寫 THE MUSICAL，官方報名名稱 YES, VIRGINIA，稿寫的是動畫特輯，對得上。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
