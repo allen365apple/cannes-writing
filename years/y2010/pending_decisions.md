@@ -65,3 +65,17 @@
 - 圖：沒圖 04320、04539；04318、04298 偏小。
 - 參考：b021 04297 TIDE 的 Press 四件與 MAGTTRACTION 同一筆、讀稿已一起寫；04299 照官方銀獅；04304、04313、04305、04307、04639 驗收員已拿掉 uncertain。04321 Cat Sitter、04380 EVERYBODY 都在同一筆官方報名內，不算重複。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-03 雲端第 2 輪：b024–b027
+- b024 ltwm-04329 A MATE FROM THE PAST（華沙市）：不收，原因是找不到作品內容（WARC 頁 404、各站只有標題與 credits），不是撤獎。驗收員建議維持不收；本機若補得到來源可改收。
+- b027 ltwm-04365 RECRUITMENT 2009（瑞典武裝部隊、North Kingdom）：不收，原因是缺來源（WARC 只有 DDB 整體招募活動摘要，對不到這件），不是撤獎。驗收員建議維持不收。
+- b024 ltwm-04334 PILLOW FIGHT：仍 uncertain，缺劇情。四支（AMY、ENTRANCE、PAINTBALL、PILLOW FIGHT）是同一筆報名，查過別批沒有重複。
+- b025 ltwm-04335 EVERY TEAM NEEDS THE SPARK：仍 uncertain，缺劇情；案例板只有夜景空景，看不出點子。
+- b025 ltwm-04341 CAMPER, VAN, TRUCK、ltwm-04339 DOORS、ltwm-04347 DOLLS, TIN TOYS：仍 uncertain，系列只看到一張，其他張沒圖也沒文字。
+- b026 ltwm-04353 CUSTOMER SERVICE（truth）：仍 uncertain，缺這支的對話內容；ltwm-04346 ORGANO, ELEPHANT, VAULT：仍 uncertain，另兩張沒圖；ltwm-04355 BLACK AND WHITE（Skip）：仍 uncertain，缺兩個故事的內容，圖只是截圖。
+- b027 ltwm-04362 LIFE AND ROLL：仍 uncertain，沒看到影片，也沒圖；ltwm-04359 SWIMMING POOL：仍 uncertain，缺劇情。
+- b026 ltwm-04370 OUTDOOR ESSENTIALS：in 檔標題和官方作品名 NATURE PRODUCTS 不同，代理商也不同（in 寫 SMALLFISHCO，官方寫 ACE SAATCHI & SAATCHI）。驗收員判斷是同一件，【得獎】行照官方。
+- b027 ltwm-04569 EVIL COSTS：in 檔標題來自 2010 年 12 月刊出的另一支 smart 平面稿，選件時配錯了標題；稿子照官方四件（PHONE BOX、WC、PHOTO BOOTH、LIFT）寫，內容沒錯。in 檔標題要不要改請決定。
+- 圖：沒圖 04325 PLEASURE OF MIXING（廣播）、04362 LIFE AND ROLL，待本機補；04402 LAST CALL 官方 case board 只是黑底字卡，改用 LTW 另一筆的案例板；04531 TEAMGEIST 圖偏小；04335、04355 圖看不出點子。
+- 參考：b024 04553 TO ARTHUR 官方代理商是 Partizan，報導說創意是 Saatchi & Saatchi，【得獎】行照官方；b025 04344 品牌是 NBC，實際頻道是法國 13ème Rue；b027 04362 代理商官方寫 DIAVIVA，Ads of the World 寫 BBDO Milan。程式把 04332 VIRTUAL STRIKE 的 WARC 網址標成壞掉，但實際打開正常。
+- 重複 0、【爭議】0、撤獎 0、違規 0。

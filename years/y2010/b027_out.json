@@ -138,19 +138,20 @@
   "awards_unverified": [],
   "idea_one_liner": "法國 Innocence en Danger 的反性侵害影片 Swimming Pool，畫面是橘色門上的窗，窗內有赤裸上身的男子",
   "brand_display": "Innocence en Danger",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片工藝類銀獅 Film Craft Silver Lion｜代理商：HENRY DE CZAR, Clichy\n\n【點子】官方資料把這支作品的產品列為「性侵害防治宣導」（SEXUAL ABUSE AWARENESS），獲獎類別是影片工藝類的導演獎（Direction）。我找不到文字來源說明劇情與做法。\n\n【執行】官方案例圖是影片截圖：橘紅色的牆面上開了兩扇窗，左邊窗內是一名赤裸上身的短髮男子，低頭看著下方，右邊窗內是空的更衣空間。我只能描述畫面，無法推測劇情。\n\n資料來源：\nhttps://cdn.filespin.io/api/v1/conversion/769193f1cd8b4eb7b2fe061a5116e98b\nhttps://www.lovethework.com/en/work/entries/swimming-pool-267965",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片工藝類銀獅 Film Craft Silver Lion｜代理商：HENRY DE CZAR, Clichy\n\n【點子】官方資料把這支作品的產品列為「性侵害防治宣導」（SEXUAL ABUSE AWARENESS），報名的是影片工藝類的導演（Direction）項目。Vimeo 上製作公司 HENRY 上傳的版本標題為「Innocence en Danger - Swimming Pool by Joe Vanhoutteghem」，片長約 65 秒，導演是 Joe Vanhoutteghem。找不到文字來源說明劇情與做法。\n\n【執行】官方案例圖是影片截圖：橘紅色的牆面上開了兩扇窗，左邊窗內是一名赤裸上身的短髮男子，低頭看著下方，右邊窗內是空的更衣空間。這裡只描述畫面，不推測劇情。\n\n資料來源：\nhttps://cdn.filespin.io/api/v1/conversion/769193f1cd8b4eb7b2fe061a5116e98b\nhttps://www.lovethework.com/en/work/entries/swimming-pool-267965\nhttps://vimeo.com/412326125",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片工藝類, Film Craft, 銀獅, Silver Lion, 導演, Direction, Innocence en Danger, HENRY DE CZAR, 法國, France, 公益, 性侵害防治, 兒童保護, Sexual Abuse Awareness, 影片, 電視廣告, 窗戶, 赤裸上身",
   "category": "行銷案例",
   "references": [
    "https://cdn.filespin.io/api/v1/conversion/769193f1cd8b4eb7b2fe061a5116e98b",
-   "https://www.lovethework.com/en/work/entries/swimming-pool-267965"
+   "https://www.lovethework.com/en/work/entries/swimming-pool-267965",
+   "https://vimeo.com/412326125"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/769193f1cd8b4eb7b2fe061a5116e98b",
   "image_shows": "影片截圖：橘紅色牆面上的兩扇窗，左窗內是赤裸上身的短髮男子，右窗內是空的空間，右上角有坎城獅子標誌",
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺劇情與做法的文字來源。LTW 卡片只有基本資料；Vimeo 要驗證、adsspot 403，Behance 之外沒有其他可打開的說明頁。一句話與讀稿只寫看得到的畫面，沒有說明想傳達的創意。搜尋摘要（未打開頁面）提到導演為 Joe Vanhoutteghem，未寫入。官方名單代理商 HENRY DE CZAR, Clichy，award_line 照官方。已搜爭議：Innocence en Danger Swimming Pool Henry controversy，無相關結果。"
+  "note": "uncertain：缺劇情與做法的文字來源。LTW 卡片只有基本資料；Vimeo 要驗證、adsspot 403，Behance 之外沒有其他可打開的說明頁。一句話與讀稿只寫看得到的畫面，沒有說明想傳達的創意。搜尋摘要（未打開頁面）提到導演為 Joe Vanhoutteghem，未寫入。官方名單代理商 HENRY DE CZAR, Clichy，award_line 照官方。已搜爭議：Innocence en Danger Swimming Pool Henry controversy，無相關結果。 2026-12-03 Opus 驗：用 Vimeo oEmbed 取得影片標題、上傳者 HENRY、片長 65 秒，補導演 Joe Vanhoutteghem；法文再搜一次仍無劇情說明，維持 uncertain，缺劇情與想傳達的訊息，本機可看片補。"
  },
  {
   "id": "ltwm-04365",
@@ -249,9 +250,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 smart 海報把車形剪成一扇窗，窗內露出大卡車的車尾，標語「90 度停車，只限 smart 車主」",
+  "idea_one_liner": "巴西 smart 海報把車身側影挖空，框住一台大卡車的車尾，車長剛好等於車尾寬，標語「90 度停車，只限 smart 車主」",
   "brand_display": "smart",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銀獅 Outdoor Silver Lion｜代理商：PONTO DE CRIAÇÃO, São Paulo\n\n【點子】海報標語是「90 degree parking. Only for smart owners.」（90 度停車，只限 smart 車主）。\n\n【執行】官方報名是紅、橘、綠三張海報（90 DEGREES RED／ORANGE／GREEN），本批只看到綠色這張：綠底中央有個 smart 車側面輪廓形狀的窗口，窗內是一輛大卡車的正後方，看得到紅色車牌 CLJ-9525、反光條和底部的紅白斜紋護欄；右上角是 smart 標誌與「open your mind.」，底部是標語。我找不到文字說明，這是依作品畫面的解讀。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2010/stitched/65bbd5f05f87181d2a1bfbfe0d91aa6e.jpg\nhttps://www.adsoftheworld.com/campaigns/90-degress\nhttps://www.lovethework.com/en/work/entries/90-degrees-red-86380",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銀獅 Outdoor Silver Lion｜代理商：PONTO DE CRIAÇÃO, São Paulo\n\n【點子】海報標語是「90 degree parking. Only for smart owners.」（90 度停車，只限 smart 車主）。依作品畫面解讀：smart 的車身很短，側面輪廓剛好裝得下一台大卡車車尾的寬度；意思是別的車只能順著路邊平行停的位置，smart 可以轉 90 度直直停進去。\n\n【執行】官方報名是紅、橘、綠三張海報（90 DEGREES RED／ORANGE／GREEN），本批只看到綠色這張：綠底中央有個 smart 車側面輪廓形狀的窗口，窗內是一輛大卡車的正後方，看得到紅色車牌 CLJ-9525、反光條和底部的紅白斜紋護欄；右上角是 smart 標誌與「open your mind.」，底部是標語。沒有找到文字說明，以上依作品畫面解讀。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2010/stitched/65bbd5f05f87181d2a1bfbfe0d91aa6e.jpg\nhttps://www.adsoftheworld.com/campaigns/90-degress\nhttps://www.lovethework.com/en/work/entries/90-degrees-red-86380",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銀獅, Silver Lion, 汽車, Cars & Automotives, smart, Mercedes-Benz, Daimler, PONTO DE CRIAÇÃO, Ponto de Criacao, 海報, 戶外廣告, Poster, 小型車, 停車, 90 度停車, 垂直停車, 卡車, 車尾, 車形輪廓, 剪影, 巴西, Brazil, 聖保羅, São Paulo",
   "category": "行銷案例",
   "references": [
@@ -264,7 +265,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明（LTW 卡片、Ads of the World 都只有基本資料與 credits）。官方三張作品名，本批只看到綠色版；紅、橘版未看到。標語意思為英文原文，未推測更多做法。已搜爭議：smart 90 degrees Cannes Lions 2010 fake／plagiarism／withdrawn，無結果。"
+  "note": "依作品畫面解讀，無文字說明（LTW 卡片、Ads of the World 都只有基本資料與 credits）。官方三張作品名，本批只看到綠色版；紅、橘版未看到。標語意思為英文原文，未推測更多做法。已搜爭議：smart 90 degrees Cannes Lions 2010 fake／plagiarism／withdrawn，無結果。 2026-12-03 Opus 驗：看作品圖：smart 側影的長度約等於卡車車尾寬，一句話與【點子】補出「可以垂直停車」的巧思（依畫面解讀）。",
+  "idea_one_liner_r0": "巴西 smart 海報把車形剪成一扇窗，窗內露出大卡車的車尾，標語「90 度停車，只限 smart 車主」"
  },
  {
   "id": "ltwm-04363",
@@ -327,21 +329,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "smart fortwo 戶外廣告，把電梯內壁一圈接成橫幅全景，標語寫「最小迴轉圈」",
+  "idea_one_liner": "smart fortwo 戶外廣告把電梯、公廁這類狹小空間拍成 360 度環景，暗示 smart 在這麼小的地方也能原地迴轉",
   "brand_display": "smart fortwo",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：BBDO GERMANY, Düsseldorf\n\n【點子】官方報名的四件作品名是 PHONE BOX、WC、PHOTO BOOTH、LIFT，本批只看到 LIFT 這張。標語是「Smallest turning circle. smart fortwo.」（最小的迴轉圈，smart fortwo）。\n\n【執行】LIFT 是一張橫幅：上半是銀色電梯廂內部，把轉過一圈的壁面連成一整條，裡面的扶手、樓層按鈕、門縫依序排開，右端又出現一次按鈕與扶手；下半是綠色標語區，右下是黑色 smart fortwo 與「open your mind.」。我找不到文字說明，這是依作品畫面的解讀，沒有推測更多做法。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2010/stitched/b47fd4d5b10208d7cdf3481b775a99cc.jpg\nhttps://www.lovethework.com/en/work/entries/lift-282239",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：BBDO GERMANY, Düsseldorf\n\n【點子】標語是「Smallest turning circle. smart fortwo.」（最小的迴轉圈，smart fortwo）。依作品畫面解讀：每張海報都把一個很小的空間從中間轉一圈，拍成一整條橫幅環景，暗示 smart fortwo 的迴轉圈小到在這種地方都能掉頭。官方報名的四件作品是 PHONE BOX（電話亭）、WC（廁所）、PHOTO BOOTH（快照亭）、LIFT（電梯）。\n\n【執行】LIFT 那張上半是銀色電梯廂內部的環景，扶手、樓層按鈕、門依序排開，左右兩端都出現同一排樓層按鈕，看得出轉了一整圈；WC 那張是一間標著「CITY-TOILETTE」的公廁內部，馬桶在左右兩端各出現一次。下半是標語區，右下是 smart fortwo 與「open your mind.」。PHONE BOX、PHOTO BOOTH 兩張沒有逐張描述。沒有找到文字說明，以上依作品畫面解讀。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2010/stitched/b47fd4d5b10208d7cdf3481b775a99cc.jpg\nhttps://www.lovethework.com/en/work/entries/lift-282239\nhttps://www.lovethework.com/en/work/entries/wc-282297",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銅獅, Bronze Lion, 汽車, Cars & Automotive Services, smart, smart fortwo, Daimler, BBDO, BBDO Germany, BBDO Düsseldorf, 電梯, 電話亭, 廁所, 大頭貼機, 狹小空間, 迴轉圈, 全景, 小型車, 戶外廣告, 看板, 德國, Germany, 杜塞道夫",
   "category": "行銷案例",
   "references": [
    "https://portal-assets.imgix.net/archive/2010/stitched/b47fd4d5b10208d7cdf3481b775a99cc.jpg",
-   "https://www.lovethework.com/en/work/entries/lift-282239"
+   "https://www.lovethework.com/en/work/entries/lift-282239",
+   "https://www.lovethework.com/en/work/entries/wc-282297"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/b47fd4d5b10208d7cdf3481b775a99cc.jpg",
   "image_shows": "橫幅：銀色電梯廂內部的壁面連成一圈全景，有扶手與樓層按鈕，下方綠色區塊寫「Smallest turning circle. smart fortwo.」，右下是黑色 smart",
   "text_source_level": 1,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：只看到 LIFT 一張，PHONE BOX、WC、PHOTO BOOTH 三張沒看到，也找不到文字說明；一句話只描述所見（標語 Smallest turning circle 譯為最小迴轉圈）。in 檔標題 EVIL COSTS 與官方作品名（PHONE BOX、WC、PHOTO BOOTH、LIFT）對不上；Ads of the World 另有一則 BBDO 德國 smart 平面稿叫「Evil Costs, Blue／Green」（2010 年 12 月），是否同系列未確認。LTW 卡片只有基本資料。已搜爭議：smart fortwo BBDO Düsseldorf Evil costs controversy／fake／plagiarism／withdrawn，無結果。"
+  "note": "uncertain：只看到 LIFT 一張，PHONE BOX、WC、PHOTO BOOTH 三張沒看到，也找不到文字說明；一句話只描述所見（標語 Smallest turning circle 譯為最小迴轉圈）。in 檔標題 EVIL COSTS 與官方作品名（PHONE BOX、WC、PHOTO BOOTH、LIFT）對不上；Ads of the World 另有一則 BBDO 德國 smart 平面稿叫「Evil Costs, Blue／Green」（2010 年 12 月），是否同系列未確認。LTW 卡片只有基本資料。已搜爭議：smart fortwo BBDO Düsseldorf Evil costs controversy／fake／plagiarism／withdrawn，無結果。 2026-12-03 Opus 驗：打開 LIFT 與 WC 兩張作品圖：都是狹小空間的 360 度環景（兩端重複同一物件），巧思看得出來，一句話與讀稿改寫，依畫面解讀、無文字說明；拿掉 uncertain。in 檔標題 EVIL COSTS 來自 in 檔連結的 Ads of the World「smart BBDO 12-2010」，那是 2010 年 12 月刊出、晚於 2010 年 6 月坎城的別支平面稿，判斷是選件時標題對錯；本稿依官方四件作品寫，正確。",
+  "idea_one_liner_r0": "smart fortwo 戶外廣告，把電梯內壁一圈接成橫幅全景，標語寫「最小迴轉圈」"
  },
  {
   "id": "ltwm-04513",
