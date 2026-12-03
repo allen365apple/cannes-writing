@@ -97,3 +97,12 @@
 - 圖：b031 Seer、b032 04425、b033 04439 都只有 480×360，待換大圖。
 - 參考：b032 04655 SOAP 官方品牌是 SPIEGEL ONLINE，in 檔寫 MTV，稿照官方；b031 Yes, Virginia 的 in 標題寫 THE MUSICAL，官方報名名稱 YES, VIRGINIA，稿寫的是動畫特輯，對得上。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-04 雲端第 1 輪：b034–b037
+- 仍 uncertain：b034 ltwm-04443 PIRATE PAPER BOAT（Stella Artois）、ltwm-04444 THE ISLAND（James Boag's）、ltwm-04448 IDFA，都缺劇情；b035 ltwm-04453 HIGHWAY 缺劇情、ltwm-04460 BEER ECONOMY 三支 Film 內容沒看到；b036 ltwm-04473 Master Lock 看不出拼圖和掛鎖的連結、ltwm-04470 PARK（Otrivin 廣播）讀稿是占位，音檔連結在 note，建議本機用 whisper 轉寫；b037 ltwm-04477 Havaianas 其他三張沒看到。建議本機看片／看圖補寫。
+- 【爭議】候選：b035 ltwm-04460 BEER ECONOMY（Tooheys New）有報導說被指與 Budweiser 廣告太像，原文 marketingmag 打不開，暫沒寫【爭議】，建議本機打開原文確認後再補。b036 ltwm-04468 Epson 有部落格說與 Dove 作品雷同，驗收員查不到原文，建議不寫。
+- 重複候選：b037 ltwm-04682 GO FORTH 與 ltwm-04475 O PIONEERS!（Levi's 同系列、不同片、不同獎），驗收員建議兩筆都留。
+- in 檔標題對不上官方報名作品名：b037 ltwm-04477（BEING STYLISH…）、ltwm-04478（ALWAYS SUMMER），稿已照官方名單寫，in 檔標題要不要改請決定。
+- 圖：沒圖 04460、04470；偏小、偏暗或看不出點子 04451、13753（480×360）、04450（太暗）、04465（官網背景圖）、04475（失焦截圖），待本機換。
+- 參考：b036 04474 Surfrider 的 in 檔候選圖與 ltw_card_urls 第一筆其實是 Havaianas 海報，已改用 shoe-285091；b034 04445 用 cloudfront 圖網址，日後可能失效；b035 13753 brand 原本空白，照官方補 MOTHER。
+- 重複 0（候選 1）、【爭議】0（候選 2）、撤獎 0、違規 0。

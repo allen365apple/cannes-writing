@@ -34,9 +34,9 @@
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/0842afabc5b14c1f218200aeb538de7f.jpg",
   "image_shows": "直式拼貼海報：太空、火箭、彩虹、煙火、城市、山脈、動物、人群與海面堆成一座山，右側印著「This is 0.0053% of what we have.」與 gettyimages 標誌",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Getty Images 0.0053% poster controversy/fake/withdrawn，無相關結果（只有 Getty 其他事件）。沒有任何文字說明這組作品的想法，讀稿【點子】是依海報上的字與畫面解讀，百分比數字的來源與算法沒找到；0.0047% 那張圖沒看到。依作品畫面解讀，無文字說明。"
+  "note": "已搜爭議：搜 Getty Images 0.0053% poster controversy/fake/withdrawn，無相關結果（只有 Getty 其他事件）。沒有任何文字說明這組作品的想法，讀稿【點子】是依海報上的字與畫面解讀，百分比數字的來源與算法沒找到；0.0047% 那張圖沒看到。依作品畫面解讀，無文字說明。 2026-12-03 Opus 驗：打開圖確認：海報上「This is 0.0053% of what we have.」把點子說清楚，巧思看得出來，拿掉 uncertain；0.0047% 那張仍沒看到，百分比算法沒有來源。"
  },
  {
   "id": "ltwm-04477",
@@ -75,7 +75,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Havaianas Slim AlmapBBDO print Cannes 2010 controversy/plagiarism/fake，無相關結果。只看到一張（疑似 ELEPHANT），另外 IN NYC、DRESS CODE、BEING STYLISH 三張沒有畫面也沒有文字說明；in 檔作品名 BEING STYLISH IS BEING ABLE TO DRESS UP WITH LESS 在官方報名名單裡對不上；一句話只依畫面與標語解讀，大象與「輕」的巧思沒有官方說明。依作品畫面解讀，無文字說明。"
+  "note": "已搜爭議：搜 Havaianas Slim AlmapBBDO print Cannes 2010 controversy/plagiarism/fake，無相關結果。只看到一張（疑似 ELEPHANT），另外 IN NYC、DRESS CODE、BEING STYLISH 三張沒有畫面也沒有文字說明；in 檔作品名 BEING STYLISH IS BEING ABLE TO DRESS UP WITH LESS 在官方報名名單裡對不上；一句話只依畫面與標語解讀，大象與「輕」的巧思沒有官方說明。依作品畫面解讀，無文字說明。 2026-12-03 Opus 驗：打開圖確認是 ELEPHANT（鞋面與花紋裡有小象，標語「儘管有大象，還是輕」）；其他三張仍沒看到，in 檔標題對不上官方名單，維持 uncertain。"
  },
  {
   "id": "ltwm-04478",
@@ -99,10 +99,10 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西夾腳拖 Havaianas 的海報，一隻黃色拖鞋接上手捏氣囊，噴出一大團彩色插畫，標語寫奢侈就是不用穿鞋",
+  "idea_one_liner": "巴西夾腳拖 Havaianas 的插畫海報：皮鞋掰開、噴霧氣囊一捏，冒出夾腳拖和滿滿的熱帶彩色圖樣",
   "brand_display": "Havaianas Slim",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銅獅 Press Bronze Lion｜代理商：ALMAPBBDO, São Paulo\n\n【背景】Havaianas 是巴西夾腳拖品牌。這組平面作品官方報名了五件：BANANA、TAXI、SHOE、CRANK、PERFUME SPRAY，獎項為平面類服飾、鞋類與配件項目的銅獅。\n\n【執行】我們只看到其中一張（畫面像是 PERFUME SPRAY）：深棕色背景上，一隻黃色 Havaianas 拖鞋占據左半，鞋頭接出一條細管連到一個被手捏著的藍綠色氣囊，管口像噴霧一樣噴出一大團色彩繽紛的插畫，裡面有太陽、花、魚、美人魚等圖樣。左側文案寫「$20 FLIP-FLOPS ARE NO LUXURY. LUXURY IS NOT HAVING TO WEAR SHOES.」（20 美元的夾腳拖不算奢侈，奢侈是不必穿鞋），下方小字是「HAVAIANAS. A BRAZILIAN ORIGINAL SINCE 1962.」。其餘四張沒有看到畫面，不另外描述。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/perfume-spray-284510\nhttps://www.lovethework.com/en/work/entries/crank-284513\nhttps://www.lovethework.com/en/work/entries/shoe-284534",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 平面類, Press, 服飾鞋類與配件, Clothing Footwear & Accessories, 銅獅, Bronze Lion, Havaianas, Havaianas Slim, 哈瓦仕, 夾腳拖, 拖鞋, 鞋類, Flip-flops, Alpargatas, ALMAPBBDO, AlmapBBDO São Paulo, 巴西, Brazil, 平面廣告, 海報, 插畫, 噴霧, 香水, 氣囊, 奢侈, Luxury, 彩色, 拖鞋",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銅獅 Press Bronze Lion｜代理商：ALMAPBBDO, São Paulo\n\n【背景】Havaianas 是巴西夾腳拖品牌。這組平面作品官方報名了五件：BANANA、TAXI、SHOE、CRANK、PERFUME SPRAY，獎項為平面類服飾、鞋類與配件項目的銅獅。\n\n【執行】我們看到其中兩張。畫面像是 PERFUME SPRAY 的那張：深棕色背景上，一隻黃色 Havaianas 拖鞋占據左半，鞋頭接出一條細管連到一個被手捏著的藍綠色氣囊，管口像噴霧一樣噴出一大團色彩繽紛的插畫，裡面有太陽、花、魚、美人魚等圖樣。左側文案寫「$20 FLIP-FLOPS ARE NO LUXURY. LUXURY IS NOT HAVING TO WEAR SHOES.」（20 美元的夾腳拖不算奢侈，奢侈是不必穿鞋），下方小字是「HAVAIANAS. A BRAZILIAN ORIGINAL SINCE 1962.」。另一張 SHOE（官方卡片 shoe-284534 的圖）是桃紅底插畫：一雙手把一隻黑色綁帶皮鞋像嘴巴一樣掰開，裡面是一隻綠色 Havaianas 夾腳拖，鞋裡噴出一大團彩虹、太陽、花鳥、香蕉、衝浪的人等彩色圖樣，皮鞋上寫「LIVE LIFE UNLACED.」（過不綁鞋帶的生活），角落同樣是「HAVAIANAS. A BRAZILIAN ORIGINAL SINCE 1962.」。BANANA、TAXI、CRANK 三張沒有看到畫面，不另外描述。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/perfume-spray-284510\nhttps://www.lovethework.com/en/work/entries/crank-284513\nhttps://www.lovethework.com/en/work/entries/shoe-284534",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 平面類, Press, 服飾鞋類與配件, Clothing Footwear & Accessories, 銅獅, Bronze Lion, Havaianas, Havaianas Slim, 哈瓦仕, 夾腳拖, 拖鞋, 鞋類, Flip-flops, Alpargatas, ALMAPBBDO, AlmapBBDO São Paulo, 巴西, Brazil, 平面廣告, 海報, 插畫, 噴霧, 香水, 氣囊, 奢侈, Luxury, 彩色",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/perfume-spray-284510",
@@ -112,9 +112,10 @@
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/79bd917fdceef76203b23f1acd0075cc.jpg",
   "image_shows": "深棕底海報：黃色 Havaianas 拖鞋接出細管與手捏氣囊，噴出一大團彩色插畫，左側文案「$20 FLIP-FLOPS ARE NO LUXURY. LUXURY IS NOT HAVING TO WEAR SHOES.」",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Havaianas Slim AlmapBBDO print Cannes 2010 controversy/plagiarism/fake，無相關結果。只看到一張（疑似 PERFUME SPRAY），其餘四張沒有畫面也沒有文字說明；in 檔作品名 ALWAYS SUMMER 與官方報名名單（BANANA、TAXI、SHOE、CRANK、PERFUME SPRAY）對不上，搜尋摘要顯示 Always Summer 疑為 2011 年別組作品（搜尋摘要未寫入讀稿）。依作品畫面解讀，無文字說明。"
+  "note": "已搜爭議：搜 Havaianas Slim AlmapBBDO print Cannes 2010 controversy/plagiarism/fake，無相關結果。只看到一張（疑似 PERFUME SPRAY），其餘四張沒有畫面也沒有文字說明；in 檔作品名 ALWAYS SUMMER 與官方報名名單（BANANA、TAXI、SHOE、CRANK、PERFUME SPRAY）對不上，搜尋摘要顯示 Always Summer 疑為 2011 年別組作品（搜尋摘要未寫入讀稿）。依作品畫面解讀，無文字說明。 2026-12-03 Opus 驗：打開 shoe-284534 的圖（b036 寫手發現它其實是 Havaianas，屬本件官方名單的 SHOE），補進讀稿；兩張都看得出「從拘束的鞋裡解放出熱帶色彩」的巧思，拿掉 uncertain。in 檔標題 ALWAYS SUMMER 與官方作品名對不上，要不要改 in 檔標題請主對話決定。",
+  "idea_one_liner_r0": "巴西夾腳拖 Havaianas 的海報，一隻黃色拖鞋接上手捏氣囊，噴出一大團彩色插畫，標語寫奢侈就是不用穿鞋"
  },
  {
   "id": "ltwm-04482",
@@ -147,7 +148,7 @@
   "awards_unverified": [],
   "idea_one_liner": "英國 Doritos 徵求下一支電視廣告，廣告拿自封導演的行銷員當主角，請創意人搶在她之前贏走獎金",
   "brand_display": "Doritos",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銅獅 Press Bronze Lion×2｜代理商：ABBOTT MEAD VICKERS BBDO, London\n\n【背景】英國 Doritos 辦了一個讓大眾投稿的比賽，要拍品牌的下一支電視廣告，獎金 20 萬英鎊（廣告上寫 win £200k）。D&AD 的說明指出，品牌愈來愈常請消費者拍廣告，但這些廣告好不好看有疑問；Doritos 希望比賽結束時真的能得到一支好廣告，因此配合品牌的電視節目「Doritos King of Ads」做了這組廣告。\n\n【點子】廣告不是客氣邀請，而是挑釁：用一個看來可笑的虛構參賽者，逼真正的專業創意人在她得獎之前搶先參賽，去超越那幾個常在這類比賽中勝出的人。\n\n【執行】這是一組刊在 Creative Review、Dazed & Confused、Campaign 等雜誌的平面廣告，官方報名了 EUNICE、IAN、PAT、SIMONE 四件。我們看到的 SIMONE 這張，是一位穿深藍西裝、畫著藍色眼影的金髮女子正面照，旁邊是一長串小字：Simone 的名片寫著行銷主管，卻自認是電影導演，作品是替地毯磚公司拍的各種「影片」，包括健康安全影片、年會影片，最近要拍一支讓全公司對著桌子唱歌的公司病毒影片。文案最後寫「Simone wants to make the next Doritos TV ad & win £200k. Please. Win it before she does.」（Simone 想拍 Doritos 的下一支電視廣告並贏走 20 萬英鎊。拜託，在她之前把它贏走）。EUNICE、IAN、PAT 三張沒有看到畫面，不另外描述。\n\n資料來源：\nhttps://www.dandad.org/work/d-ad-awards-archive/ian-eunice-simone\nhttps://www.dandad.org/work/d-ad-awards-archive/pat\nhttps://www.adsoftheworld.com/campaigns/eunice\nhttps://www.lovethework.com/en/work/entries/simone-286751",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銅獅 Press Bronze Lion×2｜代理商：ABBOTT MEAD VICKERS BBDO, London\n\n【背景】英國 Doritos 辦了一個讓大眾投稿的比賽，要拍品牌的下一支電視廣告，獎金 20 萬英鎊（廣告上寫 win £200k）。一份作品說明指出，品牌愈來愈常請消費者拍廣告，但這些廣告好不好看有疑問；Doritos 希望比賽結束時真的能得到一支好廣告，因此配合品牌的電視節目「Doritos King of Ads」做了這組廣告。\n\n【點子】廣告不是客氣邀請，而是挑釁：用一個看來可笑的虛構參賽者，逼真正的專業創意人在她得獎之前搶先參賽，去超越那幾個常在這類比賽中勝出的人。\n\n【執行】這是一組刊在 Creative Review、Dazed & Confused、Campaign 等雜誌的平面廣告，官方報名了 EUNICE、IAN、PAT、SIMONE 四件。我們看到的 SIMONE 這張，是一位穿深藍西裝、畫著藍色眼影的金髮女子正面照，旁邊是一長串小字：Simone 的名片寫著行銷主管，卻自認是電影導演，作品是替地毯磚公司拍的各種「影片」，包括健康安全影片、年會影片，最近要拍一支讓全公司對著桌子唱歌的公司病毒影片。文案最後寫「Simone wants to make the next Doritos TV ad & win £200k. Please. Win it before she does.」（Simone 想拍 Doritos 的下一支電視廣告並贏走 20 萬英鎊。拜託，在她之前把它贏走）。EUNICE、IAN、PAT 三張沒有看到畫面，不另外描述。\n\n資料來源：\nhttps://www.dandad.org/work/d-ad-awards-archive/ian-eunice-simone\nhttps://www.dandad.org/work/d-ad-awards-archive/pat\nhttps://www.adsoftheworld.com/campaigns/eunice\nhttps://www.lovethework.com/en/work/entries/simone-286751",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 平面類, Press, 甜食與零食, Sweet Foods & Snacks, 文案, Copywriting, 銅獅, Bronze Lion, Doritos, 多力多滋, 洋芋片, 玉米片, 零食, 休閒食品, PepsiCo, 百事, AMV BBDO, AMV BBDO London, Abbott Mead Vickers BBDO, 英國, United Kingdom, 平面廣告, 雜誌廣告, 長文案, 挑釁, 電視廣告徵件, 消費者自製廣告, UGC, King of Ads, 辦公室, 虛構人物",
   "category": "行銷案例",
   "references": [
@@ -161,7 +162,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Doritos King of Ads Simone Eunice Ian print ad controversy/fake/withdrawn，無相關結果（搜尋出現的 Cannes 爭議是別的作品）。內容依 D&AD 兩頁、Ads of the World 與 SIMONE 作品圖上的文案整理；只有 SIMONE 看得到全文，其餘三張只知作品名。D&AD 頁面是 2011 年的另一個獎項。同品牌另有 2010 年其他平面作品（搜尋摘要中的 ALAN），非本件，未寫入。"
+  "note": "已搜爭議：搜 Doritos King of Ads Simone Eunice Ian print ad controversy/fake/withdrawn，無相關結果（搜尋出現的 Cannes 爭議是別的作品）。內容依 D&AD 兩頁、Ads of the World 與 SIMONE 作品圖上的文案整理；只有 SIMONE 看得到全文，其餘三張只知作品名。D&AD 頁面是 2011 年的另一個獎項。同品牌另有 2010 年其他平面作品（搜尋摘要中的 ALAN），非本件，未寫入。 2026-12-03 Opus 驗：程式標的「D&AD」只是資料來源，不是寫其他獎；改成「一份作品說明」避免誤會。"
  },
  {
   "id": "ltwm-04682",
@@ -185,9 +186,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "美國牛仔褲 Levi's 的《Go Forth》廣告片，用黑白畫面拍半沉在水裡的霓虹 America 招牌，配上惠特曼朗讀",
+  "idea_one_liner": "Levi's《Go Forth》廣告片：黑白影像裡是困頓的美國與年輕人，配上據信是惠特曼本人朗讀〈America〉的老錄音",
   "brand_display": "Levi's",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片工藝類銅獅 Film Craft Bronze Lion｜代理商：ANONYMOUS CONTENT, Culver City\n\n【背景】這是 Wieden+Kennedy Portland 為 Levi's 做的第一批作品，廣告語是「Go Forth」。官方報名的是影片技藝類攝影項目，作品名 GO FORTH；我們看的是其中的《America》一支。據 Levi's 的說法，這個系列想傳達「美國正走過艱困時期」，而拓荒者的自立精神會撐過去。\n\n【點子】請詩人惠特曼（Walt Whitman）出聲：旁白用一段據信是惠特曼本人朗讀自己 1888 年詩作《America》的老蠟筒錄音，配上黑白影像，把牛仔褲品牌與美國拓荒精神連在一起。\n\n【執行】導演是 Cary Fukunaga，攝影指導 Darren Lew，剪輯 Elliot Graham，視覺特效 A52。影片開頭是一個半泡在洪水裡的霓虹「America」招牌，旁白是沙沙的老錄音；之後的黑白畫面有煙火、破落街區的孩子、被憤怒群眾圍住的西裝高階主管、穿牛仔褲的年輕人，最後出現「Go Forth」字樣與 Levi's 標誌。煙火的爆響配合朗誦的節奏，配樂有 Owen Pallett 與 Charles Ives 的音樂。據 fwdlabs 說法，影片 7 月 3 日起先在美國數個城市的戲院放映。\n\n資料來源：\nhttps://fwdlabs.com/blog/america-go-forth/\nhttp://www.slate.com/articles/business/ad_report_card/2009/10/walt_whitman_thinks_you_need_new_jeans.html\nhttps://www.movingpoems.com/2010/03/america-and-pioneers-o-pioneers-by-walt-whitman-brought-to-you-by-levis\nhttps://www.lovethework.com/en/work/entries/go-forth-268377",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片工藝類銅獅 Film Craft Bronze Lion｜代理商：ANONYMOUS CONTENT, Culver City\n\n【背景】這是 Wieden+Kennedy Portland 為 Levi's 做的第一批作品，廣告語是「Go Forth」。官方報名的是影片技藝類攝影項目，作品名 GO FORTH；我們看的是其中的《America》一支。據 Levi's 的說法，這個系列想傳達「美國正走過艱困時期」，而拓荒者的自立精神會撐過去。\n\n【點子】請詩人惠特曼（Walt Whitman）出聲：旁白用一段據信是惠特曼本人朗讀自己 1888 年詩作《America》的老蠟筒錄音，配上黑白影像，把牛仔褲品牌與美國拓荒精神連在一起。\n\n【執行】導演是 Cary Fukunaga，Slate 說大部分在卡崔娜颶風後的紐奧良拍攝；攝影指導 Darren Lew，剪輯 Elliot Graham，視覺特效 A52。影片開頭是一個半泡在洪水裡的霓虹「America」招牌，旁白是沙沙的老錄音；之後的黑白畫面有煙火、破落街區的孩子、被憤怒群眾圍住的西裝高階主管、穿牛仔褲的年輕人，最後出現「Go Forth」字樣與 Levi's 標誌。煙火的爆響配合朗誦的節奏，配樂有 Owen Pallett 與 Charles Ives 的音樂。據 fwdlabs 說法，影片 7 月 3 日起先在美國數個城市的戲院放映。\n\n資料來源：\nhttps://fwdlabs.com/blog/america-go-forth/\nhttp://www.slate.com/articles/business/ad_report_card/2009/10/walt_whitman_thinks_you_need_new_jeans.html\nhttps://www.movingpoems.com/2010/03/america-and-pioneers-o-pioneers-by-walt-whitman-brought-to-you-by-levis\nhttps://www.lovethework.com/en/work/entries/go-forth-268377",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片技藝類, Film Craft, 攝影, Cinematography, 銅獅, Bronze Lion, Levi's, Levi Strauss, 李維斯, 牛仔褲, 服飾, Go Forth, America, 惠特曼, Walt Whitman, 詩, 朗讀, 旁白, 黑白, Wieden+Kennedy, W+K Portland, Anonymous Content, 美國, United States, 廣告片, 電視廣告, 戲院廣告, 霓虹, 洪水, 煙火, 拓荒精神, Pioneer, Cary Fukunaga",
   "category": "行銷案例",
   "references": [
@@ -201,7 +202,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Levi's Go Forth Whitman，只見評論（有人批評太沉重、太商業化），沒有造假、抄襲、撤獎或成效不實的指控，不加【爭議】段。官方報名只有 GO FORTH 一件；影片內容依 fwdlabs、Slate、Moving Poems 的描述與畫面整理，YouTube 被擋、未直接看片。同系列另有 O PIONEERS!（ltwm-04475，同批），為另一支影片。"
+  "note": "已搜爭議：搜 Levi's Go Forth Whitman，只見評論（有人批評太沉重、太商業化），沒有造假、抄襲、撤獎或成效不實的指控，不加【爭議】段。官方報名只有 GO FORTH 一件；影片內容依 fwdlabs、Slate、Moving Poems 的描述與畫面整理，YouTube 被擋、未直接看片。同系列另有 O PIONEERS!（ltwm-04475，同批），為另一支影片。 2026-12-03 Opus 驗：抽查 Slate：泡水的霓虹招牌、蠟筒錄音、煙火、破落街區孩子、被群眾包圍的主管、Fukunaga 皆相符。一句話改得更具體。",
+  "idea_one_liner_r0": "美國牛仔褲 Levi's 的《Go Forth》廣告片，用黑白畫面拍半沉在水裡的霓虹 America 招牌，配上惠特曼朗讀"
  },
  {
   "id": "ltwm-04672",
@@ -276,9 +278,9 @@
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/24bce9bbe84ab5cc9d17396a5dbf3830.jpg",
   "image_shows": "案例圖板：牆面插座流出黃、白、藍色的液體，在地上積成一灘；另有標示牌特寫與安裝過程的小圖",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 RWE Power Leakage Jung von Matt installation controversy/fake/plagiarism，無相關結果。只有官方案例板與官方卡片兩個來源（adsspot 頁面被擋）；找不到別的報導，所以只寫案例板上看得到的內容，「Markus Hofer」依標示牌照抄，他與代理商的關係沒有查到。"
+  "note": "已搜爭議：搜 RWE Power Leakage Jung von Matt installation controversy/fake/plagiarism，無相關結果。只有官方案例板與官方卡片兩個來源（adsspot 頁面被擋）；找不到別的報導，所以只寫案例板上看得到的內容，「Markus Hofer」依標示牌照抄，他與代理商的關係沒有查到。 2026-12-03 Opus 驗：打開案例板確認英文說明完整（RWE 歐洲第二大能源商、讓員工看見浪費、總部各處漏電插座、標示牌導向 energiewelt.de），讀稿全有根據，拿掉 uncertain；Markus Hofer 依標示牌照抄。"
  },
  {
   "id": "ltwm-04481",
@@ -314,9 +316,9 @@
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/49c85d5dd4912e30cf1b09b56241964f.jpg",
   "image_shows": "案例圖板：大大的淺藍色小寫 nook 字標，下方有隨書封換色的字標、拱形圖示、閱讀器、背面握把與印滿 n 圖案的購物袋",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Barnes & Noble nook R/GA identity logo controversy/plagiarism/fake/withdrawn，無相關爭議。只有官方案例板與官方卡片兩個來源；Wikipedia 說 nook 名稱起初被 B&N 拒絕、後來才被說服（搜尋摘要，未打開，未寫入）。官方卡片類別為 Corporate or Brand Identity，in 檔記為 Large Scale Corporate Identity Schemes。"
+  "note": "已搜爭議：搜 Barnes & Noble nook R/GA identity logo controversy/plagiarism/fake/withdrawn，無相關爭議。只有官方案例板與官方卡片兩個來源；Wikipedia 說 nook 名稱起初被 B&N 拒絕、後來才被說服（搜尋摘要，未打開，未寫入）。官方卡片類別為 Corporate or Brand Identity，in 檔記為 Large Scale Corporate Identity Schemes。 2026-12-03 Opus 驗：案例板文字足以支撐讀稿；類別名稱差異不影響內容，拿掉 uncertain。"
  },
  {
   "id": "ltwm-04479",
@@ -386,21 +388,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Levi's《Go Forth》系列的第二支廣告片《O Pioneers!》，由演員朗讀惠特曼的同名詩，導演是 M Blash",
+  "idea_one_liner": "Levi's 第二支《Go Forth》片在奧勒岡森林拍真實年輕人，配上演員朗讀的惠特曼同名詩（1957 年錄音）",
   "brand_display": "Levi's",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：WIEDEN+KENNEDY Portland\n\n【背景】《O Pioneers!》是 Levi's 與 Wieden+Kennedy Portland 合作的《Go Forth》系列中，繼《America》之後的第二支廣告片。\n\n【點子】延續同一系列的手法：以美國詩人惠特曼（Walt Whitman）的詩作為廣告的聲音，與牛仔褲品牌的拓荒精神連在一起。\n\n【執行】Slate 與 Moving Poems 的描述是：這支片用一位演員朗讀惠特曼《Pioneers! O Pioneers!》的錄音，導演為 M Blash。我們沒有找到這支片的畫面描述、配樂或剪接的文字說明，也沒能打開影片，所以不描述影像內容。\n\n資料來源：\nhttp://www.slate.com/articles/business/ad_report_card/2009/10/walt_whitman_thinks_you_need_new_jeans.html\nhttps://www.movingpoems.com/2010/03/america-and-pioneers-o-pioneers-by-walt-whitman-brought-to-you-by-levis\nhttps://www.lovethework.com/en/work/entries/o-pioneers-290911",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：WIEDEN+KENNEDY Portland\n\n【背景】《O Pioneers!》是 Levi's 與 Wieden+Kennedy Portland 合作的《Go Forth》系列中，繼《America》之後的第二支廣告片。據 Selfstorming 的整理，這個系列 2009 年 7 月 4 日（美國國慶）推出。\n\n【點子】延續同一系列的手法：用美國詩人惠特曼（Walt Whitman）的詩當廣告的聲音，把牛仔褲品牌和美國的拓荒精神連在一起；畫面不用模特兒，而是找真實的年輕人。\n\n【執行】Slate 寫到，這支片用的是一位演員朗讀惠特曼〈Pioneers! O Pioneers!〉的錄音；Selfstorming 進一步寫明是演員 Will Geer 1957 年的錄音。導演是 M Blash（Moving Poems 與 Selfstorming 都這樣寫），在奧勒岡州的森林裡拍攝。攝影師 Ryan McGinley 負責選角，找來的是「真實」的年輕人而不是職業模特兒，畫面裡的人滿身汗、不修邊幅；影像用自然光與陰影、大片風景，帶粗糙、不精修的質感。我們沒有找到逐段的畫面描述，所以不寫劇情順序。\n\n資料來源：\nhttp://www.slate.com/articles/business/ad_report_card/2009/10/walt_whitman_thinks_you_need_new_jeans.html\nhttps://www.movingpoems.com/2010/03/america-and-pioneers-o-pioneers-by-walt-whitman-brought-to-you-by-levis\nhttps://www.selfstorming.com/tools/libraries/campaigns/levi-s-o-pioneers\nhttps://www.lovethework.com/en/work/entries/o-pioneers-290911",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 服飾鞋類與配件, Clothing Footwear & Accessories, 銅獅, Bronze Lion, Levi's, Levi Strauss, 李維斯, 牛仔褲, 服飾, Go Forth, O Pioneers, Pioneers! O Pioneers!, 惠特曼, Walt Whitman, 詩, 朗讀, 旁白, Wieden+Kennedy, W+K Portland, 美國, United States, 廣告片, 電視廣告, 拓荒精神, M Blash",
   "category": "行銷案例",
   "references": [
    "http://www.slate.com/articles/business/ad_report_card/2009/10/walt_whitman_thinks_you_need_new_jeans.html",
    "https://www.movingpoems.com/2010/03/america-and-pioneers-o-pioneers-by-walt-whitman-brought-to-you-by-levis",
+   "https://www.selfstorming.com/tools/libraries/campaigns/levi-s-o-pioneers",
    "https://www.lovethework.com/en/work/entries/o-pioneers-290911"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/b27a331beb1640c0ae8e3697705f7719",
   "image_shows": "影片截圖：失焦的紫色畫面，左下角有一名穿黃色上衣、深色背心的男子，右上角有坎城獅子標誌；看不出作品的點子",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Levi's O Pioneers Go Forth commercial controversy/criticism/fake，只見個人評論（說它太自我陶醉），沒有造假、抄襲、撤獎指控，不加【爭議】段。缺這支片的畫面描述與製作細節：YouTube、Vimeo 被擋，MediaPost 頁面打不開；只有 Slate 與 Moving Poems 的簡短文字，其中導演資訊（M Blash）只出現在 Moving Poems 一處。找不到好圖，官方圖是失焦的影片截圖。"
+  "note": "已搜爭議：搜 Levi's O Pioneers Go Forth commercial controversy/criticism/fake，只見個人評論（說它太自我陶醉），沒有造假、抄襲、撤獎指控，不加【爭議】段。缺這支片的畫面描述與製作細節：YouTube、Vimeo 被擋，MediaPost 頁面打不開；只有 Slate 與 Moving Poems 的簡短文字，其中導演資訊（M Blash）只出現在 Moving Poems 一處。找不到好圖，官方圖是失焦的影片截圖。 2026-12-03 Opus 驗：補到 Selfstorming 的整理（導演 M Blash、奧勒岡森林、Ryan McGinley 選角、Will Geer 1957 年錄音、7 月 4 日推出），改寫並拿掉 uncertain；逐段畫面仍沒有。圖仍是失焦截圖，待本機換。與 04682 GO FORTH 是同系列不同片、不同報名，判斷不算重複。",
+  "idea_one_liner_r0": "Levi's《Go Forth》系列的第二支廣告片《O Pioneers!》，由演員朗讀惠特曼的同名詩，導演是 M Blash"
  }
 ]
