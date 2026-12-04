@@ -1,10 +1,8 @@
-# 2010 程式檢查 b044（2026-12-04 06:20）
+# 2010 程式檢查 b044（2026-12-04 06:21）
 
 共 10 件，被標 4 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
 
 ## b044 ltwm-04582 APOLOGISE TO YOUR THROAT
-- 一句話 67 字
-- 一句話連續中文 17 字
 - uncertain：ysia posters Cannes Lions controversy／fake／plagiarism」，沒有爭議（出現的 Ogilvy 退獎是別件作品）。
 
 ## b044 ltwm-04587 NIGERIA
