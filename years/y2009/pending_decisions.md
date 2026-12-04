@@ -21,3 +21,10 @@
 - 圖待決：b036 04008 驗收員換成有「bass」調整條的 YouTube 縮圖（480×360），程式會標「有官方 case board 沒用」，請決定用縮圖還是換回 case board。b035 04005 Japan Post 沒圖；04003、04007 只有 480×360；b034 03980、03985、03991、03992 只有 480×360。待本機補。
 - 參考：b034 03992 iida calling 驗收員依版本時間推論得獎的是 2009 年 4 月第一版（來源沒直接寫）；03984 彼埃爾神父基金會官方 5 個作品名只佐證 2 個；b035 03995 in 標題 PAPER PULP、官方 PAPER MYSTERIES；03998 BOOK 對 Ads of the World「Pillow」靠看圖判斷；b037 04023 客戶改為 Dairy Farmers（觀眾投訴被駁回，只記 note）；b037 04021、04029、04031、04026 in 檔代理商與官方不同，照官方；b034 03983 LTW 頁夾帶要求模型遵守規則的文字，寫手已忽略。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b028–b031
+- 【爭議】1：b029 ltwm-03928 印度航空（DDB Mudra）——Campaign India 專欄稱業界流傳信件，指與 Euro RSCG Spain 為法航做的廣告「Pretty much the same idea」，沒用「抄襲」一詞、坎城沒撤獎。驗收員判定成立、照收並保留【爭議】段，請確認。
+- 仍 uncertain（缺影片內容，建議本機看片補寫）：b028 03915 Citroën SHOPPING、03909 Hornbach HOUSE OF IMAGINATION（圖只有破房間一角，要換圖）；b029 03924 麥當勞（促銷玩法不明）；b030 03937 TAXI、03941 FILL THE INDIGO2（來源少）；b031 03947 SELF CHECKOUT、03955 SPACESHIPS、03956 Shreddies（GRAPH 那支找不到描述）。
+- 圖：03927、03932、03941、03955 偏小找不到大圖；03922 Old Spice 圖看不出 Swaggerize Me 操作；03947 SELF CHECKOUT 只有片頭字卡；b029 03931 FedEx 戶外銀獅的 VASE 畫面找不到。待本機補。
+- 參考：b030 03965 Tata、03940 ANZ 原 image_url 放錯（互相錯置），驗收員已改回；b030 03945 GAS STATION in 檔第二張 ltw 卡是別件（Sanyo／Serviceplan）；b029 Sage 代理商 DRUM PHD／OMG、Vita 官方 DDB Worldwide Hong Kong（in 檔 PHD Hong Kong），照官方；b031 03957 代理商 S-W-H 與官方 INDIE Amsterdam 不同，照官方；b028 03917 三件合一筆；b031 SPACESHIPS 報導指向 2008 年。
+- 重複 0、【爭議】1、撤獎 0、違規 0。
