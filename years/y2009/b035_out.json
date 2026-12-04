@@ -35,7 +35,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "官方作品頁（lovethework）只有作品名與得獎資料，沒有文字說明；Ads of the World 的 KTM「Pause」平面（2009 年 6 月，土耳其）是同代理商同品牌作品，但頁面沒有圖文描述，無法確認就是這件，故讀稿只依海報畫面描述，不寫標語與劇情。看似小便的細水線依畫面判斷，未證實。缺：作品說明、標語。已搜爭議：「KTM 250 SX Motorbike DDB Istanbul Cannes Lions 2009 controversy／fake／withdrawn」，無相關結果。"
+  "note": "官方作品頁（lovethework）只有作品名與得獎資料，沒有文字說明；Ads of the World 的 KTM「Pause」平面（2009 年 6 月，土耳其）是同代理商同品牌作品，但頁面沒有圖文描述，無法確認就是這件，故讀稿只依海報畫面描述，不寫標語與劇情。看似小便的細水線依畫面判斷，未證實。缺：作品說明、標語。已搜爭議：「KTM 250 SX Motorbike DDB Istanbul Cannes Lions 2009 controversy／fake／withdrawn」，無相關結果。 2026-12-04 Opus 驗：打開作品圖：車手身形很小、頭盔偏大，像是小孩穿賽車服在路邊小便，草坡上有一道車胎痕延伸到停著的車；巧思仍無文字佐證，維持 uncertain。Ads of the World「Pause」頁（2009 年 6 月，土耳其，文案 Karpat Polat）也沒有圖說。"
  },
  {
   "id": "ltwm-04006",
@@ -264,7 +264,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 作品頁只有基本資料。「Potato」對到 persoenlich 報導的「Kartoffelbauer／Kartoffelnasen」那支，是靠 culturepub 頁（標題 Potato、標為 2009 年坎城銅獅、導演 The Vikings）與 YouTube 官方標題「Migros Potato」交叉比對，非作品頁直接寫明，請驗收員留意。劇情細節只有 persoenlich 一句摘要，圖也只是預覽格，找不到更好的圖（case board 只有 240×180）。搜尋摘要提到的 Luerzer's 頁（403）未打開，未寫入。已搜爭議：「Migros Potato Kartoffelnase Jung von Matt Limmat controversy／fake／withdrawn／Kritik」，無相關結果。"
+  "note": "官方 LTW 作品頁只有基本資料。「Potato」對到 persoenlich 報導的「Kartoffelbauer／Kartoffelnasen」那支，是靠 culturepub 頁（標題 Potato、標為 2009 年坎城銅獅、導演 The Vikings）與 YouTube 官方標題「Migros Potato」交叉比對，非作品頁直接寫明，請驗收員留意。劇情細節只有 persoenlich 一句摘要，圖也只是預覽格，找不到更好的圖（case board 只有 240×180）。搜尋摘要提到的 Luerzer's 頁（403）未打開，未寫入。已搜爭議：「Migros Potato Kartoffelnase Jung von Matt Limmat controversy／fake／withdrawn／Kritik」，無相關結果。 2026-12-04 Opus 驗：抽查 persoenlich（2009-04-14）：Jung von Matt/Limmat 為 Migros 拍兩支電視廣告（母雞、馬鈴薯農家），導演 The Vikings，農家與作物太親近、鼻子都長得像馬鈴薯，與讀稿相符；Potato 對應馬鈴薯農家那支合理（另一支是母雞）。YouTube 預覽圖裡男子鼻頭圓大，與設定一致。case board 只有 240×180，維持用 YouTube 縮圖。"
  },
  {
   "id": "ltwm-03999",
@@ -295,15 +295,14 @@
   "references": [
    "https://www.lovethework.com/en/work/entries/currency-292976",
    "https://portal-assets.imgix.net/archive/2009/stitched/273de297b6031ab4dae64e1eb29717e1.jpg",
-   "https://theadvertisingclub.net/?p=2020",
-   "https://domain-b.com/brand-dossier/advertising-branding-1/ad-agency-publicis-funds-ngo-s-effort-to-help-rediscover-gandhi"
+   "https://theadvertisingclub.net/?p=2020"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/273de297b6031ab4dae64e1eb29717e1.jpg",
   "image_shows": "官方案例板：左邊是一疊黃色對話框貼紙頁（印著甘地名言與「LET GANDHI TALK」），右邊有貼著對話框的 10 盧比鈔票與三張人手持鈔票的照片，下方是英文說明",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "內容依官方案例板文字與畫面（挑戰、點子、執行）整理；The Advertising Club 與 domain-b 報導的是同一個 Let Gandhi Talk 行動的啟動（大草鞋、請願明信片、標語牌），沒提貼紙，所以只用來確認組織與合作方，貼紙細節以案例板為準。案例板結果段（媒體報導、其他市場要求）不寫入。已搜爭議：「In Gandhi's Shoes Let Gandhi Talk Currency Publicis controversy／fake／withdrawn／criticism」，無相關結果；afaqs 只是泛談印度廣告用甘地，沒有針對本作品。"
+  "note": "內容依官方案例板文字與畫面（挑戰、點子、執行）整理；The Advertising Club 與 domain-b 報導的是同一個 Let Gandhi Talk 行動的啟動（大草鞋、請願明信片、標語牌），沒提貼紙，所以只用來確認組織與合作方，貼紙細節以案例板為準。案例板結果段（媒體報導、其他市場要求）不寫入。已搜爭議：「In Gandhi's Shoes Let Gandhi Talk Currency Publicis controversy／fake／withdrawn／criticism」，無相關結果；afaqs 只是泛談印度廣告用甘地，沒有針對本作品。 2026-12-04 Opus 驗：domain-b 報導連結現在回 302 打不開，已從 references 移除（讀稿資料來源本來就沒列）。打開官方案例板核對：挑戰、點子、Sarojini Nagar、超過 300 位店家、10 盧比鈔票照片都對得上；板上標題「One of the largest circulated papers in the world promotes message of peace」。"
  },
  {
   "id": "ltwm-04003",
@@ -379,6 +378,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品頁沒有文字說明，依作品畫面解讀，無文字說明。Ads of the World 的 Oishi「Pillow」（Y&R Thailand，2009 年 7 月，平面）頁面只有名稱與製作名單，沒有描述；作品名 BOOK 與「Pillow」是否同一件，依畫面（書形枕頭）判斷為同一件，未由來源直接證實。已搜爭議：「Oishi Black Tea Lemon book pillow Y&R Bangkok Wake up print ad controversy／copied／plagiarism」，無相關結果。"
+  "note": "官方作品頁沒有文字說明，依作品畫面解讀，無文字說明。Ads of the World 的 Oishi「Pillow」（Y&R Thailand，2009 年 7 月，平面）頁面只有名稱與製作名單，沒有描述；作品名 BOOK 與「Pillow」是否同一件，依畫面（書形枕頭）判斷為同一件，未由來源直接證實。已搜爭議：「Oishi Black Tea Lemon book pillow Y&R Bangkok Wake up print ad controversy／copied／plagiarism」，無相關結果。 2026-12-04 Opus 驗：打開作品圖確認：攤開的有機化學課本整本鼓成枕頭，桌面刻 WAKE UP!! OISHI BLACKTEA NOW WITH NATURAL CAFFEINE，與 Ads of the World 的「Pillow」命名一致，判斷同一件可接受。"
  }
 ]
