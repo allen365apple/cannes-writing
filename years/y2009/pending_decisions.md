@@ -7,3 +7,10 @@
 - 圖：b042 04095（480×360 網站截圖）待補；b044 MUF 缺 THE WAKING UP、Ben & Jerry's 缺 HUGS 的圖；b043 04115 PITCH 只用 YouTube 縮圖。
 - 驗收員改正事實：04097 De Beers（離地十英尺、情侶拿到自己的接吻影片）、04123 Snickers 改寫為 Snacklish（原「反對飢餓體制」是寫手自拆）、04126 貓的動作、04139 推特反應改為半信半疑；拿掉 uncertain：04110、04118、04121、04119、04130、04158。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b038–b041
+- 仍 uncertain（缺影片內容，建議本機看片補寫）：b038 ltwm-04034 THAI MUNG、04042 Radiotjänst SUPERMARKET（也沒圖）；b039 ltwm-04059 Kingsford WELCOME BACK（圖也要換）；b040 ltwm-04063 THANK YOU BEGINS WITH A T（缺網站運作方式）、04068 JUMP HIGHER, FEEL BETTER（缺互動機制）。
+- 重複候選判定：b041 04077 DROP THE BOMB 與 04078 CARLTON DRAUGHT PLASTIC CUP，驗收員判斷不是重複（兩張 case board 是不同電視廣告 Skytroop／Big Ad，玩法場合不同），兩筆都收。
+- 參考：b040 04067 GOOD-BYE CELLULITE 官方代理商 GREEN ROOM ENTERTAINMENT，in 檔寫 OMD New York，【得獎】行照官方；04065 兩獎項合一筆；b038 04042 三支同組報名收一筆；b041 04079 官方代理商 FAMOUS（in 檔 GREY BRUSSELS）、04080 官方作品名 FERNANDO TORRES；b041 04086 MOUSE 官方 case board 只有 240×180，改用影片影格（程式仍會標）。
+- 驗收員補強：04091、04046、04044、04051、04055 拿掉 uncertain；04052 刪掉部落格原文沒有的兩處細節。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
