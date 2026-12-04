@@ -33,9 +33,9 @@
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/caeabae26229a765c1489d7c8f9667de.jpg",
   "image_shows": "案例板：左上說明文字與報紙剪報「Who is she?」，其餘是各地的小女孩立牌照片，最後一張她抱著黃色「THE KIDS YOU KILL NEVER LEAVE YOU」警示牌",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "只找到官方案例板（圖上的說明與剪報）可讀；lovethework 頁只有標題與獎項，rebeccajohnsonpond 是需密碼的作品集，adland.tv 打開沒有內文，搜尋摘要提到「兩週後第三週貼上貼紙」的說法未寫入。缺文字版案例說明，故標 uncertain，讀稿只寫案例板看得到的。年份、真人是否有名字（剪報稱 Aimee）未寫入讀稿。已搜爭議：「Rodney District Council Haunting Girl controversy complaint」，沒找到相關報導。"
+  "note": "只找到官方案例板（圖上的說明與剪報）可讀；lovethework 頁只有標題與獎項，rebeccajohnsonpond 是需密碼的作品集，adland.tv 打開沒有內文，搜尋摘要提到「兩週後第三週貼上貼紙」的說法未寫入。缺文字版案例說明，故標 uncertain，讀稿只寫案例板看得到的。年份、真人是否有名字（剪報稱 Aimee）未寫入讀稿。已搜爭議：「Rodney District Council Haunting Girl controversy complaint」，沒找到相關報導。 2026-12-04 Opus 驗：案例板本身有完整說明文字（立牌放在 Rodney 區各處、三週後揭曉訊息）＋剪報，讀稿每一句都對得上案例板，不是推測，拿掉 uncertain。"
  },
  {
   "id": "ltwm-03850",
@@ -59,7 +59,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Audi 用「手的抓握」比喻 quattro 四輪驅動：一邊緊握握力器、石頭，一邊輕捧小鳥、握著滿是泡沫的物體",
+  "idea_one_liner": "Audi 用手的握法比喻 quattro 四輪驅動：海報上的手緊握石頭與握力器，也輕捧小鳥，像車輪依路況分配抓地力",
   "brand_display": "Audi",
   "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Press類銀獅 Press Silver Lion｜代理商：BBH, London\n\n【背景】Audi 的 quattro 四輪驅動系統，賣點是依路況把動力分給抓地力較好的車輪。BBH London 為英國市場做了一組平面廣告，標語是「quattro. Independent grip. Intelligently applied.」（quattro，獨立的抓地力，聰明地運用）。\n\n【點子】抓地力就像手的握法：有時要用力握，有時只需要輕輕握。案例板內文寫道，車子也一樣，抓地力就是車子抓住路面的方式。\n\n【執行】這件拿獎的作品是同一系列的肥皂與壓力球兩張（官方報名名稱 SOAP、STRESS BALL）。以下只寫在畫面上看得到的：白底上各有一隻從上往下伸的手臂，一隻手握著握力器、另一端的手握著石頭；另一張手臂，一端的手緊握著沾滿泡沫的橘色圓形物，另一端的手輕捧一隻黃綠色小鳥。畫面下方的小字寫：「就像你知道抓握怎麼運作，有時需要很多，有時幾乎不用。車子也一樣，這是它們抓住路面的方式。這就是 Audi 開發 quattro 的原因：它持續評估駕駛狀況，如果有一個輪子失去抓地力，立刻把動力轉給更有抓地力的輪子。把它想成一雙很安全的手，或兩雙。」右下角是 Audi 標誌與「Vorsprung durch Technik」。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2009/stitched/55ff7122cc7d4d3bca6be1bdabd494ab.jpg\nhttps://www.adsoftheworld.com/campaigns/grip-3c895f62-d9be-40a6-a45f-2b0133fc7f30\nhttps://www.lovethework.com/en/work/entries/soap-302343",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銀獅, Silver Lion, 汽車, Cars, Audi, 奧迪, BBH London, BBH, 汽車品牌, quattro, 四輪驅動, 抓地力, Grip, 平面廣告, 報紙雜誌廣告, Print, 手, 手臂, 握力器, 石頭, 肥皂, Soap, 壓力球, Stress Ball, 小鳥, 比喻, Metaphor, 英國, United Kingdom, Vorsprung durch Technik",
@@ -74,7 +74,8 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依官方案例板畫面與內文整理；Ads of the World 頁只有 BBH 的創意名單（2008 年 10 月英國、Print），沒有畫面說明，lovethework 頁只有標題。官方報名名稱為 SOAP、STRESS BALL（in 檔標題多了 FROG，畫面上看到的是小鳥，不確定是否另有青蛙那張，未寫入）。畫面上「橘色圓形物」是否為肥皂靠泡沫與報名名稱 SOAP 推斷，讀稿以看得到的描述為主。已搜爭議：「Audi quattro grip print ad BBH London 2009 controversy withdrawn」，沒找到撤獎或爭議；有一篇 Contagious 引述 BBH 創意長說還沒確定自己喜不喜歡這支廣告，不算爭議，未寫入。"
+  "note": "依官方案例板畫面與內文整理；Ads of the World 頁只有 BBH 的創意名單（2008 年 10 月英國、Print），沒有畫面說明，lovethework 頁只有標題。官方報名名稱為 SOAP、STRESS BALL（in 檔標題多了 FROG，畫面上看到的是小鳥，不確定是否另有青蛙那張，未寫入）。畫面上「橘色圓形物」是否為肥皂靠泡沫與報名名稱 SOAP 推斷，讀稿以看得到的描述為主。已搜爭議：「Audi quattro grip print ad BBH London 2009 controversy withdrawn」，沒找到撤獎或爭議；有一篇 Contagious 引述 BBH 創意長說還沒確定自己喜不喜歡這支廣告，不算爭議，未寫入。 2026-12-04 Opus 驗：看過案例板：左頁手臂兩端握握力器與石頭、右頁兩端握沾泡沫的橘色物與小鳥，讀稿描述正確。一句話原本「一邊…一邊」對不上畫面配對，改寫。FROG：官方 entry_titles 只有 SOAP、STRESS BALL，in 檔標題多的 FROG 沒有官方根據，也沒看到青蛙那張，不寫入是對的。",
+  "idea_one_liner_r0": "Audi 用「手的抓握」比喻 quattro 四輪驅動：一邊緊握握力器、石頭，一邊輕捧小鳥、握著滿是泡沫的物體"
  },
  {
   "id": "ltwm-03854",
@@ -113,7 +114,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "缺 Karate Chop 與 Monkeys 的完整內容：只有 Shoot 文章寫了 Robot Friend 的內容，Monkeys 只有搜尋摘要提到的一句開場（搜尋摘要未寫入）；Karate Chop 只看到案例圖，不知道劇情。lovethework 頁、theadcc.ca、YouTube 頁都沒有劇情。需要有人看影片補寫。已搜爭議：「Pizza Pops Karate Chop Monkeys Robot Friend Cossette controversy fake withdrawn」，沒找到相關爭議。"
+  "note": "缺 Karate Chop 與 Monkeys 的完整內容：只有 Shoot 文章寫了 Robot Friend 的內容，Monkeys 只有搜尋摘要提到的一句開場（搜尋摘要未寫入）；Karate Chop 只看到案例圖，不知道劇情。lovethework 頁、theadcc.ca、YouTube 頁都沒有劇情。需要有人看影片補寫。已搜爭議：「Pizza Pops Karate Chop Monkeys Robot Friend Cossette controversy fake withdrawn」，沒找到相關爭議。 2026-12-04 Opus 驗：核對 Shoot：Robot Friend 劇情、Gary、Brian、結尾「Pizza Pops are loaded」、導演 Scott Corbett／Holiday Films 相符；Shoot 只說四支之一，沒列其他片名。Karate Chop 本身劇情仍缺，維持 uncertain。"
  },
  {
   "id": "ltwm-03846",
@@ -175,21 +176,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 Reach 牙線的戶外廣告，用黏土捏出一隻雞，細長的雞腳與身體圍出拱形，配上「你的牙齒可以藏很多東西」",
+  "idea_one_liner": "巴西 Reach 牙線海報用黏土捏出一隻雞，雞身像牙冠、兩條長雞腳像牙根，整隻雞就是一顆臼齒，標語「你的牙齒可以藏很多東西」",
   "brand_display": "Johnson & Johnson",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類銀獅 Outdoor Silver Lion｜代理商：JWT São Paulo\n\n【背景】Johnson & Johnson 的 Reach 牙線，由 JWT São Paulo 製作戶外廣告，官方報名作品有三支：Cow、Pig、Chicken。\n\n【點子】標語是「Your teeth can hide many things」（你的牙齒可以藏很多東西）。以下是畫面上看得到的：用黏土做成動物，讓牠的身體形狀和牙齒有關係，這個關聯需要直接看圖。\n\n【執行】案例圖上是白底的大型版面：一隻用黏土做成的雞，頭在左邊，雞皮上有一粒粒的雞皮疙瘩質感，身體像一座長長的橫梁，兩條橘色雞腳從橫梁垂直往下，中間形成兩個拱形的白色空間。右上角是 Reach 牙線的標誌，一行字沿著黏土的弧線寫著「Your teeth can hide many things. Dental floss.」（你的牙齒可以藏很多東西。牙線。）另外兩支作品 Pig 與 Cow 的畫面，這次沒有打開看到。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2009/stitched/f3fa3f61054d6f6abc3858d6310a9560.jpg\nhttps://lovethework.com/work-awards/campaigns/dental-hygiene-awareness-campaign-387943",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類銀獅 Outdoor Silver Lion｜代理商：JWT São Paulo\n\n【背景】Johnson & Johnson 的 Reach 牙線，由 JWT São Paulo 製作戶外廣告，官方報名作品有三支：Cow、Pig、Chicken。\n\n【點子】標語是「Your teeth can hide many things」（你的牙齒可以藏很多東西）。依作品畫面解讀：用黏土把動物捏成一顆臼齒的形狀，暗示塞在牙縫裡的肉，正需要用牙線清掉。\n\n【執行】案例圖上是白底的大型版面：一隻用黏土做成的雞，頭在左邊，雞皮上有一粒粒的雞皮疙瘩質感，身體像一座長長的橫梁，兩條橘色雞腳從橫梁垂直往下，中間形成兩個拱形的白色空間；整體輪廓就像一顆牙冠在上、兩根長牙根往下的臼齒。右上角是 Reach 牙線的標誌，一行字沿著黏土的弧線寫著「Your teeth can hide many things. Dental floss.」（你的牙齒可以藏很多東西。牙線。）另外兩支作品 Pig 與 Cow 的畫面，這次沒有打開看到。\n\n資料來源：\nhttps://portal-assets.imgix.net/archive/2009/stitched/f3fa3f61054d6f6abc3858d6310a9560.jpg\nhttps://www.lovethework.com/en/work/entries/chicken-299760",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銀獅, Silver Lion, 盥洗用品, Toiletries, Reach, Johnson & Johnson, 嬌生, JWT São Paulo, JWT, 牙線, Dental Floss, 口腔保健, 平面廣告, 戶外廣告, 海報, 黏土, Clay, 黏土動畫, 手作, 雞, Chicken, 豬, Pig, 牛, Cow, 視覺雙關, 巴西, Brazil, 牙齒, 拱形",
   "category": "行銷案例",
   "references": [
    "https://portal-assets.imgix.net/archive/2009/stitched/f3fa3f61054d6f6abc3858d6310a9560.jpg",
-   "https://lovethework.com/work-awards/campaigns/dental-hygiene-awareness-campaign-387943"
+   "https://www.lovethework.com/en/work/entries/chicken-299760"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/f3fa3f61054d6f6abc3858d6310a9560.jpg",
   "image_shows": "案例圖：白底黏土作品，一隻雞頭在左，長長的身體與兩條橘色雞腳形成兩個拱形，右上角有 Reach 標誌與標語",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明：Ads of the World（in 檔連結）404，lovethework 頁只有標題與獎項。只看了雞那張，Pig、Cow 兩張沒有圖。搜尋摘要提到「動物的腳形成牙弓」的說法未寫入，讀稿只描述畫面，一句話的「像一排牙齒」是看畫面的判斷，需驗收員看圖確認。已搜爭議：「Reach dental floss JWT Sao Paulo chicken pig cow print controversy fake scam ad」，沒找到相關爭議。"
+  "note": "依作品畫面解讀，無文字說明：Ads of the World（in 檔連結）404，lovethework 頁只有標題與獎項。只看了雞那張，Pig、Cow 兩張沒有圖。搜尋摘要提到「動物的腳形成牙弓」的說法未寫入，讀稿只描述畫面，一句話的「像一排牙齒」是看畫面的判斷，需驗收員看圖確認。已搜爭議：「Reach dental floss JWT Sao Paulo chicken pig cow print controversy fake scam ad」，沒找到相關爭議。 2026-12-04 Opus 驗：打開作品圖看：雞身是牙冠、兩條長雞腳是牙根，整隻雞是一顆臼齒的輪廓，巧思明確，改寫一句話與【點子】並拿掉 uncertain（依作品畫面解讀，無文字說明）。原參考網址 dental-hygiene-awareness-campaign-387943 無法確認是本件，換成官方 Chicken 作品卡。Pig、Cow 兩張仍沒看到。",
+  "idea_one_liner_r0": "巴西 Reach 牙線的戶外廣告，用黏土捏出一隻雞，細長的雞腳與身體圍出拱形，配上「你的牙齒可以藏很多東西」"
  },
  {
   "id": "ltwm-03847",
@@ -227,7 +229,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "Direct News 與官方案例板為主；lovethework 頁只有標題與獎項。成效數字（觀看、文字訊息等）兩處說法不同，讀稿未寫。注意：lovethework 同名 Mystery Package 另有 Direct 類作品（entry 301528），本件官方報名為媒體類銀獅，可能有重疊，交給驗收員確認是否同一獎項併記。已搜爭議：「RNLI mystery package vloggers campaign controversy fake astroturf criticism」，沒找到針對這個活動的批評，其餘結果是 RNLI 後來的無關事件。"
+  "note": "Direct News 與官方案例板為主；lovethework 頁只有標題與獎項。成效數字（觀看、文字訊息等）兩處說法不同，讀稿未寫。注意：lovethework 同名 Mystery Package 另有 Direct 類作品（entry 301528），本件官方報名為媒體類銀獅，可能有重疊，交給驗收員確認是否同一獎項併記。已搜爭議：「RNLI mystery package vloggers campaign controversy fake astroturf criticism」，沒找到針對這個活動的批評，其餘結果是 RNLI 後來的無關事件。 2026-12-04 Opus 驗：查 lovethework entry 301528：是同一活動在 Direct 類的入圍（Shortlisted），沒有得獅子獎，無獎項可併；本清單也沒有另一筆，不算重複。看過案例板，四步驟與讀稿相符。"
  },
  {
   "id": "ltwm-03848",
