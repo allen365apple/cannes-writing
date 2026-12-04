@@ -35,3 +35,11 @@
 - 圖：b025 03878 FATHER'S DAY 沒圖；b026 03880 Heinz 只有 480×360；b024 03872 Birds 看不出點子；b024 03866 Siemens、03863、b026 03888／03896／03886／03887 只看到系列其中一張。待本機補。
 - 參考：b026 03887 UNAGI＝官方 EEL（同件）；b027 03904 eBay HERO 與 CIVIL WAR 同一筆報名的兩支片，不重複，驗收員補到 Communication Arts 腳本拿掉 uncertain；b027 FT 官方頁代理商 ADAM&EVEDDB、award_line DDB LONDON，照 in 檔；b024 03871 12 Chimes 報導講 2009 年跨年、案例是 2008 年。
 - 重複 0、【爭議】0（候選 1 驗收員拿掉待定案）、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b020–b023
+- 重複候選（驗收員建議，沒改 decision）：b021 ltwm-04089 DOOR HANGER 建議標重複併入 ltwm-03834 THE ECONOMIST US LAUNCH（門牌是 US Launch 案例板上的一項執行，同標語同一場城市行動；兩件獎項不同：媒體銀獅、戶外銅獅）。b022 ltwm-03836 Comviq PARTY 與 03838 Tele2 GOLF／BICYCLE／SNOWRACER：官方名單查不到 Party、03836【得獎】行是寫手依 in 檔暫寫、in 檔 YouTube 其實是 Moppe（2008 夏季活動），建議查官方名單後併入 03838 或不收。
+- 仍 uncertain（缺劇情／作品內容，建議本機看片補寫）：b020 03810 Norte MILLIONAIRE（沒圖）、03816 Apple EDITORIAL、03821 BINGE DRINKING-FEMALE；b021 03824 WOMAN WHISPERER、03831 ANZAC MEMORIES（沒圖，與 Raise a Glass 關聯是推論）、03830 Viagra（只看到牛奶工）；b022 03836、03838（沒圖）、03839 Starburst LLAMA、03923 adidas 籃球（只對上休士頓、波士頓；沒圖）；b023 03854 KARATE CHOP。
+- 圖：b020 03806、03819、03821 只有 240 寬；03822 HOUSE OF CARDS 看不出紙牌屋；03842 Samsung 480×360；b023 03846 MR. GOLF（廣播）沒圖、04054、03848 偏小。待本機補。
+- 參考：b021 03833 確認是 2008～09 年小說《13 Reasons Why》的宣傳；03831 有違反 ANZAC 名稱法規的一般批評、沒正式裁定，不加【爭議】；b022 03843 代理商照官方 TBWA\London（in 檔 Taiyo Kikaku），標籤 adidas Originals 待確認；03982 London Marathon 官方 CARAT 與 Marvellous 關係不明；b023 03847 與 lovethework entry 301528（Direct 類入圍、沒得獎）不構成重複；03850 in 檔標題 FROG 沒官方根據。
+- 違規：b020 寫手自報在臨時 python 指令自加「User-Agent: x」標頭探圖片（沒存檔、程式沒掃到）；驗收員抽查 b020 的 10 張圖與參考網址，都不是靠偽裝標頭才取得。
+- 重複候選 2 組、【爭議】0、撤獎 0。
