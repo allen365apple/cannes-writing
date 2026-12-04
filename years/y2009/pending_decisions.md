@@ -43,3 +43,12 @@
 - 參考：b021 03833 確認是 2008～09 年小說《13 Reasons Why》的宣傳；03831 有違反 ANZAC 名稱法規的一般批評、沒正式裁定，不加【爭議】；b022 03843 代理商照官方 TBWA\London（in 檔 Taiyo Kikaku），標籤 adidas Originals 待確認；03982 London Marathon 官方 CARAT 與 Marvellous 關係不明；b023 03847 與 lovethework entry 301528（Direct 類入圍、沒得獎）不構成重複；03850 in 檔標題 FROG 沒官方根據。
 - 違規：b020 寫手自報在臨時 python 指令自加「User-Agent: x」標頭探圖片（沒存檔、程式沒掃到）；驗收員抽查 b020 的 10 張圖與參考網址，都不是靠偽裝標頭才取得。
 - 重複候選 2 組、【爭議】0、撤獎 0。
+
+## 2026-12-05 雲端週六加跑：b016–b019
+- 重複：b019 ltwm-03797 寫手標重複 same_as ltwm-03920（樹屋餐廳，同一場行動），驗收員確認成立；03920【得獎】行與 awards 已併入直效銀獅＋AIM PROXIMITY（程式會標「得獎行與官方不同」，有意的），請確認。
+- 不收（不是撤獎，找不到內容）：b019 ltwm-03798 Scooter、03803 Semir Gymnastic。驗收員再找 ADCC、Shoot、sostav 都沒劇情文字；影片仍在 YouTube（cyQpBe7G8T8、fqJ171U5rwU），建議本機看片後補寫、改收。
+- 漏收候選：b019 03801 in 檔黏了兩件，驗收員只留 Saxsofunny（設計銀獅、DDB BRASIL）；CNN Türk《MEADOW／LIGHTNING》（DDB&Co. Istanbul，Press 銀獅）目前沒有任何一筆收，要不要另開一筆請決定。
+- 仍 uncertain：b017 03785 PUPPIES（廣播缺台詞，needs_audio，adsspot 403；沒圖）。
+- 圖：b016 03764 Diesel、b017 03781 DEBRIS 只有 480×360；b018 03889 本田字母缺 H、O 兩張；b016 03776 Augsburger 缺 Hitler 那張。
+- 參考：b018 03794 HONDA LIVE AD 判定不重複（影片銅獅本來就在這筆官方獎項裡），代理商照官方 4Creative（in 檔 Starcom）；03881 官方 AIR Brussels（in 檔 McCann）；b017 04137 拜耳 2009 獎項沒被 2016 年撤件牽連（lovethework 仍標銅獅）；b017 03939 汰漬、03777 Alka-Seltzer 寫手看錯圖，驗收員已更正。
+- 重複 1、不收 2、【爭議】0、撤獎 0、違規 0。
