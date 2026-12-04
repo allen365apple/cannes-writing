@@ -124,3 +124,11 @@
 - 圖：04572 INTEL 只有 480×360 縮圖（官方案例板只拍到腳）；04560、04587、04594、04595 廣播沒圖。待本機補。
 - 參考：b043 ltwm-04570 BAYER 2016 年 AlmapBBDO 撤回的只限當年參賽作品，坎城仍列這組 2010 銅獅，照收，只寫在 note；04573 刪掉沒來源的【洞察】段；b042 ltwm-04562 HP 的 Wolfgang LA 頁面與稿相符（官方代理商 GSP）；b043 04575、04658 類別照 in 檔；b044 04585 代理商照官方 Serviceplan。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端第 1 輪：b045–b048
+- 【爭議】定案：b046 ltwm-04614 EXPENSE-A-STEAK 寫手加了【爭議】（被批可能助長假帳、外帶袋收過停止侵權信），驗收員判斷不屬造假／灌水／抄襲／撤獎，拿掉【爭議】段只記 note（原稿備份在 tmp_verify_b046/before_b046_out.json），請決定。b048 ltwm-04633 SPACE CHAIR（東芝）被指與 Simon Faithfull《Escape Vehicle No. 6》相似，保留【爭議】。
+- 仍 uncertain（廣播缺音檔，needs_audio，建議本機用 whisper 轉寫）：b045 ltwm-04596 Euphoric、04598 Jen Jen／Jun Jun、04599 Tampon、04604 Baby、04605 Bears；b046 ltwm-04611 DEATH CALLING、04612 DONATE（音檔 youtube fVtr5H7KzPU）。
+- 仍 uncertain（缺內容）：b047 ltwm-04626 SECURITY CAMERA 缺影片內容；ltwm-04625 INDUSTRIAL HAND CLEANER 只看到 CAN 一張；b048 ltwm-04632 HSBC 缺 GIRAFFE、TRAINING 兩支劇情；b046 ltwm-04607 DIGITAL INVADERS 不知動畫怎麼動。建議本機看片／看圖補寫。
+- 圖：b048 ltwm-04643 Alukim in 檔候選圖配錯（是 TBWA\RAAD 為 The Fridge 做的魚形海報），暫用 Designbeep 非官方小圖，待補官方圖；04614 用創意人作品集示意圖；04607、04622、04620 只有 480×360；b045 五支廣播、b046 DONATE、DEATH CALLING 沒圖。
+- 參考：b048 ltwm-04637 TOTOTALK in 檔 clios 連結是別件（Toilet Bike Neo）；04635 FORGOTTEN ANIMALS DAY 2009 年被荷蘭廣告審議機關限 20 點後播出（note）；b045 04600、04603 官方子類別與 in 檔不同，照 in 檔；b046 thenextweb 網址程式檢查回 404、人工可開。
+- 重複 0、【爭議】1（候選 1 驗收員拿掉待定案）、撤獎 0、違規 0。
