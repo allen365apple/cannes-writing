@@ -132,3 +132,10 @@
 - 圖：b048 ltwm-04643 Alukim in 檔候選圖配錯（是 TBWA\RAAD 為 The Fridge 做的魚形海報），暫用 Designbeep 非官方小圖，待補官方圖；04614 用創意人作品集示意圖；04607、04622、04620 只有 480×360；b045 五支廣播、b046 DONATE、DEATH CALLING 沒圖。
 - 參考：b048 ltwm-04637 TOTOTALK in 檔 clios 連結是別件（Toilet Bike Neo）；04635 FORGOTTEN ANIMALS DAY 2009 年被荷蘭廣告審議機關限 20 點後播出（note）；b045 04600、04603 官方子類別與 in 檔不同，照 in 檔；b046 thenextweb 網址程式檢查回 404、人工可開。
 - 重複 0、【爭議】1（候選 1 驗收員拿掉待定案）、撤獎 0、違規 0。
+
+## 2026-12-05 雲端第 1 輪：b049–b051
+- 仍 uncertain（缺劇情，建議本機看片補寫）：b049 ltwm CLOWN（Capital 雜誌）、RUO AND RUCO（新宿丸井，缺網站互動內容）；b050 T-MO-T（Finissimas）、MELTING；b051 HAIR CONDITIONING（Laughing Squid 片名 Hair Conditioner，是否同支待確認）。
+- 仍 uncertain（廣播缺音檔，needs_audio，建議本機用 whisper 轉寫）：b050 C'MON, WHAT'S THIS SONG?；b051 ltwm-04686 CALM（Ehrlich Pest Control，音檔在 adsspot，被擋）。
+- 圖：沒圖 LONG LIVE LIFE（Apotek Hjärtat）、C'MON、CALM；480×360 偏小 GOLDEN GRANT、REFRESH、EMBRACE LIFE；看不出點子（影片單格）CHINCHILLI DAY、BULL、HAIR CONDITIONING、T-MO-T、BE STILL。待本機補。
+- 參考：b049 HOUSE OF BARBIE 官方代理商 The Brand Union，外部來源只提 BIG／Slade，【得獎】行照官方；b049 CLOWN 2009 年 6 月播出、屬 2010 參賽期，不算年份衝突；b050 CHINCHILLI DAY 驗收員確認 LA REVOLUTION 即稿中那支，已拿掉 uncertain；b051 BE STILL 把誤寫的半島電視台改回阿拉伯衛視；b049 Ally、Pepsi Refresh 只有一般評論／規則爭議，記 note。
+- 重複 0、【爭議】0、撤獎 0、違規 0（b051 寫手沒逐件重讀讀稿，驗收員已全掃並改 5 件）。

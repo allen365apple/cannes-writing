@@ -111,7 +111,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：打開過的頁面（官方 Cannes 條目只有標題與類別、YouTube 頁只有標題）都沒有劇情文字，圖也只是影片單一畫面，看不出點子。缺：劇情、對白、做法的文字來源（可請本機看影片補寫，YouTube 150 秒版 https://www.youtube.com/watch?v=eP0KYI7Y5k4、另一上傳 https://www.youtube.com/watch?v=ACXakxxV0Ys）。搜尋摘要有談到劇情，未寫入。已搜爭議：搜「Campofrío Finissimas T-MO-T robot controversy／withdrawn／complaint」，沒有找到這支的指控（搜到的投訴是 Campofrío 另一支火腿廣告，不算）。"
+  "note": "uncertain：打開過的頁面（官方 Cannes 條目只有標題與類別、YouTube 頁只有標題）都沒有劇情文字，圖也只是影片單一畫面，看不出點子。缺：劇情、對白、做法的文字來源（可請本機看影片補寫，YouTube 150 秒版 https://www.youtube.com/watch?v=eP0KYI7Y5k4、另一上傳 https://www.youtube.com/watch?v=ACXakxxV0Ys）。搜尋摘要有談到劇情，未寫入。已搜爭議：搜「Campofrío Finissimas T-MO-T robot controversy／withdrawn／complaint」，沒有找到這支的指控（搜到的投訴是 Campofrío 另一支火腿廣告，不算）。 2026-12-04 Opus 驗：補搜：lovethework 條目頁抓下來只有標題，搜尋索引裡的劇情（一家人買了機器人 T-MOT、爸爸覺得被取代）屬搜尋摘要，未寫入。維持 uncertain，建議本機看片。"
  },
  {
   "id": "ltwm-04661",
@@ -150,7 +150,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入；內容依 Tellart 專案頁與 Design Milk 整理。Design Milk 與 Tellart 對張數說法：Design Milk 寫 25 張，Tellart 頁沒寫；Design Milk 寫「許多椅子」有 GPS，Tellart 寫椅子以 GPS 追蹤，故讀稿寫「許多」。Tellart 頁上的媒體曝光數字不採用。圖片是 Tellart 專案頁照片（官方候選圖只有 480×360，太小）。已搜爭議：搜「Blu Dot Real Good Experiment controversy／fake／staged」，沒有找到這支的指控。"
+  "note": "官方全文需登入；內容依 Tellart 專案頁與 Design Milk 整理。Design Milk 與 Tellart 對張數說法：Design Milk 寫 25 張，Tellart 頁沒寫；Design Milk 寫「許多椅子」有 GPS，Tellart 寫椅子以 GPS 追蹤，故讀稿寫「許多」。Tellart 頁上的媒體曝光數字不採用。圖片是 Tellart 專案頁照片（官方候選圖只有 480×360，太小）。已搜爭議：搜「Blu Dot Real Good Experiment controversy／fake／staged」，沒有找到這支的指控。 2026-12-04 Opus 驗：重開 Design Milk 核對：25 張、Many chairs will be GPS-enabled、椅子有 Twitter、12 月 SoHo 展示間週年發表紀錄片，與讀稿相符。圖 Tellart 740×554 已打開確認是 Real Good 椅子。"
  },
  {
   "id": "ltwm-04670",
@@ -176,19 +176,20 @@
   "awards_unverified": [],
   "idea_one_liner": "法國 Perrier 氣泡水的廣告以「融化」為題，畫面裡連小孩的三輪車，輪胎與座墊都像融化般軟塌下垂",
   "brand_display": "Perrier",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：OGILVY FRANCE Paris\n\n【背景】這支影片的片名是 Melting（融化），品牌是雀巢水公司（Nestlé Waters）旗下的 Perrier 氣泡水。\n\n【點子】以「融化」當主題，讓日常物件看起來像在融化。\n\n【執行】官方案例圖是影片畫面：一個孩子站在空曠的水泥廣場上，面前有一輛三輪車，車輪、車架與紅色座墊都像蠟一樣軟塌下垂，在地上積成一攤，背景是城市大樓與其他玩耍的孩子。其餘劇情、旁白與結尾，打開過的頁面沒有文字說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/melting-289491\nhttps://studycorgi.com/analysis-of-the-ad-perrier-prints-melting/",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：OGILVY FRANCE Paris\n\n【背景】這支影片的片名是 Melting（融化），品牌是雀巢水公司（Nestlé Waters）旗下的 Perrier 氣泡水。\n\n【點子】以「融化」當主題，讓日常物件看起來像在融化。\n\n【執行】影片由 Academy Films 的 Frédéric Planchon 執導，CG 由 La Maison 製作。官方案例圖是影片畫面：空曠的水泥廣場上停著一輛三輪車，一個孩子從後方走來，車輪、車架與紅色座墊都像蠟一樣軟塌下垂，在地上積成一攤，背景是城市大樓與其他玩耍的孩子。其餘劇情、旁白與結尾，打開過的頁面沒有文字說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/melting-289491\nhttps://studycorgi.com/analysis-of-the-ad-perrier-prints-melting/\nhttps://motionographer.com/2009/05/17/perrier-melting-and-house-of-saddam",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, Non-Alcoholic Drinks, 非酒精飲料, 銅獅, Bronze Lion, Perrier, 雀巢水, Nestlé Waters, OGILVY FRANCE, Ogilvy, Ogilvy Paris, 飲料, 氣泡水, 礦泉水, 電視廣告, TVC, 影片, 融化, Melting, 三輪車, Tricycle, 小孩, 廣場, 視覺, 法國, France, 巴黎, Paris",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/melting-289491",
-   "https://studycorgi.com/analysis-of-the-ad-perrier-prints-melting/"
+   "https://studycorgi.com/analysis-of-the-ad-perrier-prints-melting/",
+   "https://motionographer.com/2009/05/17/perrier-melting-and-house-of-saddam"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/29cb300929534774a46ef42001e41b27",
-  "image_shows": "影片畫面：廣場上一個孩子站在融化軟塌的紅座墊綠車架三輪車後面，輪胎像蠟一樣攤在地上，背景是城市大樓",
+  "image_shows": "影片畫面：廣場上一輛紅座墊、綠車架的三輪車融化軟塌，輪胎像蠟一樣攤在地上，一個孩子從後方走來，背景是城市大樓",
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：官方 Cannes 條目只有標題與類別，沒有劇情文字；YouTube 頁沒有可讀說明；StudyCorgi 那篇談的是同名的『Perrier Prints: Melting』平面系列（人們看起來又熱又渴、其他東西都在融化），不是這支影片，讀稿未採用內容，只列為參考。缺：影片劇情、旁白、結尾的文字來源。Ads of the World 的 melting 頁開出來是 2014 年另一支，不採用。搜尋摘要有談到劇情，未寫入。已搜爭議：搜「Perrier Melting Ogilvy Paris controversy／banned／withdrawn」，沒有找到這支廣告的指控（搜到的是 Nestlé Waters 水源處理爭議，與廣告無關，不算）。"
+  "note": "uncertain：官方 Cannes 條目只有標題與類別，沒有劇情文字；YouTube 頁沒有可讀說明；StudyCorgi 那篇談的是同名的『Perrier Prints: Melting』平面系列（人們看起來又熱又渴、其他東西都在融化），不是這支影片，讀稿未採用內容，只列為參考。缺：影片劇情、旁白、結尾的文字來源。Ads of the World 的 melting 頁開出來是 2014 年另一支，不採用。搜尋摘要有談到劇情，未寫入。已搜爭議：搜「Perrier Melting Ogilvy Paris controversy／banned／withdrawn」，沒有找到這支廣告的指控（搜到的是 Nestlé Waters 水源處理爭議，與廣告無關，不算）。 2026-12-04 Opus 驗：補開 Motionographer（2009-05-17）只確認導演 Frédéric Planchon（Academy Films）、CG La Maison，已補進讀稿；adforum、lareclame、WARC 頁 403 或沒有劇情，搜尋摘要有劇情（女子在融化的城市找水喝）但未開啟來源，未寫入。仍缺劇情，維持 uncertain。看圖修正：孩子在三輪車後方走來，不是站在車前。"
  },
  {
   "id": "ltwm-04669",
@@ -226,7 +227,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "uncertain、needs_audio：沒有找到可讀的腳本或逐字稿，兩個 Cannes 條目頁只有標題。音檔：https://adsspot.me/media/radio/moto-id-music-identification-i-cant-remember-this-tune-f6419c382f44 （AdsSpot，WebFetch 403）、https://soundcloud.com/ruivo/moto-id-can-39t-remember-this （未打開）；另一支 C'MON, WHAT'S THIS SONG? 在 https://adsspot.me/media/radio/moto-id-music-identification-cmon-whats-this-song-4361794b8f8f 。需本機轉逐字稿補寫。沒有圖（候選只有預留圖示 SVG），image_url 留空。搜尋摘要有談到內容，未寫入。已搜爭議：搜「Motorola Moto ID Ogilvy radio Cannes 2010 controversy／fake／scam」，沒有找到這支的指控。"
+  "note": "uncertain、needs_audio：沒有找到可讀的腳本或逐字稿，兩個 Cannes 條目頁只有標題。音檔：https://adsspot.me/media/radio/moto-id-music-identification-i-cant-remember-this-tune-f6419c382f44 （AdsSpot，WebFetch 403）、https://soundcloud.com/ruivo/moto-id-can-39t-remember-this （未打開）；另一支 C'MON, WHAT'S THIS SONG? 在 https://adsspot.me/media/radio/moto-id-music-identification-cmon-whats-this-song-4361794b8f8f 。需本機轉逐字稿補寫。沒有圖（候選只有預留圖示 SVG），image_url 留空。搜尋摘要有談到內容，未寫入。已搜爭議：搜「Motorola Moto ID Ogilvy radio Cannes 2010 controversy／fake／scam」，沒有找到這支的指控。 2026-12-04 Opus 驗：補搜：lovethework campaign 頁在搜尋索引有說明（用名曲、讓人唱出想不起的歌），但頁面抓不到內文，屬搜尋摘要，未寫入。維持 uncertain＋needs_audio。"
  },
  {
   "id": "ltwm-04664",
@@ -252,20 +253,21 @@
   "awards_unverified": [],
   "idea_one_liner": "拉斯維加斯觀光局廣告：員工為請假去賭城，向老闆編出 ChinChilli Day 假節日，說是慶祝鎮壓毛絲鼠造反",
   "brand_display": "拉斯維加斯觀光局",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：R&R PARTNERS Las Vegas\n\n【背景】拉斯維加斯會議暨旅客局（LVCVA）委託 R&R Partners，要吸引人到拉斯維加斯玩。\n\n【點子】員工想請長週末假去拉斯維加斯，編了一個荒誕的理由：他的族人有個節日叫「ChinChilli Day」，要慶祝戰勝寵物毛絲鼠（chinchilla）造反。\n\n【執行】Adweek 描述的廣告裡，員工向老闆提出請假，老闆不知道有這個節日，員工就講起一段故事：毛絲鼠對主人反撲，打了三天血戰，有毛絲鼠撲向女人的喉嚨、發生爆炸、毛絲鼠拿小槍攻擊鎮上居民，最後他的族人鎮壓了這場叛亂。他對老闆說：「Every year my people celebrate the victory over the revolt.」（我們的族人每年都慶祝戰勝叛亂）。這個假節日是上班族為了去玩而用的藉口，Adweek 的另一篇報導指出，毛絲鼠首度出現在 2009 年 6 月的這支拉斯維加斯觀光廣告裡。\n\n資料來源：\nhttps://www.adweek.com/brand-marketing/las-vegas-tourism-chinchilli-day-130196/\nhttps://www.adweek.com/creativity/killer-vegas-chinchillas-still-wreaking-havoc-13681/\nhttps://www.lovethework.com/en/work/entries/chinchilli-day-la-revolution-290779",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜影片類銅獅 Film Bronze Lion｜代理商：R&R PARTNERS Las Vegas\n\n【背景】拉斯維加斯會議暨旅客局（LVCVA）委託 R&R Partners，要吸引人到拉斯維加斯玩。\n\n【點子】員工想請長週末假去拉斯維加斯，編了一個荒誕的理由：他的族人有個節日叫「ChinChilli Day」，要慶祝戰勝寵物毛絲鼠（chinchilla）造反。\n\n【執行】Adweek 描述的廣告裡，員工向老闆提出請假，老闆不知道有這個節日，員工就講起一段故事：毛絲鼠對主人反撲，打了三天血戰，有毛絲鼠撲向女人的喉嚨、發生爆炸、毛絲鼠拿小槍攻擊鎮上居民，最後他的族人鎮壓了這場叛亂。他對老闆說：「Every year my people celebrate the victory over the revolt.」（我們的族人每年都慶祝戰勝叛亂）。這個假節日是上班族為了去玩而用的藉口，Adweek 的另一篇報導指出，毛絲鼠首度出現在 2009 年 6 月的這支拉斯維加斯觀光廣告裡。Adweek 第三篇報導提到，第一支片裡的毛絲鼠暴動發生在「邊境以南」的一個小鎮；後來推出的第二支，換了另一個員工向另一個老闆請假，對 ChinChilli Day 講出完全不同的由來。\n\n資料來源：\nhttps://www.adweek.com/brand-marketing/las-vegas-tourism-chinchilli-day-130196/\nhttps://www.adweek.com/creativity/killer-vegas-chinchillas-still-wreaking-havoc-13681/\nhttps://www.lovethework.com/en/work/entries/chinchilli-day-la-revolution-290779\nhttps://www.adweek.com/?p=130261",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, Travel, Transport & Tourism, 旅遊交通類, 銅獅, Bronze Lion, LVCVA, Las Vegas, 拉斯維加斯, Las Vegas Convention and Visitors Authority, 拉斯維加斯會議暨旅客局, R&R PARTNERS, 旅遊, 觀光, 城市行銷, 電視廣告, TVC, 影片, 幽默, 荒誕, 毛絲鼠, 栗鼠, Chinchilla, ChinChilli Day, 假節日, 請假, 藉口, What's Your Excuse, 美國, United States, 內華達, Nevada",
   "category": "行銷案例",
   "references": [
    "https://www.adweek.com/brand-marketing/las-vegas-tourism-chinchilli-day-130196/",
    "https://www.adweek.com/creativity/killer-vegas-chinchillas-still-wreaking-havoc-13681/",
-   "https://www.lovethework.com/en/work/entries/chinchilli-day-la-revolution-290779"
+   "https://www.lovethework.com/en/work/entries/chinchilli-day-la-revolution-290779",
+   "https://www.adweek.com/?p=130261"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/d691aba3a26d43d489b714cffb0b29ae",
   "image_shows": "影片畫面：昏暗的辦公室裡，幾名上班族低頭坐在隔間桌前寫字，後方玻璃辦公室內有人坐著、一人站著",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品名是 CHINCHILLI DAY LA REVOLUTION；Adweek 文章（部分付費牆）寫的是 2009 年 6 月首支 ChinChilli Day，與官方報名的 La Revolution 是否同一支沒有來源直接確認，故標 uncertain，請驗收員／本機看影片核對。圖只是辦公室畫面，沒看到毛絲鼠，看不出點子（官方 case board 型候選，已打開確認是該影片的畫面）。Adweek 文章的後半段被付費牆擋住，只用看得到的段落。已搜爭議：搜「Chinchilli Day Las Vegas ad controversy／complaint／withdrawn」，沒有找到這支的投訴或撤檔（搜到的負評是 LVCVA 後來另一個廣告，不算）。"
+  "note": "官方作品名是 CHINCHILLI DAY LA REVOLUTION；Adweek 文章（部分付費牆）寫的是 2009 年 6 月首支 ChinChilli Day，與官方報名的 La Revolution 是否同一支沒有來源直接確認，故標 uncertain，請驗收員／本機看影片核對。圖只是辦公室畫面，沒看到毛絲鼠，看不出點子（官方 case board 型候選，已打開確認是該影片的畫面）。Adweek 文章的後半段被付費牆擋住，只用看得到的段落。已搜爭議：搜「Chinchilli Day Las Vegas ad controversy／complaint／withdrawn」，沒有找到這支的投訴或撤檔（搜到的負評是 LVCVA 後來另一個廣告，不算）。 2026-12-04 Opus 驗：補開 Adweek（?p=130261）：系列有兩支，第一支是毛絲鼠在邊境以南小鎮造反、被鎮壓（就是 130196 描述的這支），第二支是另一個員工講完全不同的由來。官方片名 LA REVOLUTION（革命）對應的是造反這支，判定讀稿寫的就是官方報名作品，拿掉 uncertain。圖只是辦公室畫面、看不出毛絲鼠，待本機換圖。"
  },
  {
   "id": "ltwm-04665",
