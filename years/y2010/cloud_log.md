@@ -24,3 +24,5 @@
 - 問題：程式檢查兩組都沒掃到違規；寫手、驗收員都自報沒用 rm、沒自加標頭、沒改 in 檔（b044 寫手跑過一次唯讀的 git status，沒改任何東西）。
 - 2026-12-04 14:31 回報已寫進 years/last_report.txt。
 - 2026-12-05 02:08 開工：b045 b046 b047 b048 b049 b050 b051（雲端 2026-12-05 第 1 輪）
+- 2026-12-05 雲端 2026-12-05 第 1 輪收尾：寫完並驗完 b045–b051（7 批 70 件全收；不收 0、重複 0、撤獎 0、【爭議】1〔b048 SPACE CHAIR〕；b046 EXPENSE-A-STEAK 寫手加的【爭議】驗收員拿掉、待定案）。驗收員改稿多件（TVNZ 信件來源、Invasion 引號字句、Digital Invaders 刪得獎句、標語譯法、捲尺刻度、Melting 畫面描述、BE STILL 電視台名），拿掉 uncertain 7 件（04601 EPA、CHINCHILLI DAY、HANDMADE HERBAL、KETCHUP、HUGGIES、BULL 等）。仍 uncertain 18 件（廣播缺音檔 9）。待決新增 21 件（uncertain 18、【爭議】定案 1、in 檔候選圖配錯 1〔04643 Alukim〕、in 檔連結配錯 1〔04637 TOTOTALK〕）。沒圖 10 件（多為廣播＋LONG LIVE LIFE），偏小或看不出點子約 11 件。2010 累計 51／53 批。連不上：adsspot、AdForum、adeevee、LBB、Luerzer's、Behance、Vimeo、YouTube、campaignbrief、bestadsontv、shots、lareclame、WARC、Clios、Trend Hunter、MediaPost、mercadonegro.pe、stoppress.co.nz、mediaincanada.com、NPR；insideag.wpp.com、archive.themill.com 不在允許清單；lovethework 卡片沒內文。沒撞額度。
+- 問題：程式檢查兩組都沒掃到違規；寫手、驗收員都自報沒用 rm、git、自加標頭、沒改 in 檔。b051 寫手沒逐件重讀讀稿，驗收員已補全掃。
