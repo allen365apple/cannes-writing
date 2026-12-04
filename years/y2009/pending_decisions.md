@@ -14,3 +14,10 @@
 - 參考：b040 04067 GOOD-BYE CELLULITE 官方代理商 GREEN ROOM ENTERTAINMENT，in 檔寫 OMD New York，【得獎】行照官方；04065 兩獎項合一筆；b038 04042 三支同組報名收一筆；b041 04079 官方代理商 FAMOUS（in 檔 GREY BRUSSELS）、04080 官方作品名 FERNANDO TORRES；b041 04086 MOUSE 官方 case board 只有 240×180，改用影片影格（程式仍會標）。
 - 驗收員補強：04091、04046、04044、04051、04055 拿掉 uncertain；04052 刪掉部落格原文沒有的兩處細節。
 - 重複 0、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b034–b037
+- 仍 uncertain（廣播缺音檔，needs_audio，建議本機用 whisper 轉寫）：b034 ltwm-04151 TALE（箭牌 Eclipse，adsspot 被擋；沒圖）。
+- 仍 uncertain（缺內容，建議本機看片／看圖補寫）：b034 03991 Absolut Hot Tub（缺浴缸劇情）；b035 04001 MUNICH（缺劇情）、04002 KTM MOTORBIKE（海報看不出巧思）、04003 Zoogami CONTEMPORARY BEER（缺網站運作方式）；b036 04008 REMOTE CONTROL（缺劇情）、04011 CHEERLEADER DAD（案例板長者截圖無法解釋；2012 年 Ad Council 同名作品是否同支查不到）、04013 BEAUTY BOWLING（缺劇情）；b037 04026 Comcast MOTHER'S DAY（缺劇情）。
+- 圖待決：b036 04008 驗收員換成有「bass」調整條的 YouTube 縮圖（480×360），程式會標「有官方 case board 沒用」，請決定用縮圖還是換回 case board。b035 04005 Japan Post 沒圖；04003、04007 只有 480×360；b034 03980、03985、03991、03992 只有 480×360。待本機補。
+- 參考：b034 03992 iida calling 驗收員依版本時間推論得獎的是 2009 年 4 月第一版（來源沒直接寫）；03984 彼埃爾神父基金會官方 5 個作品名只佐證 2 個；b035 03995 in 標題 PAPER PULP、官方 PAPER MYSTERIES；03998 BOOK 對 Ads of the World「Pillow」靠看圖判斷；b037 04023 客戶改為 Dairy Farmers（觀眾投訴被駁回，只記 note）；b037 04021、04029、04031、04026 in 檔代理商與官方不同，照官方；b034 03983 LTW 頁夾帶要求模型遵守規則的文字，寫手已忽略。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
