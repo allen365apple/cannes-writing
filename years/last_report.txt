@@ -1,9 +1,10 @@
-*坎城雲端寫稿｜2010 第 6 輪（12/04 14:08）*
-• 這輪寫完並驗收：2010 b038–b044，共 7 批 70 件（收 65、不收 5）
-• 這輪寫到的作品（舉 5 件）：HP〈Summit on the Summit〉、Intel〈Rockstar〉、BMW〈Tabletrick〉、Europcar〈Rear View Mirror Cinema〉、Swirl〈Dust Filter Bags〉
-• 2010 進度：已完成 44／53 批，剩 9 批
-• 待決新增：28 件（uncertain 20〔其中廣播缺音檔 7〕、不收待確認 5〔Arms、Tattoo、Mentos Beatbox、BCI Granddaughter、Spies Holidays，都是找不到作品內容，不是撤獎〕、改判待確認 1〔So Backwards 驗收員找到內容改成收〕、廣播做法不一致 1、選件標題對不上 1；重複 0、爭議 0）
+*坎城雲端寫稿｜2010 第 7 輪（12/05 02:08）*
+• 這輪寫完並驗收：2010 b045–b051，共 7 批 70 件（全收，不收 0）
+• 這輪寫到的作品（舉 5 件）：Alec Brownstein〈The Google Job Experiment〉、Toshiba〈Space Chair〉、Sprint〈Now Clock〉、Sussex Safer Roads〈Embrace Life〉、Meat & Livestock Australia〈Lambassador〉
+• 2010 進度：已完成 51／53 批，剩 2 批
+• 待決新增：21 件（uncertain 18〔其中廣播缺音檔 9〕、爭議要不要保留 1〔Expense-a-Steak，驗收員認為不夠格已拿掉〕、選件圖配錯 1〔Alukim〕、選件連結配錯 1〔Tototalk〕；重複 0、撤獎 0、爭議 1〔Space Chair 被指像藝術家作品〕）
 • 問題：
-  • 很多參考網站擋爬蟲或沒內文（adsspot、AdForum、Ads of the World、Luerzer's、YouTube、Vimeo 等），7 件沒圖（多是廣播），3 張圖偏小，待本機補
-  • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、沒自加標頭（有一位寫手看過一次 git 狀態，沒改任何東西）
-• 預計：照一天 14 批，2010 剩下約 1 天寫完（12/05 左右），接著寫 2009
+  • 很多參考網站擋爬蟲或沒內文（adsspot、AdForum、LBB、Behance、YouTube、Vimeo 等），10 件沒圖（多是廣播），約 11 張圖偏小或看不出點子，待本機補
+  • 一位寫手沒逐件重讀讀稿，驗收員已全部重看並改了 5 件
+  • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、沒自加標頭
+• 預計：2010 剩 2 批，下一輪（12/05 14:00）寫完，接著寫 2009（45 批，約 3～4 天）
