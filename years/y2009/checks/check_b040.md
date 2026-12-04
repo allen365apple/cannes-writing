@@ -6,6 +6,5 @@
 - uncertain：搜「Grow Interactive Thank You Begins with a T controversy／fake／withdrawn」，沒有相關爭議。
 
 ## b040 ltwm-04068 JUMP HIGHER, FEEL BETTER
-- 一句話 66 字
 - uncertain：搜「Companhia Athletica Jump Higher Feel Better DDB controversy／fake／scam」，沒有相關爭議。
 
