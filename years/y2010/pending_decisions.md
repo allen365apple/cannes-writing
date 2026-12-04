@@ -106,3 +106,14 @@
 - 圖：沒圖 04460、04470；偏小、偏暗或看不出點子 04451、13753（480×360）、04450（太暗）、04465（官網背景圖）、04475（失焦截圖），待本機換。
 - 參考：b036 04474 Surfrider 的 in 檔候選圖與 ltw_card_urls 第一筆其實是 Havaianas 海報，已改用 shoe-285091；b034 04445 用 cloudfront 圖網址，日後可能失效；b035 13753 brand 原本空白，照官方補 MOTHER。
 - 重複 0（候選 1）、【爭議】0（候選 2）、撤獎 0、違規 0。
+
+## 2026-12-04 雲端第 2 輪：b038–b041
+- 不收待決（找不到作品內容，不是撤獎）：b038 ltwm-04486 ARMS、ltwm-04483 TATTOO（廣播，音檔頁 403）；b041 ltwm-04534 BEATBOX（Mentos）、ltwm-04541 GRANDDAUGHTER（BCI，官方圖板全黑）、ltwm-04550 HOLIDAYS YOU DON'T WANT TO LEAVE（Spies）。建議本機看片／聽音檔後決定收不收。
+- 決定變更待確認：b041 ltwm-04535 SO BACKWARDS（1st for Women）寫手寫不收，驗收員從品牌部落格找到內容，改成收＋uncertain，請確認。
+- 廣播做法不一致：TATTOO 是「不收」，b040 ltwm-04525 GROCERIES、ltwm-04518 CARLOS SUAREZ 是「收＋uncertain＋needs_audio」，三支音檔頁都 403。建議統一（建議都收＋待本機轉寫）。
+- 仍 uncertain：b038 ltwm-04489 HIGHWAY TO HELL；b039 ltwm-04511 NFL 四支、ltwm-04506 EXTRAS、ltwm-04507 EVI NAKED、ltwm-04498 Cheer Dark；b040 ltwm-04515 SUBTITLES, SEXUALITY、ltwm-04523 Organic Town、GROCERIES、CARLOS SUAREZ；b041 ltwm-04548 Lika Gum、ltwm-04533 Tulipan、ltwm-04549 Red Balloon。建議本機看片／看圖補寫。
+- 【爭議】：b038 HIGHWAY TO HELL 保留【爭議】（E3 假抗議、Sin to Win 被批）。候選 b038 ltwm-04484 WOLVES 只有一則匿名留言說構圖像蔡國強，驗收員判斷不夠格、移到 note，建議維持。
+- in 檔標題對不上官方：b041 ltwm-04549 IT ONLY GETS HARDER，官方作品名 ASS／COCK，稿照官方寫，title 欄沒改，請決定。
+- 圖：沒圖 HIGHWAY TO HELL、GROCERIES、CARLOS SUAREZ；偏小 ltwm-04508 HOW HETERO、RECODE DECODE；b039 EVI NAKED 官方圖看不出點子，待本機換。
+- 參考：b039 NFL、Cheer Dark 是同一座獎報名多件、合成一筆屬正常；BAR TAB 刪掉錯誤的美元換算；b038 RECODE DECODE 官方代理商 SAINT（in 檔寫 Y&R）、MESSAGE IN A BOTTLE 官方 Leo Burnett Iberia。
+- 重複 0、【爭議】1（候選 1 判不夠格）、撤獎 0、違規 0（b044 寫手自報跑過唯讀 git status，沒改任何東西）。

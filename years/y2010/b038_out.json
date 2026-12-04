@@ -240,7 +240,7 @@
   "image_shows": "",
   "uncertain": true,
   "text_source_level": 0,
-  "note": "不收：Axe 阿根廷（Ponce 布宜諾斯艾利斯）影片 ARMS，官方報名名稱 ARMS，獎項為影片類（Cosmetics & Beauty）銅獅。LTW 卡片（arms-290433）與同品牌另一張官方卡片 destiny-290431 只有作品名、客戶、代理商與獎項，沒有文字說明；官方案例圖只是一格影片畫面（一名男子在床上坐起，沒有字幕），看不出劇情。Luerzers Archive 403、Cannes 影片獎得獎表的 PDF 打不開文字、YouTube 說明頁抓不到文字，沒有任何打開過的來源描述影片內容。搜尋摘要有提到別支 Ponce 的 Axe 作品（Twist Robot、Destiny），都不能確定就是這支，未寫入。需有人看影片或能連上 adsspot／WARC／LBB 後補。已搜爭議：搜「Axe Twist Arms Ponce」沒有找到與此作品相關的爭議。",
+  "note": "不收：Axe 阿根廷（Ponce 布宜諾斯艾利斯）影片 ARMS，官方報名名稱 ARMS，獎項為影片類（Cosmetics & Beauty）銅獅。LTW 卡片（arms-290433）與同品牌另一張官方卡片 destiny-290431 只有作品名、客戶、代理商與獎項，沒有文字說明；官方案例圖只是一格影片畫面（一名男子在床上坐起，沒有字幕），看不出劇情。Luerzers Archive 403、Cannes 影片獎得獎表的 PDF 打不開文字、YouTube 說明頁抓不到文字，沒有任何打開過的來源描述影片內容。搜尋摘要有提到別支 Ponce 的 Axe 作品（Twist Robot、Destiny），都不能確定就是這支，未寫入。需有人看影片或能連上 adsspot／WARC／LBB 後補。已搜爭議：搜「Axe Twist Arms Ponce」沒有找到與此作品相關的爭議。 2026-12-04 Opus 驗：再搜「Axe Twist Arms Ponce 2010」，只找到同期別支（Robot 等），仍無內容，維持不收。",
   "category": "行銷案例",
   "needs_audio": false
  },
@@ -276,7 +276,7 @@
   "uncertain": true,
   "needs_audio": true,
   "text_source_level": 0,
-  "note": "不收（暫）：德國 Doppelherz 鎮靜錠廣播廣告 TATTOO（Scholz & Friends 漢堡）。LTW 卡片（tattoo-279758）只有作品名、客戶、代理商與獎項；Clios 頁 404、AdsSpot 與 AdForum 頁 403／需訂閱，沒有任何打開過的來源有逐字稿或內容描述，也沒有可打開的音檔。搜尋摘要只確認有這支廣播與製作單位，沒有腳本，未寫入。音檔頁（未能打開）：https://adsspot.me/media/radio/doppelherz-products-tattoo-35beafba02dd 、https://www.adforum.com/creative-work/ad/player/34457379/tattoo/doppelherz 。需本機取音檔用 whisper 轉寫後補。已搜爭議：搜「Doppelherz Tattoo radio Scholz & Friends Cannes」沒有看到爭議。",
+  "note": "不收（暫）：德國 Doppelherz 鎮靜錠廣播廣告 TATTOO（Scholz & Friends 漢堡）。LTW 卡片（tattoo-279758）只有作品名、客戶、代理商與獎項；Clios 頁 404、AdsSpot 與 AdForum 頁 403／需訂閱，沒有任何打開過的來源有逐字稿或內容描述，也沒有可打開的音檔。搜尋摘要只確認有這支廣播與製作單位，沒有腳本，未寫入。音檔頁（未能打開）：https://adsspot.me/media/radio/doppelherz-products-tattoo-35beafba02dd 、https://www.adforum.com/creative-work/ad/player/34457379/tattoo/doppelherz 。需本機取音檔用 whisper 轉寫後補。已搜爭議：搜「Doppelherz Tattoo radio Scholz & Friends Cannes」沒有看到爭議。 2026-12-04 Opus 驗：adsspot 音檔頁 curl 仍回 403，維持不收（暫）；同類的 b040 GROCERIES、CARLOS SUAREZ 寫手改用「收＋uncertain」處理，兩種做法不一致，交主對話統一。",
   "category": "行銷案例"
  },
  {
@@ -301,7 +301,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "EA 為改編但丁《神曲》的電玩《Dante's Inferno》辦了九個月的遊擊行銷，在 E3 展場外雇人假扮基督徒抗議這款遊戲",
+  "idea_one_liner": "EA 為改編但丁《神曲》的電玩《Dante's Inferno》辦了九個月的遊擊行銷，在 E3 展場外，雇人假扮基督徒抗議這款遊戲",
   "brand_display": "Electronic Arts《Dante's Inferno》",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：WIEDEN+KENNEDY, Portland\n\n【背景】美國遊戲公司 Electronic Arts（EA）推出動作遊戲《Dante's Inferno》，故事取材自十四世紀義大利詩人但丁的《神曲》地獄篇。廣告公司 Wieden+Kennedy（W+K，波特蘭）接下推廣，Adweek 說他們想讓大眾認識的不只是這款遊戲，還有這部十四世紀的文學經典。\n\n【點子】不靠一般廣告，而是辦一場以「地獄」為題、長達近一年的遊擊行銷，用一連串活動讓話題自己出現。Adweek 稱它是遊戲史上最複雜的行銷之一，遊擊行銷預算為 20 萬美元。\n\n【執行】Engadget 的回顧列出其中幾個環節：E3 遊戲展的假抗議、引來道歉的「Sin to Win」比賽、「Mass: We Pray」，以及「Greed」活動，EA 寄給遊戲媒體 Joystiq 一張 200 美元的支票，Joystiq 決定捐出，廣告公司因此為這個環節另做了第三種收尾。據美聯社報導，2009 年在洛杉磯的 E3 展場外，近 20 名受雇者舉著「地獄不是電玩」（Hell is not a Video Game）、「把 PlayStation 換成 PrayStation（禱告站）」的牌子抗議這款遊戲，EA 發言人 Holly Rockwood 證實這是 EA 雇用的病毒行銷公司安排的。Ads of the World 另收錄 2010 年 2 月在美國推出的一支「Hell」廣告。\n\n【爭議】Adweek 寫這場行銷曾因造假與性別歧視而受批評，之後改變方向才獲得讚賞；Engadget 也稱 E3 假抗議「misguided（誤判）」、Sin to Win 比賽「引來道歉」；美聯社報導 EA 承認抗議是自己出錢安排的。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/highway-to-hell-277630\nhttps://www.adweek.com/creativity/dantes-inferno-9-months-marketing-hell-13016/\nhttps://www.engadget.com/2010-03-01-a-recap-of-dantes-infernos-weird-awful-effective-marketing.html\nhttps://www.adsoftheworld.com/campaigns/hell-3b507e12-0b20-41f2-91f3-2b653cb7c14d\nhttps://phys.org/news/2009-06-electronic-arts-stages-fake-protest.html",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, Best Digitally Led Integrated Campaign, 數位整合行銷, 整合行銷, 銅獅, Bronze Lion, Electronic Arts, EA, Dante's Inferno, 但丁神曲, 神曲, Divine Comedy, 地獄, Hell, 電玩, 遊戲, Video Game, 遊戲行銷, 遊擊行銷, Guerrilla Marketing, 假抗議, Wieden+Kennedy, W+K, 波特蘭, Portland, 美國, United States, E3, 社群, 網路活動, 爭議",
@@ -345,7 +345,7 @@
   "awards_unverified": [],
   "idea_one_liner": "倫敦 V&A 博物館把數位設計展 Decode 的標誌程式碼開源，邀大眾下載改寫，優秀版本放上倫敦地鐵的數位看板",
   "brand_display": "V&A（維多利亞與艾伯特博物館）",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：SAINT, London\n\n【背景】倫敦的維多利亞與艾伯特博物館（V&A）請設計公司 Saint 為展覽 Decode 做宣傳，這是館方第一個專門介紹數位藝術的展覽。\n\n【洞察】Saint 的想法是：傳統藝術通常是為了影響你而創作，數位藝術則在被你影響時最好。\n\n【點子】把展覽「歡迎參與」的精神延伸到展場之外，做成一場開放原始碼的宣傳活動，邀請大眾「recode Decode」（重新改寫 Decode）。\n\n【執行】Saint 與數位藝術家 Karsten Schmidt 合作，做了一個互動的藝術應用程式，讓人可以做出自己的數位作品。據 CDM 報導，展覽的標誌由 Karsten Schmidt 用 Processing 程式寫成，並開放原始碼讓人修改；改寫後的版本稱為「Recode Decode」，預計出現在倫敦地鐵。應用程式畫面上的說明也寫著：做出並匯出自己的作品，就有機會在倫敦地鐵各處的數位螢幕上展出。D&AD 說，最好的投稿被拿來放進整合式宣傳，讓產品與宣傳之間的界線變得模糊。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/recode-decode-277654\nhttps://www.dandad.org/awards/professional/2010/digital-advertising/18247/recode-decode\nhttps://www.dandad.org/awards/professional/2010/integrated/17734/recode-decode/\nhttps://cdm.link/decode-interactive-design-show-explodes-with-light-color-open-source-logo-in-processing/",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：SAINT, London\n\n【背景】倫敦的維多利亞與艾伯特博物館（V&A）請設計公司 Saint 為展覽 Decode 做宣傳，這是館方第一個專門介紹數位藝術的展覽。\n\n【洞察】Saint 的想法是：傳統藝術通常是為了影響你而創作，數位藝術則在被你影響時最好。\n\n【點子】把展覽「歡迎參與」的精神延伸到展場之外，做成一場開放原始碼的宣傳活動，邀請大眾「recode Decode」（重新改寫 Decode）。\n\n【執行】Saint 與數位藝術家 Karsten Schmidt 合作，做了一個互動的藝術應用程式，讓人可以做出自己的數位作品。據 CDM 報導，展覽的標誌由 Karsten Schmidt 用 Processing 程式寫成，並開放原始碼讓人修改；改寫後的版本稱為「Recode Decode」，預計出現在倫敦地鐵。應用程式畫面上的說明也寫著：做出並匯出自己的作品，就有機會在倫敦地鐵各處的數位螢幕上展出。代理商的作品說明寫，最好的投稿被拿來放進整合式宣傳，讓產品與宣傳之間的界線變得模糊。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/recode-decode-277654\nhttps://www.dandad.org/awards/professional/2010/digital-advertising/18247/recode-decode\nhttps://www.dandad.org/awards/professional/2010/integrated/17734/recode-decode/\nhttps://cdm.link/decode-interactive-design-show-explodes-with-light-color-open-source-logo-in-processing/",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, Animation, 動畫, 銅獅, Bronze Lion, V&A, Victoria and Albert Museum, 維多利亞與艾伯特博物館, 博物館, 展覽, Decode, Decode: Digital Design Sensations, 數位藝術, Digital Art, 倫敦, London, 英國, United Kingdom, SAINT, Karsten Schmidt, 開放原始碼, Open Source, 互動, 互動程式, 程式碼, 生成藝術, 參與式, 宣傳, 倫敦地鐵, London Underground, Processing, 標誌, Logo",
   "references": [
    "https://www.lovethework.com/en/work/entries/recode-decode-277654",
