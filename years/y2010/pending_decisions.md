@@ -117,3 +117,10 @@
 - 圖：沒圖 HIGHWAY TO HELL、GROCERIES、CARLOS SUAREZ；偏小 ltwm-04508 HOW HETERO、RECODE DECODE；b039 EVI NAKED 官方圖看不出點子，待本機換。
 - 參考：b039 NFL、Cheer Dark 是同一座獎報名多件、合成一筆屬正常；BAR TAB 刪掉錯誤的美元換算；b038 RECODE DECODE 官方代理商 SAINT（in 檔寫 Y&R）、MESSAGE IN A BOTTLE 官方 Leo Burnett Iberia。
 - 重複 0、【爭議】1（候選 1 判不夠格）、撤獎 0、違規 0（b044 寫手自報跑過唯讀 git status，沒改任何東西）。
+
+## 2026-12-04 雲端第 2 輪：b042–b044
+- 仍 uncertain（廣播缺音檔，needs_audio，建議本機用 whisper 轉寫）：b042 ltwm-04560 dance4life 14 SECONDS PARTY、ltwm-04561 ISTANBUL TOY MUSEUM（G.I. Joe 廣播部分）；b044 ltwm-04587 NETCOM NIGERIA（同一筆涵蓋 NIGERIA、KOREA 兩支）、ltwm-04594 LUXBET LIONS VS. KANGAROOS、ltwm-04595 NETSURIT FANTASY QUEST。
+- 仍 uncertain（缺內容）：b043 ltwm-04573 DIRECTV DISPLACED FANS 缺各支劇情；ltwm-04580 RENAULT BOXES 缺 BOXES II、III 的圖；ltwm-04572 INTEL ROCKSTAR 缺逐場內容。建議本機看片／看圖補寫。
+- 圖：04572 INTEL 只有 480×360 縮圖（官方案例板只拍到腳）；04560、04587、04594、04595 廣播沒圖。待本機補。
+- 參考：b043 ltwm-04570 BAYER 2016 年 AlmapBBDO 撤回的只限當年參賽作品，坎城仍列這組 2010 銅獅，照收，只寫在 note；04573 刪掉沒來源的【洞察】段；b042 ltwm-04562 HP 的 Wolfgang LA 頁面與稿相符（官方代理商 GSP）；b043 04575、04658 類別照 in 檔；b044 04585 代理商照官方 Serviceplan。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
