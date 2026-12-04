@@ -22,3 +22,4 @@
 - 2026-12-04 14:08 開工：b038 b039 b040 b041 b042 b043 b044（雲端 2026-12-04 第 2 輪）
 - 2026-12-04 雲端 2026-12-04 第 2 輪收尾：寫完並驗完 b038–b044（7 批 70 件：收 65、不收 5〔b038 ARMS、TATTOO；b041 BEATBOX、GRANDDAUGHTER、HOLIDAYS，都是找不到作品內容，不是撤獎〕、重複 0、撤獎 0、【爭議】1〔HIGHWAY TO HELL〕）。驗收員補看 lovethework 卡片上系列海報其他張、補寫並拿掉多件 uncertain；b041 SO BACKWARDS 驗收員找到內容改成收＋uncertain，待確認；BAR TAB 刪錯誤換算、04565 吊牌譯文改正。仍 uncertain 20 件（廣播缺音檔 7）。待決新增 28 件（不收待決 5、決定變更 1、廣播做法不一致 1、uncertain 20、標題對不上 1）。沒圖 HIGHWAY TO HELL、GROCERIES、CARLOS SUAREZ、04560、04587、04594、04595；偏小 HOW HETERO、RECODE DECODE、04572。2010 累計 44／53 批。連不上：adsspot、AdForum、Ads of the World 多數頁、Luerzer's、Clios、Trendhunter、Behance、creativepool、The Drum、campaignlive、adeevee、adland、bestadsontv、Effie、Ad Age、sverigesradio、robinstam、lionsfestivals、welovead、YouTube／Vimeo；wefilm.nl 不在允許清單；lovethework 卡片沒內文。沒撞額度。
 - 問題：程式檢查兩組都沒掃到違規；寫手、驗收員都自報沒用 rm、沒自加標頭、沒改 in 檔（b044 寫手跑過一次唯讀的 git status，沒改任何東西）。
+- 2026-12-04 14:31 回報已寫進 years/last_report.txt。

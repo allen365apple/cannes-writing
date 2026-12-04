@@ -1,9 +1,9 @@
-*坎城雲端寫稿｜2010 第 5 輪（12/04 02:10）*
-• 這輪寫完並驗收：2010 b031–b037，共 7 批 70 件（收 66、不收 4）
-• 這輪寫到的作品（舉 5 件）：Johnny Cash〈The Johnny Cash Project〉、Levi's〈O Pioneers!〉、Getty Images〈0.0047%, 0.0053%〉、Citroën〈Dog〉、Dove〈Dove Man〉
-• 2010 進度：已完成 37／53 批，剩 16 批
-• 待決新增：21 件（uncertain 12、不收待確認 4〔Air Wick、Interbank、UNICEF、Wagon Wheels，查到都是 2011 年得獎，疑選件年份放錯〕、爭議候選 2、重複候選 1、選件標題對不上 2）
+*坎城雲端寫稿｜2010 第 6 輪（12/04 14:08）*
+• 這輪寫完並驗收：2010 b038–b044，共 7 批 70 件（收 65、不收 5）
+• 這輪寫到的作品（舉 5 件）：HP〈Summit on the Summit〉、Intel〈Rockstar〉、BMW〈Tabletrick〉、Europcar〈Rear View Mirror Cinema〉、Swirl〈Dust Filter Bags〉
+• 2010 進度：已完成 44／53 批，剩 9 批
+• 待決新增：28 件（uncertain 20〔其中廣播缺音檔 7〕、不收待確認 5〔Arms、Tattoo、Mentos Beatbox、BCI Granddaughter、Spies Holidays，都是找不到作品內容，不是撤獎〕、改判待確認 1〔So Backwards 驗收員找到內容改成收〕、廣播做法不一致 1、選件標題對不上 1；重複 0、爭議 0）
 • 問題：
-  • 很多參考網站擋爬蟲或沒內文（adsspot、AdForum、Ads of the World、LBB、YouTube、Vimeo 等），2 件沒圖（含 1 件廣播待轉寫），8 張圖偏小或看不出點子，待本機補
-  • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、git、自加標頭
-• 預計：照一天 14 批，2010 剩下約 1 天多寫完（12/05 左右），接著寫 2009
+  • 很多參考網站擋爬蟲或沒內文（adsspot、AdForum、Ads of the World、Luerzer's、YouTube、Vimeo 等），7 件沒圖（多是廣播），3 張圖偏小，待本機補
+  • 程式檢查沒掃到違規；寫手、驗收員都自報沒用刪檔、沒自加標頭（有一位寫手看過一次 git 狀態，沒改任何東西）
+• 預計：照一天 14 批，2010 剩下約 1 天寫完（12/05 左右），接著寫 2009
