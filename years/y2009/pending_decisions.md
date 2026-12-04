@@ -28,3 +28,10 @@
 - 圖：03927、03932、03941、03955 偏小找不到大圖；03922 Old Spice 圖看不出 Swaggerize Me 操作；03947 SELF CHECKOUT 只有片頭字卡；b029 03931 FedEx 戶外銀獅的 VASE 畫面找不到。待本機補。
 - 參考：b030 03965 Tata、03940 ANZ 原 image_url 放錯（互相錯置），驗收員已改回；b030 03945 GAS STATION in 檔第二張 ltw 卡是別件（Sanyo／Serviceplan）；b029 Sage 代理商 DRUM PHD／OMG、Vita 官方 DDB Worldwide Hong Kong（in 檔 PHD Hong Kong），照官方；b031 03957 代理商 S-W-H 與官方 INDIE Amsterdam 不同，照官方；b028 03917 三件合一筆；b031 SPACESHIPS 報導指向 2008 年。
 - 重複 0、【爭議】1、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b024–b027
+- 【爭議】定案：b024 ltwm-03859 Disarming Britain 寫手加了【爭議】（Vice 專欄批評把比槍手勢拍得太帥），驗收員判斷屬一般評論、已拿掉只記 note（原稿在 tmp_verify_b024/），請決定。
+- 仍 uncertain（缺影片劇情／海報說明，建議本機看片看圖補寫）：b024 03857 Visionlab、03859 Disarming Britain、03870 Colgate 漫畫；b025 03868 Mercedes DREAMS（官方產品欄 Pre-Safe，Horizont 與部落格都說是 Attention Assist）、03877 DOUBLE TAKE、03876 ROW、03875 LONG、03879 Loctite、04117 DOG, KIDS, PRAM；b026 03883 Land Rover（Wunderman Brazil）；b027 03898 Frigor THE V、03900 Wonderbra（點子依畫面推斷）。
+- 圖：b025 03878 FATHER'S DAY 沒圖；b026 03880 Heinz 只有 480×360；b024 03872 Birds 看不出點子；b024 03866 Siemens、03863、b026 03888／03896／03886／03887 只看到系列其中一張。待本機補。
+- 參考：b026 03887 UNAGI＝官方 EEL（同件）；b027 03904 eBay HERO 與 CIVIL WAR 同一筆報名的兩支片，不重複，驗收員補到 Communication Arts 腳本拿掉 uncertain；b027 FT 官方頁代理商 ADAM&EVEDDB、award_line DDB LONDON，照 in 檔；b024 03871 12 Chimes 報導講 2009 年跨年、案例是 2008 年。
+- 重複 0、【爭議】0（候選 1 驗收員拿掉待定案）、撤獎 0、違規 0。
