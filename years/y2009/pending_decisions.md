@@ -78,3 +78,11 @@
 - 參考：b006 03918 SNAKE 的 2010 年卡片是隔年另報、沒得獎；b007 HOTEL 626 有 FTC 申訴等一般批評，不加【爭議】；b004 03772 GUINNESS RALLY 即 Proposition 3-17 造勢活動；b006 03700 Gucci 官方代理商 REM（in 檔 Filmmaster）。
 - 違規：b007 寫手自承寫完沒逐件重讀，驗收員已 10 件全讀、改 2 件一句話。
 - 重複候選 3 組、【爭議】0、撤獎 0。
+
+## 2026-12-05 雲端週六加跑：b001–b003
+- 【爭議】：b001 ltwm-03664 BEST JOB IN THE WORLD 成立、保留（昆士蘭旅遊局承認刺青應徵影片是代理商員工假扮）。b003 ltwm-03676 Dos Equis 寫手加了【爭議】（被說像 Chuck Norris Facts），驗收員判斷是沒具名的一般評論、已拿掉（邊界案例），請決定。
+- in 檔問題：b002 ltwm-03673 in 檔把 Fiat eco:Drive 與 Nike Paper Battlefield 黏成一筆，稿寫 eco:Drive（Paper Battlefield 在 04111），但 brand、agency 欄仍是 in 檔錯值（NIKE／McCann），請本機修。
+- 仍 uncertain：b001 03671 Obama for America（缺官方案例文字與做法）；b002 03862 Nike Bench（看不出世界紀錄與長椅的關係、STEPS 沒圖）；b003 04098 Burger King COLLAPSE（缺互動說明）、04149 FRANCOIS（廣播缺對白，needs_audio；The Brave Ones 網站有音檔網址；同筆報名另四支廣播沒有 in 檔）。
+- 圖：b002 03670 廣播沒圖；b003 04149 沒圖；03676 Dos Equis 只有字卡（找到的 YouTube 截圖是 2010 版，沒採用）；03667、03671、03673、03674、03799、03677、03680、04098 只有 480×360。待本機補。
+- 參考：b003 03676 ClickZ 報導是 2007 年，網路延伸內容是否 2009 版不確定；03678 Hyundai 7,500 美元已用 2009 年報導核對；b001 03666 官方作品名改為 CAMPAIGN、FLYERS 等（in 檔 POSTERS），鈔票面額照案例板；b001 03774 Giovanni「虛構」改「策畫」；b002 03674 Philips CAROUSEL（影片大獎）與 CINEMA 21:9（Cyber 銀獅）合一筆。
+- 重複 0、【爭議】1（另 1 候選拿掉待定案）、撤獎 0、違規 0。
