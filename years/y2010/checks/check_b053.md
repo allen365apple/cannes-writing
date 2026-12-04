@@ -1,6 +1,6 @@
 # 2010 程式檢查 b053（2026-12-04 20:11）
 
-共 7 件，被標 4 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
+共 7 件，被標 3 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
 
 ## b053 ltwm-04699 O2 BE THE DIFFERENCE
 - 圖片太小（480×360）
@@ -12,7 +12,4 @@
 
 ## b053 ltwm-04704 DOG
 - uncertain：aft animation controversy／fake／withdrawn」，沒有相關爭議；搜尋摘要出現的 Citroën 同名 DOG 是別支，未寫入。
-
-## b053 ltwm-04707 INVISIBLE
-- 一句話連續中文 22 字
 
