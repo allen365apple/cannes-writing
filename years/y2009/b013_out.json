@@ -83,7 +83,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板、D&AD、Ads of the World 整理。官方獎項類別為設計類 Calendars 金獅（官方卡片另標 Corporate or Brand Identity）。搜尋摘要提到的寄送對象與份數，頁面沒寫，未寫入。已搜爭議：搜『Wüsthof Onion Calendar Serviceplan controversy／fake／scam』，沒有發現造假、抄襲或撤獎指控。"
+  "note": "官方全文需登入，內容依官方案例板、D&AD、Ads of the World 整理。官方獎項類別為設計類 Calendars 金獅（官方卡片另標 Corporate or Brand Identity）。搜尋摘要提到的寄送對象與份數，頁面沒寫，未寫入。已搜爭議：搜『Wüsthof Onion Calendar Serviceplan controversy／fake／scam』，沒有發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：事實抽查：D&AD 確認一顆洋蔥切 365 片、一天一片做成撕頁日曆，與讀稿一致。"
  },
  {
   "id": "ltwm-03745",
@@ -160,7 +160,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 D&AD 作品頁與 VideoGamer 報導整理。圖片：in 檔唯一候選圖只有 480x360（程式標太小），沒找到更大的圖，仍採用這張官網截圖，請驗收員決定是否換。D&AD 把此作品歸在 2010 年，官方獎項為 2009 Cyber 類 Games 銀獅。已搜爭議：搜『Killzone 2 webgame Agency Republic controversy／fake／withdrawn』，沒有發現針對此網頁遊戲的造假、抄襲或撤獎指控；另見加拿大公車亭海報被撤與 2005 預告片爭議，屬同品牌別支廣告，不寫入讀稿。"
+  "note": "官方全文需登入，內容依 D&AD 作品頁與 VideoGamer 報導整理。圖片：in 檔唯一候選圖只有 480x360（程式標太小），沒找到更大的圖，仍採用這張官網截圖，請驗收員決定是否換。D&AD 把此作品歸在 2010 年，官方獎項為 2009 Cyber 類 Games 銀獅。已搜爭議：搜『Killzone 2 webgame Agency Republic controversy／fake／withdrawn』，沒有發現針對此網頁遊戲的造假、抄襲或撤獎指控；另見加拿大公車亭海報被撤與 2005 預告片爭議，屬同品牌別支廣告，不寫入讀稿。 2026-12-04 Opus 驗：事實抽查：D&AD 說明與 VideoGamer（Firefox 3／IE 6、7、四人小隊、打偏的子彈打壞網頁、2/27 發售）都對得上。圖：D&AD 頁沒有作品圖，找不到更大的圖，保留官方 480×360 截圖（是這件的官網畫面，但看不出射穿網頁的點子），請本機有空時換。"
  },
  {
   "id": "ltwm-03826",
@@ -184,21 +184,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "泰國 Wüsthof 菜刀平面廣告，把魚皮整片削成一條長帶，盤在白底上拼回魚的樣子，旁邊只放一把刀",
+  "idea_one_liner": "德國刀具 Wüsthof 在泰國的平面廣告，把整條魚、整頭牛、整隻豬削成連皮帶肉的細長薄片，旁邊只擺一把刀",
   "brand_display": "Wüsthof 沃斯特夫（泰國）",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Press類銀獅 Press Silver Lion｜代理商：OGILVY & MATHER, Bangkok\n\n【得獎說明】這件作品以 PIG、COW、FISH 三張一組報名。能打開的資料只有一張案例圖板，圖板上只有 FISH 這張，Cow 與 Pig 兩張沒看到，也沒有文字說明。\n\n【畫面】海報上，一整條魚皮連著魚肉，被削成一條長長的帶子，捲成一圈一圈散在白色背景上，帶子尾端還連著魚頭。畫面右下角只放一把 Wüsthof 剔骨刀和品牌標誌。從畫面看，訴求是刀能把魚皮連肉完整削成一條不斷的帶子。這是依作品畫面的解讀，沒有文字說明。\n\n資料來源：\nhttps://www.adsoftheworld.com/media/print/wusthof_pig\nhttps://www.lovethework.com/en/work/entries/fish-296885",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Press類銀獅 Press Silver Lion｜代理商：OGILVY & MATHER, Bangkok\n\n【背景】這組平面廣告由 Ogilvy & Mather 曼谷為德國刀具品牌 Wüsthof 製作，官方報名作品是 FISH、COW、PIG 三張，三張做法相同。\n\n【點子】用誇張的刀工證明刀有多利：整隻動物不是被切成塊，而是被片成一條條又細又薄、連皮帶肉的長帶，散在白色背景上，旁邊只放一把 Wüsthof 的刀和品牌標誌，沒有任何文案。\n\n【執行】魚那張，銀灰色魚皮連著橘紅色魚肉，被片成捲曲的長帶，尾端還連著魚頭，右下角是一把細長的剔骨刀。牛那張，帶著黑白花紋牛皮的紅肉長帶纏成一大堆，看得到牛頭、牛蹄和牛尾巴，旁邊放一把細長的刀。豬那張，粉紅色豬皮連著瘦肉的長帶堆成一團，豬鼻、豬蹄散在其中，旁邊是一把主廚刀。以上依作品畫面解讀，沒有文字說明。\n\n資料來源：\nhttps://www.adsoftheworld.com/media/print/wusthof_pig\nhttps://www.lovethework.com/en/work/entries/fish-296885\nhttps://portal-assets.imgix.net/archive/2009/stitched/0c05c966fb4a1c961aeb2b1e20610e15.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銀獅, Silver Lion, 家用品與家具類, Home Appliances & Furnishings, Wüsthof, Wusthof, 沃斯特夫, 刀具, 菜刀, 剔骨刀, 廚房用品, 家居, Ogilvy & Mather, Ogilvy Bangkok, 奧美, 魚, 魚皮, 牛, 豬, Fish, Cow, Pig, 鋒利, 精準, 平面廣告, 報紙雜誌廣告, 系列海報, 泰國, Thailand, 曼谷, Bangkok",
   "category": "行銷案例",
   "references": [
    "https://www.adsoftheworld.com/media/print/wusthof_pig",
-   "https://www.lovethework.com/en/work/entries/fish-296885"
+   "https://www.lovethework.com/en/work/entries/fish-296885",
+   "https://portal-assets.imgix.net/archive/2009/stitched/0c05c966fb4a1c961aeb2b1e20610e15.jpg"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/0c05c966fb4a1c961aeb2b1e20610e15.jpg",
   "image_shows": "海報（FISH）：白底上一條連著魚肉的長魚皮盤成不規則的圈，尾端連魚頭，右下角一把剔骨刀與 Wüsthof 標誌",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：Cow 與 Pig 兩張沒找到圖也沒文字說明（Ads of the World 頁面只有三張圖與署名，無說明；lovethework 卡片無內文），只依 FISH 一張圖解讀，依作品畫面解讀，無文字說明。官方作品名為 PIG、COW、FISH。已搜爭議：搜『Wusthof Fish Cow Pig Ogilvy Bangkok scam／fake／controversy』，沒有發現相關指控。"
+  "note": "Cow 與 Pig 兩張沒找到圖也沒文字說明（Ads of the World 頁面只有三張圖與署名，無說明；lovethework 卡片無內文），只依 FISH 一張圖解讀，依作品畫面解讀，無文字說明。官方作品名為 PIG、COW、FISH。已搜爭議：搜『Wusthof Fish Cow Pig Ogilvy Bangkok scam／fake／controversy』，沒有發現相關指控。 2026-12-04 Opus 驗：從 Ads of the World 頁面取得 Fish、Cow、Pig 三張圖並逐張打開看過，三張做法一致，依作品畫面解讀改寫讀稿與一句話，拿掉 uncertain；無文字說明。",
+  "idea_one_liner_r0": "泰國 Wüsthof 菜刀平面廣告，把魚皮整片削成一條長帶，盤在白底上拼回魚的樣子，旁邊只放一把刀"
  },
  {
   "id": "ltwm-03802",

@@ -36,7 +36,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板文字與 Ars Electronica 2009 作品頁整理。案例板與 Ars 頁提到的 YouTube 觀看排名屬成效，未寫入。與 ltwm-03770 MEDIATECTURE 同為 ART+COM 為 BMW 博物館做的作品，但官方分開報名、各自得金獅，兩件點子不同（雕塑 vs 牆面媒體建築），各收一筆，回報給驗收員留意。已搜爭議：搜「BMW Museum Kinetic Sculpture ART+COM controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。"
+  "note": "官方全文需登入，內容依官方案例板文字與 Ars Electronica 2009 作品頁整理。案例板與 Ars 頁提到的 YouTube 觀看排名屬成效，未寫入。與 ltwm-03770 MEDIATECTURE 同為 ART+COM 為 BMW 博物館做的作品，但官方分開報名、各自得金獅，兩件點子不同（雕塑 vs 牆面媒體建築），各收一筆，回報給驗收員留意。已搜爭議：搜「BMW Museum Kinetic Sculpture ART+COM controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。 2026-12-04 Opus 驗：疑似重複判斷：與 ltwm-03770 都是 ART+COM 為 BMW 博物館做的，但一件是 714 顆金屬球的動態雕塑、一件是 LED 牆面媒體建築，是兩件不同作品、各自得獎，不算重複，建議兩筆都收。"
  },
  {
   "id": "ltwm-03770",
@@ -76,7 +76,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板、D&AD 作品頁（英文）、ART+COM 官網 Spheres 頁（德文）整理；ART+COM 官網把這件稱為 Spheres。與 ltwm-03743 同為 ART+COM 為 BMW 博物館做的作品，點子不同，各收一筆，回報給驗收員留意。已搜爭議：搜「BMW Museum Mediatecture ART+COM controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。"
+  "note": "官方全文需登入，內容依官方案例板、D&AD 作品頁（英文）、ART+COM 官網 Spheres 頁（德文）整理；ART+COM 官網把這件稱為 Spheres。與 ltwm-03743 同為 ART+COM 為 BMW 博物館做的作品，點子不同，各收一筆，回報給驗收員留意。已搜爭議：搜「BMW Museum Mediatecture ART+COM controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。 2026-12-04 Opus 驗：疑似重複判斷：與 ltwm-03743 為不同作品（牆面媒體建築 vs 動態雕塑），不算重複。"
  },
  {
   "id": "ltwm-03741",
@@ -100,21 +100,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "德國 Nick 兒童頻道的台徽短片，用定格實拍的物件，搭配後製動畫的角色，例如白底前的綠色小恐龍",
+  "idea_one_liner": "德國 Nick 兒童頻道的台徽短片，讓後製的動畫小角色，跟實拍的橘色日常物件互動，例如綠恐龍與一枚橘色圓片",
   "brand_display": "Nick 德國頻道台徽",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜設計類金獅 Design Gold Lion｜代理商：dyrdee Media, Berlin\n\n【點子】這是一組為德國 Nick 頻道製作的頻道形象短片（ident）。作者在影片說明裡寫道，這組短片結合了定格動畫的實拍素材，以及以後製軟體（After Effects）做出的動畫角色。\n\n【執行】製作與導演是柏林的 dyrdee Media，委託方是 MTV Networks Germany，角色由 dyrdee 的 Ljubisa Djukic 設計。我看到的一格畫面是：乾淨的灰白背景上，一隻紙摺感的綠色小恐龍，伸出紅色舌頭對著一枚橘色圓片，旁邊放著一杯水。其他短片的劇情與角色，這次沒有取得文字說明，不在此描述。\n\n資料來源：\nhttps://vimeo.com/1975476\nhttps://www.lovethework.com/en/work/entries/nick-idents-312080",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜設計類金獅 Design Gold Lion｜代理商：dyrdee Media, Berlin\n\n【背景】這組短片是柏林製作公司 dyrdee Media 為德國 Nick 頻道（MTV Networks Germany 旗下的兒童頻道）做的頻道台徽短片（ident）。\n\n【點子】D&AD 的作品說明寫，團隊想要的是「小小的、讓人想抱一抱的角色」，同時要符合 Nickelodeon 的企業識別。為了讓畫面有類比的手感、貼近孩子的日常生活，每支短片都放進一個寫實的橘色物件，再圍繞這個物件編故事；這樣一來，品牌的白色與綠色也自然融進畫面，片子風格強烈，品牌也沒有走樣。\n\n【執行】片子結合定格實拍的素材，以及用 After Effects 做出的動畫角色；製作與導演是 dyrdee Media，角色由 dyrdee 的 Ljubisa Djukic 設計（參與動畫的 Lucas Zanotto 在 Vimeo 影片說明裡這樣寫）。D&AD 列出的幾支是 Dino、Dog、Crab、Elephant、Racoon（恐龍、狗、螃蟹、大象、浣熊）。影片截圖裡，灰白背景上一隻紙摺感的綠色小恐龍伸出紅舌頭，面前是一枚橘色圓片和一杯水。各支的劇情這次沒有讀到文字說明，不在此描述。\n\n資料來源：\nhttps://vimeo.com/1975476\nhttps://www.dandad.org/work/d-ad-awards-archive/nick-idents-dino-dog-crab-elephant-racoon\nhttps://www.lovethework.com/en/work/entries/nick-idents-312080",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 設計類, Design, 金獅, Gold Lion, 廣播設計, Broadcast Design & Graphics, Nick, Nickelodeon, MTV Networks Germany, MTV, dyrdee Media, dyrdee, 兒童, 兒童頻道, 電視頻道, 頻道形象, Ident, Idents, 台徽, 電視包裝, ⭐動畫角色, 角色設計, 定格動畫, Stop Motion, 後製動畫, After Effects, 小恐龍, 恐龍, 水杯, 德國, Germany",
   "category": "行銷案例",
   "references": [
    "https://vimeo.com/1975476",
+   "https://www.dandad.org/work/d-ad-awards-archive/nick-idents-dino-dog-crab-elephant-racoon",
    "https://www.lovethework.com/en/work/entries/nick-idents-312080"
   ],
   "image_url": "https://i.vimeocdn.com/video/14615452-d1fa9ce531198994e1698a1083c3690f01ca83c5ea994a4b5a5052097b5918c4-d_1280",
   "image_shows": "Vimeo 影片縮圖：灰白底前一隻綠色紙摺感小恐龍伸出紅舌頭，旁邊有橘色圓片與一杯水",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：官方卡片與 LTW 頁只有得獎資料，沒有文字說明；只讀到 Vimeo 影片說明（oEmbed）與縮圖，缺這組短片的完整構想與各支內容。D&AD 2010 有一件 Nick Idents (Dino / Dog / Crab / Elephant / Racoon) 的說明（橘色實物、小而可愛的角色），但年份與報名件不確定是同一件，未寫入讀稿。搜尋摘要提到「The Dog 是自發提案、Nick 訂了 10 支」，來源頁打不開，未寫入。LTW 官方圖是預留圖，圖片改用 Vimeo 縮圖（vimeocdn，非 redirect）。已搜爭議：搜「Nick idents dyrdee Nickelodeon Germany controversy／fake／withdrawn」，沒有找到相關爭議。"
+  "note": "官方卡片與 LTW 頁只有得獎資料，沒有文字說明；只讀到 Vimeo 影片說明（oEmbed）與縮圖，缺這組短片的完整構想與各支內容。D&AD 2010 有一件 Nick Idents (Dino / Dog / Crab / Elephant / Racoon) 的說明（橘色實物、小而可愛的角色），但年份與報名件不確定是同一件，未寫入讀稿。搜尋摘要提到「The Dog 是自發提案、Nick 訂了 10 支」，來源頁打不開，未寫入。LTW 官方圖是預留圖，圖片改用 Vimeo 縮圖（vimeocdn，非 redirect）。已搜爭議：搜「Nick idents dyrdee Nickelodeon Germany controversy／fake／withdrawn」，沒有找到相關爭議。 2026-12-04 Opus 驗：判斷 D&AD 的 Nick Idents (Dino / Dog / Crab / Elephant / Racoon) 與本件是同一組：同為 dyrdee 為德國 Nick 做的台徽短片，Vimeo 縮圖（2008-10 上傳）裡的綠恐龍＋橘色實物，正好對上 D&AD 說明的「小角色＋寫實橘色物件」；D&AD 標 2010 是其獎項年份。依 D&AD 說明補寫點子、拿掉 uncertain；改一句話。各支劇情仍缺。",
+  "idea_one_liner_r0": "德國 Nick 兒童頻道的台徽短片，用定格實拍的物件，搭配後製動畫的角色，例如白底前的綠色小恐龍"
  },
  {
   "id": "ltwm-03765",
@@ -193,7 +195,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板文字與 D&AD 作品頁整理。官方報名為 SHARE OUR BILLBOARD 1、2、3 三件，in 檔合併成一筆。案例板上的投稿看板範例（小貨車、唇印、眼鏡）是看板畫面照片所見。已搜爭議：搜「James Ready Share Our Billboard Leo Burnett Toronto controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。"
+  "note": "官方全文需登入，內容依官方案例板文字與 D&AD 作品頁整理。官方報名為 SHARE OUR BILLBOARD 1、2、3 三件，in 檔合併成一筆。案例板上的投稿看板範例（小貨車、唇印、眼鏡）是看板畫面照片所見。已搜爭議：搜「James Ready Share Our Billboard Leo Burnett Toronto controversy／fake／withdrawn」，沒有找到造假、抄襲或撤獎報導。 2026-12-04 Opus 驗：事實抽查：D&AD 頁確認「Help us keep this beer a buck」、從參加者中選出 100 多面看板，與讀稿一致。"
  },
  {
   "id": "ltwm-03742",
@@ -248,7 +250,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 directdaily 與 D&AD（作品名 Transformed Soap，同一件）整理；Culture Pub 頁只有標籤與得獎資訊，用來確認作品名與製作資料。官方三個獎的報名名稱略有差異（Direct 銅獅為 CHANGED CREDITS & EPISODES），是同一件作品的不同報名。來源中的 PR 效益、收聽率、募款金額屬成效，未寫入。已搜爭議：搜「Studio Brussel Changed opening credits Thuis Music for Life controversy／fake／withdrawn／scam」，沒有找到針對這件的爭議。"
+  "note": "官方全文需登入，內容依 directdaily 與 D&AD（作品名 Transformed Soap，同一件）整理；Culture Pub 頁只有標籤與得獎資訊，用來確認作品名與製作資料。官方三個獎的報名名稱略有差異（Direct 銅獅為 CHANGED CREDITS & EPISODES），是同一件作品的不同報名。來源中的 PR 效益、收聽率、募款金額屬成效，未寫入。已搜爭議：搜「Studio Brussel Changed opening credits Thuis Music for Life controversy／fake／withdrawn／scam」，沒有找到針對這件的爭議。 2026-12-04 Opus 驗：事實抽查：D&AD（Transformed Soap）確認五支片頭、烏干達逃難母親、三位 DJ 六天五夜，與讀稿一致。"
  },
  {
   "id": "ltwm-03813",
