@@ -60,3 +60,12 @@
 - 圖：b014 03753 100 GIRLS、03988 COME INTO THE CLOSET 沒圖；b013 03851 KILLZONE 2 只有 480×360 看不出點子。待本機補。
 - 參考：b012 03741 NICK IDENTS 判定與 D&AD 2010 同名作品是同一件；b014 03751 LATINSTOCK 的 Vietnam／China 即官方 NAPALM／TANK；b013 04039 代理商照官方 TALENT（in 檔 MARCEL）；b015 03762 官方代理商 PAGES BBDO；b014 03790 lovethework 另有同名 Direct 條目 300563。
 - 重複候選 1、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b008–b011
+- 獎項搬移待確認：b011 影片類銀獅（PING PONG、MATCH，官方卡片 JWT BEIJING）原本在 ltwm-04000 MIDAS TOUCH 的【得獎】行，驗收員依官方卡片判斷屬 ltwm-03787 GAME OF DEATH（李小龍活動），已把【得獎】行、awards、標籤搬到 03787，04000 代理商只留 MAXUS INDIA。decision 沒動。請確認；要改回，原稿在 tmp_verify_b011/。
+- 【爭議】定案：b011 03787 GAME OF DEATH 寫手加了【爭議】（真假討論），驗收員判斷是病毒影片刻意效果、沒人指控造假，已拿掉，Snopes 說明的拍法改寫進執行段。
+- 仍 uncertain：b008 03719 Viagra（缺三支片內容）、04144 Prius 廣播（缺音檔與腳本，needs_audio）；b009 03895 HANDS ON CHALLENGE、03977 JAZZ CALCULATOR（缺玩法說明）、03987 BOXES、03990 PARKING（缺影片內容）、04069 BALL（看不出巧思）；b010 03724 Stefan the Swopper（缺活動做法）、04049 Virtual Tap（只有案例板）；b011 03734 DYING OLD、03736 CAN HANDS。
+- 圖：沒圖 b008 03719、03722、04087、04144；b009 03895、03977；03990 看不出點子。待本機補。
+- 參考：b010 Virtual Tap 官方代理商 FAMOUS Brussels（in 檔 GREY 有誤）；b008 03721 官方 HAPPINESS Brussels（in 檔 FCB）、03715 官方 BBH London（in 檔 ZenithOptimedia）；b011 03739 官方作品名 BE THE NEWS（in 檔 ESCAPE THE PATTERN）。
+- 違規：b011 寫手自報「已搜爭議」用合併搜尋式、沒逐件單獨搜；驗收員已逐件補搜，都沒爭議。
+- 重複 0、【爭議】0、撤獎 0。
