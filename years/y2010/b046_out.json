@@ -149,7 +149,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "只有官方案例板一個內容來源（作品頁無說明文字，in 檔的 adsspot 連結被擋爬蟲、WebFetch 回 403，沒打開），所以資料來源只列案例板與官方頁。案例板印有成效數字（觸及率、銷售成長、媒體曝光、每單成本），全部沒寫入。案例板沒寫是哪一款遊戲，所以讀稿只寫「最受歡迎的線上武士遊戲」。官方品牌為 KINREI CORPORATION，產品 SENGOKU UDON NOODLES。已搜爭議：搜「Kinrei Sengoku Udon Lure the Otaku Dentsu Sengoku Basara controversy fake」，沒有這支作品的相關結果（搜到的是別家 Maruchan 的廣告爭議，無關）。"
+  "note": "只有官方案例板一個內容來源（作品頁無說明文字，in 檔的 adsspot 連結被擋爬蟲、WebFetch 回 403，沒打開），所以資料來源只列案例板與官方頁。案例板印有成效數字（觸及率、銷售成長、媒體曝光、每單成本），全部沒寫入。案例板沒寫是哪一款遊戲，所以讀稿只寫「最受歡迎的線上武士遊戲」。官方品牌為 KINREI CORPORATION，產品 SENGOKU UDON NOODLES。已搜爭議：搜「Kinrei Sengoku Udon Lure the Otaku Dentsu Sengoku Basara controversy fake」，沒有這支作品的相關結果（搜到的是別家 Maruchan 的廣告爭議，無關）。 2026-12-04 Opus 驗：案例板已核對：「銷售成長 150%」是 Brief 裡的目標（活動前），保留；成效段的 210% 等數字未寫，相符。"
  },
  {
   "id": "ltwm-04611",
@@ -172,7 +172,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "英國西米德蘭茲郡，推出行車安全電台廣告：駕駛開車時接起電話，打來的是死神，預告他因講電話而發生的車禍",
+  "idea_one_liner": "英國 West Midlands 行車安全計畫的電台廣告：駕駛開車時接起電話，打來的是死神，預告他講電話會出的車禍",
   "brand_display": "西米德蘭茲傷亡減少計畫",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Radio類銅獅 Radio Bronze Lion｜代理商：GLOBAL IDEAS, Birmingham\n\n【背景】West Midlands Casualty Reduction Scheme（西米德蘭茲傷亡減少計畫）要讓開車的人少在車上用手機。他們想教育駕駛，讓大家看見這個習慣的後果與危險，進而改變對這個「難解的社會問題」的態度。\n\n【洞察與策略】計畫只用電台一個媒體：西米德蘭茲是地區性的目標範圍，而電台能在駕駛開車時抵達他們。廣告對象是 25 到 44 歲、男女都包含的成年人，全年播出。\n\n【點子】讓「死神」打電話給正在開車的人。\n\n【執行】每支廣告的標題都是「Death Calling」（死神來電），內容很不留情面：一位駕駛在開車時接了電話，打來的人是擬人化的死神（death），他預告了駕駛因為講電話，很快就會出的一場車禍。廣告在 Heart FM 與 Galaxy FM 播出。製作代理商是 Global Ideas（伯明罕）。\n\n資料來源：\nhttps://www.getmemedia.com/ideas/case-study-west-midlands-casualty-reduction-scheme/radio-advertising-bureau.html\nhttps://www.lovethework.com/en/work/entries/death-calling-279833",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio類, Radio, 銅獅, Bronze Lion, 公共衛生與安全, Public Health & Safety, 公共宣導, Public Awareness Messages, 電台廣告, 廣播, 廣播廣告, Radio Ad, Audio, 西米德蘭茲, West Midlands, West Midlands Casualty Reduction Scheme, 傷亡減少計畫, GLOBAL IDEAS, Global Ideas Birmingham, Global, 伯明罕, Birmingham, 英國, United Kingdom, UK, 行車安全, 道路安全, 開車講手機, 酒駕之外, 手機, 分心駕駛, Mobile Phone, 駕駛, 死神, Grim Reaper, Death, 電話, 來電, 車禍, 預告, Heart FM, Galaxy FM",
@@ -186,7 +186,8 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": true,
-  "note": "缺：廣告逐字內容與對話細節。音檔可能在 in 檔連結 https://adsspot.me/media/radio/west-midlands-casualty-reduction-scheme-death-calling-39857a3e9abb （被 Cloudflare 擋，雲端打不開，本機再試）。讀稿主要依 Radiocentre 案例說明（getmemedia 轉載頁）；官方 LTW 卡片沒有說明文字。該案例說明把創作歸在 Heart／Galaxy，AdsSpot 與官方得獎名單寫 Global Ideas Birmingham，兩者沒有對起來，讀稿只在【執行】依官方名單寫製作代理商。案例說明印有收聽人數、回想率、態度數字等成效，全部未寫。圖：找不到可用的圖（只有 getmemedia 一張 240×160 的駕駛側臉照，太小也不是作品畫面），image_url 留空。已搜爭議：搜「West Midlands Casualty Reduction Scheme Death Calling radio ad complaint ASA banned controversy」，沒有這支作品的相關結果。"
+  "note": "缺：廣告逐字內容與對話細節。音檔可能在 in 檔連結 https://adsspot.me/media/radio/west-midlands-casualty-reduction-scheme-death-calling-39857a3e9abb （被 Cloudflare 擋，雲端打不開，本機再試）。讀稿主要依 Radiocentre 案例說明（getmemedia 轉載頁）；官方 LTW 卡片沒有說明文字。該案例說明把創作歸在 Heart／Galaxy，AdsSpot 與官方得獎名單寫 Global Ideas Birmingham，兩者沒有對起來，讀稿只在【執行】依官方名單寫製作代理商。案例說明印有收聽人數、回想率、態度數字等成效，全部未寫。圖：找不到可用的圖（只有 getmemedia 一張 240×160 的駕駛側臉照，太小也不是作品畫面），image_url 留空。已搜爭議：搜「West Midlands Casualty Reduction Scheme Death Calling radio ad complaint ASA banned controversy」，沒有這支作品的相關結果。 2026-12-04 Opus 驗：一句話原句缺主詞（「英國西米德蘭茲郡，推出…」），已補上「行車安全計畫」。",
+  "idea_one_liner_r0": "英國西米德蘭茲郡，推出行車安全電台廣告：駕駛開車時接起電話，打來的是死神，預告他因講電話而發生的車禍"
  },
  {
   "id": "ltwm-04607",
@@ -211,21 +212,21 @@
   "awards_unverified": [],
   "idea_one_liner": "墨西哥廣告公司 Grupo W 替自家創意學校做招生動畫網站，黑底手繪怪物，邀 18 到 24 歲的人報名",
   "brand_display": "Digital Invaders 數位創意學校",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：GRUPO W, Saltillo\n\n【背景】Digital Invaders 是墨西哥廣告公司 Grupo W 在薩爾蒂略（Saltillo）開辦的創意學校。依 One Show 的報名資料，學校在 2009 年底開課，第一屆有 14 位學員，他們放下原本的生活，參加為期三個月的訓練，希望之後被 Grupo W 錄用。Merca2.0 在開課前的報導則寫：第一門課叫 Webscout，因為是實驗性質所以免費，內容包含動畫、網頁藝術指導與程式三個主要科目；該篇預計名額為 11 人，與 One Show 的 14 人不一致，本稿以 One Show 為準。\n\n【點子】學校的網站就是招生的地方：告訴來訪者怎麼加入，歡迎全世界 18 到 24 歲的人申請。\n\n【執行】作品是一個以動畫為主的網站（The Next Web 說它是一個 Flash 網站，也是 Grupo W 事後得獎最多的一件作品）。我們取得的唯一畫面是官方卡片上的 480×360 縮圖：黑色背景上有手繪的線條怪物與小角色、有一個畫著黑白條紋長尾的大怪獸，左側對話框寫著「Digital Invaders」，下方的文字大意是，這是一所數位創意學校，受 Grupo W 的人才與努力啟發，老師是代理商各部門現役的專業人員，另外也請不同領域的知名講師開課。動畫實際怎麼動、有什麼互動，目前沒有可打開的來源，本稿不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/digital-invaders-276992\nhttps://www.oneclub.org/awards/theoneshow/-award/12574/digital-invaders/\nhttps://www.merca20.com/?p=21080\nhttp://thenextweb.com/news/how-mexican-web-design-got-on-the-map",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：GRUPO W, Saltillo\n\n【背景】Digital Invaders 是墨西哥廣告公司 Grupo W 在薩爾蒂略（Saltillo）開辦的創意學校。依 One Show 的報名資料，學校在 2009 年底開課，第一屆有 14 位學員，他們放下原本的生活，參加為期三個月的訓練，希望之後被 Grupo W 錄用。Merca2.0 在開課前的報導則寫：第一門課叫 Webscout，因為是實驗性質所以免費，內容包含動畫、網頁藝術指導與程式三個主要科目；該篇預計名額為 11 人，與 One Show 的 14 人不一致，本稿以 One Show 為準。\n\n【點子】學校的網站就是招生的地方：告訴來訪者怎麼加入，歡迎全世界 18 到 24 歲的人申請。\n\n【執行】作品是一個以動畫為主的網站（The Next Web 說它是一個 Flash 網站）。我們取得的唯一畫面是官方卡片上的 480×360 縮圖：黑色背景上有手繪的線條怪物與小角色、有一個畫著黑白條紋長尾的大怪獸，左側對話框寫著「Digital Invaders」，下方的文字大意是，這是一所數位創意學校，受 Grupo W 的人才與努力啟發，老師是代理商各部門現役的專業人員，另外也請不同領域的知名講師開課。動畫實際怎麼動、有什麼互動，目前沒有可打開的來源，本稿不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/digital-invaders-276992\nhttps://www.oneclub.org/awards/theoneshow/-award/12574/digital-invaders/\nhttps://www.merca20.com/?p=21080\nhttps://thenextweb.com/news/how-mexican-web-design-got-on-the-map",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銅獅, Bronze Lion, 動畫, Animation, 網站, Website, 互動網頁, Flash, 招生, 招募, 學校, 創意學校, School, Digital Invaders, Digital+, GRUPO W, Grupo W Saltillo, 墨西哥, Mexico, 薩爾蒂略, Saltillo, 廣告公司, 人才招募, 學員, 手繪, 插畫, 怪物, 外星人, 黑色背景, 線條, 動畫網站",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/digital-invaders-276992",
    "https://www.oneclub.org/awards/theoneshow/-award/12574/digital-invaders/",
    "https://www.merca20.com/?p=21080",
-   "http://thenextweb.com/news/how-mexican-web-design-got-on-the-map"
+   "https://thenextweb.com/news/how-mexican-web-design-got-on-the-map"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2010/cyber/high/01706.jpg",
   "image_shows": "官方卡片縮圖（480×360）：黑底網站畫面，手繪線條的怪物與小角色，左側對話框寫 Digital Invaders，下方英文介紹學校",
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "缺：動畫內容與互動方式。作品網站 grupowprojects.com/digitalinvaders 回 503、Behance 被擋 403，無法打開；官方 LTW 與 One Show 頁面都沒有作品說明。圖：官方縮圖只有 480×360（體檢標「太小」），但它是唯一確定是這件作品畫面的圖，暫用，建議本機再找較大的網站截圖。The Next Web 那張大圖是學校教室牆面塗鴉、不是作品畫面，未用。One Show 與 Merca2.0 的學員人數（14／11）不同，讀稿已說明。已搜爭議：搜「Digital Invaders Grupo W Cannes Lions controversy fake plagiarism withdrawn」，沒有這支作品的爭議（搜到的是 2025 年別家 DM9 的撤獎，無關）。"
+  "note": "缺：動畫內容與互動方式。作品網站 grupowprojects.com/digitalinvaders 回 503、Behance 被擋 403，無法打開；官方 LTW 與 One Show 頁面都沒有作品說明。圖：官方縮圖只有 480×360（體檢標「太小」），但它是唯一確定是這件作品畫面的圖，暫用，建議本機再找較大的網站截圖。The Next Web 那張大圖是學校教室牆面塗鴉、不是作品畫面，未用。One Show 與 Merca2.0 的學員人數（14／11）不同，讀稿已說明。已搜爭議：搜「Digital Invaders Grupo W Cannes Lions controversy fake plagiarism withdrawn」，沒有這支作品的爭議（搜到的是 2025 年別家 DM9 的撤獎，無關）。 2026-12-04 Opus 驗：The Next Web 網址改 https 後可打開（200），已核對文中「Flash 網站」「學校 2009 年第一屆」「三個月」與讀稿相符；刪去「Grupo W 事後得獎最多的一件作品」（屬其他獎項／成效）。學員人數為開課前背景，保留。"
  },
  {
   "id": "ltwm-04606",
@@ -263,7 +264,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品頁無說明文字，依官方案例板與 WARC 摘要整理。WARC 摘要寫了瓶數（500 支）、八個櫃台，案例板只寫「許多發放處」，兩者不衝突但只有 WARC 有數字，已在讀稿標明來源。WARC 與案例板都印有瓶子回收率、媒體價值等成效，全部未寫。案例板沒說瓶子丟在哪些地點，讀稿只寫「分散在市區」。「Trojan」（特洛伊木馬）是作品名的由來，來源沒有解釋，讀稿只當標籤寫進 tags、沒有另外說明。已搜爭議：搜「Frankfurter Tafel Trojan Bottles Tafelwasser Leo Burnett controversy fake」，沒有這支作品的爭議。"
+  "note": "官方作品頁無說明文字，依官方案例板與 WARC 摘要整理。WARC 摘要寫了瓶數（500 支）、八個櫃台，案例板只寫「許多發放處」，兩者不衝突但只有 WARC 有數字，已在讀稿標明來源。WARC 與案例板都印有瓶子回收率、媒體價值等成效，全部未寫。案例板沒說瓶子丟在哪些地點，讀稿只寫「分散在市區」。「Trojan」（特洛伊木馬）是作品名的由來，來源沒有解釋，讀稿只當標籤寫進 tags、沒有另外說明。已搜爭議：搜「Frankfurter Tafel Trojan Bottles Tafelwasser Leo Burnett controversy fake」，沒有這支作品的爭議。 2026-12-04 Opus 驗：案例板已核對（50 萬人、Tafelwasser 雙關、回收符號＝刀叉湯匙），讀稿相符。"
  },
  {
   "id": "ltwm-04608",
@@ -363,7 +364,7 @@
   "awards_unverified": [],
   "idea_one_liner": "紐約牛排館 Maloney & Porcelli 做了報帳網站，輸入餐費，就產生總額相同、寫著辦公用品等雜項的收據",
   "brand_display": "Maloney & Porcelli 牛排館",
-  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：WALRUS, New York\n\n【背景】2009 年金融風暴後，在公司帳上吃一頓貴的餐變成大家避諱的事。代理商 Walrus 替紐約中城的牛排館 Maloney & Porcelli 要做兩件事：增加餐廳的客人，並引起大家對企業縮減開銷這件事的注意。\n\n【點子】既然客人怕報帳被看到吃了這麼貴的一餐，那就替他們把這頓飯「變成」合理的商務支出。\n\n【執行】網站 expenseasteak.com 是一個報帳收據產生器：\n1. 輸入任意金額，按下「Expense It!」。\n2. 下載一份 PDF。\n3. PDF 裡是一疊來自「Office Supply Hut」（辦公用品店）、「The Panini Experience」這類店家的收據，內容像是計程車、三明治午餐、辦公用品與商業書籍，總額永遠等於你輸入的金額。完成頁寫著：收據已準備好可以下載列印，訂在你下一份報帳單上就萬事大吉。\n另外，Walrus 還印了「偽裝外帶袋」，讓客人把吃剩的肋眼牛排用別家連鎖店的紙袋帶回辦公室，不會被看出來。創意總監是 Deacon Webster，美術指導與文案是 Mary O'Keefe，程式是 Tim Erfle。\n\n【爭議】這個工具被批評可能被拿來做假帳。Walrus 自家頁面轉述，AdAge 的 Bob Garfield 稱讚這個點子，也指出有些收據大概被拿去詐領，但他把責任算在使用者而不是工具。偽裝外帶袋也惹過麻煩：依 Walrus 自家頁面，Olive Garden 與 Chipotle 的外帶袋圖案，在這兩家連鎖店寄來停止侵權信函後就不用了。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/expense-a-steak-278685\nhttps://www.adsoftheworld.com/campaigns/expense-report-generator\nhttps://walrusnyc.com/news/expense-a-steak-takes-the-recession-out-of-lunchtime/\nhttps://www.oneclub.org/awards/theoneshow/-award/12260/expense-a-steak/\nhttp://www.mary-okeefe.com/expense-a-steak",
+  "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：WALRUS, New York\n\n【背景】2009 年金融風暴後，在公司帳上吃一頓貴的餐變成大家避諱的事。代理商 Walrus 替紐約中城的牛排館 Maloney & Porcelli 要做兩件事：增加餐廳的客人，並引起大家對企業縮減開銷這件事的注意。\n\n【點子】既然客人怕報帳被看到吃了這麼貴的一餐，那就替他們把這頓飯「變成」合理的商務支出。\n\n【執行】網站 expenseasteak.com 是一個報帳收據產生器：\n1. 輸入任意金額，按下「Expense It!」。\n2. 下載一份 PDF。\n3. PDF 裡是一疊來自「Office Supply Hut」（辦公用品店）、「The Panini Experience」這類店家的收據，內容像是計程車、三明治午餐、辦公用品與商業書籍，總額永遠等於你輸入的金額。完成頁寫著：收據已準備好可以下載列印，訂在你下一份報帳單上就萬事大吉。\n另外，Walrus 還印了「偽裝外帶袋」，讓客人把吃剩的肋眼牛排用別家連鎖店的紙袋帶回辦公室，不會被看出來。創意總監是 Deacon Webster，美術指導與文案是 Mary O'Keefe，程式是 Tim Erfle。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/expense-a-steak-278685\nhttps://www.adsoftheworld.com/campaigns/expense-report-generator\nhttps://walrusnyc.com/news/expense-a-steak-takes-the-recession-out-of-lunchtime/\nhttps://www.oneclub.org/awards/theoneshow/-award/12260/expense-a-steak/\nhttp://www.mary-okeefe.com/expense-a-steak",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銅獅, Bronze Lion, 零售與電子商務含餐廳, Retail & E-Commerce, 餐廳, Restaurants, Maloney & Porcelli, 牛排館, 牛排, Steakhouse, WALRUS, Walrus New York, 紐約, New York, 美國, United States, 中城, Midtown, 金融風暴, 經濟衰退, Recession, 報帳, 公司帳, 商務餐, Expense Report, 收據, Receipt, 假收據, 收據產生器, Generator, 網站, 互動網頁, 微型網站, Microsite, PDF, 偽裝外帶袋, Doggy Bag, 外帶袋, 幽默, 諷刺, 反差, 辦公用品",
   "category": "行銷案例",
   "references": [
@@ -378,6 +379,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片只有 480×360 縮圖（體檢標太小，未用），官方 Vimeo、expenseasteak.com、Consumerist、MarketingProfs 皆打不開或被擋。圖改用創意人作品集的網站完成頁（squarespace 圖床，非官方案例板，是設計稿式的畫面），建議本機如能取得官方案例板再換。【爭議】依 Walrus 自家頁面與搜尋結果（Consumerist 標題稱「makes fraud easy」，該頁 410 無法打開，未寫入）。已搜爭議：搜「Expense-A-Steak receipts steakhouse cease and desist」等，主要爭議是工具可能被拿去做假帳與外帶袋商標停止侵權信；屬被指可能讓人造假的爭議，按規則照收、加【爭議】。成效數字（下載次數、客流）未寫。"
+  "note": "官方卡片只有 480×360 縮圖（體檢標太小，未用），官方 Vimeo、expenseasteak.com、Consumerist、MarketingProfs 皆打不開或被擋。圖改用創意人作品集的網站完成頁（squarespace 圖床，非官方案例板，是設計稿式的畫面），建議本機如能取得官方案例板再換。【爭議】依 Walrus 自家頁面與搜尋結果（Consumerist 標題稱「makes fraud easy」，該頁 410 無法打開，未寫入）。已搜爭議：搜「Expense-A-Steak receipts steakhouse cease and desist」等，主要爭議是工具可能被拿去做假帳與外帶袋商標停止侵權信；屬被指可能讓人造假的爭議，按規則照收、加【爭議】。成效數字（下載次數、客流）未寫。 2026-12-04 Opus 驗：拿掉讀稿【爭議】段：「工具可能被拿去做假帳」是對點子的評論（Bob Garfield 也是稱讚中帶一句提醒），外帶袋收到連鎖店停止侵權信屬商標問題，都不是規則列的造假、灌水、抄襲、撤獎，依規則只記在 note。原段落存於 tmp_verify_b046/before_b046_out.json。此判斷已回報主對話，若要保留可還原。"
  }
 ]

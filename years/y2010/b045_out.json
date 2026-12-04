@@ -60,7 +60,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 EPA 藝術設計學院的平面海報：板子上排滿釘子，用藍筆在釘子旁畫小塗鴉，把釘子變成蝴蝶身體、燈泡、紅綠燈柱",
+  "idea_one_liner": "巴西 EPA 藝術設計學院的海報排滿釘子，前二十幾顆用藍筆塗鴉變成蝴蝶、燈泡、紅綠燈，其餘留白，問你的創意能走多遠",
   "brand_display": "EPA 藝術設計學院",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜Press類銅獅 Press Bronze Lion｜代理商：ALMAPBBDO, São Paulo\n\n【背景】EPA（Panamericana School of Art and Design）是巴西聖保羅的藝術設計學校。這組平面廣告由 AlmapBBDO 製作，官方報名的作品名有 DOGS、RED DOTS、NAILS 三支。\n\n【點子】海報問的是學校的標語「HOW FAR DOES YOUR CREATIVITY GO?」（你的創意能走多遠？）。畫面把一顆最普通的釘子當成起點：只要加上一點想像，釘子就不再只是釘子。\n\n【執行】這次取得的官方案例板上，看得到的是釘子那一張：白底上整齊排著一排排釘進小木片的釘子，只有前面的二十幾顆旁邊畫著藍色原子筆風格的小塗鴉，其餘幾十顆保持空白，像是留給觀者去想。塗鴉把釘子當成畫面的一部分：釘子成了蝴蝶的身體、綠葉花朵的莖、紅綠燈的燈柱、飛機的機身、麥克風的支架，也有被鎚子敲下、被腳踩到、被高爾夫球桿揮到的釘子。中間一塊黑底白字寫著「HOW FAR DOES YOUR CREATIVITY GO?」，右下角是 EPA 的 logo 與「SCHOOL OF ART AND DESIGN」。DOGS 與 RED DOTS 兩支作品的畫面，這次沒有取得，讀稿未寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/nails-284584\nhttps://www.adsoftheworld.com/campaigns/how-far-does-your-creativity-go\nhttps://www.oneclub.org/awards/theoneshow/-award/12905/how-far-does-your-creativity-goa/",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面類, 銅獅, Bronze Lion, EPA, Panamericana School of Art and Design, 藝術設計學院, 藝術學校, ALMAPBBDO, AlmapBBDO, BBDO, 教育, 學校, 平面廣告, 海報, Poster, 釘子, Nail, 塗鴉, Doodle, 手繪, 原子筆, 想像力, 創意, Creativity, 視覺雙關, Visual Pun, 極簡, 留白, 蝴蝶, 燈泡, 紅綠燈, 巴西, Brazil, 聖保羅, São Paulo, 木板",
@@ -75,9 +75,10 @@
   "image_url": "https://portal-assets.imgix.net/archive/2010/stitched/6822808503cf28baf450b981beab7dd1.jpg",
   "image_shows": "案例圖板：白底上整排釘在小木片的釘子，前二十多顆旁畫有藍筆塗鴉（蝴蝶、燈泡、紅綠燈、飛機等），其餘空白，中間黑底白字標語，右下角 EPA logo",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方案例板只顯示釘子（NAILS）那一張；DOGS、RED DOTS 兩支沒有找到畫面或說明，讀稿未寫，驗收時請決定是否另補。官方文字說明都沒有找到，內容依作品圖畫面解讀，無文字說明；一句話中的塗鴉對象（蝴蝶身體、燈泡、紅綠燈柱）是看圖判斷。Clio 頁面（in 檔 links）已 404。已搜爭議：搜「EPA Panamericana School of Art and Design AlmapBBDO controversy plagiarism」，沒有這組作品的爭議（只出現 AlmapBBDO 拜耳作品撤出的舊事，與本作無關，不算）。"
+  "note": "官方案例板只顯示釘子（NAILS）那一張；DOGS、RED DOTS 兩支沒有找到畫面或說明，讀稿未寫，驗收時請決定是否另補。官方文字說明都沒有找到，內容依作品圖畫面解讀，無文字說明；一句話中的塗鴉對象（蝴蝶身體、燈泡、紅綠燈柱）是看圖判斷。Clio 頁面（in 檔 links）已 404。已搜爭議：搜「EPA Panamericana School of Art and Design AlmapBBDO controversy plagiarism」，沒有這組作品的爭議（只出現 AlmapBBDO 拜耳作品撤出的舊事，與本作無關，不算）。 2026-12-04 Opus 驗：打開案例板確認：塗鴉加在釘子上、後面大片釘子留白，巧思看得出來，拿掉 uncertain；一句話補上「留白」這個關鍵。DOGS、RED DOTS 兩支仍沒有畫面，讀稿已註明。",
+  "idea_one_liner_r0": "巴西 EPA 藝術設計學院的平面海報：板子上排滿釘子，用藍筆在釘子旁畫小塗鴉，把釘子變成蝴蝶身體、燈泡、紅綠燈柱"
  },
  {
   "id": "ltwm-04602",
@@ -101,7 +102,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "紐西蘭電視台 TVNZ 為二戰影集《太平洋戰爭》，把真實的陣亡軍人家書寄到民眾家、貼成街頭牆，首播前夜還在海灣上空重演空戰",
+  "idea_one_liner": "紐西蘭電視台 TVNZ 為二戰影集《太平洋戰爭》，把陸戰隊員的真實家書寄到民眾家、貼成街頭信牆，首播前夜再在海灣上空重演空戰",
   "brand_display": "TVNZ 紐西蘭電視台",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜媒體類銅獅 Media Bronze Lion｜代理商：COLENSO BBDO, Auckland\n\n【背景】TVNZ 旗下的 ONE 頻道要播出史匹柏製作的二戰影集《太平洋戰爭》（The Pacific），目標是借這部戲吸引更年輕的觀眾，建立對 ONE 頻道的偏好。影集講的是在太平洋戰場上打仗的美軍士兵。\n\n【點子】與其用預告片講戰爭，不如讓紐西蘭人讀到當年士兵自己寫的字。活動主軸是「百萬個真實故事，一位史詩級說書人」：影集是說書人，故事來自真實的書信。\n\n【執行】Colenso BBDO 找來真實的二戰書信。第一步，先把一封海軍陸戰隊員寫的信寄給紐西蘭人，信裡是前線的生活與思念，沒有任何廣告字眼。接著這封信與其他類似的信，被放進公車候車亭，也貼成一面約 20 公尺長的街頭信件牆，牆上的標題寫著「這些是二戰太平洋戰場士兵的真實信件」與影集播出時間，路人可以把信帶走。整個活動在首播前夕收尾：在奧克蘭海灣外的天空，用煙火特效、兩架日本軍機和一架紐西蘭的 Kittyhawk 戰鬥機，重演一場空中纏鬥，岸邊聚集了圍觀的人群，另有拖著「THE PACIFIC MON 8.30」布條的飛機飛過。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/real-stories-272870\nhttps://directnewideas.com/magazine/colenso_bbdo_the_pacific_tvnz/?id=198\nhttps://www.adsoftheworld.com/campaigns/tvnz-the-pacific-real-stories-dog-fight",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 整合式媒體運用, Best Use of Integrated Media, 銅獅, Bronze Lion, TVNZ, ONE, 紐西蘭電視台, COLENSO BBDO, Colenso BBDO, BBDO, 電視影集, 影集宣傳, The Pacific, 太平洋戰爭, 史匹柏, Spielberg, 二戰, 戰爭, 信件, 家書, 書信, 直郵, Direct Mail, 公車候車亭, 戶外廣告, 信件牆, 牆面, 街頭, 特技, Stunt, 空中纏鬥, 戰鬥機, 飛機, 拖曳布條, 煙火, 特效, 活動, 整合行銷, 真實故事, 紐西蘭, New Zealand, 奧克蘭, Auckland, 情感",
@@ -116,7 +117,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例板文字、Direct New Ideas、Ads of the World 整理。信的來源各說法不同（案例板說是海軍陸戰隊員的信，Direct New Ideas 說是從二戰士兵信件取得），讀稿以案例板為主。成效數字（收視比例、觀看人數）與其他獎項未寫入。空戰地點與日期：案例板寫「首播前夕」，Direct New Ideas 寫奧克蘭外海，不同來源日期不一致，未寫日期。官方得獎類別為媒體類銅獅（lovethework 頁面標示 Best Integrated Campaign，in 檔為 Best Use of Integrated Media，以 in 檔為準）。已搜爭議：搜「TVNZ The Pacific Colenso BBDO Real Stories controversy complaint」，沒有找到這個活動的爭議。"
+  "note": "官方全文需登入，內容依官方案例板文字、Direct New Ideas、Ads of the World 整理。信的來源各說法不同（案例板說是海軍陸戰隊員的信，Direct New Ideas 說是從二戰士兵信件取得），讀稿以案例板為主。成效數字（收視比例、觀看人數）與其他獎項未寫入。空戰地點與日期：案例板寫「首播前夕」，Direct New Ideas 寫奧克蘭外海，不同來源日期不一致，未寫日期。官方得獎類別為媒體類銅獅（lovethework 頁面標示 Best Integrated Campaign，in 檔為 Best Use of Integrated Media，以 in 檔為準）。已搜爭議：搜「TVNZ The Pacific Colenso BBDO Real Stories controversy complaint」，沒有找到這個活動的爭議。 2026-12-04 Opus 驗：一句話原寫「陣亡軍人家書」，案例板只說是海軍陸戰隊員寫的信，沒說陣亡，已改。案例板文字已核對（陸戰隊員的信、候車亭、20 公尺信牆、兩架日本軍機與 Kittyhawk、首播前夕），相符。",
+  "idea_one_liner_r0": "紐西蘭電視台 TVNZ 為二戰影集《太平洋戰爭》，把真實的陣亡軍人家書寄到民眾家、貼成街頭牆，首播前夜還在海灣上空重演空戰"
  },
  {
   "id": "ltwm-04603",
@@ -294,7 +296,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西遊民收容計畫 IHDI 寄信給鄰近店家，附上修圖後的店面：門口堆滿紙箱、睡著遊民，寫著「沒有收容所就會這樣」",
+  "idea_one_liner": "巴西遊民收容計畫 IHDI 寄給附近店家，一張修過的自家店面照：門口堆滿紙箱、睡著遊民，問「你想過店面會變這樣嗎？」",
   "brand_display": "IHDI 遊民收容計畫",
   "full_text": "【得獎】2010 坎城獅子獎（Cannes Lions 2010）｜直效類銅獅 Direct Bronze Lion｜代理商：Sun/MRM WORLDWIDE, São Paulo\n\n【背景】IHDI 是巴西聖保羅的非營利組織，營運「Welfare Station Lodging」計畫，收容、照顧並協助街頭遊民重新融入社會。案例板上的任務是替這個計畫募款。\n\n【洞察】計畫位在聖保羅的老社區 Ipiranga，附近有很多商家。案例板寫，計畫等於替這一區吸收了來求助的遊民，也讓社區更適合居住、吸引更多顧客，但商家不一定看到這件事。\n\n【點子】讓店家親眼「看見」沒有收容計畫的店門口。案例板的主標語是「Can you imagine a city without solidarity?」（你能想像一座沒有團結互助的城市嗎？）。\n\n【執行】團隊寄給每位店主一封信，信裡附一張他自己店面的照片，但是經過修圖：實際的店門口，被加上一堆紙箱雜物的手推車與一位睡在地上的遊民，旁邊立著紙板，寫著「Have you ever thought your storefront could look like this?」（你想過你的店面會變成這樣嗎？）。每組圖片旁邊都並排放著真實的店面照，註明「actual storefront」，修圖那張則標註「if the NGO has never existed」（如果這個非營利組織從來不存在）。案例板另寫，這封信是要讓店主思考，沒有這個收容計畫，周遭會是什麼樣子，並邀請他們一起支持計畫。案例板上放大的店面有 TESS、urbanabr、Kid's Time 等招牌。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/invasion-275544\nhttps://www.lovethework.com/work-awards/campaigns/homeless-lodge-266026",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2010, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 直效類, Direct, 直效行銷運用, Use of Direct Marketing, 銅獅, Bronze Lion, IHDI, IHDI Estação Bem-Estar, Estacao Bem-Estar, Sun/MRM Worldwide, SUN/MRM, MRM, 非營利, NGO, 公益, 遊民, Homeless, 收容所, 募款, Fundraising, 直郵, Direct Mail, 信件, 店面, 店家, 修圖, 合成照片, 假設情境, What if, 同理心, 社區, 巴西, Brazil, 聖保羅, São Paulo, Ipiranga, 紙箱, 手推車, 對比, 並排對照",
@@ -308,7 +310,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "讀稿依官方案例板圖上文字整理；在網路上找不到其他文字報導（adsspot 擋爬蟲、搜尋沒有結果），所以資料來源只列實際打開過的 lovethework 條目頁與 Cannes 的 Homeless Lodge 活動頁（2009 年同機構另一件作品的頁面，只有標題，未用於內容，只作來源佐證）。案例板另印有捐款人數、金額等成效，未寫入。已搜爭議：搜「IHDI Invasion Sun MRM homeless storefront photos campaign controversy fake」，沒有找到爭議。"
+  "note": "讀稿依官方案例板圖上文字整理；在網路上找不到其他文字報導（adsspot 擋爬蟲、搜尋沒有結果），所以資料來源只列實際打開過的 lovethework 條目頁與 Cannes 的 Homeless Lodge 活動頁（2009 年同機構另一件作品的頁面，只有標題，未用於內容，只作來源佐證）。案例板另印有捐款人數、金額等成效，未寫入。已搜爭議：搜「IHDI Invasion Sun MRM homeless storefront photos campaign controversy fake」，沒有找到爭議。 2026-12-04 Opus 驗：一句話原把紙板字句寫成「沒有收容所就會這樣」，與圖上「Have you ever thought your storefront could look like this?」不符，已改。案例板文字已核對，讀稿相符。",
+  "idea_one_liner_r0": "巴西遊民收容計畫 IHDI 寄信給鄰近店家，附上修圖後的店面：門口堆滿紙箱、睡著遊民，寫著「沒有收容所就會這樣」"
  },
  {
   "id": "ltwm-04605",
