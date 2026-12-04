@@ -139,3 +139,10 @@
 - 圖：沒圖 LONG LIVE LIFE（Apotek Hjärtat）、C'MON、CALM；480×360 偏小 GOLDEN GRANT、REFRESH、EMBRACE LIFE；看不出點子（影片單格）CHINCHILLI DAY、BULL、HAIR CONDITIONING、T-MO-T、BE STILL。待本機補。
 - 參考：b049 HOUSE OF BARBIE 官方代理商 The Brand Union，外部來源只提 BIG／Slade，【得獎】行照官方；b049 CLOWN 2009 年 6 月播出、屬 2010 參賽期，不算年份衝突；b050 CHINCHILLI DAY 驗收員確認 LA REVOLUTION 即稿中那支，已拿掉 uncertain；b051 BE STILL 把誤寫的半島電視台改回阿拉伯衛視；b049 Ally、Pepsi Refresh 只有一般評論／規則爭議，記 note。
 - 重複 0、【爭議】0、撤獎 0、違規 0（b051 寫手沒逐件重讀讀稿，驗收員已全掃並改 5 件）。
+
+## 2026-12-05 雲端週六加跑：b052–b053
+- 仍 uncertain（廣播缺音檔，needs_audio，建議本機用 whisper 轉寫）：b052 OVERPROMISING GUY（音檔在 adsspot，被擋；沒圖）。
+- 仍 uncertain（缺內容，建議本機看片補寫）：b052 FAKE 缺劇情（官方品牌 Barclays Global Investors，Vizworld 寫 Barclays 投資銀行，待看片確認）；b053 ltwm-04704 DOG 缺影片說明（Vimeo 署名 Studio Vas、官方代理商 CRAVEROLANIS，不確定 Vimeo 那支是得獎支）；b053 ltwm-04702 PALACE OF LIGHT 缺劇情與網路短劇內容（官方代理商 Ogilvy NY，Piro 作品頁寫 Tim Piper 構思執導）。
+- 圖：POLAR BEAR、FAKE 官方圖看不出點子（POLAR BEAR YouTube 縮圖 404）；O2 BE THE DIFFERENCE、PALACE OF LIGHT 只有 480×360；OVERPROMISING GUY 沒圖。待本機補。
+- 參考：b052 LOTTERY OF LIFE 驗收員補到 Rädda Barnen 2010-03-22 新聞稿，拿掉 uncertain，並移除 Ads of the World 同名看板（別件）網址；b052 POLAR BEAR 修正引言出處與 Robert Saville 頭銜；b053 INVISIBLE 改正「海報撕破」為「假人移走」；b053 CAMOUFLAGE 的 adsoftheworld 頁標 2012 年 4 月發表，與 2010 得獎年份不符，讀稿沒寫日期；lovethework 新版分類與官方原報名不同（O2、Book、Back Home），照 in 檔。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
