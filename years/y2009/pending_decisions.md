@@ -69,3 +69,12 @@
 - 參考：b010 Virtual Tap 官方代理商 FAMOUS Brussels（in 檔 GREY 有誤）；b008 03721 官方 HAPPINESS Brussels（in 檔 FCB）、03715 官方 BBH London（in 檔 ZenithOptimedia）；b011 03739 官方作品名 BE THE NEWS（in 檔 ESCAPE THE PATTERN）。
 - 違規：b011 寫手自報「已搜爭議」用合併搜尋式、沒逐件單獨搜；驗收員已逐件補搜，都沒爭議。
 - 重複 0、【爭議】0、撤獎 0。
+
+## 2026-12-05 雲端週六加跑：b004–b007
+- 重複候選（驗收員建議，沒改 decision）：b005 ltwm-03696 VOTE EARTH MONUMENTS 與 03703 EARTH HOUR 同一場 WWF Vote Earth，建議留 03703、03696 的獎併入；b006 ltwm-04103 Education 與 03699 Break the Cycle 是 Barnardo's／BBH 同一波互動網路廣告，建議留 03699、04103 的 Cyber 銅獅併入；b007 ltwm-03760 CRASH TEST PANDA（影片金獅）與 03704 Fiat（戶外金獅）是同一組系列，驗收員傾向留 03704。
+- in 檔問題：b005 ltwm-03691 的 title 混入「ROUTINE SUCKS – TERRA (DDB SÃO PAULO)」，實際寫的是官方 Lexus REINVENTING THE MAGAZINE（Team One），out 檔 title 沿用 in 檔，請本機修。
+- 仍 uncertain：b005 03690 WWF 井字遊戲（缺 Earth、Tree 和文具版畫面）、04124 Harvey Nichols（缺文字說明）；b007 03760（缺劇情）、03710 ORIENTALS（沒有可打開的文字來源）、03867 1 SECOND SUPERBOWL AD（缺五支片內容、沒圖）。
+- 圖：03699、03867 沒圖；04028 UNIQLO、03706 HOTEL 626、03918、04103 只有 480×360；b004 03750 Pure Waters 看不出點子。待本機補。03918 masalcedo 作品頁目前連不上（寫手寫稿時有開過，先保留）。
+- 參考：b006 03918 SNAKE 的 2010 年卡片是隔年另報、沒得獎；b007 HOTEL 626 有 FTC 申訴等一般批評，不加【爭議】；b004 03772 GUINNESS RALLY 即 Proposition 3-17 造勢活動；b006 03700 Gucci 官方代理商 REM（in 檔 Filmmaster）。
+- 違規：b007 寫手自承寫完沒逐件重讀，驗收員已 10 件全讀、改 2 件一句話。
+- 重複候選 3 組、【爭議】0、撤獎 0。

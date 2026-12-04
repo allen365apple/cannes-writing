@@ -36,7 +36,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 Ads of the World（品牌、日期、標題）、官方卡片、ISO50 部落格與作品圖整理。圖上的圖案是依畫面描述，無文字說明，「示範圓圈能變出多少東西」是依畫面解讀。官方報名三件（OO、X、T）只看到圓圈版畫面，X、T 版沒看到。已搜爭議：搜「EPA Panamericana Circles (OO) ALMAPBBDO controversy」，沒有找到相關資料，未發現造假、抄襲或撤獎。"
+  "note": "官方全文需登入，內容依 Ads of the World（品牌、日期、標題）、官方卡片、ISO50 部落格與作品圖整理。圖上的圖案是依畫面描述，無文字說明，「示範圓圈能變出多少東西」是依畫面解讀。官方報名三件（OO、X、T）只看到圓圈版畫面，X、T 版沒看到。已搜爭議：搜「EPA Panamericana Circles (OO) ALMAPBBDO controversy」，沒有找到相關資料，未發現造假、抄襲或撤獎。 2026-12-04 Opus 驗：圖打開確認是圓圈版（成對圓圈部分被畫成眼鏡、車輪等）。"
  },
  {
   "id": "ltwm-03699",
@@ -76,7 +76,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方影片需登入，內容依 D&AD 說明、James Poulter 部落格與 Reel Newsletter 整理，沒有看到作品畫面本身；互動細節（停止鍵、全螢幕）來自 2008 年部落格。官方報名名稱含 BREAK THE CYCLE 與 WHAT WE HEAR 兩支，讀稿以前者為主、後者只簡述；Barnardo's 另有 EDUCATION（ltwm-04103）同系列獲銅獅，已另件處理，交驗收員判斷要不要併。找不到可用圖：候選圖只有 480×360，其他來源沒有找到大圖，image_url 留空。已搜爭議：搜「Barnardo's Break the Cycle BBH online ad controversy」，沒有找到這件作品的爭議；只看到 TES（2009-01-09）有作者批評 Barnardo's 另一支網路影片 Hunting（成人說髒話、拿槍對著街頭孩子的廣告，批評它的調查與留言引用方式有誤導）。那是同品牌別支廣告，依規則只寫 note、不加【爭議】。"
+  "note": "官方影片需登入，內容依 D&AD 說明、James Poulter 部落格與 Reel Newsletter 整理，沒有看到作品畫面本身；互動細節（停止鍵、全螢幕）來自 2008 年部落格。官方報名名稱含 BREAK THE CYCLE 與 WHAT WE HEAR 兩支，讀稿以前者為主、後者只簡述；Barnardo's 另有 EDUCATION（ltwm-04103）同系列獲銅獅，已另件處理，交驗收員判斷要不要併。找不到可用圖：候選圖只有 480×360，其他來源沒有找到大圖，image_url 留空。已搜爭議：搜「Barnardo's Break the Cycle BBH online ad controversy」，沒有找到這件作品的爭議；只看到 TES（2009-01-09）有作者批評 Barnardo's 另一支網路影片 Hunting（成人說髒話、拿槍對著街頭孩子的廣告，批評它的調查與留言引用方式有誤導）。那是同品牌別支廣告，依規則只寫 note、不加【爭議】。 2026-12-04 Opus 驗：官方候選圖打開是少女隔著鐵窗哭泣的影片截圖，看不出打斷循環的點子，又只有 480×360，維持留空，請本機補圖。疑似重複判斷見 04103：建議保留本件、04103 併入；未改 decision。"
  },
  {
   "id": "ltwm-03695",
@@ -109,7 +109,7 @@
   "awards_unverified": [],
   "idea_one_liner": "法國綠色和平用迴力鏢做平面廣告，鏢身印著「先解決經濟危機，再來管環境」，提醒人們忽視環境問題，終究會回頭傷到自己",
   "brand_display": "Greenpeace（綠色和平）",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類金獅 Outdoor Gold Lion、Press類銅獅 Press Bronze Lion｜代理商：DDB PARIS\n\n【背景】綠色和平在法國推出一組以迴力鏢為主角的平面廣告，由 DDB Paris 製作，2009 年 4 月刊出。作品資料頁提到，這組廣告想走進一般人的日常，傳達「拯救地球沒有小事」，內容涉及核能的長遠影響、不負責任的用水與對環境問題的冷漠。官方報名名稱有六件：NUCLEAR、GM FOODS、ECONOMIC CRISES、SUBWAY、COMPUTER、CAR WASH。\n\n【點子】迴力鏢丟出去會飛回來。DDB Paris 用這個特性當比喻：現在把環境問題丟到一邊，之後它會像迴力鏢一樣回頭打到自己。\n\n【執行】本稿只看得到 ECONOMIC CRISES 這一張畫面：一支木紋迴力鏢放在淺灰背景上，鏢身印著「First, let's fix the economic crisis. Then, we'll think about the environment.」（先解決經濟危機，再來想環境），鏢身兩端像舊地圖，一端畫著帶美元符號的美洲，另一端畫著帶英鎊符號的歐洲，右上角是綠色和平標誌與「Act now」。其他幾件（核能、基改食品、地鐵、電腦、洗車）的畫面與文字，我沒有找到可打開的說明，所以不寫。\n\n資料來源：\nhttps://www.dandad.org/awards/professional/2010/art-direction/18106/gm-foods-economic-crisis-computer-car-two-more-degrees/\nhttps://www.adsoftheworld.com/campaigns/two-more\nhttps://portal-assets.imgix.net/archive/2009/stitched/5f7f82ad6cf20dfcdda908f28b192846.jpg",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類金獅 Outdoor Gold Lion、Press類銅獅 Press Bronze Lion｜代理商：DDB PARIS\n\n【背景】綠色和平在法國推出一組以迴力鏢為主角的平面廣告，由 DDB Paris 製作，2009 年 4 月刊出。作品資料頁提到，這組廣告想走進一般人的日常，傳達「拯救地球沒有小事」，內容涉及核能的長遠影響、不負責任的用水與對環境問題的冷漠。官方報名名稱有六件：NUCLEAR、GM FOODS、ECONOMIC CRISES、SUBWAY、COMPUTER、CAR WASH。\n\n【點子】迴力鏢丟出去會飛回來。DDB Paris 用這個特性當比喻：現在把環境問題丟到一邊，之後它會像迴力鏢一樣回頭打到自己。\n\n【執行】本稿只看得到 ECONOMIC CRISES 這一張畫面：一支木紋迴力鏢放在淺灰背景上，鏢身印著「First, let's fix the economic crisis. Then, we'll think about the environment.」（先解決經濟危機，再來想環境），鏢身兩端像舊地圖，一端畫著帶美元符號的美洲，另一端畫著帶英鎊符號的歐洲，右上角是綠色和平標誌與「Act now」。其他幾件（核能、基改食品、地鐵、電腦、洗車）的畫面與文字，沒有找到可打開的說明，所以不寫。\n\n資料來源：\nhttps://www.dandad.org/awards/professional/2010/art-direction/18106/gm-foods-economic-crisis-computer-car-two-more-degrees/\nhttps://www.adsoftheworld.com/campaigns/two-more\nhttps://portal-assets.imgix.net/archive/2009/stitched/5f7f82ad6cf20dfcdda908f28b192846.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 金獅, Gold Lion, Press類, Press, 銅獅, Bronze Lion, 公共意識訊息, Public Awareness Messages, Greenpeace, 綠色和平, DDB Paris, DDB, 法國, France, 環保, 非營利組織, NGO, 迴力鏢, Boomerang, 平面廣告, 戶外廣告, 系列廣告, 經濟危機, Economic Crisis, 基改食品, GM Foods, 核能, 氣候變遷, 因果報應, 回頭打到自己, 比喻, 木紋, 地圖, 美元, 英鎊",
   "category": "行銷案例",
   "references": [
@@ -122,7 +122,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "內容依 D&AD 說明、Ads of the World 的基本資料與官方作品圖整理。六件裡只看到 ECONOMIC CRISES 的畫面，其餘五件的畫面與文字沒有找到可打開的來源，故讀稿只寫看得到的那件與整體概念（迴力鏢比喻出自 D&AD 說明），建議驗收員確認要不要補。官方報名名稱 NUCLEAR、GM FOODS、SUBWAY、COMPUTER、CAR WASH 的對應內容未查證。已搜爭議：搜「Greenpeace DDB Paris boomerang ads 2009 fake OR spec OR controversy」，沒有找到造假或爭議的報導（只看到無關的 2015 年 Brandalism 假廣告）。"
+  "note": "內容依 D&AD 說明、Ads of the World 的基本資料與官方作品圖整理。六件裡只看到 ECONOMIC CRISES 的畫面，其餘五件的畫面與文字沒有找到可打開的來源，故讀稿只寫看得到的那件與整體概念（迴力鏢比喻出自 D&AD 說明），建議驗收員確認要不要補。官方報名名稱 NUCLEAR、GM FOODS、SUBWAY、COMPUTER、CAR WASH 的對應內容未查證。已搜爭議：搜「Greenpeace DDB Paris boomerang ads 2009 fake OR spec OR controversy」，沒有找到造假或爭議的報導（只看到無關的 2015 年 Brandalism 假廣告）。 2026-12-04 Opus 驗：讀稿刪第一人稱。"
  },
  {
   "id": "ltwm-03701",
@@ -202,7 +202,7 @@
   "awards_unverified": [],
   "idea_one_liner": "Gucci Flora 香水影片，女子站在白花田用風喚醒花海，配樂是重錄的 Donna Summer 名曲 I Feel Love",
   "brand_display": "Gucci Flora（P&G Prestige Products）",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜影片類金獅 Film Gold Lion、影片類銅獅 Film Bronze Lion｜代理商：REM RUINI E MARIOTTI, Rome\n\n【背景】Flora by Gucci 是 Gucci 的新香水，由寶僑（Procter & Gamble）旗下的 P&G Prestige Products 推出。這支影片由導演 Chris Cunningham 拍攝，Filmmaster 製作。\n\n【點子】不拍產品，也沒有劇情，而是把一首大家熟悉的迪斯可歌重新做成氣氛，讓香水的感覺靠畫面與音樂傳出來。Cunningham 把主角設定成主動掌控場面的人，從柔弱的女子變成更強大有力的形象。\n\n【執行】影片裡，澳洲模特兒 Abbey Lee 穿著 Flora 印花薄紗裙，腰部以下埋在一片白花田裡，夕陽從背後打光。她召喚風，讓整片花海動起來，接著變成像羅夏墨跡的蝴蝶，由舞動的布料與金色光線組成。影片在 2008 年 7 月於拉脫維亞拍了四天，花田由兩萬多朵假花搭成；剪輯在特寫與大片風景之間切換，最後停在她微張的嘴唇、迷離的眼神與一道亮光，帶出香水。配樂是 Donna Summer 的迪斯可名曲「I Feel Love」，由 Cunningham 重新錄製、製作與編曲，他還到納許維爾和 Summer 重錄人聲。\n\n資料來源：\nhttps://www.filmmaster.com/gucci-flora-by-gucci\nhttps://www.dazeddigital.com/fashion/article/2978/1/chris-cunningham-feels-love-for-guccis-flora\nhttps://slashfilm.com/chris-cunninghams-gucci-commercial\nhttps://nstperfume.com/2009/04/17/i-feel-love/\nhttps://www.lovethework.com/en/work/entries/gucci-flora-306229",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜影片類金獅 Film Gold Lion、影片類銅獅 Film Bronze Lion｜代理商：REM RUINI E MARIOTTI, Rome\n\n【背景】Flora by Gucci 是 Gucci 的新香水，由寶僑（Procter & Gamble）旗下的 P&G Prestige Products 推出。這支影片由導演 Chris Cunningham 拍攝，Filmmaster 製作。\n\n【點子】不拍產品，也沒有劇情，而是把一首大家熟悉的迪斯可歌重新做成氣氛，讓香水的感覺靠畫面與音樂傳出來。代理商的 Riccardo Ruini 說，他們不想讓女主角顯得被動、夢幻，而要她主動掌控身邊的自然，從柔弱的女孩轉變成更強大有力的女人。\n\n【執行】影片裡，澳洲模特兒 Abbey Lee 穿著 Flora 印花薄紗裙，腰部以下埋在一片白花田裡，夕陽從背後打光。她召喚風，讓整片花海動起來，接著變成像羅夏墨跡的蝴蝶，由舞動的布料與金色光線組成。影片在 2008 年 7 月於拉脫維亞拍了四天，花田由兩萬多朵假花搭成；剪輯在特寫與大片風景之間切換，最後停在她微張的嘴唇、迷離的眼神與一道亮光，帶出香水。配樂是 Donna Summer 的迪斯可名曲「I Feel Love」，由 Cunningham 重新錄製、製作與編曲，他還到納許維爾和 Summer 重錄人聲。\n\n資料來源：\nhttps://www.filmmaster.com/gucci-flora-by-gucci\nhttps://www.dazeddigital.com/fashion/article/2978/1/chris-cunningham-feels-love-for-guccis-flora\nhttps://slashfilm.com/chris-cunninghams-gucci-commercial\nhttps://nstperfume.com/2009/04/17/i-feel-love/\nhttps://www.lovethework.com/en/work/entries/gucci-flora-306229",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 金獅, Gold Lion, 音樂運用, Best Use of Music, 銅獅, Bronze Lion, 美妝, Cosmetics & Beauty, Gucci, Flora by Gucci, Gucci Flora, P&G Prestige Products, P&G, 寶僑, Procter & Gamble, REM Ruini e Mariotti, Filmmaster, Chris Cunningham, 義大利, Italy, 香水, Fragrance, Perfume, 精品, 時尚, 電影感, 花田, 假花, 風, 蝴蝶, Abbey Lee, Donna Summer, I Feel Love, 迪斯可, 重新編曲, 配樂, 夢幻, 拉脫維亞",
   "category": "行銷案例",
   "references": [
@@ -217,7 +217,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片只有基本資料；內容依 Filmmaster、Dazed、/Film、NST Perfume 整理（NST 頁面細節少）。官方代理商為 REM Ruini e Mariotti（Rome），in 檔列 Filmmaster Milan（製作公司），讀稿的【得獎】行用官方的。影片的音樂來源（I Feel Love 重錄）由 Dazed 說明、NST 的簡述也相符。圖是影片截圖，看不出完整點子，但看得出主角與花。已搜爭議：搜「Gucci Flora Chris Cunningham commercial controversy OR plagiarism OR banned」，沒有找到這支影片的爭議（只有其他 Gucci 廣告的無關新聞）。"
+  "note": "官方卡片只有基本資料；內容依 Filmmaster、Dazed、/Film、NST Perfume 整理（NST 頁面細節少）。官方代理商為 REM Ruini e Mariotti（Rome），in 檔列 Filmmaster Milan（製作公司），讀稿的【得獎】行用官方的。影片的音樂來源（I Feel Love 重錄）由 Dazed 說明、NST 的簡述也相符。圖是影片截圖，看不出完整點子，但看得出主角與花。已搜爭議：搜「Gucci Flora Chris Cunningham commercial controversy OR plagiarism OR banned」，沒有找到這支影片的爭議（只有其他 Gucci 廣告的無關新聞）。 2026-12-04 Opus 驗：事實抽查：重開 Dazed，拉脫維亞拍四天、兩萬多朵假花、Cunningham 到納許維爾和 Donna Summer 重錄都對得上；「主角從柔弱變強大」是代理商 Ruini 的說法，原稿寫成 Cunningham 的設定，已改。"
  },
  {
   "id": "ltwm-03697",
@@ -327,22 +327,24 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "西班牙綠色和平寄信給會員，開頭問「世界上最大的蛇出現在你的收件匣，你會怎麼做」，再用白化蛇 Lala 談原始森林被砍的威脅",
+  "idea_one_liner": "西班牙綠色和平寄給會員一封「真實尺寸白化蟒蛇」郵件，24 英尺長的蟒蛇 Lala 要一路往下捲才看得完，再帶出森林被砍的威脅",
   "brand_display": "Greenpeace（綠色和平）",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Cyber類銀獅 Cyber Silver Lion｜代理商：McCANN ERICKSON, Madrid\n\n【背景】這是綠色和平請 McCann Erickson Madrid 做的電子郵件，寄給綠色和平的會員與支持者資料庫。創意人的作品頁說，目標是用最小的成本做出很大的衝擊。\n\n【點子】用一個問題當信件開頭：「如果世界上最大的蛇出現在你的收件匣，你會怎麼做？」用意外出現的大蛇吸引收件人點開，再把話題接到瀕危物種。\n\n【執行】信件介紹一條名叫 Lala 的白化蛇，並用牠說明：如果原始森林繼續被破壞，受保護的物種會面臨威脅。作品頁沒有描述信件的版面、點開後的畫面，或收件人還能做什麼互動，這部分我沒有找到來源，所以不寫。\n\n資料來源：\nhttps://www.masalcedo.com/17/portfolio/snake/\nhttps://www.lovethework.com/en/work/entries/snake-292589\nhttps://www.lovethework.com/work-awards/entries/271346",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Cyber類銀獅 Cyber Silver Lion｜代理商：McCANN ERICKSON, Madrid\n\n【背景】這是綠色和平請 McCann Erickson Madrid 做的電子郵件，寄給綠色和平的會員與支持者資料庫。創意人的作品頁說，目標是用最小的成本做出很大的衝擊。\n\n【點子】用一個問題當出發點：「如果世界上最大的蛇出現在你的收件匣，你會怎麼做？」把電子郵件本身變成一條「真實尺寸」的蛇，收件人要一直往下捲，才看得完整條蛇，再把話題接到瀕危物種與原始森林。\n\n【執行】官方作品圖是收件匣裡的這封信：寄件人是綠色和平西班牙，主旨是「Amazing life-size albino snake」（驚人的真實尺寸白化蛇）。信的開頭是一顆吐著舌頭的黃白色蟒蛇頭，旁邊寫著「The ravishingly beautiful albino python \"Lala\" was found in the Southeast Asian jungle with the impressive size of 24 feet.」（美得驚人的白化蟒蛇 Lala 在東南亞叢林被發現，身長足足 24 英尺），下面一行小字「Scroll until the end of the Email to enjoy its life-size.」（請捲到信的最後，欣賞牠的真實尺寸）。依創意人作品頁的說明，信件用 Lala 說明：如果原始森林繼續被破壞，受保護的物種會面臨威脅。信尾的實際畫面沒有看到，所以不寫。\n\n資料來源：\nhttps://www.masalcedo.com/17/portfolio/snake/\nhttps://www.lovethework.com/en/work/entries/snake-292589\nhttps://www.lovethework.com/work-awards/entries/271346\nhttps://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/02266.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銀獅, Silver Lion, 電子郵件行銷, Email Marketing, E-Cards, Greenpeace, 綠色和平, McCann Erickson Madrid, McCann, 麥肯, 西班牙, Spain, 環保, 非營利組織, NGO, 電子郵件, E-mail, EDM, 蛇, 白化蛇, Lala, 原始森林, 森林砍伐, 瀕危物種, 保育, 病毒式, 低成本, 會員, 募款, 問句, 懸念",
   "category": "行銷案例",
   "references": [
    "https://www.masalcedo.com/17/portfolio/snake/",
    "https://www.lovethework.com/en/work/entries/snake-292589",
-   "https://www.lovethework.com/work-awards/entries/271346"
+   "https://www.lovethework.com/work-awards/entries/271346",
+   "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/02266.jpg"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/02266.jpg",
+  "image_shows": "官方作品圖：綠色和平西班牙寄出的郵件畫面，主旨 Amazing life-size albino snake，黃白色蟒蛇頭吐舌，上方寫白化蟒蛇 Lala 身長 24 英尺、請捲到信尾看真實尺寸",
   "text_source_level": 2,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺信件實際畫面、版面與互動方式；官方卡片、Cannes Lions 頁只有基本資料，說明只來自創意人 Mas Alcedo 作品頁（西班牙文，翻成中文，只寫了開頭問句、蛇的名字與訴求）。另一頁官方卡片寫 2010 年、Brand Experience & Activation，並有類似「寄給會員資料庫、低成本」的描述，與 in 檔的 2009 銀獅（Cyber、Email）年份與類別不同，可能是同一支作品的另一筆報名，交驗收員確認。作品頁寫獲銅獅，與官方銀獅不同，以官方為準。找不到可用圖：候選圖只有 480×360，adeevee 圖已失效，image_url 留空。已搜爭議：搜「Greenpeace McCann Madrid Snake email Lala controversy OR fake」，沒有找到這件作品的爭議。"
+  "note": "uncertain：缺信件實際畫面、版面與互動方式；官方卡片、Cannes Lions 頁只有基本資料，說明只來自創意人 Mas Alcedo 作品頁（西班牙文，翻成中文，只寫了開頭問句、蛇的名字與訴求）。另一頁官方卡片寫 2010 年、Brand Experience & Activation，並有類似「寄給會員資料庫、低成本」的描述，與 in 檔的 2009 銀獅（Cyber、Email）年份與類別不同，可能是同一支作品的另一筆報名，交驗收員確認。作品頁寫獲銅獅，與官方銀獅不同，以官方為準。找不到可用圖：候選圖只有 480×360，adeevee 圖已失效，image_url 留空。已搜爭議：搜「Greenpeace McCann Madrid Snake email Lala controversy OR fake」，沒有找到這件作品的爭議。 2026-12-04 Opus 驗：打開官方 480×360 候選圖，是這封郵件本身（主旨、Lala 24 英尺、捲到信尾看真實尺寸），看得出點子，雖小仍採用；依圖補寫點子與執行、改一句話（舊句存 r0），拿掉 uncertain。2010 卡片：重開 lovethework 271346，標題「SNAKE -EMAIL」、2010、Brand Experience and Activation，頁面沒有任何獅子獎標示（2009 那頁有 Silver Cannes Lions），應是同一封郵件隔年另報 Promo 類、沒得獎，不影響本件，以 2009 Cyber 銀獅為準。masalcedo 作品頁今天直連與 Wayback 都連線中斷，寫手寫稿時有打開，暫留。",
+  "idea_one_liner_r0": "西班牙綠色和平寄信給會員，開頭問「世界上最大的蛇出現在你的收件匣，你會怎麼做」，再用白化蛇 Lala 談原始森林被砍的威脅"
  },
  {
   "id": "ltwm-03894",
@@ -366,7 +368,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "綠色和平的南非廣告，用彩色鉛筆拼出三隻海膽，標語「Every signature helps save our seas」",
+  "idea_one_liner": "南非綠色和平，用上百枝彩色鉛筆拼成海膽，筆尖就是尖刺，配上「每個簽名都在拯救海洋」，呼籲大家簽名護海",
   "brand_display": "Greenpeace（綠色和平）",
   "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Press類銀獅 Press Silver Lion｜代理商：OGILVY JOHANNESBURG\n\n【背景】這組平面廣告由 Ogilvy Johannesburg 為綠色和平製作，屬於募款與呼籲類。官方報名名稱是 ASTERIDAE、SEETHE、AURORA，三個都是作品的名字。\n\n【點子】用彩色鉛筆拼出會刺人的海洋生物，再說「每個簽名都有幫助」。鉛筆是用來簽名的工具，一枝枝筆尖變成海膽的尖刺，把「簽下名字」和「保護海洋」放在同一個畫面裡。\n\n【執行】三件作品各是一隻用彩色鉛筆做成的海膽，來源稱它們是海膽。雕塑出自藝術家 Jenni Maestre：把數百枝鉛筆切成約一吋的小段，每段鑽孔像珠子一樣穿起來，再削尖、縫在一起。攝影是 Dean Powell。本稿看到的畫面：淺藍灰色背景上，一件由黃橘色與藍色筆尖密密麻麻排成的圓形物，中間凹陷、周圍像花瓣般向外翻開，右下角用手寫風格寫著「Every signature helps save our seas」（每個簽名都在拯救我們的海洋）和 GREENPEACE.ORG。來源另提到，這個做法借用國際特赦組織過去的做法。\n\n資料來源：\nhttps://www.postkiwi.com/2008/greenpeace-pencils/\nhttps://www.lovethework.com/en/work/entries/asteridae-308582\nhttps://portal-assets.imgix.net/archive/2009/stitched/178ca4ae95acc84529989748da7eab6e.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銀獅, Silver Lion, 募款與呼籲, Fundraising & Appeals, Greenpeace, 綠色和平, Ogilvy Johannesburg, Ogilvy, 奧美, 南非, South Africa, 環保, 海洋, 海洋保育, 非營利組織, NGO, 彩色鉛筆, Colored Pencils, 鉛筆, 雕塑, Sculpture, 海膽, Sea Urchin, 簽名, Petition, 連署, 平面廣告, 系列廣告, 手作, 工藝, 攝影, 視覺比喻, Asteridae, Seethe, Aurora, Jenni Maestre",
@@ -381,7 +383,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片只有基本資料，內容依 Post Kiwi（2008）與官方作品圖整理。畫面是三件之一，看不出是哪一件（ASTERIDAE、SEETHE、AURORA 的對應沒有查證）。「借用國際特赦組織」只是 Post Kiwi 的說法，沒找到進一步來源。Post Kiwi 把藝術家名字拼成 Jenni／Jennifer Maestre，兩種拼法並存。已搜爭議：搜「Greenpeace Ogilvy Johannesburg pencil urchins ads Seethe Asteridae Aurora controversy OR copied OR plagiarism」，沒有找到抄襲或爭議的報導。"
+  "note": "官方卡片只有基本資料，內容依 Post Kiwi（2008）與官方作品圖整理。畫面是三件之一，看不出是哪一件（ASTERIDAE、SEETHE、AURORA 的對應沒有查證）。「借用國際特赦組織」只是 Post Kiwi 的說法，沒找到進一步來源。Post Kiwi 把藝術家名字拼成 Jenni／Jennifer Maestre，兩種拼法並存。已搜爭議：搜「Greenpeace Ogilvy Johannesburg pencil urchins ads Seethe Asteridae Aurora controversy OR copied OR plagiarism」，沒有找到抄襲或爭議的報導。 2026-12-04 Opus 驗：圖打開確認。原一句話的英文標語沒附中文意思，改寫（舊句存 r0）。",
+  "idea_one_liner_r0": "綠色和平的南非廣告，用彩色鉛筆拼出三隻海膽，標語「Every signature helps save our seas」"
  },
  {
   "id": "ltwm-04103",
@@ -407,19 +410,20 @@
   "awards_unverified": [],
   "idea_one_liner": "英國兒童慈善機構 Barnardo's 的互動網路廣告，觀看者點選字，讓男孩被迫念出，體會學習困難的孩子在學校的挫折",
   "brand_display": "Barnardo's",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：BBH, London\n\n【背景】Barnardo's 是英國的兒童慈善機構。這件作品由 BBH London 製作，與 BREAK THE CYCLE、WHAT WE HEAR 同屬 2009 年的網路廣告系列，資料頁歸在數位行銷與平面戶外類別。\n\n【點子】讓觀看者站在 Barnardo's 的位置，親手決定一個有學習困難的男孩要念哪些字，藉此感受孩子在教育裡遇到的困難。\n\n【執行】螢幕上，一個小男孩要念出「Many of our projects deal with kids in trouble with education」（我們很多計畫都在處理學習上有困難的孩子）這句話裡的字，觀看者可以點選要他念哪些字。男孩念不出來時，觀看者會看到他的挫折、尷尬，甚至生氣。結尾是一行粗體字：「Not every child in the UK will get an A or a B today」（今天不是每個英國孩子都能拿到 A 或 B），接著向那一年仍然持續全職就學的許多麻煩孩子致意，其中有些得到了 Barnardo's 的協助。資料頁提到，這個作品想說的是：對有些孩子來說，基本的閱讀能力，是每天都要面對的難關。\n\n資料來源：\nhttps://dandad.org/awards/professional/2009/online-advertising/17648/education\nhttps://www.dandad.org/awards/professional/2009/online-advertising/17647/break-the-cycle/\nhttps://www.dandad.org/awards/professional/2009/online-advertising/17650/what-we-hear/",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：BBH, London\n\n【背景】Barnardo's 是英國的兒童慈善機構。這件作品由 BBH London 製作，與 BREAK THE CYCLE、WHAT WE HEAR 同屬 2009 年的網路廣告系列，資料頁歸在數位行銷與平面戶外類別。\n\n【點子】讓觀看者站在 Barnardo's 的位置，親手決定一個有學習困難的男孩要念哪些字，藉此感受孩子在教育裡遇到的困難。\n\n【執行】螢幕上，一個小男孩要念出「Many of our projects deal with kids in trouble with education」（我們很多計畫都在處理學習上有困難的孩子）這句話裡的字，觀看者可以點選要他念哪些字。男孩念不出來時，觀看者會看到他的挫折、尷尬，甚至生氣。結尾是一行粗體字：「Not every child in the UK will get an A or a B today」（今天不是每個英國孩子都能拿到 A 或 B），接著向那一年仍然持續全職就學的許多麻煩孩子致意，其中有些得到了 Barnardo's 的協助。資料頁提到，這個作品想說的是：對有些孩子來說，基本的閱讀能力，是每天都要面對的難關。官方作品圖可以看到投放的位置：英國《衛報》網站 2008 年 8 月 21 日的新聞「GCSE results: One in five achieve top grades」（GCSE 會考放榜，五分之一拿到最高等級）旁，就放著這則男孩頭像的廣告，寫著「Many of our projects deal with kids in trouble with education.」\n\n資料來源：\nhttps://dandad.org/awards/professional/2009/online-advertising/17648/education\nhttps://www.dandad.org/awards/professional/2009/online-advertising/17647/break-the-cycle/\nhttps://www.dandad.org/awards/professional/2009/online-advertising/17650/what-we-hear/\nhttps://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/01269.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銅獅, Bronze Lion, 公益／公共衛生／公共安全, Charities Public Health & Safety Public Awareness, Barnardo's, BBH London, BBH, 英國, United Kingdom, UK, 兒童慈善, 慈善機構, 教育, 學習困難, 識字, 閱讀障礙, 同理心, 互動廣告, 網路廣告, 角色扮演, 選字, 男孩, 挫折, 學校, 公益, 數位, Education",
   "category": "行銷案例",
   "references": [
    "https://dandad.org/awards/professional/2009/online-advertising/17648/education",
    "https://www.dandad.org/awards/professional/2009/online-advertising/17647/break-the-cycle/",
-   "https://www.dandad.org/awards/professional/2009/online-advertising/17650/what-we-hear/"
+   "https://www.dandad.org/awards/professional/2009/online-advertising/17650/what-we-hear/",
+   "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/01269.jpg"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/01269.jpg",
+  "image_shows": "官方作品圖：衛報網站 GCSE 放榜新聞頁，右側是男孩頭像的 Barnardo's 廣告，寫 Many of our projects deal with kids in trouble with education",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "只有一個來源（D&AD 說明）描述這件作品；影片在 D&AD 需登入，沒有看到作品畫面，讀稿的互動細節全依 D&AD 的文字說明，建議驗收員留意。找不到可用圖：候選圖只有 480×360，其他來源沒有找到大圖，image_url 留空。與 BREAK THE CYCLE（ltwm-03699）同為 Barnardo's／BBH London 同系列、同年網路廣告，請驗收員判斷要不要併。已搜爭議：搜「Barnardo's BBH Education interactive ad 2009 controversy OR complaint」，沒有找到這件作品的爭議（只看到 Barnardo's 其他年份廣告被投訴的無關報導）。"
+  "note": "只有一個來源（D&AD 說明）描述這件作品；影片在 D&AD 需登入，沒有看到作品畫面，讀稿的互動細節全依 D&AD 的文字說明，建議驗收員留意。找不到可用圖：候選圖只有 480×360，其他來源沒有找到大圖，image_url 留空。與 BREAK THE CYCLE（ltwm-03699）同為 Barnardo's／BBH London 同系列、同年網路廣告，請驗收員判斷要不要併。已搜爭議：搜「Barnardo's BBH Education interactive ad 2009 controversy OR complaint」，沒有找到這件作品的爭議（只看到 Barnardo's 其他年份廣告被投訴的無關報導）。 2026-12-04 Opus 驗：打開官方 480×360 候選圖，是這則廣告投放在衛報 GCSE 放榜新聞頁的畫面，看得出點子（放榜日、學習困難），雖小仍採用，並補一句投放位置。疑似重複判斷：與 03699 BREAK THE CYCLE 同為 Barnardo's／BBH 同一波互動網路廣告，都是「讓觀看者扮演 Barnardo's 介入」的同一點子、不同題材，屬同一場行動的不同作品，建議併入 03699（Cyber 金獅），本件 Cyber 銅獅併過去；未改 decision。"
  }
 ]
