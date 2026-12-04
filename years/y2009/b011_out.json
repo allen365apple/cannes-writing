@@ -51,7 +51,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入（官方頁只有基本資料），內容依官方案例板、Ads of the World 與 Direct Daily 部落格整理。案例板與報導上的銷量、媒體報導、eBay 轉售價與榜單等成效未寫入。官方獎項：Promo & Activation 金獅兩座（小規模另類媒體、快速消費品）加直效類銅獅；官方卡片頁（lovethework 306456）類別寫 Brand Experience and Activation，以 in 檔為準。已搜爭議：Four'n Twenty Magic Salad Plate controversy／fake／complaint／withdrawn，只找到無關的速食爭議，未發現造假、抄襲或撤獎指控。 lovethework 三張卡片（306456、306454、305589）只有第一張實際打開，另兩張未讀。"
+  "note": "官方全文需登入（官方頁只有基本資料），內容依官方案例板、Ads of the World 與 Direct Daily 部落格整理。案例板與報導上的銷量、媒體報導、eBay 轉售價與榜單等成效未寫入。官方獎項：Promo & Activation 金獅兩座（小規模另類媒體、快速消費品）加直效類銅獅；官方卡片頁（lovethework 306456）類別寫 Brand Experience and Activation，以 in 檔為準。已搜爭議：Four'n Twenty Magic Salad Plate controversy／fake／complaint／withdrawn，只找到無關的速食爭議，未發現造假、抄襲或撤獎指控。 lovethework 三張卡片（306456、306454、305589）只有第一張實際打開，另兩張未讀。 2026-12-04 Opus 驗：已逐件搜爭議：「Four'N Twenty Magic Salad Plate controversy OR fake OR complaint」，結果都是無關的速食爭議，沒有這件作品的造假、抄襲或撤獎。"
  },
  {
   "id": "ltwm-03736",
@@ -91,7 +91,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "官方頁只有基本資料；橫幅的機制取自 Bridge Worldwide 的新聞稿（Soapbox Media、Adweek、PR Newswire 的轉述都是同一段官方描述），完整情節與每一格內容查不到，只能依 YouTube 案例影片縮圖描述看得到的畫面，所以 uncertain: true（缺：橫幅的完整故事內容與點擊順序，需看影片）。image_candidates 的官方圖只有 480x360 的小圖，改用 YouTube maxresdefault 縮圖，圖上是案例影片的畫面。後來 Pringles 的 Super Bowl「Can Hands」是另一支作品，未寫入。已搜爭議：Pringles Can Hands Bridge Worldwide 與 2009 Cannes 獎項相關搜尋，未發現造假、抄襲或撤獎指控。"
+  "note": "官方頁只有基本資料；橫幅的機制取自 Bridge Worldwide 的新聞稿（Soapbox Media、Adweek、PR Newswire 的轉述都是同一段官方描述），完整情節與每一格內容查不到，只能依 YouTube 案例影片縮圖描述看得到的畫面，所以 uncertain: true（缺：橫幅的完整故事內容與點擊順序，需看影片）。image_candidates 的官方圖只有 480x360 的小圖，改用 YouTube maxresdefault 縮圖，圖上是案例影片的畫面。後來 Pringles 的 Super Bowl「Can Hands」是另一支作品，未寫入。已搜爭議：Pringles Can Hands Bridge Worldwide 與 2009 Cannes 獎項相關搜尋，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：已逐件搜爭議：「Pringles Can Hands banner Bridge Worldwide controversy OR fake」，結果都是 2023 年 Grey 的同名 Super Bowl 活動，沒有本件的爭議。Ads of the World 的 can-hands 頁是 2023 年 Grey London 的作品，不是這件。橫幅完整故事仍查不到，維持 uncertain。"
  },
  {
   "id": "ltwm-03735",
@@ -129,7 +129,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁（lovethework 310311）只有基本資料，內容幾乎全來自官方案例板上的英文說明與內頁畫面；walkwithdavid.com 連線 503，F33 其他頁面未找到，所以只有一個網頁來源加案例板（讀稿的第二個來源就是案例板圖頁）。內頁圖案只描述看得到的，不推測。官方卡片頁類別寫 Corporate or Brand Identity，in 檔寫 Publications，以 in 檔為準。已搜爭議：F33 Murcia Piglet Cannes 2009 相關搜尋，只找到 F33 的其他得獎作品頁，未發現造假、抄襲或撤獎指控。"
+  "note": "官方頁（lovethework 310311）只有基本資料，內容幾乎全來自官方案例板上的英文說明與內頁畫面；walkwithdavid.com 連線 503，F33 其他頁面未找到，所以只有一個網頁來源加案例板（讀稿的第二個來源就是案例板圖頁）。內頁圖案只描述看得到的，不推測。官方卡片頁類別寫 Corporate or Brand Identity，in 檔寫 Publications，以 in 檔為準。已搜爭議：F33 Murcia Piglet Cannes 2009 相關搜尋，只找到 F33 的其他得獎作品頁，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：已逐件搜爭議：「F33 Murcia piggy bank annual report Agencia Regional de Recaudación controversy OR plagiarism」，只找到同客戶 2010 年另一件「全世界最便宜年報」，沒有本件的造假、抄襲或撤獎。"
  },
  {
   "id": "ltwm-03740",
@@ -165,12 +165,12 @@
    "https://www.jeffreydonenfeld.com/blog/2008/09/wario-land-destroys-youtube/",
    "https://lovethework.com/work-awards/entries/wario-land-shake-it-299324"
   ],
-  "image_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Wario-YouTube.png",
-  "image_shows": "YouTube 頁面截圖：左邊是 Wario Land 遊戲畫面的影片播放器，右邊相關影片與導覽選項像木板一樣斜著崩落",
+  "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2009/cyber/high/00815.jpg",
+  "image_shows": "官方圖：YouTube 頁面截圖，左邊 Wario Land 影片播放器，右邊相關影片欄、下方評分與按鈕都歪斜錯位、散落在頁面上",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁只有基本資料；內容依 D&AD 作品頁、維基百科、TechCrunch 與一篇部落格整理。D&AD 與維基百科提到的觀看數、預算與銷量成效、D&AD 獎項未寫入。官方圖庫的候選圖只有 480x360 小圖，改用維基百科的作品畫面截圖（367x271，偏小，但看得出頁面崩壞的點子；找不到更大的官方圖）。已搜爭議：Wario Land Shake It YouTube 廣告相關搜尋，只有「YouTube 起初疑慮、後來接受」與廣告後來被下架的說明，屬一般評論，未發現造假、抄襲或撤獎指控。"
+  "note": "官方頁只有基本資料；內容依 D&AD 作品頁、維基百科、TechCrunch 與一篇部落格整理。D&AD 與維基百科提到的觀看數、預算與銷量成效、D&AD 獎項未寫入。官方圖庫的候選圖只有 480x360 小圖，改用維基百科的作品畫面截圖（367x271，偏小，但看得出頁面崩壞的點子；找不到更大的官方圖）。已搜爭議：Wario Land Shake It YouTube 廣告相關搜尋，只有「YouTube 起初疑慮、後來接受」與廣告後來被下架的說明，屬一般評論，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：圖改用官方 lionsfestivals 480x360（比原用的維基百科 367x271 大，且是官方圖，打開看得出頁面崩壞）。已逐件搜爭議：「Wario Land Shake It YouTube takeover ad Goodby controversy／fake／complaint」，只有 YouTube 起初疑慮、廣告後來被 Punch-Out!! 廣告取代下架，沒有造假、抄襲或撤獎。"
  },
  {
   "id": "ltwm-03737",
@@ -209,7 +209,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁（lovethework 292020）只有基本資料；內容依官方案例板英文說明與 D&AD 作品頁整理。案例板列出的下載、註冊、瀏覽等成效數字未寫入。官方類別 Corporate Identity Schemes - Large scale，是品牌識別設計得獎（不是廣告影片）。已搜爭議：Nokia viNe R/GA Cannes Gold Lion 相關搜尋，以及 2009 Cannes 撤獎／scam 的泛搜，未發現與此作品有關的造假、抄襲或撤獎指控。"
+  "note": "官方頁（lovethework 292020）只有基本資料；內容依官方案例板英文說明與 D&AD 作品頁整理。案例板列出的下載、註冊、瀏覽等成效數字未寫入。官方類別 Corporate Identity Schemes - Large scale，是品牌識別設計得獎（不是廣告影片）。已搜爭議：Nokia viNe R/GA Cannes Gold Lion 相關搜尋，以及 2009 Cannes 撤獎／scam 的泛搜，未發現與此作品有關的造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：已逐件搜爭議：「Nokia viNe R/GA controversy OR plagiarism OR withdrawn」，只有 2012 年 Lumia 920 假影片事件（與本件無關）與 Windows 部落格說 viNe 用 Sports Tracker 底層（技術說明，非指控），沒有本件爭議。"
  },
  {
   "id": "ltwm-03739",
@@ -248,7 +248,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方報名作品名是 BE THE NEWS（in 檔 title 寫 ESCAPE THE PATTERN，是頭版上葡文標語 Fuja do padrão 的英譯，疑似同一件，已照官方報名作品寫）。官方頁只有基本資料，內容依官方案例板整理；案例板的成效描述（中獎、奧運獎牌、連兩個週日登上頭版等）與搜尋摘要提到的份數未寫入。MediaPost 報導 403 打不開。已搜爭議：Nissan Be the news／Ceiling Cinema Cannes controversy／fraud／withdrawn 搜尋，沒有相關結果（搜到的 FP7 Doha 日產 scam 是另一件）。 官方代理商 Lew'Lara\\TBWA, Sao Paulo。"
+  "note": "官方報名作品名是 BE THE NEWS（in 檔 title 寫 ESCAPE THE PATTERN，是頭版上葡文標語 Fuja do padrão 的英譯，疑似同一件，已照官方報名作品寫）。官方頁只有基本資料，內容依官方案例板整理；案例板的成效描述（中獎、奧運獎牌、連兩個週日登上頭版等）與搜尋摘要提到的份數未寫入。MediaPost 報導 403 打不開。已搜爭議：Nissan Be the news／Ceiling Cinema Cannes controversy／fraud／withdrawn 搜尋，沒有相關結果（搜到的 FP7 Doha 日產 scam 是另一件）。 官方代理商 Lew'Lara\\TBWA, Sao Paulo。 2026-12-04 Opus 驗：已逐件搜爭議：「Nissan Be the News Estadão blank front page TBWA Lew'Lara controversy OR fake」，結果只有作品頁與 MediaPost 2008-10 報導，沒有造假或撤獎。官方作品名 BE THE NEWS 已在 note 說明，讀稿內容與官方報名相符。"
  },
  {
   "id": "ltwm-03738",
@@ -294,7 +294,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁只有基本資料，內容依官方案例板與 Ads of the World 整理；案例板上的試駕成長 19.2% 未寫入。La Réclame 的報導 403 打不開，未使用。代理商：官方 TBWA\\GERMANY, Düsseldorf（Ads of the World 寫 Düsseldorf，lovethework 卡片寫 Berlin），讀稿照官方名單。lovethework 兩張卡片（305522、305521）只打開 305522。已搜爭議：Nissan Ceiling Cinema Cannes controversy／fraud／withdrawn 搜尋，沒有相關結果，未發現造假、抄襲或撤獎指控。"
+  "note": "官方頁只有基本資料，內容依官方案例板與 Ads of the World 整理；案例板上的試駕成長 19.2% 未寫入。La Réclame 的報導 403 打不開，未使用。代理商：官方 TBWA\\GERMANY, Düsseldorf（Ads of the World 寫 Düsseldorf，lovethework 卡片寫 Berlin），讀稿照官方名單。lovethework 兩張卡片（305522、305521）只打開 305522。已搜爭議：Nissan Ceiling Cinema Cannes controversy／fraud／withdrawn 搜尋，沒有相關結果，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：已逐件搜爭議：「Nissan Micra C+C ceiling cinema TBWA ad controversy OR fake OR plagiarism」，沒有相關指控。"
  },
  {
   "id": "ltwm-03734",
@@ -333,7 +333,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain: 缺影片內容。官方 lovethework 兩頁（entries/310968、campaigns/research-trust-289496）只有基本資料，YouTube 頁面讀不到說明，Lürzer's Archive 403。搜尋摘要裡有看到對情節的描述，但沒有打開過原文，未寫入。需要有人看影片（或補到劇情文字）再重寫一句話與讀稿。官方圖是影片截圖，只看得到年長者的手與床單，看不出點子。已搜爭議：Dying Old Breast Cancer Research Trust Y&R Auckland 與 2009 Cannes 撤獎／scam 泛搜，未發現造假、抄襲或撤獎指控。"
+  "note": "uncertain: 缺影片內容。官方 lovethework 兩頁（entries/310968、campaigns/research-trust-289496）只有基本資料，YouTube 頁面讀不到說明，Lürzer's Archive 403。搜尋摘要裡有看到對情節的描述，但沒有打開過原文，未寫入。需要有人看影片（或補到劇情文字）再重寫一句話與讀稿。官方圖是影片截圖，只看得到年長者的手與床單，看不出點子。已搜爭議：Dying Old Breast Cancer Research Trust Y&R Auckland 與 2009 Cannes 撤獎／scam 泛搜，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：已逐件搜爭議：「Dying Old Breast Cancer Research Trust Y&R Auckland」，沒有爭議。lovethework 310968 以 curl 與 WebFetch 重開仍只有標題與獎項；搜尋摘要有一句片子的概念，但沒有可打開的來源，未寫入。維持 uncertain，缺影片內容。"
  },
  {
   "id": "ltwm-03787",
@@ -348,6 +348,13 @@
   ],
   "decision": "收",
   "awards": [
+   {
+    "level": "Silver",
+    "category": "Film",
+    "subcategory": "Internet Film",
+    "count": 1,
+    "source_count": 1
+   },
    {
     "level": "Silver",
     "category": "Promo & Activation",
@@ -366,14 +373,15 @@
   "awards_unverified": [],
   "idea_one_liner": "諾基亞 N96 李小龍限量版，放出號稱未曝光的李小龍影片，讓網友轉傳，再導到官網下單，門市也設李小龍場景",
   "brand_display": "Nokia N96 李小龍限量版",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜Promo & Activation類銀獅 Promo & Activation Silver Lion、Promo & Activation類銅獅 Promo & Activation Bronze Lion｜代理商：JWT BEIJING\n\n【背景】Nokia N96 李小龍限量版的售價約等於中國人五個月的薪水，要讓人心甘情願掏錢，得先讓人「非買不可」。案例板寫到，目標對象是中國的科技與時尚領頭羊，生活大半在網路上，不愛大眾化的東西，想當第一個發現的人，並從中得到社交上的面子。\n\n【點子】「讓李小龍復活（Bring Bruce Lee back to life）」。\n\n【執行】JWT Beijing 製作並散布一系列病毒影片，內容號稱是從未曝光的李小龍畫面，他用雙截棍展現驚人的招式；案例板上的影片畫面有「Ping Pong」（人在桌球檯旁揮棒的黑白畫面）與「Match」（一個人與另一個面對面，周邊有火的畫面）。依 D&AD 作品頁，先放出 10 秒的預告，兩天後是完整版 Ping Pong，之後再放出第二支長片 Match。看完影片的人會到活動網站了解更多並下單，網站有李小龍場景的動畫、遊戲與手機介紹，畫面上有「Ready?」的火焰字樣。門市另設「零售劇場」：案例板照片中，店面外觀有「精武門」招牌，店內有木人樁與螢幕，吸引粉絲的想像。海報做成收藏品，案例板另展示限量版李小龍公仔組。依 Ads of the World，限量版手機的背蓋有李小龍臉部的雷射雕刻，買家還拿到李小龍公仔、雙截棍造型的吊飾與海報。\n\n【爭議】預告片上線時，網路上出現影片是真是假的討論，D&AD 作品頁與 Microsoft Windows 部落格都提到（部落格寫到有人猜是真的、CGI 或請人模仿），但這幾個來源都沒有確認影片是怎麼拍的。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/game-of-death-298328\nhttps://www.dandad.org/work/d-ad-awards-archive/bruce-lee-power-campaign\nhttp://www.adsoftheworld.com/campaigns/game-of-death\nhttps://blogs.windows.com/devices/2009/02/04/nokia-n96-and-bruce-lee/\nhttps://portal-assets.imgix.net/archive/2009/stitched/039dab8e5bf33bf7d282cae1bb10d1fb.jpg",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Promo & Activation類, Promo & Activation, 銀獅, Silver Lion, 銅獅, Bronze Lion, Nokia, 諾基亞, Nokia N96, N96, 李小龍限量版, Bruce Lee, 李小龍, Game of Death, 死亡遊戲, JWT BEIJING, JWT, 手機, 科技, 限量版, ⭐公仔, ⭐海報, 限量公仔, 收藏品, ⭐零售劇場, Retail Theatre, 門市, 病毒影片, Viral Video, Viral, 雙截棍, Nunchaku, 功夫, 桌球, Ping Pong, 活動網站, 線上訂購, 中國, China, 北京, Beijing, 精武門",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜影片類銀獅 Film Silver Lion、Promo & Activation類銀獅 Promo & Activation Silver Lion、Promo & Activation類銅獅 Promo & Activation Bronze Lion｜代理商：JWT BEIJING\n\n【背景】Nokia N96 李小龍限量版的售價約等於中國人五個月的薪水，要讓人心甘情願掏錢，得先讓人「非買不可」。案例板寫到，目標對象是中國的科技與時尚領頭羊，生活大半在網路上，不愛大眾化的東西，想當第一個發現的人，並從中得到社交上的面子。\n\n【點子】「讓李小龍復活（Bring Bruce Lee back to life）」。\n\n【執行】JWT Beijing 製作並散布一系列病毒影片，內容號稱是從未曝光的李小龍畫面，他用雙截棍展現驚人的招式；案例板上的影片畫面有「Ping Pong」（李小龍拿雙截棍代替球拍打桌球的黑白畫面）與「Match」（一個人與另一個面對面，周邊有火的畫面）。依 D&AD 作品頁，先放出 10 秒的預告，兩天後是完整版 Ping Pong，之後再放出第二支長片 Match。依 Snopes 的查證，影片其實是請長得像李小龍的演員假裝打球，動作配合真實桌球比賽的聲音，最後的音效與球都是後製加上的。看完影片的人會到活動網站了解更多並下單，網站有李小龍場景的動畫、遊戲與手機介紹，畫面上有「Ready?」的火焰字樣。門市另設「零售劇場」：案例板照片中，店面外觀有「精武門」招牌，店內有木人樁與螢幕，吸引粉絲的想像。海報做成收藏品，案例板另展示限量版李小龍公仔組。依 Ads of the World，限量版手機的背蓋有李小龍臉部的雷射雕刻，買家還拿到李小龍公仔、雙截棍造型的吊飾與海報。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/game-of-death-298328\nhttps://www.dandad.org/work/d-ad-awards-archive/bruce-lee-power-campaign\nhttp://www.adsoftheworld.com/campaigns/game-of-death\nhttps://blogs.windows.com/devices/2009/02/04/nokia-n96-and-bruce-lee/\nhttps://www.snopes.com/fact-check/bruce-lee-ping-pong/\nhttps://portal-assets.imgix.net/archive/2009/stitched/039dab8e5bf33bf7d282cae1bb10d1fb.jpg",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 網路影片, Internet Film, Promo & Activation類, Promo & Activation, 銀獅, Silver Lion, 銅獅, Bronze Lion, Nokia, 諾基亞, Nokia N96, N96, 李小龍限量版, Bruce Lee, 李小龍, Game of Death, 死亡遊戲, JWT BEIJING, JWT, 手機, 科技, 限量版, ⭐公仔, ⭐海報, 限量公仔, 收藏品, ⭐零售劇場, Retail Theatre, 門市, 病毒影片, Viral Video, Viral, 雙截棍, Nunchaku, 功夫, 桌球, Ping Pong, 活動網站, 線上訂購, 中國, China, 北京, Beijing, 精武門",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/game-of-death-298328",
    "https://www.dandad.org/work/d-ad-awards-archive/bruce-lee-power-campaign",
    "http://www.adsoftheworld.com/campaigns/game-of-death",
    "https://blogs.windows.com/devices/2009/02/04/nokia-n96-and-bruce-lee/",
+   "https://www.snopes.com/fact-check/bruce-lee-ping-pong/",
    "https://portal-assets.imgix.net/archive/2009/stitched/039dab8e5bf33bf7d282cae1bb10d1fb.jpg"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/039dab8e5bf33bf7d282cae1bb10d1fb.jpg",
@@ -381,7 +389,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁只有基本資料；內容依案例板、D&AD 作品頁、Ads of the World 與 Windows 部落格整理，案例板上的觀看、造訪、售罄等成效未寫入。【爭議】段只寫「出現真假的討論」，來源沒有確認影片是否為真；Snopes 的查證頁 402 打不開，未寫入。需交給驗收員判斷這算不算爭議。官方獎項 Silver＋Bronze Promo & Activation 是這支（GAME OF DEATH）；影片類銀獅的 PING PONG／MATCH 兩支在 in 檔被併到 ltwm-04000（MIDAS TOUCH），實際上是這個李小龍活動的影片，建議主對話併獎項或決定重複處理。已搜爭議：Nokia N96 Bruce Lee JWT Beijing viral fake／CGI controversy，結果見上。"
+  "note": "官方頁只有基本資料；內容依案例板、D&AD 作品頁、Ads of the World 與 Windows 部落格整理，案例板上的觀看、造訪、售罄等成效未寫入。【爭議】段只寫「出現真假的討論」，來源沒有確認影片是否為真；Snopes 的查證頁 402 打不開，未寫入。需交給驗收員判斷這算不算爭議。官方獎項 Silver＋Bronze Promo & Activation 是這支（GAME OF DEATH）；影片類銀獅的 PING PONG／MATCH 兩支在 in 檔被併到 ltwm-04000（MIDAS TOUCH），實際上是這個李小龍活動的影片，建議主對話併獎項或決定重複處理。已搜爭議：Nokia N96 Bruce Lee JWT Beijing viral fake／CGI controversy，結果見上。 2026-12-04 Opus 驗：【爭議】判定不成立、已刪：「影片是真是假」的討論是這支病毒影片刻意製造的效果（D&AD 作品頁是當成成效寫的），沒有人指控品牌或代理商造假、報名不實、抄襲，也沒有撤獎；Snopes（打開可讀）把它列為「不是真實畫面、是 2008 年 Nokia 廣告」，是替後來被當真轉傳的片段闢謠，不是對活動的指控。改把 Snopes 說明的拍法（替身演員、球與音效後製）寫進執行段。另：in 檔把影片類銀獅（PING PONG、MATCH，lovethework 296829／296828 都寫 JWT BEIJING、NOKIA、Film > Other Film Content、Silver）併在 ltwm-04000 MIDAS TOUCH，實際上是這個李小龍活動的兩支病毒影片，已把這座獎移到本筆的【得獎】行、awards 與標籤，請主對話確認。已逐件搜爭議：「Nokia N96 Bruce Lee ping pong nunchucks video fake viral JWT Beijing」，只有上述查證，沒有撤獎。"
  },
  {
   "id": "ltwm-04000",
@@ -397,13 +405,6 @@
   "decision": "收",
   "awards": [
    {
-    "level": "Silver",
-    "category": "Film",
-    "subcategory": "Internet Film",
-    "count": 1,
-    "source_count": 1
-   },
-   {
     "level": "Bronze",
     "category": "Media",
     "subcategory": "Best Use of Radio",
@@ -414,8 +415,8 @@
   "awards_unverified": [],
   "idea_one_liner": "諾基亞印度把電台節目載入大型 5800 觸控螢幕複製品放進商場，讓逛街的人親手點歌、客串電台主持人",
   "brand_display": "Nokia 5800 XpressMusic",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜影片類銀獅 Film Silver Lion、媒體類銅獅 Media Bronze Lion｜代理商：JWT BEIJING / MAXUS INDIA, Gurgaon\n\n【背景】來源寫到，Nokia 的入門機客群已經照顧得不錯，但當時沒有觸控手機，想換機升級的人正在流失；同時有約 16 個手機品牌在爭取注意力。Maxus 因此選擇一對一的方式，直接對特定的人說話。目標是讓 Nokia 成為想換新手機的人的首選，電台活動則要讓人親身體驗觸控螢幕的音樂功能。\n\n【點子】把一個電台節目放進一支放大的 Nokia 5800 XpressMusic 觸控螢幕裡：官方案例影片的字卡寫著「A Radio station was loaded on to a touch screen replica of NOKIA 5800」（一個電台被載入 Nokia 5800 的觸控螢幕複製品）。\n\n【執行】活動與 Big 92.7 FM 電台合作，在六個大都市的 30 間購物中心舉行，連續五週，每個週六下午 5 點到 9 點。每個據點放一台大型觸控螢幕，載入電台的完整節目與一個歌曲庫；現場有電台主持人（RJ）陪著，逛街的人可以輪流當一下 RJ，從歌曲庫挑想播的內容。活動前後有電台廣播宣傳與戶外廣告邀人參加。案例影片的畫面是購物中心裡一群人圍著一支直立的巨大 5800 手機螢幕，螢幕上是歌曲列表，有人伸手觸碰。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/midas-touch-298723\nhttps://www.lovethework.com/work-awards/campaigns/nokia-5800-xpressmusic-290086\nhttps://www.afaqs.com/news/media/24730_emvies-2009-the-power-of-touch-for-nokia-5800-xpressmusic\nhttps://www.campaignindia.in/article/cannes-lions-11-make-it-to-media-lions-shortlist/4gkcx6vdzt53t4kbjbrb5j9rd3\nhttps://i.ytimg.com/vi/15tS9AjuM4Y/hqdefault.jpg",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 廣播類, Best Use of Radio, 銅獅, Bronze Lion, 影片類, Film, 銀獅, Silver Lion, Nokia, 諾基亞, Nokia 5800, 5800 XpressMusic, Nokia 5800 XpressMusic, Midas Touch, MAXUS, MAXUS INDIA, Maxus Gurgaon, 手機, 科技, 觸控螢幕, 觸控手機, ⭐大型觸控螢幕, ⭐裝置, 電台, 廣播, Radio, Big 92.7 FM, 電台主持人, RJ, 點歌, 購物中心, Mall, 體驗活動, 現場體驗, 音樂, 印度, India, 古爾岡, Gurgaon",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜媒體類銅獅 Media Bronze Lion｜代理商：MAXUS INDIA, Gurgaon\n\n【背景】來源寫到，Nokia 的入門機客群已經照顧得不錯，但當時沒有觸控手機，想換機升級的人正在流失；同時有約 16 個手機品牌在爭取注意力。Maxus 因此選擇一對一的方式，直接對特定的人說話。目標是讓 Nokia 成為想換新手機的人的首選，電台活動則要讓人親身體驗觸控螢幕的音樂功能。\n\n【點子】把一個電台節目放進一支放大的 Nokia 5800 XpressMusic 觸控螢幕裡：官方案例影片的字卡寫著「A Radio station was loaded on to a touch screen replica of NOKIA 5800」（一個電台被載入 Nokia 5800 的觸控螢幕複製品）。\n\n【執行】活動與 Big 92.7 FM 電台合作，在六個大都市的 30 間購物中心舉行，連續五週，每個週六下午 5 點到 9 點。每個據點放一台大型觸控螢幕，載入電台的完整節目與一個歌曲庫；現場有電台主持人（RJ）陪著，逛街的人可以輪流當一下 RJ，從歌曲庫挑想播的內容。活動前後有電台廣播宣傳與戶外廣告邀人參加。案例影片的畫面是購物中心裡一群人圍著一支直立的巨大 5800 手機螢幕，螢幕上是歌曲列表，有人伸手觸碰。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/midas-touch-298723\nhttps://www.lovethework.com/work-awards/campaigns/nokia-5800-xpressmusic-290086\nhttps://www.afaqs.com/news/media/24730_emvies-2009-the-power-of-touch-for-nokia-5800-xpressmusic\nhttps://www.campaignindia.in/article/cannes-lions-11-make-it-to-media-lions-shortlist/4gkcx6vdzt53t4kbjbrb5j9rd3\nhttps://i.ytimg.com/vi/15tS9AjuM4Y/hqdefault.jpg",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 廣播類, Best Use of Radio, 銅獅, Bronze Lion, Nokia, 諾基亞, Nokia 5800, 5800 XpressMusic, Nokia 5800 XpressMusic, Midas Touch, MAXUS, MAXUS INDIA, Maxus Gurgaon, 手機, 科技, 觸控螢幕, 觸控手機, ⭐大型觸控螢幕, ⭐裝置, 電台, 廣播, Radio, Big 92.7 FM, 電台主持人, RJ, 點歌, 購物中心, Mall, 體驗活動, 現場體驗, 音樂, 印度, India, 古爾岡, Gurgaon",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/midas-touch-298723",
@@ -428,6 +429,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方報名作品 MIDAS TOUCH 是廣播類銅獅這一支；in 檔另把影片類銀獅（PING PONG、MATCH，那是 Nokia N96 李小龍活動的病毒影片，屬 ltwm-03787 GAME OF DEATH）併在這件的獎項裡，award_line 照官方預填寫了兩個獎，建議主對話確認要不要把影片銀獅移去 ltwm-03787。作品名 Midas Touch 與 5800 活動的對應，是 Campaign India（Midas Touch 為 Nokia 5800 Xpress Music 而做）加官方活動頁網址 nokia-5800-xpressmusic 及 YouTube 案例影片畫面確認；afaqs 全文沒有出現 Midas Touch 名稱。活動的參加人數、報名人數等成效未寫入；官方圖庫的候選圖是預留圖示，圖改用 YouTube hqdefault（480x360）案例影片畫面。已搜爭議：Nokia Midas Touch Maxus Cannes 相關搜尋，未發現造假、抄襲或撤獎指控。"
+  "note": "官方報名作品 MIDAS TOUCH 是廣播類銅獅這一支；in 檔另把影片類銀獅（PING PONG、MATCH，那是 Nokia N96 李小龍活動的病毒影片，屬 ltwm-03787 GAME OF DEATH）併在這件的獎項裡，award_line 照官方預填寫了兩個獎，建議主對話確認要不要把影片銀獅移去 ltwm-03787。作品名 Midas Touch 與 5800 活動的對應，是 Campaign India（Midas Touch 為 Nokia 5800 Xpress Music 而做）加官方活動頁網址 nokia-5800-xpressmusic 及 YouTube 案例影片畫面確認；afaqs 全文沒有出現 Midas Touch 名稱。活動的參加人數、報名人數等成效未寫入；官方圖庫的候選圖是預留圖示，圖改用 YouTube hqdefault（480x360）案例影片畫面。已搜爭議：Nokia Midas Touch Maxus Cannes 相關搜尋，未發現造假、抄襲或撤獎指控。 2026-12-04 Opus 驗：官方預填的影片類銀獅（PING PONG、MATCH）經 lovethework 296829／296828 核對，是 JWT BEIJING 為 Nokia N96 李小龍限量版做的病毒影片，與 Midas Touch（lovethework 298723：MAXUS GLOBAL, GURGAON／NOKIA INDIA，Media > Use of Media，Bronze）無關，已從本筆【得獎】行、awards、標籤移除並移到 ltwm-03787；代理商只留 MAXUS INDIA, Gurgaon。in 檔 official.product 寫成 N96 Bruce Lee 也是同一個合併錯誤。請主對話確認。已逐件搜爭議：「Nokia 5800 Midas Touch Maxus radio mall Big 92.7 FM controversy／fake」，只找到無關的山寨機討論，沒有造假、抄襲或撤獎。"
  }
 ]

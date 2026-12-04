@@ -78,7 +78,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺活動說明。官方卡片（LTW 作品頁、Golf 6 campaign 頁）只有標題、代理商、獎項；Behance 連結 403、搜尋只出現搜尋摘要（未寫入）。圖：候選圖 480×360 太小，沒找到可用大圖，image_url 留空。已搜爭議：搜「Volkswagen Hands on Challenge APT Oslo controversy / fake / withdrawn」，沒有爭議紀錄。本機需補原始說明與圖。"
+  "note": "uncertain：缺活動說明。官方卡片（LTW 作品頁、Golf 6 campaign 頁）只有標題、代理商、獎項；Behance 連結 403、搜尋只出現搜尋摘要（未寫入）。圖：候選圖 480×360 太小，沒找到可用大圖，image_url 留空。已搜爭議：搜「Volkswagen Hands on Challenge APT Oslo controversy / fake / withdrawn」，沒有爭議紀錄。本機需補原始說明與圖。 2026-12-04 Opus 驗：補搜：lovethework 作品頁 WebFetch 仍無說明；搜尋摘要提到「最後一位幸運者開走一台 Golf」但頁面打不開，未寫入。維持 uncertain。"
  },
  {
   "id": "ltwm-03865",
@@ -169,7 +169,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺影片本身的文字說明。點子與平面版依 D&AD 卡片（Customised Trucks 系列），影片版內容只看了案例板截圖；LTW 作品頁與 campaign 頁都沒有說明。Ads of the World 的「Boxes」是 2010 年 BBDO Ecuador 的另一件，沒有採用。已搜爭議：搜「Volkswagen Trucks Boxes AlmapBBDO film controversy / fake / withdrawn」，沒有爭議紀錄。"
+  "note": "uncertain：缺影片本身的文字說明。點子與平面版依 D&AD 卡片（Customised Trucks 系列），影片版內容只看了案例板截圖；LTW 作品頁與 campaign 頁都沒有說明。Ads of the World 的「Boxes」是 2010 年 BBDO Ecuador 的另一件，沒有採用。已搜爭議：搜「Volkswagen Trucks Boxes AlmapBBDO film controversy / fake / withdrawn」，沒有爭議紀錄。 2026-12-04 Opus 驗：打開官方截圖確認與讀稿描述相符（木箱側面的藍色卡車、箱頂瓶子）。"
  },
  {
   "id": "ltwm-04018",
@@ -197,9 +197,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "VW DSG 變速箱海報，把相鄰的兩個檔位數字，畫成互相咬合，標語是「Shift fluently」（流暢換檔）",
+  "idea_one_liner": "VW DSG 變速箱戶外海報，把 2 和 3 這類相鄰檔位的數字，畫成共用一道筆畫、一筆連到底，說換檔很流暢",
   "brand_display": "Volkswagen DSG",
-  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：DDB Brussels\n\n【背景】Volkswagen 的 DSG 是電子控制變速箱，這組戶外海報的標語是「DSG 7 electronic gearbox. Shift fluently.」，由 DDB Brussels 製作，官方報名的作品是「2-3」「4-5」「7-6」三張。\n\n【點子】用檔位數字本身說「換檔很流暢」。\n\n【執行】依作品畫面解讀（無文字說明）：我看到的是「2-3」這一張。黑色方塊中央有白色的數字 2 和 3 上下相接，2 的底部橫線和 3 的上緣連成一道斜折的筆畫，看起來像兩個字相連、換檔時順著一路滑過去。方塊下方是 DSG 7 的標語與 Volkswagen 標誌（Das Auto.）。另外兩張「4-5」「7-6」的畫面沒有打開，這裡不描述。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/2-3-92956\nhttps://portal-assets.imgix.net/archive/2009/stitched/26e749f513da340472278c37ab0a8462.jpg",
+  "full_text": "【得獎】2009 坎城獅子獎（Cannes Lions 2009）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：DDB Brussels\n\n【背景】Volkswagen 的 DSG 是電子控制變速箱，這組戶外海報的標語是「DSG 7 electronic gearbox. Shift fluently.」，由 DDB Brussels 製作，官方報名的作品是「2-3」「4-5」「7-6」三張。\n\n【點子】用檔位數字本身說「換檔很流暢」：兩個檔位的數字不分開寫，而是共用一道筆畫連在一起，像換檔時沒有停頓。\n\n【執行】依作品畫面解讀（無文字說明）：我看到的是「2-3」這一張。黑色方塊中央有白色的數字 2 和 3 上下相接：2 的底部橫線同時就是 3 的頂部橫線，中間斜折一下就接到 3 的下半，兩個數字像一筆寫完。方塊下方是 DSG 7 的標語與 Volkswagen 標誌（Das Auto.）。另外兩張「4-5」「7-6」的畫面沒有打開，這裡不描述。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/2-3-92956\nhttps://portal-assets.imgix.net/archive/2009/stitched/26e749f513da340472278c37ab0a8462.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2009, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銅獅, Bronze Lion, 汽車類, Cars & Automotive Services, Volkswagen, VW, 福斯, DSG, 變速箱, Gearbox, 電子變速箱, DDB Brussels, DDB, 汽車, 海報, Poster, 平面廣告, 戶外廣告, 檔位, 數字, 排版, Typography, 流暢, Shift fluently, 比利時, Belgium, 布魯塞爾, Brussels",
   "category": "行銷案例",
   "references": [
@@ -209,9 +209,10 @@
   "image_url": "https://portal-assets.imgix.net/archive/2009/stitched/26e749f513da340472278c37ab0a8462.jpg",
   "image_shows": "「2-3」海報：黑色方塊中央白色數字 2 與 3 上下相接、筆畫連成一道斜折線，下方標語 DSG 7 electronic gearbox. Shift fluently. 與 VW 標誌",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：依作品畫面解讀，無文字說明。LTW 卡片只有標題與獎項，Clio 頁與 Ads of the World 打不開（404）。只看到 2-3 一張，4-5、7-6 未看到畫面。圖：體檢工具把這張標成「疑似全黑」，但打開看是正常的海報（黑底白字），已採用。已搜爭議：搜「Volkswagen DSG Shift fluently 2-3 7-6 4-5 DDB Brussels」，只找到 Clio 的得獎列，沒有爭議紀錄。"
+  "note": "uncertain：依作品畫面解讀，無文字說明。LTW 卡片只有標題與獎項，Clio 頁與 Ads of the World 打不開（404）。只看到 2-3 一張，4-5、7-6 未看到畫面。圖：體檢工具把這張標成「疑似全黑」，但打開看是正常的海報（黑底白字），已採用。已搜爭議：搜「Volkswagen DSG Shift fluently 2-3 7-6 4-5 DDB Brussels」，只找到 Clio 的得獎列，沒有爭議紀錄。 2026-12-04 Opus 驗：打開 2-3 作品圖確認：2 的底線與 3 的頂線是同一道筆畫，巧思看得出來，一句話改寫成講出這個視覺做法（原句「互相咬合」不準），拿掉 uncertain；4-5、7-6 兩張仍未看到畫面，讀稿已註明。",
+  "idea_one_liner_r0": "VW DSG 變速箱海報，把相鄰的兩個檔位數字，畫成互相咬合，標語是「Shift fluently」（流暢換檔）"
  },
  {
   "id": "ltwm-03989",
@@ -300,7 +301,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺網站的說明與畫面。官方卡片、Ads of the World 頁面只有標題與製作名單；jazzcalculator.com 與 YouTube 簡介片無法讀取（網域不在允許清單）。搜尋摘要有講玩法但沒有打開過來源頁，未寫入。圖：候選圖 480×360 太小，沒找到可用大圖，image_url 留空。已搜爭議：搜「Volkswagen Jazz Calculator DDB Stockholm controversy / fake / withdrawn」，沒有爭議紀錄。本機需補原始說明與圖。"
+  "note": "uncertain：缺網站的說明與畫面。官方卡片、Ads of the World 頁面只有標題與製作名單；jazzcalculator.com 與 YouTube 簡介片無法讀取（網域不在允許清單）。搜尋摘要有講玩法但沒有打開過來源頁，未寫入。圖：候選圖 480×360 太小，沒找到可用大圖，image_url 留空。已搜爭議：搜「Volkswagen Jazz Calculator DDB Stockholm controversy / fake / withdrawn」，沒有爭議紀錄。本機需補原始說明與圖。 2026-12-04 Opus 驗：補搜：lovethework 93011 WebFetch 仍無說明；搜尋摘要描述了把 Passat 排放換算成爵士樂團呼吸、產生 Spotify 歌單的玩法，但沒有可打開的來源（Ads of the World 有人機驗證），未寫入。維持 uncertain。"
  },
  {
   "id": "ltwm-03990",
@@ -421,6 +422,6 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：依作品畫面解讀，無文字說明，看不出巧思（為什麼球在路中央、孩子在等什麼）。LTW 卡片與 Ads of the World 頁面只有標題與製作名單。官方獎項類別為 Press 類銅獅。已搜爭議：搜「Volkswagen Golf R32 Ball Ogilvy Cape Town print ad controversy / fake / withdrawn」，沒有找到爭議。"
+  "note": "uncertain：依作品畫面解讀，無文字說明，看不出巧思（為什麼球在路中央、孩子在等什麼）。LTW 卡片與 Ads of the World 頁面只有標題與製作名單。官方獎項類別為 Press 類銅獅。已搜爭議：搜「Volkswagen Golf R32 Ball Ogilvy Cape Town print ad controversy / fake / withdrawn」，沒有找到爭議。 2026-12-04 Opus 驗：打開作品圖確認畫面描述正確（路中央的足球、路邊五個孩子與一隻狗、下方白色 R32）；為什麼孩子不去撿球沒有文字說明，不推測，維持 uncertain。"
  }
 ]
