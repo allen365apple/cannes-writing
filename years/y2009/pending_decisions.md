@@ -52,3 +52,11 @@
 - 圖：b016 03764 Diesel、b017 03781 DEBRIS 只有 480×360；b018 03889 本田字母缺 H、O 兩張；b016 03776 Augsburger 缺 Hitler 那張。
 - 參考：b018 03794 HONDA LIVE AD 判定不重複（影片銅獅本來就在這筆官方獎項裡），代理商照官方 4Creative（in 檔 Starcom）；03881 官方 AIR Brussels（in 檔 McCann）；b017 04137 拜耳 2009 獎項沒被 2016 年撤件牽連（lovethework 仍標銅獅）；b017 03939 汰漬、03777 Alka-Seltzer 寫手看錯圖，驗收員已更正。
 - 重複 1、不收 2、【爭議】0、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b012–b015
+- 重複候選（驗收員建議，沒改 decision）：b015 ltwm-03892 HD LOVES HB（Goodby 整合銀獅）與 ltwm-03759（Ketchum 公關金獅）是同一場 Häagen-Dazs 蜜蜂行動、內容完全重疊，建議 03892 改重複 same_as ltwm-03759、獎項併入 03759。03892 目前借用 03759 的圖。
+- 判定不重複：b012 03743 與 03770 都是 ART+COM 為 BMW 博物館做的，但一件是動態雕塑、一件是 LED 牆面，兩筆都收。
+- 仍 uncertain（缺劇情，建議本機看片補寫）：b012 03765 AIRPORT／PHONE、03813 BIRD、03925 CRIBS；b013 03954 MARIACHIS（單一來源）、03951 BLOOD RAIN；b015 03756 Gillette TO SHAVE OR NOT、03892。
+- 圖：b014 03753 100 GIRLS、03988 COME INTO THE CLOSET 沒圖；b013 03851 KILLZONE 2 只有 480×360 看不出點子。待本機補。
+- 參考：b012 03741 NICK IDENTS 判定與 D&AD 2010 同名作品是同一件；b014 03751 LATINSTOCK 的 Vietnam／China 即官方 NAPALM／TANK；b013 04039 代理商照官方 TALENT（in 檔 MARCEL）；b015 03762 官方代理商 PAGES BBDO；b014 03790 lovethework 另有同名 Direct 條目 300563。
+- 重複候選 1、【爭議】0、撤獎 0、違規 0。
