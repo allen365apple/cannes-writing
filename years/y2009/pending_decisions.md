@@ -86,3 +86,8 @@
 - 圖：b002 03670 廣播沒圖；b003 04149 沒圖；03676 Dos Equis 只有字卡（找到的 YouTube 截圖是 2010 版，沒採用）；03667、03671、03673、03674、03799、03677、03680、04098 只有 480×360。待本機補。
 - 參考：b003 03676 ClickZ 報導是 2007 年，網路延伸內容是否 2009 版不確定；03678 Hyundai 7,500 美元已用 2009 年報導核對；b001 03666 官方作品名改為 CAMPAIGN、FLYERS 等（in 檔 POSTERS），鈔票面額照案例板；b001 03774 Giovanni「虛構」改「策畫」；b002 03674 Philips CAROUSEL（影片大獎）與 CINEMA 21:9（Cyber 銀獅）合一筆。
 - 重複 0、【爭議】1（另 1 候選拿掉待定案）、撤獎 0、違規 0。
+
+## 2026-12-05 雲端週六加跑：b032–b033（補驗）
+- 仍 uncertain：b033 ltwm-03973 Pilot SUBMARINE（找不到文字說明，依畫面解讀）、04071 Orange Babies WELCOME TO THE WORLD（缺內容，YouTube gXGFnA5SUto 待看片補寫）。
+- 參考：b032 03959 Dank、03967 SAP 驗收員補齊系列圖、依畫面解讀巧思（沒有文字來源）後拿掉 uncertain；b033 03976 BALLOONACY 換成 Direct New Ideas 比賽網站截圖。
+- 重複 0、【爭議】0、撤獎 0、違規 0。
