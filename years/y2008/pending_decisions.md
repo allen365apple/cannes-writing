@@ -9,3 +9,12 @@
 - 參考：b002 COCA-COLA IDENTITY 合併全場大獎識別設計與包裝金獅鋁瓶兩筆官方報名；b003 03222 NET10 六支官方作品合一筆（多支劇情沒寫）、03223 媒體類銀獅官方名 NOT YOURS、03221 官方名 BEER DELIVERY；b004 官方作品名不同：03227 SCORSESE＝BUTCHER、03229 TAN HONG MING＝RACE、03226 Film 金獅＝BURGER QUEEN／WHOPPER SWAP；03233 Nomis 驗收員核對 lovethework 兩頁都標 Gold，與 in 檔一致。
 - 驗收員補強：拿掉 uncertain 03211、03239、03413、03425、03570（確認是 Radiohead〈All I Need〉MV）；03209 一句話改寫（避免誤會老兵短片也是模型拍）。
 - 撤獎 0、違規 0。
+
+## 2026-12-09 雲端第 1 輪：b005–b007
+- 重複候選（Halo 3 Believe）：b007 03287 DIORAMA 影片（T.A.G.）與 03394 HALO 3 BELIEVE 網站（AKQA）是同一座戰場模型的影片版與互動版，驗收員認為最像同一點子的不同版本；03253 XBOX HALO 3（Jake Courage 攝影展，McCann）做法不同，建議單獨收。跨批：b001 03209、03210 也是 Halo 3 Believe，請本機一起決定怎麼併。
+- 【爭議】：b006 03250 AWARENESS TEST（BikeBiz 報導指抄襲伊利諾大學 Simons 教授 1999 年心理學影片，WCRS 說已確認沒侵權、教授不提告），已寫【爭議】段，照收。
+- 仍 uncertain：b005 03241 Down Below BROCHURE（缺文字來源確認品牌是不是除毛店，也不確定和 ADCC 2007 那件 Gee Beauty 是否同一件）；b006 03244 REAL MEN OF GENIUS（Bud Light 廣播，needs_audio，缺三支逐字稿）；b007 03283 PLINTH（缺概念說明）、03287 DIORAMA（缺影片內容）、03394 HALO 3 BELIEVE（網站已下架，缺畫面）。
+- 圖：沒圖 b006 03242 FRAGILE、03244、03250；b007 03247 MINIMALISM、03287、03394。偏弱：b005 03232、03234、03238 用 YouTube 480×360（03238 看不出點子）；b006 03240 ABSOLUT MACHINES 480×360；b005 03235 只看到明蝦那張（魚、螃蟹、魷魚三張沒看到）。
+- 參考：b005 03619 代理商照官方 TBWA\Whybin（180 Amsterdam 是電視廣告製作方）；b006 03246 官方作品名 CABLES: PROTEST；03399 ABSOLUT DISCO in 檔連結寫 Satumaa，與來源對不上；03243 KWIK-E-MART 城市清單各報導不一；03336 WEEK 細節主要來自案例板；b007 03302 PESO「95 cents」未標幣別，讀稿沒寫數字。
+- 驗收員補強：拿掉 uncertain 03235、03402、03251、03252、03568；03245 CAKE 換成整輛蛋糕車畫面；03283 一句話刪掉從圖推測的「可操作影片」。
+- 撤獎 0。違規：b006 寫手自報在指令列下過一次 curl -A ""（清空 User-Agent 試連結，沒寫進腳本）；程式檢查沒掃到違規。
