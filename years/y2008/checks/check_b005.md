@@ -1,6 +1,6 @@
 # 2008 程式檢查 b005（2026-12-08 18:19）
 
-共 10 件，被標 7 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
+共 10 件，被標 6 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
 
 ## b005 ltwm-03232 NON-STOP FERNANDO
 - 有官方 case board 沒用：https://cdn.filespin.io/api/v1/conversion/ebde64e241e44fbc80449e96ae261c23
@@ -25,7 +25,4 @@
 
 ## b005 ltwm-03402 UK, MUMBAI
 - uncertain：ertain。搜尋摘要提到 Emirates 在孟買的另一支 MPG 作品、孟買街頭燈柱 kiosk，皆為不同作品，未採用。需要有人補：這兩件橫幅的玩法與標語。
-
-## b005 ltwm-03619 OF THIS EARTH
-- 一句話連續中文 16 字
 
