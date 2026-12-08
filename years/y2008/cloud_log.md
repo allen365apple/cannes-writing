@@ -3,3 +3,4 @@
 - 2026-12-09 02:08 開工：b001 b002 b003 b004 b005 b006 b007（雲端 2026-12-09 第 1 輪；2008 第一輪）
 - 2026-12-09 雲端第 1 輪收尾：寫完並驗完 b001–b007（7 批 70 件：收 69、不收 1（b002 03662 ZOMBIE，找不到作品內容，不是撤獎））。驗收員拿掉 uncertain 10 件，仍 uncertain 12 件（廣播缺音檔 3：03213、03224、03244）。2008 累計 7／45 批。待決新增約 19 條（重複候選 4：03582→03205、03209→03210、03287↔03394〔皆 Halo 3 Believe，含 03253 另收〕；【爭議】2：03205 HBO Voyeur、03250 AWARENESS TEST；不收 1；仍 uncertain 12）；撤獎 0。圖：沒圖 13 件，偏弱約 10 件，待本機補。連不上：lovethework 內文頁、Trend Hunter、AdForum、Behance、lbbonline、Campaign Live、strategyonline、paultan.org（403）、adsoftheworld 舊網址（404）、Communication Arts、commarts（503）、ipe.com（405）、Vimeo 人機驗證、YouTube 讀不到、Rolling Stone 轉 tollbit、sitesag.wpp.com、ebscohost 不在允許網域。沒撞額度。
 - 問題：b006 寫手自報在指令列下過一次 curl -A ""（清空 User-Agent 試一個連結，沒留在腳本裡）；程式檢查兩組都沒掃到違規（無 rm、無自加標頭）；其他寫手、驗收員自報沒用 rm、沒 git、沒改 in 檔。寫作中途多次 commit「寫作中暫存（未驗）」。
+- 2026-12-09 02:28 回報已寫進 years/last_report.txt。
