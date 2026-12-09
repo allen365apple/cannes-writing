@@ -46,3 +46,12 @@
 - 參考：b015 03300 in 檔候選圖是別件（Shangri-La 旅行社海報），已換；b016 03311 說明取自同系列 Earth（非報名的三張）、03309 部落格寫金獅，以官方銀獅為準；b017 03320 Hydro 官網稱企業類銀獅，以 in 檔影片類為準。
 - 驗收員補強：拿掉 uncertain 03304 TWINS、03329；改一句話 03304、03309、03502、03329、03331；03305 刪無來源細節。
 - 違規 0。
+
+## 2026-12-10 雲端第 1 輪：b019–b021
+- 不收（找不到任何可讀內容，不是撤獎；本機能看片可改收補寫）：b021 ltwm-03362 ONE DAY（Renault）、ltwm-03368 BEARD（Play TV）、ltwm-03451 TELETHEATRE（Renault；teletheater.de 在雲端解析失敗，本機可試）。驗收員補搜仍只查到片名。
+- 重複候選：無。【爭議】0，撤獎 0。
+- 仍 uncertain：b020 03358 HANGING MAN（Samaritans，缺劇情）、03354 HEAT 1（Tango 廣播，needs_audio）。
+- 圖：沒圖 b020 03360 LAWS（官方圖 240×180）、03354、03356。偏弱：b019 03340 CORENT 用 YouTube 縮圖 450×360（官方 case board 看不出點子）、03347 NOSE, EAR 圖取自部落格轉載；b021 NEVERENDING ROAD YouTube 縮圖約 480×358。
+- 參考：b019 03340 CORENT 即 Shoot 報導的 Brandt〈La Colocation〉（驗收員確認）；03349 Tide、03339 WMF 只寫看得到的一版；b020 03359 in 檔品牌 SAFEGUARD、官方 P&G Malaysia；b021 SMOKE in 檔代理商 MULLENLOWE BANGKOK，依官方寫 Lowe Bangkok。
+- 驗收員補強：拿掉 uncertain 03356、03359、NEVERENDING ROAD、SMOKE、BASKETBALL；PALERMO 180 刪成效句；改一句話 15 Below、PALERMO、NEVERENDING、03359。
+- 違規：無實質違規；b021 寫手自承跑了一次 git status（唯讀，沒 commit）。
