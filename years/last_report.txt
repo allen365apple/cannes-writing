@@ -1,9 +1,7 @@
-*坎城雲端寫稿｜2008 第 1 輪（12/09 02:08）*
-• 這輪寫完並驗收：2008 b001–b007，共 7 批 70 件（收 69、不收 1：ZOMBIE 找不到作品內容，不是撤獎）
-• 這輪寫到的作品（舉 3～5 件）：Cadbury〈GORILLA〉、Nine Inch Nails〈YEAR ZERO〉、漢堡王〈WHOPPER FREAKOUT〉、Škoda〈CAKE〉、HBO〈HBO VOYEUR〉
-• 2008 進度：已完成 7／45 批，剩 38 批
-• 待決新增：19 件（重複候選 4、爭議 2、不收待確認 1、仍 uncertain 12）；另有沒圖 13 件待補
-• 問題：
-  • b006 寫手自己說曾在指令列清空瀏覽器識別試一個連結一次，沒寫進程式，稿不受影響；已記在紀錄
-  • 多個網站擋讀取或連不上（lovethework 內文、Trend Hunter、Behance、AdForum 等），缺內容的件已標 uncertain 等本機補
-• 預計：照一天 14 批，剩下約 3 天寫完（12/11 左右），接著寫：隊伍裡沒有下一年，等本機做前置
+*坎城雲端寫稿｜2008 第 2 輪（12/09 14:08）*
+• 這輪寫完並驗收：b008–b014，共 7 批 70 件（收 68、不收 2）
+• 這輪寫到的作品（舉 3～5 件）：Braun〈NORBERT, THOMAS, MICHAEL〉、Sony Bravia〈PLAY-DOH〉、Jeep〈TWO WORLDS〉、IKEA〈BIGGER STORAGE IDEAS〉、Achmea〈BACK OF THE BUS〉
+• 2008 進度：已完成 14／45 批，剩 31 批
+• 待決新增：15 件（重複候選 0、爭議 1、uncertain 12、不收 2）
+• 問題：無（2 件不收是賓士〈NOTHING〉、VW〈MAN, WOMAN〉兩支廣播，找不到內容也找不到音檔，不是撤獎，本機找到音檔可改收）
+• 預計：照一天 14 批，剩下約 3 天寫完（12/12 左右），接著等本機做前置（隊伍裡沒有更早的年份）
