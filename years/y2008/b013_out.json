@@ -37,7 +37,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "已搜爭議：搜「Mercedes Base Plus Nothing radio BBDO」，未見爭議。但所有來源都找不到這支 30 秒廣播的內容：官方 lovethework 條目只有標題與獎項（Radio 金獅），adland.tv 頁面空白，AdForum 擋存取（403），搜尋摘要未採用。沒有音檔網址可供本機 whisper 轉寫；如本機能找到音檔，可改成 uncertain 補寫。"
+  "note": "已搜爭議：搜「Mercedes Base Plus Nothing radio BBDO」，未見爭議。但所有來源都找不到這支 30 秒廣播的內容：官方 lovethework 條目只有標題與獎項（Radio 金獅），adland.tv 頁面空白，AdForum 擋存取（403），搜尋摘要未採用。沒有音檔網址可供本機 whisper 轉寫；如本機能找到音檔，可改成 uncertain 補寫。 2026-12-09 Opus 驗：重搜：lovethework 條目（work-awards/entries/nothing-86007）與所屬 campaign 頁（mercedes-benz-base-plus-brake-system-389057）都只有標題、獎項、客戶 Mercedes-Benz Nederland；搜尋引擎摘要顯示 lovethework 某版本可能有腳本（Base Plus 雷達煞車輔助、整段幾乎無聲），但頁面讀不到，摘要未寫入。仍無音檔。依規則卡「所有來源都找不到內容→不收」維持不收；本機若能讀到 lovethework 腳本或找到音檔，可改收並補寫。"
  },
  {
   "id": "ltwm-03292",
@@ -67,7 +67,7 @@
   "awards_unverified": [],
   "idea_one_liner": "紐西蘭交通局與警方的海報，把床架撞上橋墩、床上的人倒在路邊，拍成車禍現場，提醒駕駛先睡飽再開車",
   "brand_display": "紐西蘭陸路交通局 Land Transport NZ",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類金獅 Press Gold Lion｜代理商：CLEMENGER BBDO, Wellington\n\n【背景】紐西蘭陸路交通局（Land Transport NZ）與紐西蘭警方合作，要改變駕駛人的習慣，鼓勵大家「先睡覺、再開車，而不是開車時睡著」。疲勞駕駛是道路安全的老問題，來源提到 2006 年有超過 40 人死於疲勞相關車禍、近千人受傷。\n\n【點子】把「睡著」和「出車禍」放進同一個畫面：臥室裡的床被搬到公路上，床上的人在床上死去。標語是「Sleep before you drive」（開車前先睡覺）。\n\n【執行】Clemenger BBDO Wellington 製作一系列平面海報，場景是紐西蘭道路的不同角落，來源提到沿海一處、橋墩旁的街道、以及溪邊的農地。我們看到的那張海報是夜晚的高架橋下：床架撞在橋墩上，床墊與床單散落在路旁，床架邊有人倒臥，另一個穿睡衣的人倒在人行道上，畫面角落印著「Sleep before you drive」與政府單位字樣。攝影是 Mat Blamires，後製修圖是 Geoff Francis。\n\n資料來源：\nhttps://www.postkiwi.com/2008/crashed-beds-sleep-before-you-drive/\nhttps://www.lovethework.com/en/work/entries/bridge-333491",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類金獅 Press Gold Lion｜代理商：CLEMENGER BBDO, Wellington\n\n【背景】紐西蘭陸路交通局（Land Transport NZ）與紐西蘭警方合作，要改變駕駛人的習慣，鼓勵大家「先睡覺、再開車，而不是開車時睡著」。疲勞駕駛是道路安全的老問題，來源提到 2006 年有超過 40 人死於疲勞相關車禍、近千人受傷。\n\n【點子】把「睡著」和「出車禍」放進同一個畫面：臥室裡的床被搬到公路上，像車子一樣撞毀，睡在床上的人就這樣死去。標語是「Sleep before you drive」（開車前先睡覺）。\n\n【執行】Clemenger BBDO Wellington 製作一系列平面海報，官方報名的三張作品名是 Tree、Creek、Bridge（樹、溪、橋），Postkiwi 說海報裡是「在自己床上睡著死去的男人」，被放進紐西蘭道路的場景。我們看到的那張海報是夜晚的高架橋下：床架撞在橋墩上，床墊與床單散落在路旁，床架邊有人倒臥，另一個穿睡衣的人倒在人行道上，畫面角落印著「Sleep before you drive」與政府單位字樣。攝影是 Mat Blamires，後製修圖是 Geoff Francis。\n\n資料來源：\nhttps://www.postkiwi.com/2008/crashed-beds-sleep-before-you-drive/\nhttps://www.lovethework.com/en/work/entries/bridge-333491",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 平面類, Press, 金獅, Gold Lion, 陸路交通局, Land Transport NZ, 紐西蘭政府, New Zealand Government, NZ Police, 警方, CLEMENGER BBDO, BBDO Wellington, 公共服務, 公益, 交通安全, 疲勞駕駛, Fatigue Driving, 先睡再開車, 床, 床架, 橋墩, 車禍現場, 海報, 平面廣告, 攝影, 修圖, 震撼, 視覺反差, 紐西蘭, New Zealand, 惠靈頓, Wellington",
   "category": "行銷案例",
   "references": [
@@ -79,7 +79,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方條目沒有文字；內容依 postkiwi 報導與官方海報畫面整理。官方獎項為 Press 金獅，作品名 TREE、CREEK、BRIDGE（三張），打開的海報是橋下那張（推測為 BRIDGE），TREE、CREEK 兩張的畫面未見，讀稿只寫了來源有提到的場景。已搜爭議：搜「Sleep before you drive crashed beds complaint withdrawn」，未見針對這組廣告的投訴或撤下；Adweek 摘要說畫面令人不安，屬一般評論，未寫入。"
+  "note": "官方條目沒有文字；內容依 postkiwi 報導與官方海報畫面整理。官方獎項為 Press 金獅，作品名 TREE、CREEK、BRIDGE（三張），打開的海報是橋下那張（推測為 BRIDGE），TREE、CREEK 兩張的畫面未見，讀稿只寫了來源有提到的場景。已搜爭議：搜「Sleep before you drive crashed beds complaint withdrawn」，未見針對這組廣告的投訴或撤下；Adweek 摘要說畫面令人不安，屬一般評論，未寫入。 2026-12-09 Opus 驗：事實抽查：Postkiwi 沒有寫「沿海、橋墩街道、溪邊農地」等場景，已改成官方作品名 Tree／Creek／Bridge 與 Postkiwi 原意；其餘（40 人死亡、近千人受傷、攝影與修圖）相符。打開圖確認是 Bridge 那張。"
  },
  {
   "id": "ltwm-03298",
@@ -186,7 +186,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "英國樂團 Pet Shop Boys 反對身分證制度的 MV，用監控風格畫面，插入 QR 碼，暫停拍下可連到公民自由網站",
+  "idea_one_liner": "英國樂團 Pet Shop Boys 反對身分證制度，在 MV 裡藏進 QR 碼，觀眾暫停用手機拍下，就連到公民自由網站",
   "brand_display": "Pet Shop Boys（EMI Music）",
   "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Cyber類金獅 Cyber Gold Lion｜代理商：THE RUMPUS ROOM, London\n\n【背景】英國當時正推動身分證制度，Pet Shop Boys 認為這會嚴重侵犯公民自由，歌曲 Integral 的主題就是身分證與政府對自由的侵蝕。\n\n【點子】MV 的畫面做得像監控與資訊科技的混合體，同時埋入可以掃描的碼：觀眾暫停影片，用手機拍下畫面中的 QR 碼，就能連到倡導自由與公民權利的網站。影片本身成了結合網路連結、暫停倒轉與手機鏡頭的互動媒介。\n\n【執行】創作團隊是創意團體 The Rumpus Room 與旗下製作公司 The Sweet Shop，找來導演 Wade Shotter 一起做。作品有兩個版本：一版是高度像素化、含樂團演出的影片，給手機等行動裝置；另一版較適合電視，把像素化畫面放進以英國都市地標為主的縮時鏡頭裡。拍攝歷時九天，同時使用靜態與動態拍攝，Shotter 說他們先把第一支影片印成書，再把每一格放進第二支影片，共約 3000 格。拍攝時警方曾要求劇組停止在部分「敏感」地點拍攝。\n\n資料來源：\nhttps://www.petshopboys.co.uk/news/2007-09-13/integral-video\nhttps://www.promonews.tv/videos/2007/10/30/shotter-shoots-psbs-big-cause-then-goes-through-hoops/84\nhttps://www.lovethework.com/en/work/entries/pet-shop-boys-integral-317155",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 網路類, Cyber, 金獅, Gold Lion, Pet Shop Boys, EMI Music, EMI, The Rumpus Room, 音樂, MV, 音樂錄影帶, 歌曲, Integral, 身分證, ID Card, 公民自由, Civil Liberties, 監控, Surveillance, QR碼, QR Code, 二維條碼, 手機互動, 互動影片, 像素化, 縮時攝影, 政治, 英國, United Kingdom, 倫敦, London",
@@ -196,12 +196,13 @@
    "https://www.promonews.tv/videos/2007/10/30/shotter-shoots-psbs-big-cause-then-goes-through-hoops/84",
    "https://www.lovethework.com/en/work/entries/pet-shop-boys-integral-317155"
   ],
-  "image_url": "https://cdn.filespin.io/api/v1/conversion/f8d3273013af45259b87dfd7775ad8a6",
-  "image_shows": "官方案例板的影片播放視窗，黑底中央只有字卡「The Pet Shop Boys / Integral」",
+  "image_url": "https://i.ytimg.com/vi/VckCoZkCEu8/maxresdefault.jpg",
+  "image_shows": "官方 MV（PetShopBoys Parlophone 頻道）縮圖：黑底上高度像素化的黑白人臉側面",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "找不到好圖：官方 case board 只有字卡（程式體檢標 ✗ 疑似全黑，打開看是黑底字卡），不算看得出點子；這裡暫時沿用，請驗收員／本機另找 MV 畫面或 YouTube 縮圖。EMI 是 in 檔品牌欄，來源（Pet Shop Boys 官網）寫發行方是 Parlophone，讀稿不寫發行商。Promonews 稱「二維條碼」，官網稱 QR 碼。已搜爭議：搜「Pet Shop Boys Integral Rumpus Room Cannes Cyber Lion controversy」，未見這支的爭議。"
+  "note": "找不到好圖：官方 case board 只有字卡（程式體檢標 ✗ 疑似全黑，打開看是黑底字卡），不算看得出點子；這裡暫時沿用，請驗收員／本機另找 MV 畫面或 YouTube 縮圖。EMI 是 in 檔品牌欄，來源（Pet Shop Boys 官網）寫發行方是 Parlophone，讀稿不寫發行商。Promonews 稱「二維條碼」，官網稱 QR 碼。已搜爭議：搜「Pet Shop Boys Integral Rumpus Room Cannes Cyber Lion controversy」，未見這支的爭議。 2026-12-09 Opus 驗：原 case board 只有字卡，換成官方 YouTube「Pet Shop Boys - Integral」（VckCoZkCEu8）縮圖，已下載打開看，是像素化的 MV 畫面；一句話改得更直接。",
+  "idea_one_liner_r0": "英國樂團 Pet Shop Boys 反對身分證制度的 MV，用監控風格畫面，插入 QR 碼，暫停拍下可連到公民自由網站"
  },
  {
   "id": "ltwm-13747",
@@ -227,9 +228,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "荷蘭啤酒 Amstel 的新款包裝：瓶身細長像長矛，頸標銀底配紅色點綴，瓶口改用拉環蓋，有別於一般皮蓋",
+  "idea_one_liner": "Heineken 旗下 Amstel 為新興市場推出淡口味啤酒，瓶身做成向上刺的細長矛形，只留小圓標，改用拉環蓋",
   "brand_display": "Amstel 阿姆斯特啤酒",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜設計類金獅 Design Gold Lion｜代理商：VBAT, Amsterdam\n\n【背景】VBAT 為 Amstel 進口的 Premium Quality Lager 設計新包裝。這款啤酒定位是好入口、較淡的啤酒，對象是新興市場的新啤酒飲用者，包裝要讓人覺得跟一般啤酒不同、新而有象徵性。\n\n【點子】把瓶子做得「細、輕，但還是啤酒的樣子」。銀色是這款啤酒的標誌色，紅色是 Amstel 在主要市場的品牌色，兩色成為所有外箱包裝的基礎。\n\n【執行】瓶身是高而透明的細長瓶，輪廓像向上刺出的長矛，肩線明顯，握在手裡感覺輕。頸標乾淨、銀底配紅色點綴，不走繁複路線。瓶口用拉環蓋，和用皮蓋的競品區隔。Amstel 標誌只留最初的圓形圖案，加上微微的立體按鈕效果，尺寸刻意縮小，讓瓶子顯得特別；標誌周圍有一圈漣漪紋，象徵品牌外向、自信而有吸引力。瓶身下方壓印大寫的 AMSTEL，字體粗而有建築感，與精緻的小標誌形成對比。外箱沿用標誌、漣漪、銀紅配色，視需要加上產品圖。\n\n資料來源：\nhttps://popsop.com/amstel-premium-quality-lager-by-vbat\nhttps://www.lovethework.com/en/work/entries/amstel-premium-quality-lager-314076",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜設計類金獅 Design Gold Lion｜代理商：VBAT, Amsterdam\n\n【背景】VBAT 為 Amstel 進口的 Premium Quality Lager 設計新包裝。這款啤酒定位是好入口、較淡的啤酒，對象是新興市場的新啤酒飲用者，包裝要讓人覺得跟一般啤酒不同、新而有象徵性。\n\n【點子】把瓶子做得「細、輕，但還是啤酒的樣子」。銀色是這款啤酒的標誌色，紅色是 Amstel 在主要市場的品牌色，兩色成為所有外箱包裝的基礎。\n\n【執行】瓶身是高而透明的細長瓶，輪廓像向上刺出的長矛，肩線明顯，握在手裡感覺輕。頸標乾淨、銀底配紅色點綴，不走繁複路線。瓶口用拉環蓋（pull top），和一般用皇冠蓋（鐵製壓蓋）的競品區隔。Amstel 標誌只留最初的圓形圖案，加上微微的立體按鈕效果，尺寸刻意縮小，讓瓶子顯得特別；標誌周圍有一圈漣漪紋，象徵品牌外向、自信而有吸引力。瓶身下方壓印大寫的 AMSTEL，字體粗而有建築感，與精緻的小標誌形成對比。外箱沿用標誌、漣漪、銀紅配色，視需要加上產品圖。\n\n資料來源：\nhttps://popsop.com/amstel-premium-quality-lager-by-vbat\nhttps://www.lovethework.com/en/work/entries/amstel-premium-quality-lager-314076",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 設計類, Design, 金獅, Gold Lion, Amstel, Heineken, 海尼根, VBAT, 啤酒, 酒類, 飲料, 包裝設計, Packaging Design, 瓶身設計, 酒瓶, 玻璃瓶, 細長瓶身, 拉環蓋, 頸標, 標籤設計, 銀色, 紅色, 標誌設計, 漣漪, 荷蘭, Netherlands, 阿姆斯特丹, Amsterdam",
   "category": "行銷案例",
   "references": [
@@ -241,7 +242,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 lovethework 條目只有標題與圖、沒有文字；文字內容幾乎只靠 popsop 一個來源（轉載 VBAT 的說明），已打開比對；只有一個文字來源，請驗收員留意。官方候選圖 404，改用 popsop 的瓶身圖（原圖 http，經 weserv 轉成 https，只用在圖片）。in 檔品牌欄是空的，官方品牌為 Heineken（Amstel 為其旗下品牌），讀稿只寫 Amstel。已搜爭議：搜「Amstel Premium Quality Lager VBAT packaging controversy copied」，只見南非 Amstel Lite 包裝與 Castle Lite 相似被裁定要改（同品牌別支產品，不算），這個設計無爭議。"
+  "note": "官方 lovethework 條目只有標題與圖、沒有文字；文字內容幾乎只靠 popsop 一個來源（轉載 VBAT 的說明），已打開比對；只有一個文字來源，請驗收員留意。官方候選圖 404，改用 popsop 的瓶身圖（原圖 http，經 weserv 轉成 https，只用在圖片）。in 檔品牌欄是空的，官方品牌為 Heineken（Amstel 為其旗下品牌），讀稿只寫 Amstel。已搜爭議：搜「Amstel Premium Quality Lager VBAT packaging controversy copied」，只見南非 Amstel Lite 包裝與 Castle Lite 相似被裁定要改（同品牌別支產品，不算），這個設計無爭議。 2026-12-09 Opus 驗：事實抽查：打開 popsop 核對，原稿「皮蓋」是把 crown top 誤譯，改成皇冠蓋；其餘（矛形瓶、銀紅配色、漣漪紋、粗體字）相符。一句話改成先講品牌身分與定位。單一文字來源，但為代理商說明轉載，內容具體，不標 uncertain。",
+  "idea_one_liner_r0": "荷蘭啤酒 Amstel 的新款包裝：瓶身細長像長矛，頸標銀底配紅色點綴，瓶口改用拉環蓋，有別於一般皮蓋"
  },
  {
   "id": "ltwm-03291",
@@ -278,11 +280,11 @@
    "https://www.lovethework.com/en/work/entries/burst-339011"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/6ab819fa9409458fb4bf0e8439f27742",
-  "image_shows": "影片畫面：昏暗暖色室內，前景是模糊的人群與發光的氣球／水球，後方有人看向鏡頭，右上角有坎城獅子浮水印",
+  "image_shows": "影片截圖：昏暗暖色室內，前景是模糊的人群與發光的氣球／水球，後方有人看向鏡頭，右上角有坎城獅子浮水印",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "沒有找到完整劇情描述（官方條目無文字、YouTube 頁面讀不到內容），讀稿只寫來源明確寫的：水球爆開、超高速攝影、取景與配樂；爆開之外的畫面內容（例如是否有人物、場景設定）沒有來源，未寫。圖是影片截圖，模糊但看得到氣球與人群；日後若找到更清楚的畫面可換。搜尋摘要提到的 Best of Show 獎項未寫入。已搜爭議：搜「Schweppes Burst Schweppervescence controversy plagiarism」，未見這支的爭議。"
+  "note": "沒有找到完整劇情描述（官方條目無文字、YouTube 頁面讀不到內容），讀稿只寫來源明確寫的：水球爆開、超高速攝影、取景與配樂；爆開之外的畫面內容（例如是否有人物、場景設定）沒有來源，未寫。圖是影片截圖，模糊但看得到氣球與人群；日後若找到更清楚的畫面可換。搜尋摘要提到的 Best of Show 獎項未寫入。已搜爭議：搜「Schweppes Burst Schweppervescence controversy plagiarism」，未見這支的爭議。 2026-12-09 Opus 驗：圖維持官方 case board（看得到水球）；YouTube「Schweppes Burst slow motion balloons Ad」縮圖 https://i.ytimg.com/vi/pRFfJJjLpqw/hqdefault.jpg 是水球爆開的瞬間、更看得出點子，但只有 480×360，留作備用。"
  },
  {
   "id": "ltwm-03423",
@@ -318,12 +320,12 @@
    "https://www.adsoftheworld.com/campaigns/pinata-2a449c7f-6cca-44e5-812e-33172ca61184",
    "https://www.lovethework.com/en/work/entries/pinata-337307"
   ],
-  "image_url": "https://cdn.filespin.io/api/v1/conversion/eafb47b94dab4866aeded7e2423d60bc",
-  "image_shows": "影片畫面：辦公室休息區，有人坐在左側桌邊、兩人在桌旁、一人在沙發上，牆上有門與書櫃，右上角有坎城獅子浮水印",
+  "image_url": "https://i.ytimg.com/vi/3yPaLq1EpQw/hqdefault.jpg",
+  "image_shows": "影片截圖：一名男子全身黏滿紙偶般的毛邊、頭上貼著繃帶、手掛三角巾拄著拐杖，站在辦公室裡",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "圖是官方 case board，但畫面看不出 piñata 的點子（只是一般場景），其他候選圖沒有；日後可另找 YouTube 縮圖。劇情只靠 Shoot 一個文字來源（Ads of the World 只有工作人員名單），請驗收員留意；piñata 的解釋是常識補充，非來源。已搜爭議：搜「Skittles Pinata commercial controversy complaint」，未見這支的爭議；2017 母親節廣告被撤與 Skittles 二氧化鈦訴訟是別的事（同品牌，不算）。"
+  "note": "圖是官方 case board，但畫面看不出 piñata 的點子（只是一般場景），其他候選圖沒有；日後可另找 YouTube 縮圖。劇情只靠 Shoot 一個文字來源（Ads of the World 只有工作人員名單），請驗收員留意；piñata 的解釋是常識補充，非來源。已搜爭議：搜「Skittles Pinata commercial controversy complaint」，未見這支的爭議；2017 母親節廣告被撤與 Skittles 二氧化鈦訴訟是別的事（同品牌，不算）。 2026-12-09 Opus 驗：原 case board 是一般辦公室畫面，換成 YouTube「Skittles -- Piñata」縮圖（hqdefault），已打開看是被打得包紮的「人形 piñata」，看得出點子。事實抽查：Shoot 介紹與製作名單相符。 縮圖只有 480×360（maxres 不存在），程式會標太小；但官方 case board 完全看不出點子，所以仍用縮圖，本機若有更大的畫面可換。"
  },
  {
   "id": "ltwm-03456",
@@ -389,7 +391,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "賓士團隊爬上五座德國山頭，在山頂簽名簿手繪 G-Class 越野車廣告，標語是「我來過這裡」",
+  "idea_one_liner": "賓士團隊爬上五座德國山頭，在山頂簽名簿手繪 G-Class 越野車廣告，標語「Ich war hier.」（我來過這裡）",
   "brand_display": "賓士 Mercedes-Benz G-Class",
   "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Promo & Activation類銅獅 Promo & Activation Bronze Lion｜代理商：BBDO GERMANY, Duesseldorf\n\n【背景】賓士 G-Class 的車主多半愛活動、愛大自然。品牌想用新鮮、出乎意料的方式接觸這群人。\n\n【點子】德國阿爾卑斯山的每座山頂都放著一本「山頂簽名簿」，登頂的人會簽名留言。賓士把廣告直接畫進這本簽名簿，登頂的人才看得到，標語是「Ich war hier. Die G-Klasse kommt weiter.」（我來過這裡。G-Class 能去別人到不了的地方）。\n\n【執行】由美術指導、文案與插畫家組成的小組，爬了五座德國山頭，在山頂的簽名簿上現場手繪 G-Class 廣告：黑色剪影風格的樹林、山羊與越野車，旁邊貼著 G-Class 的照片與經銷商電話。案例板列出的山頭包括 Großer Daumen（2,280 公尺）、Biberkopf（2,599 公尺）、Großer Widderstein（2,533 公尺）、Muttlerkopf（2,368 公尺）、Fellhorn（2,037 公尺）。案例板還秀出其他登山者在這些簽名簿上留下的回應，例如「First!」「Great parking spot!」（好停車位！）、「Nice view, excellent road!」、「Pretty big speed bumps here!」（這裡的減速丘真大！）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/on-a-mountain-top-86020\nhttps://portal-assets.imgix.net/archive/2008/stitched/2b5f29488478c80d84d9d024ec4328c9.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 品牌體驗與活化類, Promo & Activation, 銅獅, Bronze Lion, 賓士, Mercedes-Benz, G-Class, G級, BBDO, BBDO Germany, BBDO Duesseldorf, 汽車, 越野車, 登山, 山頂, 阿爾卑斯山, Alps, 山頂簽名簿, 登山日誌, Summit Log Book, 手繪, 插畫, 剪影, 游擊, 出其不意, 戶外, 德國, Germany",
@@ -403,6 +405,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方條目無文字，內容依官方案例板整理（單一來源），請驗收員留意；案例板最後的成果數字（約 190 位客戶試駕）未採用。參考網址的第二筆是官方案例板圖檔本身（內容來源）；in 檔的 carketing.typepad.com 連結未採用。已搜爭議：搜「Mercedes G-Class summit log book ads mountain top BBDO controversy Gipfelbuch」，未見爭議。"
+  "note": "官方條目無文字，內容依官方案例板整理（單一來源），請驗收員留意；案例板最後的成果數字（約 190 位客戶試駕）未採用。參考網址的第二筆是官方案例板圖檔本身（內容來源）；in 檔的 carketing.typepad.com 連結未採用。已搜爭議：搜「Mercedes G-Class summit log book ads mountain top BBDO controversy Gipfelbuch」，未見爭議。 2026-12-09 Opus 驗：事實抽查：放大案例板核對 Solution 段（德國阿爾卑斯山頂簽名簿、美術／文案／插畫三人、五座山），相符；一句話補上德文標語原文。",
+  "idea_one_liner_r0": "賓士團隊爬上五座德國山頭，在山頂簽名簿手繪 G-Class 越野車廣告，標語是「我來過這裡」"
  }
 ]

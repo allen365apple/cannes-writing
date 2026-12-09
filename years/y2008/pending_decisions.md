@@ -26,3 +26,13 @@
 - 參考：b010 03269 afaqs 說電視版由 Lowe Argentina 製作，讀稿照官方代理商 VEGAOLMOSPONCE；b008 03257 D&AD 標 2009、03254 ltw 類別寫 Corporate or Brand Identity，皆以官方為準；b011 03284 NEWBORN 雕塑長度案例板 22 公尺、維基 24 公尺，以案例板為準；b009 03268 Mir Black：坎城 2008 撤了 TBWA Paris 的 Amnesty 銅獅，是別件，與本件無關。
 - 驗收員補強：拿掉 uncertain 03645、03260、03543、03478、03276、03376（原稿看錯圖已改）；b009 改 7 件一句話、03544 配樂改譯《大地英豪》。
 - 違規 0。
+
+## 2026-12-09 雲端第 2 輪：b012–b014
+- 不收（找不到內容，不是撤獎；本機找到音檔或腳本可改收補寫）：b013 ltwm-03296 NOTHING（賓士 Base Plus 廣播金獅，adland、AdForum 讀不到，無音檔）；b014 ltwm-03343 MAN, WOMAN（VW 導航系統廣播銀獅，needs_audio，fedjakehl.com 404）。
+- 【爭議】：b012 03293 PLAY-DOH（Sony Bravia；設計團體 Kozyndan 指控抄襲兔子插畫，Sony、Fallon、Passion Pictures 聯合否認），驗收員確認屬實，已寫【爭議】段，照收。
+- 重複候選：無（b012 03280 BACK OF THE BUS 與 03567 AMBULANCE 同是 Centraal Beheer，不同作品）。撤獎 0。
+- 仍 uncertain：b014 03439 BIRD, DOG（缺 Dog 那張與官方說明）、03635 FINANCE DIRECTOR（缺劇情與對白，YouTube 擋）。
+- 圖：沒圖 b014 03343。偏弱：b012 03288 Mr. WALKMAN 低解析一格、03341 MUSIC PIECES 幕後一格；b013 03423 PINATA 用 YouTube 縮圖 480×360（官方 case board 看不出點子）、03291 BURST 模糊；13747 Amstel 官方圖 404，改用 popsop 瓶身圖。
+- 參考：b012 03341 兩張官方卡片合一筆、03353 D&AD 列 2009；b013 13747 Amstel in 檔品牌欄空白、03297 PET SHOP BOYS in 檔品牌 EMI（發行為 Parlophone），單一來源件（Amstel、2-WAY-RADIO、ON A MOUNTAIN TOP、PINATA）驗收員核對後未加 uncertain；b014 03611、03342、03491 D&AD 年份與作品名單和坎城報名不完全一致。
+- 驗收員補強：拿掉 uncertain 03289（確認是鼻毛）、03567（找到 Centraal Beheer 官網說明）、03344（確認座標格是銀色汽車）；換圖 03293、03297；13747 crown top 改譯皇冠蓋；03345 駕駛坐車尾、03292 刪無來源場景。
+- 違規 0。
