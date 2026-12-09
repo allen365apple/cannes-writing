@@ -8,3 +8,4 @@
 - 2026-12-09 雲端第 2 輪收尾：寫完並驗完 b008–b014（7 批 70 件：收 68、不收 2〔b013 03296 NOTHING、b014 03343 MAN, WOMAN，皆廣播找不到內容，不是撤獎〕）。驗收員拿掉 uncertain 12 件，仍 uncertain 12 件（廣播缺音檔 2：03270、03272）。2008 累計 14／45 批。待決新增約 15 條（【爭議】1：03293 PLAY-DOH；不收 2；仍 uncertain 12；重複候選 0）；撤獎 0。圖：沒圖 4 件（03270、03272、03478、03343），偏弱約 9 件，待本機補。連不上：YouTube、Ads of the World（舊網址 404、CAPTCHA）、Trend Hunter 403、Lürzer's Archive 403、AdForum 403、exchange4media 403、strategyonline 403、campaignbriefasia 404、forsman.com 404、fedjakehl.com 404、adland.tv 空白、Adweek。沒撞額度。
 - 問題：無違規（程式檢查兩組沒掃到 rm 或自加標頭；寫手、驗收員自報沒用 rm、沒 git、沒改 in 檔）。b009、b013 寫手自承沒逐件重讀，已由驗收員完整重讀。寫作中途多次 commit「寫作中暫存（未驗）」。
 - 2026-12-09 14:30 回報已寫進 years/last_report.txt。
+- 2026-12-10 02:08 開工：b015 b016 b017 b018 b019 b020 b021（雲端 2026-12-10 第 1 輪）
