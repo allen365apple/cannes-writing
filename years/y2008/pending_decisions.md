@@ -18,3 +18,11 @@
 - 參考：b005 03619 代理商照官方 TBWA\Whybin（180 Amsterdam 是電視廣告製作方）；b006 03246 官方作品名 CABLES: PROTEST；03399 ABSOLUT DISCO in 檔連結寫 Satumaa，與來源對不上；03243 KWIK-E-MART 城市清單各報導不一；03336 WEEK 細節主要來自案例板；b007 03302 PESO「95 cents」未標幣別，讀稿沒寫數字。
 - 驗收員補強：拿掉 uncertain 03235、03402、03251、03252、03568；03245 CAKE 換成整輛蛋糕車畫面；03283 一句話刪掉從圖推測的「可操作影片」。
 - 撤獎 0。違規：b006 寫手自報在指令列下過一次 curl -A ""（清空 User-Agent 試連結，沒寫進腳本）；程式檢查沒掃到違規。
+
+## 2026-12-09 雲端第 2 輪：b008–b011
+- 重複候選：無。【爭議】候選：無（b011 03558 NIGHT REFLECTION 被質疑的是 DDB Sydney 2014 年另一支麥當勞廣告 Big Mac Legends，與本件無關，不加【爭議】；b009 03266 驗收員刪掉不該有的【爭議】段）。撤獎 0、不收 0。
+- 仍 uncertain（建議本機看片／聽音檔／看圖補寫）：b008 03259 HOSPITAL, HOME, STAIRCASE, DESERT（Ads of the World 用場景名、官方作品名 AFFAIR／CANDLESTICK／LIBERTY／PSYCHO，判斷是同一組但對應不明）、03261 KID（缺官方說明）；b009 03264 BETTING SITE（Balloons、Chicken、Spoons 三支橫幅只看到一格）、03352 NIKE SPARQ（缺 2008 年原始說明）；b010 03270 LOW VOICE（IKEA 廣播，needs_audio，音檔頁 https://www.adsoftheworld.com/media/audio/ikea_low_voice）、03272 DRUMS（廣播，needs_audio，缺腳本）、03385 YOU NEED A QUIET SPACE（缺網站玩法）、03637 QUAKE（缺劇情）；b011 03279 BONJOVIS（缺兩支片劇情）、03525 RECYCLING（三張海報只看到 NOT MY HAMBURGER）。
+- 圖：沒圖 b010 03270、03272、03478 GAMEKILLERS（官方 case board 只有 240×180）。偏弱：b009 03263 AAATOWN 用 Postkiwi 截圖 515×286；b010 03269 CHOCOLATE MAN 影片單格看不出巧克力、03385、03637 只有單格。
+- 參考：b010 03269 afaqs 說電視版由 Lowe Argentina 製作，讀稿照官方代理商 VEGAOLMOSPONCE；b008 03257 D&AD 標 2009、03254 ltw 類別寫 Corporate or Brand Identity，皆以官方為準；b011 03284 NEWBORN 雕塑長度案例板 22 公尺、維基 24 公尺，以案例板為準；b009 03268 Mir Black：坎城 2008 撤了 TBWA Paris 的 Amnesty 銅獅，是別件，與本件無關。
+- 驗收員補強：拿掉 uncertain 03645、03260、03543、03478、03276、03376（原稿看錯圖已改）；b009 改 7 件一句話、03544 配樂改譯《大地英豪》。
+- 違規 0。
