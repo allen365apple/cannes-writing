@@ -34,7 +34,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：查不到任何劇情文字來源（官方卡片只有標題；adsspot 連結被擋、WebFetch 也讀不到；FedEx 2008 超級盃廣告新聞稿講的是另一支《Carrier Pigeons》，未寫入）。缺：影片內容。已搜爭議：搜「FedEx Exception BBDO 2008」與「Cannes 2008 withdrawn／disqualified」，沒有看到相關爭議。與 ltwm-03436（同為 FedEx／BBDO New York 影片銀獅）是不同作品，未能確認是否同系列。"
+  "note": "uncertain：查不到任何劇情文字來源（官方卡片只有標題；adsspot 連結被擋、WebFetch 也讀不到；FedEx 2008 超級盃廣告新聞稿講的是另一支《Carrier Pigeons》，未寫入）。缺：影片內容。已搜爭議：搜「FedEx Exception BBDO 2008」與「Cannes 2008 withdrawn／disqualified」，沒有看到相關爭議。與 ltwm-03436（同為 FedEx／BBDO New York 影片銀獅）是不同作品，未能確認是否同系列。 2026-12-09 Opus 驗：下載案例圖確認是影片截圖；與另一件 FedEx（03325／03436）是官方兩座不同的影片類銀獅（Business Equipment & Services 的 EXCEPTION、Corporate Image 的 CONFERENCE CALL／ASSISTANT／INTO GOLF），各自得獎，不算重複，兩筆都留。再搜劇情仍無可打開的來源，維持 uncertain。"
  },
  {
   "id": "ltwm-03436",
@@ -73,7 +73,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：查不到三支廣告的劇情文字（adamkanzer.com 回 403；搜尋有看到一支「員工視訊會議時拿高爾夫球桿揮向筆電」的 FedEx 廣告，但來源未打開、也無法確認是哪一支，未寫入）。缺：三支的內容。圖只有 640×480。已搜爭議：搜 FedEx BBDO 2008 與 Cannes 撤獎，沒有相關爭議。"
+  "note": "uncertain：查不到三支廣告的劇情文字（adamkanzer.com 回 403；搜尋有看到一支「員工視訊會議時拿高爾夫球桿揮向筆電」的 FedEx 廣告，但來源未打開、也無法確認是哪一支，未寫入）。缺：三支的內容。圖只有 640×480。已搜爭議：搜 FedEx BBDO 2008 與 Cannes 撤獎，沒有相關爭議。 2026-12-09 Opus 驗：下載案例圖確認是影片截圖；與另一件 FedEx（03325／03436）是官方兩座不同的影片類銀獅（Business Equipment & Services 的 EXCEPTION、Corporate Image 的 CONFERENCE CALL／ASSISTANT／INTO GOLF），各自得獎，不算重複，兩筆都留。再搜劇情仍無可打開的來源，維持 uncertain。"
  },
  {
   "id": "ltwm-03319",
@@ -112,7 +112,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品頁沒有文字，內容依官方案例板與 D&AD（兩個頁面）整理。案例板上的成效（國際新聞事件）、預算與訪客增加等數字不採用。官方代理商寫 CLEMENGER BBDO, Wellington（in 檔 agency 欄為 BBDO WELLINGTON，以官方為準）。已搜爭議：搜「Omaka pigeon billboard controversy／complaint／hoax」，沒有看到爭議。"
+  "note": "官方作品頁沒有文字，內容依官方案例板與 D&AD（兩個頁面）整理。案例板上的成效（國際新聞事件）、預算與訪客增加等數字不採用。官方代理商寫 CLEMENGER BBDO, Wellington（in 檔 agency 欄為 BBDO WELLINGTON，以官方為準）。已搜爭議：搜「Omaka pigeon billboard controversy／complaint／hoax」，沒有看到爭議。 2026-12-09 Opus 驗：事實抽查案例板（下載打開）：289 隻鴿子、威靈頓賽鴿協會、看板外皮、三片遺失、兩句看板字樣皆相符。"
  },
  {
   "id": "ltwm-03322",
@@ -376,6 +376,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品頁沒有文字，內容依 Shoot 報導整理；Shoot 沒寫標語，故讀稿不寫。Shoot 報導標題含 Aviator，與官方作品名對應。已搜爭議：搜「JCPenney Aviator Fredrik Bond Saatchi controversy／plagiarism／fake」，沒有看到此片的爭議；搜到的是同代理商另一支 Speed Dressing（假廣告、退出 Cannes），是不同作品，只記 note、不寫入讀稿。"
+  "note": "官方作品頁沒有文字，內容依 Shoot 報導整理；Shoot 沒寫標語，故讀稿不寫。Shoot 報導標題含 Aviator，與官方作品名對應。已搜爭議：搜「JCPenney Aviator Fredrik Bond Saatchi controversy／plagiarism／fake」，沒有看到此片的爭議；搜到的是同代理商另一支 Speed Dressing（假廣告、退出 Cannes），是不同作品，只記 note、不寫入讀稿。 2026-12-09 Opus 驗：事實抽查 Shoot：兩分鐘電影院版、溫哥華三天 35mm、Amanda Gryniewski 六歲多倫多選角、Real Love、火箭不演升空、創意名單皆相符。"
  }
 ]

@@ -36,3 +36,13 @@
 - 參考：b012 03341 兩張官方卡片合一筆、03353 D&AD 列 2009；b013 13747 Amstel in 檔品牌欄空白、03297 PET SHOP BOYS in 檔品牌 EMI（發行為 Parlophone），單一來源件（Amstel、2-WAY-RADIO、ON A MOUNTAIN TOP、PINATA）驗收員核對後未加 uncertain；b014 03611、03342、03491 D&AD 年份與作品名單和坎城報名不完全一致。
 - 驗收員補強：拿掉 uncertain 03289（確認是鼻毛）、03567（找到 Centraal Beheer 官網說明）、03344（確認座標格是銀色汽車）；換圖 03293、03297；13747 crown top 改譯皇冠蓋；03345 駕駛坐車尾、03292 刪無來源場景。
 - 違規 0。
+
+## 2026-12-10 雲端第 1 輪：b015–b018
+- 不收（不是撤獎）：b015 ltwm-03303 COLOURS（Starburst 廣播，沒音檔沒逐字稿；本機找到音檔可改收）、ltwm-03369 IS IT RIGHT FOR ME?（Old Spice，讀不到影片內容；本機能看片可改收）、ltwm-03496 GLASS, RAZORBLADES, NAILS, KNIVES（Voltaren；寫手說官方 2008 得獎名單查無此件，驗收員認為是同品牌不同畫面、不算重複，「官方查無得獎」不收合理——請本機確認名單）。
+- 寫手建議改不收、驗收員未改（仍收＋uncertain，請本機決定）：b018 03326 INTERVIEW、03331 BUCKLEY'S（Cardio、Spring Break 兩支缺內容）、03330 PRISON GUARD, BROKEN HEART。
+- 重複候選：無（b017 03325 EXCEPTION 與 03436 同是 FedEx／BBDO NY，驗收員確認是兩座不同銀獅）。【爭議】0，撤獎 0。
+- 仍 uncertain：b015 03308 VOLTAREN（只看到 REMOTE CONTROL 一張）；b016 03313 GAS（缺劇情）、03502 TAKE THAT, SALSA, SPA（廣播，判為同活動廣播版，TAKE THAT 那則沒內容）；b017 03325、03436（FedEx 缺劇情）、03317 ZOOM IN/OUT（缺內容）、03321 LANCEFINAL（缺劇情）、03322 KNOCKED UP、03316 GLADIATOR, RECORD（廣播，needs_audio）；b018 03326、03331、03330（needs_audio）、03333 LITTLE BOY（缺劇情）。
+- 圖：沒圖 b016 03502；b017 03320 TRAIN（官方圖 240×180）、03317、03321、03322、03316；b018 03326、03331、03330。偏弱：b018 03600 TIPPING POINT 480×360 YouTube 縮圖；b015 03305 影片截圖低解析。
+- 參考：b015 03300 in 檔候選圖是別件（Shangri-La 旅行社海報），已換；b016 03311 說明取自同系列 Earth（非報名的三張）、03309 部落格寫金獅，以官方銀獅為準；b017 03320 Hydro 官網稱企業類銀獅，以 in 檔影片類為準。
+- 驗收員補強：拿掉 uncertain 03304 TWINS、03329；改一句話 03304、03309、03502、03329、03331；03305 刪無來源細節。
+- 違規 0。
