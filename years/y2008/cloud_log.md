@@ -11,3 +11,4 @@
 - 2026-12-10 02:08 開工：b015 b016 b017 b018 b019 b020 b021（雲端 2026-12-10 第 1 輪）
 - 2026-12-10 雲端第 1 輪收尾：寫完並驗完 b015–b021（7 批 70 件：收 64、不收 6〔b015 03303 COLOURS、03369 IS IT RIGHT FOR ME?、03496 GLASS, RAZORBLADES（官方名單查無）；b021 03362 ONE DAY、03368 BEARD、03451 TELETHEATRE；都是找不到內容，不是撤獎〕）。仍 uncertain 15 件。2008 累計 21／45 批。待決新增 21 件（不收 6、uncertain 15；爭議 0、重複候選 0；另有 b018 3 件寫手建議不收、驗收員保留）。撤獎 0。圖：沒圖 16 件、偏弱約 5 件，待本機補。連不上：adsspot、adforum、Luerzer's、Behance、boingboing、coroflot、crew-united、One Show、PetaPixel（403）；adeevee、adland 空白；YouTube（429／讀不到）、Vimeo 人機驗證；Ads of the World WAF；forsman.co、osocio 404；teletheater.de、wppstream 解析失敗。沒撞額度。
 - 問題：無違規（程式檢查兩組沒掃到 rm 或自加標頭）。b021 寫手跑了一次 git status（唯讀）。寫作中途多次 commit「寫作中暫存（未驗）」。
+- 2026-12-10 02:50 回報已寫進 years/last_report.txt。
