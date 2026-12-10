@@ -17,3 +17,6 @@
 - 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）。b024、b025 寫手各跑了一次唯讀 git status（沒 commit）；b028 寫手自承沒逐件人工重讀，驗收員已逐件讀過並改 2 件。開工時本機是分離 HEAD、本機 main 落後，已快轉對齊 origin/main（沒 force push）。寫作中途多次 commit「寫作中暫存（未驗）」。
 - 2026-12-10 14:28 回報已寫進 years/last_report.txt。
 - 2026-12-11 02:08 開工：b029 b030 b031 b032 b033 b034 b035（雲端 2026-12-11 第 1 輪）
+- 2026-12-11 雲端第 1 輪收尾：寫完並驗完 b029–b035（7 批 70 件：收 66、不收 4〔b030 03598 DINNER/MOVERS、03468 PANTS、b032 03492 BRAND NEW、b033 03646 TAKEOVER；都是找不到內容，不是撤獎〕）。驗收員找到內容把 b029 03450 EXECUTION、03453 SCREENSAVER 由不收改收（請本機確認）。仍 uncertain 14 件。2008 累計 35／45 批。待決新增 21 件（不收 4、改收待確認 2、【爭議】1〔b031 03470 Coopers 疑似假稿，已寫【爭議】段〕＋【爭議】候選 1〔b032 03495 Volvo〕、uncertain 13〔不含已列的 03470〕；重複候選 0、撤獎 0）。沒圖 12 件待本機補。連不上：adsspot、adforum、bestadsontv、lareclame、oneclub、creativereview、lbbonline、luerzersarchive、cgw、mediapost、am-online、trendhunter、Stratégies（403）、commarts（503）、YouTube（429）、Vimeo（驗證頁）、adeevee（空內容）、archive.lessrain.com、sitesag.wpp.com（DNS 失敗）；lovethework 卡片多半只有標題獎項。沒撞額度。
+- 問題：兩組程式檢查都沒掃到違規（無 rm、無自加標頭）。b029 寫手跑了一次唯讀 git status（沒 commit）。第一組驗收員自承 b031、b032 的事實抽查以新補來源與案例板為主，不算完整每批 2 件。b034 寫手遇到一則搜尋結果夾帶給 AI 的指令，沒照做。寫作中途多次 commit「寫作中暫存（未驗）」。
+- 2026-12-11 02:29 回報已寫進 years/last_report.txt。

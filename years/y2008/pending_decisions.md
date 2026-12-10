@@ -81,3 +81,11 @@
 - 圖：沒圖或偏弱 b029 03458 MUFFIN TOP 沒圖、SEA／TENTACLE 用 YouTube 低解析縮圖（TENTACLE 有浮水印）；b031 03483、03475 沒圖、03472 LAWYERS 圖只看到一張臉；b032 03486 沒圖。
 - 參考：b032 03495 官方代理商 NITRO London（in 檔 MINDSHARE LONDON），稿依官方；b029 03457 MEET YOUR HERO 兩座直效銅獅同名只收一件。
 - 重複候選 0、撤獎 0。
+
+## 2026-12-11 雲端第 1 輪：b030、b033、b034、b035
+- 不收（都是找不到內容，不是撤獎；本機能看片／聽音檔可補寫改收）：b030 ltwm-03598 DINNER/MOVERS（廣播，無腳本音檔）、ltwm-03468 PANTS（Cyloop.com，影片讀不到）；b033 ltwm-03646 TAKEOVER（TVNZ 廣播，無音檔）。
+- 仍 uncertain：b034 03512 SEE MY DRESS、03515 DOWNHILL（Rotwild）都缺作品內容與圖；b035 03522 HALF MOVEMENT（缺內容，Vimeo 擋）、03526 CHAINSAW（廣播缺音檔；One Show 列 2010、坎城 2008，是否同一支待確認）。
+- 參考：b034 03514 Florette in 檔的 lovethework 卡片連結（cow-328840）其實是 Ogilvy 南非的 Audi 作品，稿改用 cock-332229 卡片；b033 03501 Cox & Kings 果亞那則冒犯印度教徒的廣告是同品牌別支，只寫 note；b035 03519 官方報名名稱 DEATH BY CAB（in 檔 DEATH CAB FOR CUTIE）。
+- 圖：沒圖 b034 03513 ADOPT SCI FI、03512、03515；b035 03640 GET IT STRAIGHT、03526、03522。偏弱：b030 STORK 只有 480×360 YouTube 縮圖。
+- 驗收員補強拿掉 uncertain：b033 03499 REWIND CITY；b034 03514 Florette、03507 SMS BANDI；b035 03640、03523 FLUGTAG、03527 GIANT PUZZLE。
+- 重複候選 0、【爭議】0、撤獎 0。
