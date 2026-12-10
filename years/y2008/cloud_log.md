@@ -16,3 +16,4 @@
 - 2026-12-10 雲端第 2 輪收尾：寫完並驗完 b022–b028（7 批 70 件：收 65、不收 5〔b022 03374 THE FOUNTAIN、b023 03379 LONELY、b028 03443 CREATION OF THE LIST、03444 DOG、03440 STUCK TUNE；都是找不到內容，不是撤獎〕）。驗收員拿掉 uncertain 3 件（03393、03446、03445），仍 uncertain 14 件。2008 累計 28／45 批。待決新增 22 件（不收 5、重複候選 2 組〔Unimed 03393／03629、Thrifty 03417／03652〕、【爭議】候選 1〔03389 Herringbone Bulgarians 遭 ASB 認定歧視〕、uncertain 14）。撤獎 0。圖：沒圖約 19 件，待本機補。連不上：adsspot、welovead（503）、adeevee（停放網域）、Kreativt Forum、BannerBlog、AdForum、Luerzer's、Trendhunter、lareclame（403）、campaignbrief（404）、fundraising.co.uk（500）、saatchi.se（503）、wppstream／WPP 子網域、web.archive.org 被擋、YouTube、Vimeo；lovethework 卡片多半只有標題獎項。沒撞額度。
 - 問題：程式檢查兩組都沒掃到違規（無 rm、無自加標頭）。b024、b025 寫手各跑了一次唯讀 git status（沒 commit）；b028 寫手自承沒逐件人工重讀，驗收員已逐件讀過並改 2 件。開工時本機是分離 HEAD、本機 main 落後，已快轉對齊 origin/main（沒 force push）。寫作中途多次 commit「寫作中暫存（未驗）」。
 - 2026-12-10 14:28 回報已寫進 years/last_report.txt。
+- 2026-12-11 02:08 開工：b029 b030 b031 b032 b033 b034 b035（雲端 2026-12-11 第 1 輪）
