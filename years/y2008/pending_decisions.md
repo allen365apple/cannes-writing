@@ -55,3 +55,11 @@
 - 參考：b019 03340 CORENT 即 Shoot 報導的 Brandt〈La Colocation〉（驗收員確認）；03349 Tide、03339 WMF 只寫看得到的一版；b020 03359 in 檔品牌 SAFEGUARD、官方 P&G Malaysia；b021 SMOKE in 檔代理商 MULLENLOWE BANGKOK，依官方寫 Lowe Bangkok。
 - 驗收員補強：拿掉 uncertain 03356、03359、NEVERENDING ROAD、SMOKE、BASKETBALL；PALERMO 180 刪成效句；改一句話 15 Below、PALERMO、NEVERENDING、03359。
 - 違規：無實質違規；b021 寫手自承跑了一次 git status（唯讀，沒 commit）。
+
+## 2026-12-10 雲端第 2 輪：b022–b024
+- 不收（找不到內容，不是撤獎；本機能取得音檔可改收補寫）：b022 ltwm-03374 THE FOUNTAIN（Mitsubishi Montero 廣播）、b023 ltwm-03379 LONELY（Listerine 廣播）。
+- 重複候選：b024 ltwm-03393 SMOKING KILLS MORE 與 ltwm-03629 WAR（Unimed「Cigarro mata mais」同系列，都用香菸當像素拼圖；官方 03393 類別為 Design）。建議：類別不同各自保留，請本機確認。
+- 【爭議】候選：b023 ltwm-03389 Herringbone 的 Bulgarians 那張，2008 年被澳洲廣告標準局（ASB）認定歧視國籍並停刊；寫手、驗收員依規則卡當禁播類只寫 note。請本機決定要不要加【爭議】段。
+- 仍 uncertain：b023 03387 KARATE, YARD WORK, COMEDY CLUB（NTRA 廣播，needs_audio）、03388 THE BIG TEST（Secom，缺劇情）；b024 03391 HEARING TEST（缺測驗流程）、03397 SEE SOMETHING. FEEL SOMETHING.（Foxtel，缺網站形式）、03629 WAR（缺結尾）。
+- 圖：沒圖 b023 03387、03379；b024 03391、03397；b022 03374。偏弱：b022 03371、03540 用 YouTube 縮圖 480×360；b024 03395 KILL THE GUN 用 One Show 影格縮圖。
+- 參考：b023 03386 Heinz LTW 卡片寫 Heinz Egypt，依官方為比利時。
