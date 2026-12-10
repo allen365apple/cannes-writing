@@ -112,7 +112,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "音檔：https://adsspot.me/media/radio/directv-screensaver-6152e29dcf43（in 檔連結，WebFetch 403 打不開，需本機取音檔轉寫）。缺：BUSHES／MAGIC／SCREENSAVER 的腳本；官方卡片頁沒有內文。沒有可用圖（in 檔候選只有預留的音檔 SVG 圖示，官方卡片 og:image 也是音檔圖示），image_url 留空。搜尋摘要提到 DirecTV「Cable Effects」，但沒有任何來源確認這三支廣播屬於該系列，未寫入。與 b022 ltwm-07003（DirecTV 影片 FISHERMAN／SOUP／BUTTERFLIES）同代理商、同年，是否為同一系列的廣播版與影片版，交驗收員判斷；我沒有改 decision。已搜爭議：搜「DirecTV Cable Effects radio OR Football On Your Phone controversy OR fake OR fraud OR withdrawn Cannes」，沒有與這支廣播有關的爭議（搜尋摘要只提到另一件比較式廣告被廣告審查機構建議停用的事，屬同品牌別支廣告，不算，未寫入）。 2026-11-14 Opus 驗：補搜「DirecTV radio Screensaver Grey」等仍找不到三支廣播的腳本或描述，adsspot 音檔頁 curl 仍 403，維持 uncertain，等本機轉寫。與 07003 FISHERMAN 是否同系列：找不到任何來源說這三支廣播屬於 Cable Effects／Get Rid of Cable，無法判定為重複，交主對話。"
+  "note": "音檔：https://adsspot.me/media/radio/directv-screensaver-6152e29dcf43（in 檔連結，WebFetch 403 打不開，需本機取音檔轉寫）。缺：BUSHES／MAGIC／SCREENSAVER 的腳本；官方卡片頁沒有內文。沒有可用圖（in 檔候選只有預留的音檔 SVG 圖示，官方卡片 og:image 也是音檔圖示），image_url 留空。搜尋摘要提到 DirecTV「Cable Effects」，但沒有任何來源確認這三支廣播屬於該系列，未寫入。與 b022 ltwm-07003（DirecTV 影片 FISHERMAN／SOUP／BUTTERFLIES）同代理商、同年，是否為同一系列的廣播版與影片版，交驗收員判斷；我沒有改 decision。已搜爭議：搜「DirecTV Cable Effects radio OR Football On Your Phone controversy OR fake OR fraud OR withdrawn Cannes」，沒有與這支廣播有關的爭議（搜尋摘要只提到另一件比較式廣告被廣告審查機構建議停用的事，屬同品牌別支廣告，不算，未寫入）。 2026-11-14 Opus 驗：補搜「DirecTV radio Screensaver Grey」等仍找不到三支廣播的腳本或描述，adsspot 音檔頁 curl 仍 403，維持 uncertain，等本機轉寫。與 07003 FISHERMAN 是否同系列：找不到任何來源說這三支廣播屬於 Cable Effects／Get Rid of Cable，無法判定為重複，交主對話。 2026-11-24 第二輪補查：仍無 BUSHES／MAGIC／SCREENSAVER 腳本或音檔，維持留住。試過：lovethework entry 頁與 campaign 頁 directv-225514、pay-tv-237458、telecommunications-220311 都要訂閱，無腳本；adsspot 仍 403、Wayback 查詢逾時；YouTube、SoundCloud 搜「DirecTV radio Screensaver／Bushes」只有無關結果（SoundCloud 上一支 DIRECTV Radio Ad 是配音員作品集，無法確認是本件，未用）；Wayback 對 adsspot 頁仍無存檔；D&AD 站內搜無本件；搜 Radio Mercury Awards 2014 得獎名單無 DirecTV／Grey。搜尋摘要提到 One Show 2016 有 Grey 的 DirecTV「Cable Effects」廣播（Merit），年份不同，未寫入、也不能證明本件屬該系列。沒圖。"
  },
  {
   "id": "ltwm-06847",
@@ -383,21 +383,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "美國衛星電視 DirecTV 的影片 Fisherman，片名警告「別變成當地漁夫」，畫面是披著綠色漁網的人，走過海邊漁村",
+  "idea_one_liner": "美國衛星電視 DirecTV 廣告用「當…就會…」連鎖旁白，從有線電視斷訊，一路推到男子去海島被咬、臉腫回不了家，淪為漁夫",
   "brand_display": "DirecTV",
-  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類銅獅 Film Bronze Lion｜代理商：MJZ Los Angeles / GREY NEW YORK\n\n【背景】DirecTV 是美國的衛星電視業者，這件作品由 Grey New York 與 MJZ 製作，官方報名的影片有三支：SOUP、FISHERMAN、BUTTERFLIES。同一代理商為 DirecTV 做的長期廣告，作法是從有線電視的一點小困擾，一路說到人生出大亂子（Adweek 對 2014 年新一批廣告的描述）。\n\n【執行】我只找得到 FISHERMAN 的片名與畫面，沒有找到劇情與旁白。YouTube 上 DirecTV 頻道的片名是「Don't Become a Local Fisherman」（別變成當地漁夫）。影片縮圖顯示的是海邊漁村：一個人身上披著綠色的漁網，拿著長桿走過沙灘，附近有山羊、紅白色的小漁船和海邊的人，右側有一名婦人坐著。導演是 MJZ 的 Tom Kuntz，攝影 Greig Fraser（依 iQads 的工作人員名單）。SOUP 與 BUTTERFLIES 沒有找到來源，不寫。\n\n資料來源：\nhttps://www.iqads.ro/creatie/33200/directv-don-t-become-a-local-fisherman\nhttps://www.youtube.com/watch?v=XDVHydDJo3g\nhttps://www.lovethework.com/en/work/entries/fisherman-171748",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2014, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 公共服務與商業類, Commercial Public Services, 銅獅, Bronze Lion, DirecTV, DIRECTV, 衛星電視, 電視, 電信, GREY NEW YORK, Grey, MJZ, MJZ LOS ANGELES, 電視廣告, TV Commercial, ⭐影片, 漁夫, Fisherman, 漁村, 海邊, 漁網, 山羊, 厄運, 連鎖反應, Cable Effects, 幽默, 荒誕, 美國, United States",
+  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類銅獅 Film Bronze Lion｜代理商：MJZ Los Angeles / GREY NEW YORK\n\n【背景】DirecTV 是美國的衛星電視業者。這件作品由 Grey New York 與製作公司 MJZ 完成，官方報名三支影片：SOUP、FISHERMAN、BUTTERFLIES，這裡寫的是 FISHERMAN。網路上流傳的影片標題是「Don't Become a Local Fisherman」（別變成當地漁夫）。\n\n【點子】用一連串「When…」（當…就會…）的旁白，把「有線電視斷訊」這個小麻煩，一步一步推演成荒謬的人生災難，最後勸觀眾別落得那個下場：擺脫有線電視，改用 DirecTV。\n\n【執行】影片約 30 秒，旁白一句接一句：有線電視斷訊，你就會有壓力；有壓力就想逃離；想逃離就去找異國情調；去了異國，就被異國的東西咬；被咬就腫起來；腫起來就回不了家；回不了家，就變成一個被叫做「Big Fatty Face」（大肥臉）的當地漁夫。\n\n畫面跟著旁白走：男子在客廳看著電視螢幕跳出 ERROR，一臉煩躁；他走進旅行社，牆上海報寫著「Come to PARADISE」；一架水上飛機飛向藍綠色海灣的小島，他穿著花襯衫走上沙灘；他湊近花叢裡一朵紅花，下一幕就摀著臉頰；接著他在島上的衛生所（HEALTH CENTER）候診，半邊臉腫得鼓起來，被穿制服的人員攔下，被帶到掛著「Quarantine」（隔離）牌子的房間。後來的他成了長髮大鬍子、戴漁夫帽的漁夫，在沙灘上收漁網，一群小孩在旁邊鼓起臉頰學他的樣子。旁白收尾：「別變成被叫做大肥臉的當地漁夫。擺脫有線電視，升級到 DirecTV。」結尾字卡寫「Get rid of Cable.」，附上網址與 1-800-DIRECTV 電話。\n\n導演是 MJZ 的 Tom Kuntz（依 iQads 的工作人員名單）。同組的 SOUP、BUTTERFLIES 兩支這次沒有找到影片，不寫。\n\n資料來源：\nhttps://www.youtube.com/watch?v=XDVHydDJo3g\nhttps://www.iqads.ro/creatie/33200/directv-don-t-become-a-local-fisherman\nhttps://www.lovethework.com/en/work/entries/fisherman-171748",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2014, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 公共服務與商業類, Commercial Public Services, 銅獅, Bronze Lion, DirecTV, DIRECTV, 衛星電視, 電視, 電信, GREY NEW YORK, Grey, MJZ, MJZ LOS ANGELES, 電視廣告, TV Commercial, ⭐影片, 漁夫, Fisherman, 漁村, 海邊, 漁網, 山羊, 厄運, 連鎖反應, Cable Effects, 幽默, 荒誕, 美國, United States, 因果鏈, 誇張, 衛生所, 隔離, 花襯衫, 熱帶島嶼, 水上飛機, 旁白, Get rid of Cable",
   "category": "行銷案例",
   "references": [
-   "https://www.iqads.ro/creatie/33200/directv-don-t-become-a-local-fisherman",
    "https://www.youtube.com/watch?v=XDVHydDJo3g",
+   "https://www.iqads.ro/creatie/33200/directv-don-t-become-a-local-fisherman",
    "https://www.lovethework.com/en/work/entries/fisherman-171748"
   ],
-  "image_url": "https://i.ytimg.com/vi/XDVHydDJo3g/maxresdefault.jpg",
-  "image_shows": "DirecTV 官方 YouTube 頻道《Don't Become a Local Fisherman》影片縮圖：海邊漁村，一個披著綠色漁網的人走過，旁有山羊與漁船，右側有一名婦人坐著",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/092a20714f714fbc8758ec0707fc449e/storyboard_000018.jpg",
+  "image_shows": "官方影片分鏡格：穿花襯衫的男子半邊臉腫起，站在島上的室內，旁邊有人",
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺：這支影片的情節與旁白（打開的來源都沒有）。已確定：官方報名三支 SOUP／FISHERMAN／BUTTERFLIES；YouTube 影片標題「DIRECTV (Don't Become a Local Fisherman) January 2014」；iQads 頁面列出導演 Tom Kuntz（MJZ）、攝影 Greig Fraser、Grey New York。Adweek 報導 Cable Effects 系列做法（輕微困擾演變成人生浩劫），但沒有點名這支，所以讀稿只把它列為同代理商的相關背景、不說這支屬於該系列。SOUP、BUTTERFLIES 未找到來源。與 b022 ltwm-06818（DirecTV 廣播 SCREENSAVER 等）同代理商同年，是否為同系列的影片版與廣播版，交驗收員判斷；我沒有改 decision。圖：in 檔 storyboard 是黑畫面，改用官方 YouTube 縮圖（i.ytimg maxresdefault，影片標題對得上），看得到作品場景，但看不出點子。已搜爭議：搜「DirecTV Cable Effects radio OR Football On Your Phone controversy OR fake OR fraud OR withdrawn Cannes」，沒有這支作品的爭議。 2026-11-14 Opus 驗：補搜：iQads 頁把 FISHERMAN 與 Soup、Gorilla 列在同一組工作人員名單（導演 Tom Kuntz、MJZ、2014），Adweek 2014 年 Cable Effects 第三年新廣告一文的配圖檔名是 directv-fisherman-new-hed-2014，但兩者都沒有劇情與旁白；iSpot、YouTube 描述也取不到。補不起來，維持 uncertain。"
+  "note": "缺：這支影片的情節與旁白（打開的來源都沒有）。已確定：官方報名三支 SOUP／FISHERMAN／BUTTERFLIES；YouTube 影片標題「DIRECTV (Don't Become a Local Fisherman) January 2014」；iQads 頁面列出導演 Tom Kuntz（MJZ）、攝影 Greig Fraser、Grey New York。Adweek 報導 Cable Effects 系列做法（輕微困擾演變成人生浩劫），但沒有點名這支，所以讀稿只把它列為同代理商的相關背景、不說這支屬於該系列。SOUP、BUTTERFLIES 未找到來源。與 b022 ltwm-06818（DirecTV 廣播 SCREENSAVER 等）同代理商同年，是否為同系列的影片版與廣播版，交驗收員判斷；我沒有改 decision。圖：in 檔 storyboard 是黑畫面，改用官方 YouTube 縮圖（i.ytimg maxresdefault，影片標題對得上），看得到作品場景，但看不出點子。已搜爭議：搜「DirecTV Cable Effects radio OR Football On Your Phone controversy OR fake OR fraud OR withdrawn Cannes」，沒有這支作品的爭議。 2026-11-14 Opus 驗：補搜：iQads 頁把 FISHERMAN 與 Soup、Gorilla 列在同一組工作人員名單（導演 Tom Kuntz、MJZ、2014），Adweek 2014 年 Cable Effects 第三年新廣告一文的配圖檔名是 directv-fisherman-new-hed-2014，但兩者都沒有劇情與旁白；iSpot、YouTube 描述也取不到。補不起來，維持 uncertain。 2026-11-22 補查：用 yt-dlp 下載 YouTube 影片（XDVHydDJo3g，31 秒，上傳者 Justin Hewelt，標題對得上），whisper 轉寫英文旁白完整清楚、抽格看過畫面，另抓官方 LTW 分鏡格（092a2071…，000004～000032，原 in 檔那格是黑畫面）補看旅行社、臉腫、小孩學他等畫面；據此補寫點子與執行、改一句話；圖改用官方分鏡格 000018（臉腫的男子），不再用一般上傳者的 YouTube 縮圖。讀稿刪掉沒附網址的 Adweek 背景句。SOUP、BUTTERFLIES 仍未查。依柏文決定與 06818 SCREENSAVER 維持分開。",
+  "idea_one_liner_r0": "美國衛星電視 DirecTV 的影片 Fisherman，片名警告「別變成當地漁夫」，畫面是披著綠色漁網的人，走過海邊漁村"
  }
 ]

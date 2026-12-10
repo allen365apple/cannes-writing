@@ -35,7 +35,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "uncertain：官方 entry 頁只有標題與獎項，沒有腳本；adsspot 音檔頁（https://adsspot.me/media/radio/mandms-refill-a73ed67c3259）回 403 打不開，沒有逐字稿。讀稿只寫 B&T 報導裡有的內容，REFILL 這支的腳本與情節缺，需要本機用音檔轉寫補寫（音檔：https://adsspot.me/media/radio/mandms-refill-a73ed67c3259）。找不到可用的圖（候選圖是 SVG 預留圖示，已略過；廣播沒有案例板）。已搜爭議：搜「M&M's Clemenger BBDO radio Refill Tears Argument controversy／complaint／plagiarism」，只有廣告獎項報導，沒有爭議。搜尋摘要提到的腳本片段（賣場廣播、麥克風回授聲）因未打開原文，未寫入。"
+  "note": "uncertain：官方 entry 頁只有標題與獎項，沒有腳本；adsspot 音檔頁（https://adsspot.me/media/radio/mandms-refill-a73ed67c3259）回 403 打不開，沒有逐字稿。讀稿只寫 B&T 報導裡有的內容，REFILL 這支的腳本與情節缺，需要本機用音檔轉寫補寫（音檔：https://adsspot.me/media/radio/mandms-refill-a73ed67c3259）。找不到可用的圖（候選圖是 SVG 預留圖示，已略過；廣播沒有案例板）。已搜爭議：搜「M&M's Clemenger BBDO radio Refill Tears Argument controversy／complaint／plagiarism」，只有廣告獎項報導，沒有爭議。搜尋摘要提到的腳本片段（賣場廣播、麥克風回授聲）因未打開原文，未寫入。 2026-11-24 第二輪補查：仍無 REFILL 腳本或音檔，維持留住。試過：lovethework refill／tears／argument entry 頁與 campaign 頁 mms-336793 都要訂閱，原始碼無腳本與音檔；adsspot 仍 403、Wayback 無存檔；B&T 報導（已列來源）內嵌 mp3 為舊站路徑 /getattachment/f6935f1e-0399-447c-b1cb-fba0e71f24de/Shoppers-Please.mp3.aspx，現回 404，Wayback CDX 查詢此路徑無存檔（一次離線、一次空結果）；Siren Awards 舊站 Wayback 有 2015 年存的「filename=Shoppers Please」兩筆，取回內容都是 0 位元組；Campaign Brief 文章網址 Wayback 也無存檔；B&T 報導另寫明 Sirens 第五輪單支獎得主是 Tears，Argument 與 Refillers 獲 highly commended（REFILL 應即 Refillers）；Mumbrella（?p=213638）付費牆；Campaign Brief（?p=103227）404；Siren Awards 官網已轉到 cra.au/siren-awards，查無歷年音檔；YouTube、SoundCloud 搜尋無結果；搜撰稿人 Rohan Lancaster、Darren Pitt 作品集無結果。搜尋摘要稱 lovethework 有賣場廣播、請店員補貨的腳本，實際頁面沒有，未寫入。沒圖。"
  },
  {
   "id": "ltwm-06802",
@@ -292,21 +292,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Nike 為 Just Do It 二十五週年拍片，演員 Bradley Cooper 旁白，從跑一英里講到跑贏電影明星",
+  "idea_one_liner": "Nike 慶祝 Just Do It 二十五週年，旁白一路加碼挑戰：會跑一英里就去跑馬拉松，再跑贏電影明星、打贏網球名將",
   "brand_display": "Nike",
-  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類金獅 Film Gold Lion、影片工藝類銀獅 Film Craft Silver Lion×2、影片工藝類銅獅 Film Craft Bronze Lion×2｜代理商：WIEDEN+KENNEDY Portland / MJZ Los Angeles / WIEDEN+KENNEDY Portland\n\n【背景】這支影片是 Nike 為「Just Do It」二十五週年推出的作品，目的是鼓勵觀眾替自己設下新的目標，並且達成。\n\n【點子】影片用一連串有趣的情境，挑戰角色與觀眾去超越自己的極限。影片開頭的旁白是「If you can run a mile, run a race, run a marathon, outrun a movie star.」（如果你能跑一英里，就能跑一場比賽、跑一場馬拉松，甚至跑贏一位電影明星），由演員 Bradley Cooper 擔任旁白。\n\n【執行】出現在影片裡的運動員與來賓有 LeBron James、Serena Williams、Gerard Piqué 與拳擊手 Andre Ward。Nike 還把訊息延伸到 Nike+ 的挑戰，包括 Nike+ Running 與 NikeFuel，以及用 #justdoit 的社群活動，讓觀眾自己也能參與。官方畫面截圖顯示有一段是空拍視角下的城市街道，滿街的跑者從遠處排到近處。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/possibilities-85678\nhttps://www.soccerbible.com/news-archive/2013/08/nike-redefines-quot-just-do-it-quot-with-new-campaign/",
+  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類金獅 Film Gold Lion、影片工藝類銀獅 Film Craft Silver Lion×2、影片工藝類銅獅 Film Craft Bronze Lion×2｜代理商：WIEDEN+KENNEDY Portland / MJZ Los Angeles / WIEDEN+KENNEDY Portland\n\n【背景】這支影片是 Nike 為「Just Do It」標語二十五週年推出的作品，2013 年 8 月發表，目的是鼓勵觀眾替自己設下新的目標，並且做到。\n\n【點子】旁白由演員 Bradley Cooper 擔任，用一連串「如果你能……就……」不斷加碼，每個挑戰都比上一個更誇張，畫面就讓普通人真的一路做下去，從日常運動一直演到和明星運動員正面對決。\n\n【執行】開頭旁白說，如果你能跑一英里，就去跑一場比賽，跑馬拉松，再跑贏一位電影明星；畫面上一位女跑者從清晨獨跑、跑進賽道人潮，最後在爆炸的動作片場景裡超越一位扮演警探的演員（Hypebeast 列出客串的演員 Chris Pine）。接著是會騎腳踏車，就去騎更厲害的東西，畫面從夜晚城市裡的單車，換成騎在小貨車後斗假馬上的人；會騎牛，就騎更兇的牛，畫面從牛仔競技場的牛，換成黑夜裡有人衝向一頭犀牛。會動臀部、會跳舞，就把腳下功夫用在足球上，在大球場踢進球門，場上有足球員 Gerard Piqué。喜歡打架，就挑比你大兩倍的對手，最後站上拳擊擂台面對拳擊手 Andre Ward。會打桌球，就打贏冠軍、打贏她的教練，最後打贏 Serena Williams。一對一打贏朋友之後，就到街頭球場挑戰街頭傳奇，最後走進滿場觀眾的大型球館面對 LeBron James。片尾打出「JUST DO IT.」。Nike 另外把挑戰延伸到 Nike+ Running 與 NikeFuel，並用 #justdoit 讓觀眾自己參與。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/possibilities-85678\nhttps://www.youtube.com/watch?v=oZ_ZPSUv5oo\nhttps://www.soccerbible.com/news-archive/2013/08/nike-redefines-quot-just-do-it-quot-with-new-campaign/\nhttps://hypebeast.com/2013/8/nike-redefines-just-do-it-with-possibilities-campaign\nhttps://www.campaignasia.com/article/nike-pulls-off-casting-coup-on-just-do-it-anniversary/v3y466w827ez21vxgcp3k7d29f",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2014, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 金獅, Gold Lion, 影片工藝類, Film Craft, 銀獅, Silver Lion, 銅獅, Bronze Lion, Nike, 運動品牌, 運動, Just Do It, 品牌平台, 二十五週年, 旁白, Narration, Bradley Cooper, LeBron James, Serena Williams, Gerard Piqué, Andre Ward, 跑步, Running, 馬拉松, 突破極限, Nike+, NikeFuel, 影片, 美國, United States, WIEDEN+KENNEDY PORTLAND, Wieden+Kennedy, MJZ, Possibilities",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/possibilities-85678",
-   "https://www.soccerbible.com/news-archive/2013/08/nike-redefines-quot-just-do-it-quot-with-new-campaign/"
+   "https://www.youtube.com/watch?v=oZ_ZPSUv5oo",
+   "https://www.soccerbible.com/news-archive/2013/08/nike-redefines-quot-just-do-it-quot-with-new-campaign/",
+   "https://hypebeast.com/2013/8/nike-redefines-just-do-it-with-possibilities-campaign",
+   "https://www.campaignasia.com/article/nike-pulls-off-casting-coup-on-just-do-it-anniversary/v3y466w827ez21vxgcp3k7d29f"
   ],
-  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/3c00a29c1977463e866a5d969d3aca2b/storyboard_000012.jpg",
-  "image_shows": "影片分鏡截圖：空拍視角下城市街道上擠滿跑步的人群，從畫面遠端一路排到近處",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/3c00a29c1977463e866a5d969d3aca2b/storyboard_000020.jpg",
+  "image_shows": "官方影片分鏡：城市街頭一輛車翻倒起火，穿外套、別著警徽的男演員與一位女跑者並肩往鏡頭跑來",
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：只找到一份來源（Soccer Bible 2013-08 的介紹）有影片開頭旁白與演員名單，缺影片實際情節與畫面的詳細說明；Vimeo、LBB、La Réclame 等頁面打不開或被擋（403）。官方 entry 頁無全文。原候選圖（storyboard_000002）是失焦的人物特寫，改用 storyboard_000012，但該畫面只是賽跑人群，看不出整支片的點子。獎項整體（金獅、影片工藝銀獅×2、銅獅×2）照 in 檔官方資料。已搜爭議：搜「Nike Possibilities Wieden Kennedy 2014 Cannes film controversy／withdrawn／fake」，沒有爭議。搜尋摘要的「Bradley Cooper 旁白」等已另以 Soccer Bible 原文確認。"
+  "note": "uncertain：只找到一份來源（Soccer Bible 2013-08 的介紹）有影片開頭旁白與演員名單，缺影片實際情節與畫面的詳細說明；Vimeo、LBB、La Réclame 等頁面打不開或被擋（403）。官方 entry 頁無全文。原候選圖（storyboard_000002）是失焦的人物特寫，改用 storyboard_000012，但該畫面只是賽跑人群，看不出整支片的點子。獎項整體（金獅、影片工藝銀獅×2、銅獅×2）照 in 檔官方資料。已搜爭議：搜「Nike Possibilities Wieden Kennedy 2014 Cannes film controversy／withdrawn／fake」，沒有爭議。搜尋摘要的「Bradley Cooper 旁白」等已另以 Soccer Bible 原文確認。 2026-11-22 補查：本機下載 YouTube 上傳的影片（同一支 Possibilities），抽格並用 whisper 轉旁白，對照官方 LTW 分鏡第 1～40 格，補上逐段情節（跑步、單車、騎牛、足球、拳擊、桌球、籃球）；另開 Hypebeast、Campaign Asia（只開得到導言）核對演員名單。uncertain 改 false；一句話改寫（舊句存 r0）。逐字稿後段「go get my bike」重複句與「We'll be right back」是轉寫錯誤，未採用；拳擊手 Soccer Bible 與 Campaign Asia 寫 Andre Ward，Hypebeast 內文寫 Andre Berto（標籤寫 Ward），讀稿用 Ward。圖換成分鏡第 20 格（跑贏電影明星那段），已下載打開看過、image/jpeg。",
+  "idea_one_liner_r0": "Nike 為 Just Do It 二十五週年拍片，演員 Bradley Cooper 旁白，從跑一英里講到跑贏電影明星"
  },
  {
   "id": "ltwm-06891",
@@ -460,22 +464,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Nike Golf 為 Covert 2.0 開球木桿拍的搞笑廣告，帶觀眾走過球具的各個年代，嘲笑不敢換新球具的老派球友",
+  "idea_one_liner": "Nike Golf 新球桿廣告：老球友嫌新桿不夠正統，畫面一路倒回鋼桿、柿木桿到蘇格蘭木槌年代，每一代都有人抗拒新東西",
   "brand_display": "Nike Golf",
-  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類銅獅 Film Bronze Lion｜代理商：BISCUIT FILMWORKS Los Angeles / WIEDEN+KENNEDY Portland\n\n【背景】這支影片是 Nike Golf 為 VR-S Covert 2.0 球桿（driver，開球木桿）拍的電視廣告，2014 年 1 月推出，屬於 Wieden+Kennedy 為 Nike Golf 製作的「Play in the Now」系列。\n\n【點子】據 The Golf Wire 報導，「Play in the Now」系列用幽默但尖銳的方式，取笑那些害怕嘗試新科技的球友。30 秒的主片像一趟快速的時光之旅，走過高爾夫球具的不同年代，對照過去抗拒改變的球友與推動這項運動前進的新技術；另有兩支 15 秒短片，主角是一群「老古板」角色，照他們的意思，大家到現在還在蘇格蘭海邊用歪棍子打木頭球。\n\n【執行】影片場景是球場的開球區。官方分鏡截圖裡，一位戴 Nike 帽子的球員把球桿舉起，另一位年長的球友站在旁邊，地上有一顆藍色的球和一顆放在球座上的白球；其他畫面有穿花紋球衣、笑得很有表情的年長球友。iSpot 上這支廣告的分類是「搞笑」，演員表列出的角色有「穿越時空的英雄」、使用 Covert 2.0 的球員、結尾的蘇格蘭人與「柿木桿區」的球友，另有一句「別執著於老技術，換成 Nike Covert 球桿」，無法確認是旁白或網站文案。官方分鏡另有一格是紅色 Covert 木桿桿頭擊向球座上的白球。逐場景的完整情節與笑點仍沒有找到文字來源。\n\n資料來源：\nhttps://thegolfwire.com/308858-2\nhttps://www.lovethework.com/en/work/entries/covert-172525\nhttps://www.ispot.tv/ad/7Tgj/nike-covert-driver-play-in-the-now",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2014, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Nike, Nike Golf, 高爾夫, Golf, 球桿, 開球木桿, Driver, VR-S Covert, Covert 2.0, 運動用品, 電視廣告, 搞笑, 幽默, Humor, 球場, 高爾夫球場, 球友, 藍色高爾夫球, Play in the Now, 美國, United States, BISCUIT FILMWORKS, WIEDEN+KENNEDY PORTLAND, Wieden+Kennedy, Biscuit Filmworks",
+  "full_text": "【得獎】2014 坎城獅子獎（Cannes Lions 2014）｜影片類銅獅 Film Bronze Lion｜代理商：BISCUIT FILMWORKS Los Angeles / WIEDEN+KENNEDY Portland\n\n【背景】這支影片是 Nike Golf 為 VR-S Covert 2.0 開球木桿（driver）拍的電視廣告，2014 年 1 月推出，屬於 Wieden+Kennedy 為 Nike Golf 製作的「Play in the Now」系列。\n\n【點子】The Golf Wire 與 Trend Hunter 都形容這個系列用幽默但尖銳的方式，取笑那些怕嘗試新科技的球友：影片帶觀眾走過高爾夫球具的各個年代，對照每個年代抗拒改變的人，和推動這項運動前進的新技術。做法是一場接一場往回跳，每一場都有人嫌別人手上的新東西「不正統」，結果他自己用的，在上一個年代也被嫌過。\n\n【執行】60 秒版本：開場在現代球場的開球區，年輕球員用紅色 Covert 開球木桿開球，一旁的年長球友笑說他拿著新 Covert 看起來就像 Tiger Woods、打得也一樣遠。接著場景與服裝一路往回倒，對白依序是：最後一個真正的創新是鈦金屬；鈦太輕了，男人應該感覺得到球桿的重量；鋼對鐵路來說夠好，對我也夠好；它們叫木桿，不叫鋼桿，木頭就該有木頭的觸感、聲音和氣味，我要用柿木桿用到死；柿木桿是墮落的人用的，紳士打山毛櫸木桿。畫面上依序是球場上穿現代與復古球衫的球友、俱樂部吧檯邊的復古打扮球友、戴圓頂禮帽的紳士，最後來到蘇格蘭海邊的懸崖，兩個穿格子服、戴羽毛帽的人拿著木槌，其中一人說：這木槌對蘇格蘭國王夠好，對我也就夠好。片尾是「PLAY IN THE NOW」與 Covert 開球木桿。The Golf Wire 另說這個系列的主片是 30 秒，另有兩支 15 秒短片。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/covert-172525\nhttps://www.youtube.com/watch?v=DnZbqAMVptU\nhttps://thegolfwire.com/308858-2\nhttps://www.ispot.tv/ad/7Tgj/nike-covert-driver-play-in-the-now\nhttps://www.trendhunter.com/trends/nike-golf",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2014, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Nike, Nike Golf, 高爾夫, Golf, 球桿, 開球木桿, Driver, VR-S Covert, Covert 2.0, 運動用品, 電視廣告, 搞笑, 幽默, Humor, 球場, 高爾夫球場, 球友, 藍色高爾夫球, Play in the Now, 美國, United States, BISCUIT FILMWORKS, WIEDEN+KENNEDY PORTLAND, Wieden+Kennedy, Biscuit Filmworks, 穿越時空, 時光倒流, 柿木桿, 蘇格蘭",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/covert-172525",
+   "https://www.youtube.com/watch?v=DnZbqAMVptU",
+   "https://thegolfwire.com/308858-2",
    "https://www.ispot.tv/ad/7Tgj/nike-covert-driver-play-in-the-now",
-   "https://thegolfwire.com/308858-2"
+   "https://www.trendhunter.com/trends/nike-golf"
   ],
-  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/2910eddefb3343ef9aefc91867b1a512/storyboard_000002.jpg",
-  "image_shows": "影片分鏡截圖：高爾夫球場開球區，戴 Nike 帽的球員舉著球桿，旁邊站著一位年長球友，地上有一顆藍球與一顆球座上的白球，背景是俱樂部建築",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/2910eddefb3343ef9aefc91867b1a512/storyboard_000028.jpg",
+  "image_shows": "官方影片分鏡：蘇格蘭海邊懸崖上，兩個穿格子服、戴羽毛帽的人，一人拿木槌、一人扛著古早球桿",
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺影片劇情與創意說明。官方 entry 頁無全文；YouTube（in 檔連結）、Golf Channel、Today's Golfer 等頁面打不開或被擋；只有 iSpot 的演員表與分類。iSpot 上的 Covert 廣告是否就是本件「COVERT」（Biscuit Filmworks）沒有直接證據，只靠品牌、年份、製作公司推測，驗收請確認。一句話只寫得出場景，不夠算點子，需要本機看影片補寫。圖是分鏡截圖，看不出點子。已搜爭議：搜「Nike Golf Covert ad Wieden Kennedy Biscuit controversy／complaint／plagiarism／withdrawn」，沒有爭議（出現的是 Nike 其他廣告的爭議）。 2026-11-14 Opus 驗：補 The Golf Wire 對 Play in the Now 系列的說明（主片穿越各年代球具、嘲笑怕新科技的球友），一句話改寫（舊句存 r0）。官方分鏡第 4 格是紅色 Covert 木桿桿頭，加上作品名 COVERT、W+K、2014 年，可判斷 iSpot 的 Covert 2.0 廣告就是本件。仍缺逐場景情節，保留 uncertain。",
-  "idea_one_liner_r0": "Nike Golf 為 VR-S Covert 2.0 球桿拍的搞笑廣告，場景是高爾夫球場，劇情細節待補"
+  "note": "uncertain：缺影片劇情與創意說明。官方 entry 頁無全文；YouTube（in 檔連結）、Golf Channel、Today's Golfer 等頁面打不開或被擋；只有 iSpot 的演員表與分類。iSpot 上的 Covert 廣告是否就是本件「COVERT」（Biscuit Filmworks）沒有直接證據，只靠品牌、年份、製作公司推測，驗收請確認。一句話只寫得出場景，不夠算點子，需要本機看影片補寫。圖是分鏡截圖，看不出點子。已搜爭議：搜「Nike Golf Covert ad Wieden Kennedy Biscuit controversy／complaint／plagiarism／withdrawn」，沒有爭議（出現的是 Nike 其他廣告的爭議）。 2026-11-14 Opus 驗：補 The Golf Wire 對 Play in the Now 系列的說明（主片穿越各年代球具、嘲笑怕新科技的球友），一句話改寫（舊句存 r0）。官方分鏡第 4 格是紅色 Covert 木桿桿頭，加上作品名 COVERT、W+K、2014 年，可判斷 iSpot 的 Covert 2.0 廣告就是本件。仍缺逐場景情節，保留 uncertain。 2026-11-22 補查：本機下載 in 檔的 YouTube 影片（60 秒）抽格並用 whisper 轉對白，對白清楚，與官方 LTW 分鏡第 2～40 格一致，補上逐場景情節（鈦→鋼→柿木→山毛櫸→蘇格蘭木槌的倒退鏈），uncertain 改 false。一句話改寫（舊句存 r1）。圖換成分鏡第 28 格（蘇格蘭人拿木槌），已下載打開看過、image/jpeg。另開 Trend Hunter 系列介紹佐證。Adweek 製作名單（創意總監 Rob Thompson、Don Shelford 等）只見於搜尋摘要，網址開到別篇，未寫入。",
+  "idea_one_liner_r0": "Nike Golf 為 VR-S Covert 2.0 球桿拍的搞笑廣告，場景是高爾夫球場，劇情細節待補",
+  "idea_one_liner_r1": "Nike Golf 為 Covert 2.0 開球木桿拍的搞笑廣告，帶觀眾走過球具的各個年代，嘲笑不敢換新球具的老派球友"
  }
 ]

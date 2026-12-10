@@ -235,7 +235,7 @@
     "text_source_level": 2,
     "uncertain": true,
     "needs_audio": false,
-    "note": "官方 LTW 卡片頁與 Ads of the World 都只有基本資料與創意名單，沒有文字說明；Behance 403，未打開，搜尋摘要未寫入。點子依作品畫面解讀，無文字說明；是否有實體長椅沒有來源，所以標 uncertain，缺：官方案例說明或報導。已搜爭議：搜「Nomad Skateboards Lola Share bench Cannes 2014 controversy／fake／scam／withdrawn」，沒有相關結果，未發現爭議。 2026-11-16 Opus 驗：再搜「Nomad Skateboards share the city Lola bench」與 Ads of the World「Share」活動頁，仍只有基本資料與一張圖、沒有文字說明；海報畫面已打開確認。是否有實體長椅、作品要說的長椅之爭仍無來源，維持 uncertain，缺：官方案例說明或報導。一句話補標語中譯。",
+    "note": "官方 LTW 卡片頁與 Ads of the World 都只有基本資料與創意名單，沒有文字說明；Behance 403，未打開，搜尋摘要未寫入。點子依作品畫面解讀，無文字說明；是否有實體長椅沒有來源，所以標 uncertain，缺：官方案例說明或報導。已搜爭議：搜「Nomad Skateboards Lola Share bench Cannes 2014 controversy／fake／scam／withdrawn」，沒有相關結果，未發現爭議。 2026-11-16 Opus 驗：再搜「Nomad Skateboards share the city Lola bench」與 Ads of the World「Share」活動頁，仍只有基本資料與一張圖、沒有文字說明；海報畫面已打開確認。是否有實體長椅、作品要說的長椅之爭仍無來源，維持 uncertain，缺：官方案例說明或報導。一句話補標語中譯。 2026-11-24 第二輪補查：WebFetch 開 Ads of the World Share 活動頁（https://www.adsoftheworld.com/campaigns/share-14fd3c0c-3746-4ff1-b1ba-488a9a6e34be）只有名單（ECD Chacho Puebla、CD Tomas Ostiglia／Juan Sevilla、AD Gilberto Barros、攝影 Javier Tles）沒有說明；Behance 403 且 Wayback 無存檔；AdsSpot Cloudflare 擋；LTW 活動頁 skate-company-220810 為訂閱內容。西語報導 El Publicista、La Publicidad、PR Noticias 只談 2012 年 Very Old School，與本件無關；Reason Why、shots 只有其他 Nomad 作品。重看 case board 無其他文字。維持留住。",
     "idea_one_liner_r0": "西班牙滑板品牌 Nomad 的戶外海報，年輕滑板手搭著拄拐杖老人的肩，站在長椅前，標語是 share the city"
   },
   {
