@@ -237,7 +237,7 @@
     "awards_unverified": [],
     "idea_one_liner": "斯洛伐克 J&T 銀行把 1895 到 2014 年的道瓊指數起伏譜成配樂，做成網站，讓人邊聽邊看一百二十年的金融史",
     "brand_display": "J&T 銀行",
-    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類銅獅 Creative Data Bronze Lion｜代理商：WIKTOR LEO BURNETT Bratislava\n\n【背景】J&T 銀行想鼓勵斯洛伐克人拿更多錢出來投資。這家銀行發現，光是鼓勵不夠，一般人還需要先認識道瓊指數，也需要一種更容易親近的方式，去理解複雜的金融投資世界。\n\n【點子】把金融市場的漲跌變成音樂：讓人用耳朵「聽」股市，而不是看一堆數字。\n\n【執行】Wiktor Leo Burnett Bratislava 把道瓊指數從 1895 年到 2014 年的歷史數據點，畫成一條時間軸，再以這些線性圖表為基礎，請一位受肯定的作曲家寫出一首原創配樂。於是指數的起伏，就成了曲子的起伏。任何人都能在 PlayDowJones 網站上體驗：網站結合沉浸式視覺與音樂，講述過去一百二十年的故事，也追蹤重大歷史事件如何影響道瓊指數的漲跌，官方影片的畫面裡可以看到戰爭、核爆、油田、早期電腦、街頭人物等歷史影像交錯。這組數據視覺化也在公開活動中，用 3D 投影映射的方式投影到布拉提斯拉瓦中央廣場的建築立面上。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/playdowjones-80789\nhttps://www.slideshare.net/slideshow/4q15-gpc-indonesia/56212293\nhttps://www.youtube.com/watch?v=Cr3Bv5x3ck4",
+    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類銅獅 Creative Data Bronze Lion｜代理商：WIKTOR LEO BURNETT Bratislava\n\n【背景】Wiktor Leo Burnett 的案例影片說，理財專家認為聰明人應該至少把兩成積蓄拿去投資，斯洛伐克人卻只投資了 1%。J&T 銀行想鼓勵大家多投資，發現光鼓勵不夠：一般人得先認識道瓊指數，也需要一種更容易親近的方式，去理解太抽象、離日常生活太遠的金融投資。\n\n【點子】把股市的漲跌變成音樂：讓道瓊指數曲線自己「演奏」，人用耳朵聽一百多年的金融史，而不是看一堆數字。\n\n【執行】代理商把道瓊指數從 1895 年到 2014 年的歷史數據點畫成一條時間軸，再寫程式讓這條曲線依市場起伏演奏旋律；案例影片說，曲子不是由音符組成，而是由三萬多個道瓊指數數據點組成，由一位受肯定的製作人作曲、或者說「編程」。指數曲線被分成 15 個時期，每個時期有自己的音樂主題；經濟走下坡的時候，曲線會改奏一段完全不同的旋律。另有 VJ 模式，替每個時期配上相應的畫面。整個專案以 PlayDowJones 網站為中心，內容由銀行的金融分析師和歷史學者、程式團隊一起做：使用者能搜尋、播放讓指數起伏的各個事件，一百多個事件附有說明、連結和影片評論。官方影片畫面裡可以看到戰爭、核爆、油田、早期電腦、街頭人物等歷史影像交錯。專案在一場公開的戶外活動上發表，團隊用 3D 投影映射，把布拉提斯拉瓦中央廣場的建築立面變成上個世紀重大歷史時刻的舞台。網站的數據每天更新，曲線會持續譜出新的音樂。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/playdowjones-80789\nhttps://www.slideshare.net/slideshow/4q15-gpc-indonesia/56212293\nhttps://www.youtube.com/watch?v=Cr3Bv5x3ck4",
     "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 銅獅, Bronze Lion, 數據視覺化, Data Visualisation, J&T Bank, J&T Banka, J&T 銀行, 銀行, 金融, 投資, 道瓊指數, Dow Jones, 股市, 股票, WIKTOR LEO BURNETT, Leo Burnett, 斯洛伐克, Slovakia, 布拉提斯拉瓦, Bratislava, 音樂, 配樂, 作曲, 原創音樂, 數據轉音樂, 數據聲音化, Sonification, 網站, 互動網站, 時間軸, 歷史, 一百二十年, 投影映射, Projection Mapping, 3D Mapping, 建築投影, 理財, 教育",
     "category": "行銷案例",
     "references": [
@@ -248,9 +248,9 @@
     "image_url": "https://i.ytimg.com/vi/Cr3Bv5x3ck4/maxresdefault.jpg",
     "image_shows": "官方影片縮圖：黑底上排成格狀的許多歷史影像，有戰爭、核爆、油田、老電腦、街景和人物訪談",
     "text_source_level": 2,
-    "uncertain": true,
+    "uncertain": false,
     "needs_audio": false,
-    "note": "官方全文需登入；內容依 Global Product Committee 2015 Q4 簡報（SlideShare）整理，另開過官方 YouTube 影片頁（無文字說明）；官方網站 playdowjones.com 與 Web Archive 都打不開。來源少且只有一份文字資料，細節有限。作曲家姓名、投影活動日期來源未提，未寫。影片縮圖只用來看畫面，讀稿只描述縮圖看得到的歷史影像。官方獎項為創意數據類銅獅。搜尋 controversy 沒有找到相關指控。"
+    "note": "官方全文需登入；內容依 Global Product Committee 2015 Q4 簡報（SlideShare）整理，另開過官方 YouTube 影片頁（無文字說明）；官方網站 playdowjones.com 與 Web Archive 都打不開。來源少且只有一份文字資料，細節有限。作曲家姓名、投影活動日期來源未提，未寫。影片縮圖只用來看畫面，讀稿只描述縮圖看得到的歷史影像。官方獎項為創意數據類銅獅。搜尋 controversy 沒有找到相關指控。 2026-12-10 留住件補查：官方 YouTube 影片（Wiktor Leo Burnett 上傳，2016-01-15，約 3 分鐘）原本只看縮圖，這次下載音軌用 whisper 轉寫英文旁白，它就是代理商的案例影片：補上投資比例背景（2 成 vs 1%，活動前數字）、三萬多數據點、15 個時期各有主題、下跌時改奏別的旋律、VJ 模式、分析師與歷史學者合作、一百多個事件說明、戶外投影發表。與 SlideShare 簡報互相印證，uncertain 改 false。影片末段講活動反應的句子屬成效，未寫。作曲者姓名仍不明，未寫。圖不變。"
   },
   {
     "id": "ltwm-08480",

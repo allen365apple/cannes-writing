@@ -145,7 +145,7 @@
     "text_source_level": 3,
     "uncertain": true,
     "needs_audio": false,
-    "note": "官方全文需登入，LTW 頁面只有標題與獎項，找不到任何文字說明（Ads of the World、Lürzer's 擋爬蟲），讀稿只能描述三張海報畫面與 Poster House 的館藏資料，缺廣告想表達的原因與背景（只靠搜尋摘要寫的『油膩食材』說法未寫入）。官方獎項是 SQUID、PIG、DUCK 三張共一座銅獅。LTW 另有同名 Sunlight 的『Pig』影片卡，與這組平面是否同一作品未確認，未混入。未發現造假、抄襲或撤獎指控。 2026-11-06 Opus 驗：刪掉一句從畫面推論的「油膩食材被沖散」；補 Ads of the World 作品頁（只有刊出時間、地點、代理商，沒有創意說明）。Lürzer's 403。仍缺廣告想表達什麼的文字來源，維持 uncertain。"
+    "note": "官方全文需登入，LTW 頁面只有標題與獎項，找不到任何文字說明（Ads of the World、Lürzer's 擋爬蟲），讀稿只能描述三張海報畫面與 Poster House 的館藏資料，缺廣告想表達的原因與背景（只靠搜尋摘要寫的『油膩食材』說法未寫入）。官方獎項是 SQUID、PIG、DUCK 三張共一座銅獅。LTW 另有同名 Sunlight 的『Pig』影片卡，與這組平面是否同一作品未確認，未混入。未發現造假、抄襲或撤獎指控。 2026-11-06 Opus 驗：刪掉一句從畫面推論的「油膩食材被沖散」；補 Ads of the World 作品頁（只有刊出時間、地點、代理商，沒有創意說明）。Lürzer's 403。仍缺廣告想表達什麼的文字來源，維持 uncertain。 2026-12-10 留住件補查：再開 LTW 47473 與 campaigns/squid-46747（都只有標題）、Poster House 館藏頁（只有製作名單，emuseum 另一頁 403），搜尋摘要提到 LTW 有「豬、鴨、魷魚是區域常見食材、油膩難洗」的說明，但原文打不開，未寫入；D&AD 的 Pig 頁是 2014 年泰國的另一組 Unilever 作品，不是本件；維持 uncertain。"
   },
   {
     "id": "ltwm-08364",
@@ -184,7 +184,7 @@
     "text_source_level": 3,
     "uncertain": true,
     "needs_audio": false,
-    "note": "官方全文需登入，LTW 兩張卡片都只有標題與獎項，找不到文字說明或報導（Behance 與其他報導擋爬蟲），讀稿只描述廣告畫面與文案，缺背景、洞察與廣告怎麼投放。照片的拍攝者、事件與是否取得授權都未在來源中，沒有寫入。官方作品名是 PRISONER 與 EBOLA（in 檔的標題 EYE BANK 是整組統稱）。題材敏感，照規則仍收、不換圖。未發現造假、抄襲或撤獎指控，也沒有找到任何爭議報導。 2026-11-06 Opus 驗：一句話「沉重的照片」改成具體畫面；原圖 5.17MB 超過 5MB，改用 weserv 縮圖（同一張）。再搜葡文、英文仍找不到文字來源，維持 uncertain。 2026-11-06 主對話：圖改回官方直接網址，不用 weserv 轉址。",
+    "note": "官方全文需登入，LTW 兩張卡片都只有標題與獎項，找不到文字說明或報導（Behance 與其他報導擋爬蟲），讀稿只描述廣告畫面與文案，缺背景、洞察與廣告怎麼投放。照片的拍攝者、事件與是否取得授權都未在來源中，沒有寫入。官方作品名是 PRISONER 與 EBOLA（in 檔的標題 EYE BANK 是整組統稱）。題材敏感，照規則仍收、不換圖。未發現造假、抄襲或撤獎指控，也沒有找到任何爭議報導。 2026-11-06 Opus 驗：一句話「沉重的照片」改成具體畫面；原圖 5.17MB 超過 5MB，改用 weserv 縮圖（同一張）。再搜葡文、英文仍找不到文字來源，維持 uncertain。 2026-11-06 主對話：圖改回官方直接網址，不用 weserv 轉址。 2026-12-10 留住件補查：再搜葡文、英文（Meio & Mensagem、Y&R 作品），找到的都是別家代理商的角膜捐贈案；作品集 kleytonmourao.com 網站已過期、Wayback 沒有作品頁存檔；仍無文字說明，維持 uncertain。",
     "idea_one_liner_r0": "巴西聖保羅醫院眼庫的平面廣告，在沉重的照片旁寫「看見很可怕，看不見更可怕」，呼籲捐角膜"
   },
   {
@@ -373,22 +373,25 @@
       }
     ],
     "awards_unverified": [],
-    "idea_one_liner": "國際特赦組織用兩張手繪插畫，把匈牙利國旗與歐盟旗畫成圍牆、崗哨與監視器，牆前擠著帶行李的難民",
+    "idea_one_liner": "國際特赦組織把匈牙利國旗、歐盟旗畫成圍牆、崗哨與監視器，牆前擠滿帶著行李的難民，只配一句 #RefugeesWelcome",
     "brand_display": "國際特赦組織（Amnesty International）",
-    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜平面與出版類銅獅 Print & Publishing Bronze Lion｜代理商：CONTRAPUNTO BBDO Madrid\n\n【點子】兩張平面插畫（官方作品名 HUNGARY 與 EU）把國旗變成圍堵人的建築。畫面用灰色鉛筆風格畫成，只有國旗的顏色上了色。唯一的文字是右下角手寫的主題標籤「#RefugeesWelcome」（難民歡迎）與特赦組織標誌；字面意思是歡迎，但畫面裡的牆擋住了人。\n\n【執行】HUNGARY 那張，匈牙利國旗的紅、白、綠被畫成三段高牆：上層紅色牆頂有鐵絲網，中層白磚牆，下層綠色牆裡有兩座崗哨，綠色鐵絲網圍欄前站著一排拿盾牌的警察；欄杆前擠滿帶著行李的人，有人攀在鐵絲網上，有人推輪椅，有人拖著擔架。EU 那張，歐盟的藍色被畫成一層層的藍色高牆，牆頂有鐵絲網，黃色的監視器排成一圈，對應歐盟旗上的黃色星星；牆前有崗哨與持槍的人，難民提著袋子站著，有人爬梯子、有人坐在牆邊。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/hungary-45200\nhttps://www.lovethework.com/en/work/entries/eu-45245\nhttps://www.lovethework.com/work-awards/campaigns/flags-37552",
+    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜平面與出版類銅獅 Print & Publishing Bronze Lion｜代理商：CONTRAPUNTO BBDO Madrid\n\n【背景】Merca2.0 在 2016 年 3 月報導這組由 Contrapunto BBDO 為國際特赦組織做的「Banderas」（國旗）：當時歐洲面臨二戰後最嚴重的難民潮，從戰亂或經濟危機國家出發的移民想抵達歐盟邊界，歐洲各國反應緩慢、沒有共同策略，奧地利、德國、丹麥、瑞典等國收緊邊境，甚至有人威脅要打破申根自由通行協議。報導的標題是「這些國旗走近一看，是難民越不過的圍欄」，刊出的圖有歐盟、西班牙、匈牙利三張。創意總監 Lolo Ortega 與 Antonio Castillo 在 Behance 的作品頁（Wayback 存檔）說明這是一個揭露歐洲對敘利亞難民關閉邊境的活動，插畫由 Ana Bustelo（EU、Spain）與 Joaquín Rodríguez（Hungary）繪製。\n\n【點子】兩張平面插畫（官方作品名 HUNGARY 與 EU）把國旗變成圍堵人的建築。畫面用灰色鉛筆風格畫成，只有國旗的顏色上了色。唯一的文字是右下角手寫的主題標籤「#RefugeesWelcome」（難民歡迎）與特赦組織標誌；字面意思是歡迎，但畫面裡的牆擋住了人。\n\n【執行】HUNGARY 那張，匈牙利國旗的紅、白、綠被畫成三段高牆：上層紅色牆頂有鐵絲網，中層白磚牆，下層綠色牆裡有兩座崗哨，綠色鐵絲網圍欄前站著一排拿盾牌的警察；欄杆前擠滿帶著行李的人，有人攀在鐵絲網上，有人推輪椅，有人拖著擔架。EU 那張，歐盟的藍色被畫成一層層的藍色高牆，牆頂有鐵絲網，黃色的監視器排成一圈，對應歐盟旗上的黃色星星；牆前有崗哨與持槍的人，難民提著袋子站著，有人爬梯子、有人坐在牆邊。\n\n資料來源：\nhttps://www.merca20.com/?p=217018\nhttps://web.archive.org/web/20190718065224/https://www.behance.net/gallery/34534677/Prints-Amnesty-International\nhttps://www.lovethework.com/en/work/entries/hungary-45200\nhttps://www.lovethework.com/en/work/entries/eu-45245\nhttps://www.lovethework.com/work-awards/campaigns/flags-37552",
     "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 平面與出版類, Print & Publishing, 銅獅, Bronze Lion, 國際特赦組織, Amnesty International, 特赦組織, 人權組織, 非營利組織, NGO, Contrapunto BBDO, BBDO, 難民, Refugees, 難民議題, 移民, 邊境, 圍牆, Wall, 圍欄, 鐵絲網, 崗哨, 監視器, 國旗, Flag, 匈牙利, Hungary, 歐盟, European Union, EU, 歐盟旗, 手繪插畫, 插畫, Illustration, 鉛筆畫, 諷刺, 反諷, 主題標籤, Hashtag, RefugeesWelcome, 平面廣告, 西班牙, Spain, 馬德里, Madrid, 人道, 政治題材, 敏感題材",
     "category": "行銷案例",
     "references": [
+      "https://www.merca20.com/?p=217018",
+      "https://web.archive.org/web/20190718065224/https://www.behance.net/gallery/34534677/Prints-Amnesty-International",
       "https://www.lovethework.com/en/work/entries/hungary-45200",
       "https://www.lovethework.com/en/work/entries/eu-45245",
       "https://www.lovethework.com/work-awards/campaigns/flags-37552"
     ],
     "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/344d9586aeb1427cada0db927eb4e28f",
     "image_shows": "HUNGARY 那張：灰色手繪畫面中，匈牙利國旗紅白綠被畫成三段圍牆與崗哨，牆前一群帶行李的難民，右下角 #RefugeesWelcome 與特赦組織標誌",
-    "text_source_level": 3,
-    "uncertain": true,
+    "text_source_level": 1,
+    "uncertain": false,
     "needs_audio": false,
-    "note": "官方全文需登入，LTW 三個頁面（兩張卡與 Flags 作品頁）只有標題與獎項，找不到任何文字說明，讀稿只描述兩張畫面與其中看得到的文字，缺背景、洞察與投放方式（搜尋摘要提到的匈牙利、歐盟邊境細節未打開原頁，未寫入）。in 檔標題 FLAGS 是作品統稱，官方作品名是 HUNGARY 與 EU。題材為政治與難民議題，照規則仍收。未發現造假、抄襲或撤獎指控。 2026-11-06 Opus 驗：再搜 Ads of the World、LTW 作品頁（45245）仍無文字說明；搜尋摘要提到 LTW 說明文與「235 公里圍欄」數字，但打不開原文，未寫入，維持 uncertain。"
+    "note": "官方全文需登入，LTW 三個頁面（兩張卡與 Flags 作品頁）只有標題與獎項，找不到任何文字說明，讀稿只描述兩張畫面與其中看得到的文字，缺背景、洞察與投放方式（搜尋摘要提到的匈牙利、歐盟邊境細節未打開原頁，未寫入）。in 檔標題 FLAGS 是作品統稱，官方作品名是 HUNGARY 與 EU。題材為政治與難民議題，照規則仍收。未發現造假、抄襲或撤獎指控。 2026-11-06 Opus 驗：再搜 Ads of the World、LTW 作品頁（45245）仍無文字說明；搜尋摘要提到 LTW 說明文與「235 公里圍欄」數字，但打不開原文，未寫入，維持 uncertain。 2026-12-10 留住件補查：打開 Merca2.0 報導（2016-03-03，標題說國旗走近看是難民越不過的圍欄，背景是歐洲難民潮與各國收緊邊境），另開 links 裡 Behance 頁的 Wayback 存檔（作品說明：揭露歐洲對敘利亞難民關閉邊境，附插畫師名單），補【背景】與資料來源，一句話小改。坎城官方只報 HUNGARY 與 EU 兩張，報導另有西班牙版，未寫進執行。LTW 作品頁（45245）文字仍取不到；搜尋摘要提到的「235 公里圍欄」、反諷用 hashtag 等說明沒打開原文，未寫入。uncertain 改 false。",
+    "idea_one_liner_r0": "國際特赦組織用兩張手繪插畫，把匈牙利國旗與歐盟旗畫成圍牆、崗哨與監視器，牆前擠著帶行李的難民"
   },
   {
     "id": "ltwm-08370",

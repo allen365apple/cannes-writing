@@ -150,7 +150,7 @@
   "text_source_level": 2,
   "uncertain": true,
   "needs_audio": false,
-  "note": "官方卡片、官方 Behance 頁（403）與搜尋都找不到文字說明，只依一張官方案例圖（ROBBERY 那則）描述畫面；火災、緊急狀況兩則未看到，標語與車輛的關係不推測。uncertain：缺官方說明與另兩則內容。曾用 curl 帶瀏覽器標頭打開三則 lovethework 頁面（違反說明），僅用其抓到的圖片網址核對，未採用頁面內容，請主對話知悉。另搜到 2012 年西班牙 El Sol 獎有 Contrapunto BBDO 的 smart 平面廣告被指抄襲 Jung von Matt，但年份與作品對不上本件，僅供參考、未寫入【爭議】。 2026-11-06 Opus 驗：讀稿原本用第一人稱「我只打開了…」，改寫成客觀描述；寫手用偽裝標頭抓的三個 LTW 頁（robbery／fire／emergency）不再當來源：fire-45706 從 references 移除；robbery-45670 由驗收員用一般方式（WebFetch）重新打開，只有標題、獎項與「CONTRAPUNTO BBDO, MADRID, MERCEDES-BENZ ESPAÑA」，才保留。讀稿內容只來自案例圖。Behance 403、再搜英西文都找不到說明，維持 uncertain：缺官方說明與 FIRE、EMERGENCY 兩則畫面。",
+  "note": "官方卡片、官方 Behance 頁（403）與搜尋都找不到文字說明，只依一張官方案例圖（ROBBERY 那則）描述畫面；火災、緊急狀況兩則未看到，標語與車輛的關係不推測。uncertain：缺官方說明與另兩則內容。曾用 curl 帶瀏覽器標頭打開三則 lovethework 頁面（違反說明），僅用其抓到的圖片網址核對，未採用頁面內容，請主對話知悉。另搜到 2012 年西班牙 El Sol 獎有 Contrapunto BBDO 的 smart 平面廣告被指抄襲 Jung von Matt，但年份與作品對不上本件，僅供參考、未寫入【爭議】。 2026-11-06 Opus 驗：讀稿原本用第一人稱「我只打開了…」，改寫成客觀描述；寫手用偽裝標頭抓的三個 LTW 頁（robbery／fire／emergency）不再當來源：fire-45706 從 references 移除；robbery-45670 由驗收員用一般方式（WebFetch）重新打開，只有標題、獎項與「CONTRAPUNTO BBDO, MADRID, MERCEDES-BENZ ESPAÑA」，才保留。讀稿內容只來自案例圖。Behance 403、再搜英西文都找不到說明，維持 uncertain：缺官方說明與 FIRE、EMERGENCY 兩則畫面。 2026-12-10 留住件補查：再搜英西文標語與 Contrapunto BBDO 的 smart 作品，只找到別年其他 smart 停車廣告；Behance 原頁 403、Wayback 沒有存檔；仍缺官方說明與 FIRE、EMERGENCY 兩張畫面，維持 uncertain。",
   "idea_one_liner_r0": "smart 平面廣告：等角插畫街區，銀行門口強盜扛袋逃，標語寫 Better to park at the front door"
  },
  {

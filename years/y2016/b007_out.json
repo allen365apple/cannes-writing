@@ -538,20 +538,21 @@
   "awards_unverified": [],
   "idea_one_liner": "家電品牌 Mabe 在厄瓜多推出連網瓦斯桶秤，瓦斯剩約一成時手機會通知，按一下就通知瓦斯行補送新桶",
   "brand_display": "Mabe",
-  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類金獅 Creative Data Gold Lion｜代理商：MARURI GREY Guayaquil\n\n【背景】在許多拉丁美洲國家，丙烷瓦斯是裝在鋼瓶裡配送，這種鋼瓶三十年來沒什麼改變，老舊到使用者根本不知道什麼時候會用完。瓦斯一斷，爐子就不能用。\n\n【點子】案例板上，團隊向拉丁美洲最大的瓦斯爐廠商 Mabe 提案，做一個叫 GASCALE 的裝置：一個小平台，內有重量秤，量的是瓦斯桶的內容物，當桶子輕到某個重量，秤就啟動，傳通知給住戶，讓他及時換新。\n\n【執行】鋼瓶放在秤上，秤接上網路。依 Incito 的介紹，秤偵測到瓦斯剩下約 10% 時，會傳通知到手機。手機 App 的畫面顯示瓦斯桶與 10% 的字樣，有一顆「REQUEST NEW TANK」（申請新桶）的按鈕；案例板說，使用者按下確定後，瓦斯經銷商就知道這桶該換了，並顯示「on the way」（送貨途中）的畫面。案例板另有照片顯示 Gas Scale 的盒子疊在店裡的瓦斯爐旁。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/gascale-81145\nhttps://incito.syedabdulkarim.com/2016/06/the-new-age-of-creativity-is-here/\nhttps://www.bizcommunity.com/Article/196/111/146740.html",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 金獅, Gold Lion, Mabe, Maruri Grey, Grey, 家電, 瓦斯爐, 瓦斯桶, 瓦斯, 丙烷, 瓦斯秤, Gas Scale, GASCALE, 物聯網, IoT, 連網裝置, 感測器, 重量感測, 手機 App, 通知, 推播, 叫瓦斯, 補貨, 經銷商, 服務設計, 產品創新, 實體製作物, 厄瓜多爾, Ecuador, 拉丁美洲, 瓦斯桶秤, 剩餘 10%",
+  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類金獅 Creative Data Gold Lion｜代理商：MARURI GREY Guayaquil\n\n【背景】在拉丁美洲，數百萬個家庭的爐具靠丙烷瓦斯，瓦斯裝在鋼瓶裡配送，但鋼瓶沒有辦法看出裡面還剩多少，常在不方便的時候突然用完。案例板也說，這種鋼瓶三十年來沒什麼改變，使用者根本不知道什麼時候會用完。\n\n【點子】Mabe 是拉丁美洲主要的瓦斯爐廠商（Springwise 稱它總部在墨西哥），由厄瓜多的 Maruri Grey 操刀，推出一個叫 Gascale 的智慧秤：把瓦斯桶放在秤上，秤把整桶的重量換算成「還剩幾 % 的瓦斯」，快用完時主動通知，讓人在用完之前就叫好下一桶。\n\n【執行】秤會連上網路。瓦斯百分比降到某個程度，秤就傳通知到手機 App；Incito 的介紹說是剩約 10% 時。案例板上的 App 畫面顯示瓦斯桶與 10% 的字樣，有一顆「REQUEST NEW TANK」（申請新桶）的按鈕。Springwise 說明，使用者按下接受後，瓦斯公司就會收到通知，安排把新桶送到家；案例板上接著出現「on the way」（送貨途中）的畫面。Springwise 也寫到，買任何一項 Mabe 的瓦斯產品，就免費附送 Gascale，App 當時只有 Android 版。案例板另有照片顯示 Gas Scale 的盒子疊在店裡的瓦斯爐旁。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/gascale-81145\nhttps://web.archive.org/web/20240915210011/https://springwise.com/smart-scale-sends-alert-gas-running-low/\nhttps://incito.syedabdulkarim.com/2016/06/the-new-age-of-creativity-is-here/\nhttps://www.bizcommunity.com/Article/196/111/146740.html",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 金獅, Gold Lion, Mabe, Maruri Grey, Grey, 家電, 瓦斯爐, 瓦斯桶, 瓦斯, 丙烷, 瓦斯秤, Gas Scale, GASCALE, 物聯網, IoT, 連網裝置, 感測器, 重量感測, 手機 App, 通知, 推播, 叫瓦斯, 補貨, 經銷商, 服務設計, 產品創新, 實體製作物, 厄瓜多爾, Ecuador, 拉丁美洲, 瓦斯桶秤, 剩餘 10%, Springwise, 贈品, 買就送, 瓦斯公司, 送貨, Android",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/gascale-81145",
+   "https://web.archive.org/web/20240915210011/https://springwise.com/smart-scale-sends-alert-gas-running-low/",
    "https://incito.syedabdulkarim.com/2016/06/the-new-age-of-creativity-is-here/",
    "https://www.bizcommunity.com/Article/196/111/146740.html"
   ],
   "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/ba7dc4c1a99547bea7075d9a31dc7563",
   "image_shows": "案例圖板：深藍背景裡一個藍色瓦斯桶放在白色秤台上，右側是 GAS SCALE App 畫面，顯示瓦斯桶剩 10% 與「REQUEST NEW TANK」按鈕",
-  "text_source_level": 2,
-  "uncertain": true,
+  "text_source_level": 1,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 卡片頁無文字；案例板文字清楚，但文字報導只開到 Incito（一個個人部落格式頁面）與 Bizcommunity 的獎項列表，Springwise、AdsSpot、WeLoveAd 被擋或連不上。Incito 與案例板對 Mabe 的說明略有不同（Incito 稱 Mabe 為墨西哥品牌），讀稿只用案例板的說法。案例板上的瓦斯爐銷量成長屬成效，未寫入。標 uncertain：缺少第二個可獨立開啟的文字來源。未發現造假、抄襲或撤獎指控。 2026-11-05 Opus 驗：再找第二來源：lovethework 活動頁（gascale-38316）無文字；Springwise 403；搜尋只找到獎項彙整，仍缺可開的獨立報導，維持 uncertain。一句話「厄瓜多爾」改台灣用法「厄瓜多」。",
+  "note": "官方 LTW 卡片頁無文字；案例板文字清楚，但文字報導只開到 Incito（一個個人部落格式頁面）與 Bizcommunity 的獎項列表，Springwise、AdsSpot、WeLoveAd 被擋或連不上。Incito 與案例板對 Mabe 的說明略有不同（Incito 稱 Mabe 為墨西哥品牌），讀稿只用案例板的說法。案例板上的瓦斯爐銷量成長屬成效，未寫入。標 uncertain：缺少第二個可獨立開啟的文字來源。未發現造假、抄襲或撤獎指控。 2026-11-05 Opus 驗：再找第二來源：lovethework 活動頁（gascale-38316）無文字；Springwise 403；搜尋只找到獎項彙整，仍缺可開的獨立報導，維持 uncertain。一句話「厄瓜多爾」改台灣用法「厄瓜多」。 2026-12-10 留住件補查：找到第二個獨立文字來源 Springwise（2016-11-11，原站 403，改用 Wayback 存檔打開）：證實秤把重量換算成瓦斯百分比、降到一定程度通知 App、使用者接受後瓦斯公司排送新桶、買 Mabe 瓦斯產品免費附送、App 限 Android。讀稿依此補寫點子與執行，uncertain 改 false。Selfstorming 頁有成效描述且疑似整理稿，未採用。圖沿用官方 case board（2026-11 已看過）。",
   "idea_one_liner_r0": "家電品牌 Mabe 在厄瓜多爾推出連網瓦斯桶秤，瓦斯剩約一成時手機會通知，按一下就通知瓦斯行補送新桶"
  },
  {

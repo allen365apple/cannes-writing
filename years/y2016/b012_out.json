@@ -121,7 +121,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "找不到這組作品的文字說明（官方卡片與 Ads of the World 都只有基本資料與人員名單），讀稿只描述案例圖上看得到的畫面；星等的出處、各國發行時程等背景缺。官方報名作品是 GULLIVER、SCARLET、GATSBY 三件，讀稿合併寫成一組。官方圖板只取得 GULLIVER 一張，另兩張取自 Ads of the World 圖檔但未用。查過 controversy／fake／scam／withdrawn，未發現指控。 2026-11-06 Opus 驗：另找文字來源未果（搜尋只得 Ads of the World 基本資料），維持 uncertain；GULLIVER 圖已打開核對（Jack Black 版電影海報兩顆星、企鵝書封五顆星），與讀稿一致。"
+  "note": "找不到這組作品的文字說明（官方卡片與 Ads of the World 都只有基本資料與人員名單），讀稿只描述案例圖上看得到的畫面；星等的出處、各國發行時程等背景缺。官方報名作品是 GULLIVER、SCARLET、GATSBY 三件，讀稿合併寫成一組。官方圖板只取得 GULLIVER 一張，另兩張取自 Ads of the World 圖檔但未用。查過 controversy／fake／scam／withdrawn，未發現指控。 2026-11-06 Opus 驗：另找文字來源未果（搜尋只得 Ads of the World 基本資料），維持 uncertain；GULLIVER 圖已打開核對（Jack Black 版電影海報兩顆星、企鵝書封五顆星），與讀稿一致。 2026-12-10 留住件補查：再找：葡文、英文搜尋 Y&R／Penguin Companhia／estrelas／filme，只得到得獎名單（acontecendoaqui、istoedinheiro 摘要）；lovethework 的 campaign 頁名稱是「Stars」（stars-38266，打開但無說明文字），SCARLET、GATSBY 報名頁各有一張 case board（98a1e651…、7a7489d8…）未下載用。仍沒有任何文字來源說明點子（星等出處、想傳達什麼），維持 uncertain，缺：代理商或媒體的文字說明。"
  },
  {
   "id": "ltwm-08056",
@@ -190,19 +190,20 @@
   "awards_unverified": [],
   "idea_one_liner": "襪品牌 Stance 為星際大戰聯名襪做了購物網站，用手機感應器或鏡頭追蹤揮手，讓人像絕地武士用原力抓襪子",
   "brand_display": "Stance 星際大戰襪",
-  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜行動類金獅 Mobile Gold Lion｜代理商：ZAMBEZI Venice\n\n【背景】Stance 要推出星際大戰聯名襪，透過社群內容與改版的促銷網站來發表。\n\n【洞察】案例作者提出的問題是：既然有「原力」可以用，為什麼還要用一般的方式購物？\n\n【點子】把購物變成使用原力：人用揮手操控網站，「抓」起襪子，網站變成遊戲。\n\n【執行】Zambezi 做的網站，每雙星際大戰襪都有自己的互動旅程。使用者可用手機的動作感測器或電腦的網路攝影機，讓畫面上的數位手掌像絕地武士或西斯那樣移動，抓取限量版襪子、在網站裡移動。團隊另外拍了在星際大戰經典取景地拍攝的滑板影片，襪子在片中出現；還寄給重點影響者一個專屬盒子，內有 iPad、特製的全像投影器、一段星際大戰角色的個人化全像訊息，以及稀有版襪子，影響者再自己做成全像影片，帶動社群擴散。\n\n資料來源：\nhttps://kishansaujani.com/stance-the-uncommon-force\nhttps://www.lovethework.com/work-awards/entries/shop-with-the-force-54362",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 美國, United States, 洛杉磯, Los Angeles, 行動類, Mobile, 活動專屬網站, Websites as Part of a Campaign, 金獅, Gold Lion, Stance, 星際大戰, Star Wars, 聯名, 襪子, 服飾, 時尚, 電商, 網路購物, 互動網頁, 動作感測, 手勢控制, 網路攝影機, 手機感測器, 原力, The Force, 絕地武士, Jedi, 遊戲化, 影響者行銷, 全像投影, Hologram, 滑板, 製作物, 限量, Zambezi, Zambezi Venice, 電影聯名, 品牌聯名",
+  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜行動類金獅 Mobile Gold Lion｜代理商：ZAMBEZI Venice\n\n【背景】Stance 要推出星際大戰聯名襪，透過社群內容與改版的促銷網站來發表。\n\n【洞察】案例作者提出的問題是：既然有「原力」可以用，為什麼還要用一般的方式購物？\n\n【點子】把購物變成使用原力：人用揮手操控網站，「抓」起襪子，網站變成遊戲。\n\n【執行】Zambezi 做的網站，每雙星際大戰襪都有自己的互動旅程。使用者可用手機的動作感測器或電腦的網路攝影機，讓畫面上的數位手掌像絕地武士或西斯那樣移動，抓取限量版襪子、在網站裡移動。英國滑板服飾店 Route One 在新品上市文也寫到，Stance 會推出叫「Uncommon Force」的互動體驗，讓粉絲用網路攝影機和手部動作「控制原力」，瀏覽整個系列。官方案例圖上，手機橫拿時網站標題是「FIND YOUR FORCE」，下面立著一整排星際大戰角色襪。團隊另外拍了在星際大戰經典取景地拍攝的滑板影片，襪子在片中出現；還寄給重點影響者一個專屬盒子，內有 iPad、特製的全像投影器、一段星際大戰角色的個人化全像訊息，以及稀有版襪子，影響者再自己做成全像影片，帶動社群擴散。\n\n資料來源：\nhttps://kishansaujani.com/stance-the-uncommon-force\nhttps://web.archive.org/web/20240814132328/https://www.routeone.co.uk/blogs/news/stance-x-star-wars\nhttps://www.lovethework.com/work-awards/entries/shop-with-the-force-54362",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 美國, United States, 洛杉磯, Los Angeles, 行動類, Mobile, 活動專屬網站, Websites as Part of a Campaign, 金獅, Gold Lion, Stance, 星際大戰, Star Wars, 聯名, 襪子, 服飾, 時尚, 電商, 網路購物, 互動網頁, 動作感測, 手勢控制, 網路攝影機, 手機感測器, 原力, The Force, 絕地武士, Jedi, 遊戲化, 影響者行銷, 全像投影, Hologram, 滑板, 製作物, 限量, Zambezi, Zambezi Venice, 電影聯名, 品牌聯名, 行動網站, Mobile Website, 加速度感測器, Accelerometer, 手勢辨識, Webcam, Uncommon Force",
   "category": "行銷案例",
   "references": [
    "https://kishansaujani.com/stance-the-uncommon-force",
+   "https://web.archive.org/web/20240814132328/https://www.routeone.co.uk/blogs/news/stance-x-star-wars",
    "https://www.lovethework.com/work-awards/entries/shop-with-the-force-54362"
   ],
-  "image_url": "https://i.vimeocdn.com/video/578900415-2064f5c03cc5bf2051ccee8b73894f02ba09480bd4447526945a56a1c781988d-d_1280",
-  "image_shows": "影片畫面：六雙星際大戰角色襪（C-3PO、R2-D2、路克、莉亞、韓索羅、丘巴卡）立在石階上，上方有 Star Wars × Stance 標誌",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/5ab8fa1fb577483585141177018b637f",
+  "image_shows": "官方案例圖：雙手橫拿手機，畫面是 Stance × Star Wars 網站，標題「FIND YOUR FORCE」，下方立著一整排星際大戰角色襪",
+  "text_source_level": 1,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片（官方 Love the Work 頁）只有標題與人員，沒有案例文字；讀稿依參與者的個人作品集頁面整理，沒有第二個獨立文字來源，缺官方案例板與更多網站實際畫面細節。圖片為 Vimeo 上 Cannes Lions 2016 案例影片（MediaCat TV）的縮圖，非官方 case board，圖只看得出襪子、看不出網站互動。官方卡片分類為「Social and Creator > Web Campaign」，與 in 檔的行動類金獅不同，以 in 檔為準。搜尋摘要未寫入；報導中的成效數字未寫。查過 controversy／fake／fraud，未發現指控。 2026-11-06 Opus 驗：Kishan Saujani 頁面重新打開核對，做法與影響者全像盒子描述相符；另找第二來源未果（搜尋只得商品頁），維持 uncertain。官方分類差異是 Love the Work 新版分類，in 檔 official 為準。"
+  "note": "官方卡片（官方 Love the Work 頁）只有標題與人員，沒有案例文字；讀稿依參與者的個人作品集頁面整理，沒有第二個獨立文字來源，缺官方案例板與更多網站實際畫面細節。圖片為 Vimeo 上 Cannes Lions 2016 案例影片（MediaCat TV）的縮圖，非官方 case board，圖只看得出襪子、看不出網站互動。官方卡片分類為「Social and Creator > Web Campaign」，與 in 檔的行動類金獅不同，以 in 檔為準。搜尋摘要未寫入；報導中的成效數字未寫。查過 controversy／fake／fraud，未發現指控。 2026-11-06 Opus 驗：Kishan Saujani 頁面重新打開核對，做法與影響者全像盒子描述相符；另找第二來源未果（搜尋只得商品頁），維持 uncertain。官方分類差異是 Love the Work 新版分類，in 檔 official 為準。 2026-12-10 留住件補查：補第二個獨立文字來源：英國零售商 Route One 的上市文（原頁 404，改用 Wayback 2024-08-14 存檔打開），寫 Stance 推出「Uncommon Force」互動體驗、用網路攝影機和手部動作控制原力瀏覽系列，與 Kishan Saujani 作品集一致；Zambezi 官網作品頁（含 Wayback）只有空殼無內文；Selfstorming 頁像整理稿，未採用。uncertain 改 false。圖改用 lovethework Mobile 報名頁（74161）的官方案例圖 conversion/5ab8fa1f…（2048 寬，下載看過，是手機上的網站畫面，比原 Vimeo 襪子縮圖更能看出點子）。成效（銷售、停留時間）未寫入。"
  },
  {
   "id": "ltwm-08058",

@@ -213,7 +213,7 @@
     "text_source_level": 3,
     "uncertain": true,
     "needs_audio": true,
-    "note": "缺〈The Beard〉原音或完整腳本，無法確認實際創意步驟，故一句話為待補的作品辨識句，讀稿未虛構劇情。已讀同系列瑞典平面稿，但不能用平面內容取代廣播；未列為本支可用圖片。官方候選為音訊圖示，無合適圖片。Guldägget 音檔主機 awards.penetrace.com DNS 失敗；AdsSpot 可透過網頁讀取工具讀取，但直接抓取 403；LTW 可抓到外殼，無腳本。逐件搜尋爭議未找到符合規則的指控。 2026-11-06 Opus 驗：一句話原本寫成「缺原音待核對」的說明，改為作品辨識句；再搜廣播稿仍找不到（AdsSpot 403、無公開腳本），維持 uncertain。",
+    "note": "缺〈The Beard〉原音或完整腳本，無法確認實際創意步驟，故一句話為待補的作品辨識句，讀稿未虛構劇情。已讀同系列瑞典平面稿，但不能用平面內容取代廣播；未列為本支可用圖片。官方候選為音訊圖示，無合適圖片。Guldägget 音檔主機 awards.penetrace.com DNS 失敗；AdsSpot 可透過網頁讀取工具讀取，但直接抓取 403；LTW 可抓到外殼，無腳本。逐件搜尋爭議未找到符合規則的指控。 2026-11-06 Opus 驗：一句話原本寫成「缺原音待核對」的說明，改為作品辨識句；再搜廣播稿仍找不到（AdsSpot 403、無公開腳本），維持 uncertain。 2026-12-10 留住件補查：再找音檔：YouTube、SoundCloud 以作品名、品牌、代理商（含瑞典文）搜尋都沒有；AdsSpot 兩個網址（含英文版）對程式 403 且 Wayback 無存檔；LTW 作品頁與 campaign 頁只有標題與獎項；Guldägget 音檔主機 awards.penetrace.com 在 Wayback 只有首頁。搜尋摘要提到「向蓄大鬍子的瑞典潮男致敬」，頁面上讀不到，未寫入。維持 uncertain，沒圖。",
     "idea_one_liner_r0": "瑞典戶外品牌 Primus 以〈鬍子〉製作廣播廣告，推廣戶外裝備；目前缺原音，尚無法核對故事與轉折"
   },
   {
@@ -241,12 +241,14 @@
       }
     ],
     "awards_unverified": [],
-    "idea_one_liner": "樂天 Kobo 把多本書名串成一段河邊故事，讓旁白一路念到結尾，再帶出所有書都能收在同一處",
+    "idea_one_liner": "樂天電子書 Kobo 的廣播，把一串書名接成一段河邊故事，讓旁白一路念下去，最後才帶出所有書都在同一處",
     "brand_display": "Rakuten Kobo 樂天 Kobo",
-    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜Radio類銅獅 Radio Bronze Lion｜代理商：COSSETTE Toronto\n\n【背景】Rakuten Kobo 的〈The River〉是由 Cossette Toronto 製作的廣播廣告。品牌提供電子閱讀服務，這支作品要傳達的訊息，是把不同的書集中在同一個地方，讓人隨時展開閱讀。\n\n【點子】廣告把多本書的書名接成一段可以聽懂的故事。原本來自不同作品、彼此獨立的字句，在旁白口中連續出現，組成有時間、場景、人物與情節變化的敘述；直到最後才接回「所有書都在同一處」的產品訊息。\n\n【執行】原音約一分鐘，從「1984」與「Twilight」開場，接著把場景帶到河邊，陸續出現人物、離開與風雨等情節。當中可以辨認出〈The Girl with the Dragon Tattoo〉等書名，但旁白持續往下讀，不在每個名稱之後停下來介紹作者或書籍。\n\n到了後段，敘述接上新世界、喜悅與生活等語意，最後由品牌收尾，說明把書放在一起的便利，並帶出 Kobo 電子閱讀服務及網站。聽眾接收到的首先是一段連續文字；熟悉書籍的人，也能在其中辨認出不同作品。\n\n官方同一筆報名另列同系列〈The Birds〉，本稿只核聽到〈The River〉，未描述該支內容。\n\n這個聲音做法把書名同時當成閱讀內容與廣告材料。不同書籍在同一段旁白裡相遇，對應 Kobo 把書集中在同一處的主張，不必逐項朗讀產品規格，就能用一段故事呈現書庫的概念。\n\n資料來源：\nhttps://lbbonline.com/news/mastering-the-art-of-voice-casting-in-advertising-a-path-to-connection\nhttps://notube.lbbonline.com/media/665848e3589597001a5f5cb0\nhttps://adsspot.me/media/radio/rakuten-kobo-the-river-d1fbad7b4211",
-    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, Rakuten Kobo, 樂天 Kobo, COSSETTE Toronto, 電子閱讀, 電子書, eReading, 書籍, 廣播廣告, 聲音廣告, 書名串接, 旁白, 故事敘述, 加拿大, Canada",
+    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜Radio類銅獅 Radio Bronze Lion｜代理商：COSSETTE Toronto\n\n【背景】Rakuten Kobo 的〈The River〉是由 Cossette Toronto 製作的廣播廣告。品牌提供電子閱讀服務，這支作品要傳達的訊息，是把不同的書集中在同一個地方，讓人隨時展開閱讀。\n\n【點子】廣告把多本書的書名接成一段可以聽懂的故事。原本來自不同作品、彼此獨立的書名，在旁白口中連續出現，組成有時間、場景、人物與情節變化的敘述；直到最後才接回「所有書都在同一處」的產品訊息。\n\n【執行】〈The River〉原音約一分鐘，從「1984」與「Twilight」開場，接著把場景帶到河邊，陸續出現人物、離開與風雨等情節。當中可以辨認出《龍紋身的女孩》（The Girl with the Dragon Tattoo）、《怪奇孤兒院》（Miss Peregrine's Home for Peculiar Children）、《白衣女郎》（The Woman in White）、《美麗新世界》（Brave New World）、《燦爛千陽》（A Thousand Splendid Suns）等書名，旁白一路往下讀，不停下來介紹作者或書。\n\n官方同一筆報名的另一支〈The Birds〉做法相同，把和鳥有關的書名串成一段混亂的故事：《飛越杜鵑窩》（One Flew Over the Cuckoo's Nest）之後，群鳥從天而降，接著是《夜鶯》《金翅雀》《刺鳥》《梅岡城故事》（To Kill a Mockingbird）、《一個都不留》（And Then There Were None），最後以《齊瓦哥醫生》《仲夏夜之夢》等書名收場。\n\n兩支結尾都是同一句：「All your books together in one place」（你所有的書都在同一處），帶出 Kobo 電子閱讀與網站 kobo.ca。不同書籍在同一段旁白裡相遇，對應 Kobo 把書集中在同一處的主張，不必逐項朗讀產品規格，就能用一段故事呈現書庫的概念。\n\n資料來源：\nhttps://www.youtube.com/watch?v=DKwlkZondkc\nhttps://www.youtube.com/watch?v=ABmyWobcNBU\nhttps://lbbonline.com/news/mastering-the-art-of-voice-casting-in-advertising-a-path-to-connection\nhttps://notube.lbbonline.com/media/665848e3589597001a5f5cb0\nhttps://adsspot.me/media/radio/rakuten-kobo-the-river-d1fbad7b4211",
+    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, Rakuten Kobo, 樂天 Kobo, COSSETTE Toronto, 電子閱讀, 電子書, eReading, 書籍, 廣播廣告, 聲音廣告, 書名串接, 旁白, 故事敘述, 加拿大, Canada, The Birds, 鳥, 書名, 文字遊戲",
     "category": "行銷案例",
     "references": [
+      "https://www.youtube.com/watch?v=DKwlkZondkc",
+      "https://www.youtube.com/watch?v=ABmyWobcNBU",
       "https://lbbonline.com/news/mastering-the-art-of-voice-casting-in-advertising-a-path-to-connection",
       "https://notube.lbbonline.com/media/665848e3589597001a5f5cb0",
       "https://adsspot.me/media/radio/rakuten-kobo-the-river-d1fbad7b4211"
@@ -256,7 +258,9 @@
     "text_source_level": 2,
     "uncertain": false,
     "needs_audio": false,
-    "note": "已從 LBB 文章公開嵌入播放器取得約 60 秒原音，使用免費本機 whisper-cli 轉錄，原音與轉錄存 tmp；只採清楚可辨內容，不補機器誤辨的人名或全書單。官方獎項合併列 The Birds 與 The River，本筆僅寫 The River；疑似與其他批 The Birds 同系列，交主對話判定，不改 decision。官方候選僅音訊圖示，未找到能呈現本支點子的有效圖片。逐件爭議搜尋未找到造假、抄襲或撤獎指控。Clio 舊網址直接抓取 403，未用。 2026-11-06 Opus 驗：讀稿補註官方同一筆報名含〈The Birds〉；2016 全部 in 檔沒有另一筆 Kobo，非重複。"
+    "note": "已從 LBB 文章公開嵌入播放器取得約 60 秒原音，使用免費本機 whisper-cli 轉錄，原音與轉錄存 tmp；只採清楚可辨內容，不補機器誤辨的人名或全書單。官方獎項合併列 The Birds 與 The River，本筆僅寫 The River；疑似與其他批 The Birds 同系列，交主對話判定，不改 decision。官方候選僅音訊圖示，未找到能呈現本支點子的有效圖片。逐件爭議搜尋未找到造假、抄襲或撤獎指控。Clio 舊網址直接抓取 403，未用。 2026-11-06 Opus 驗：讀稿補註官方同一筆報名含〈The Birds〉；2016 全部 in 檔沒有另一筆 Kobo，非重複。 2026-12-10 留住件補查：在 YouTube 找到 Kobo BOOK TITLES The River／The Birds 兩支原音（上傳者 Marissa Mastenbroek，同頻道另有 Cossette 作品），本機 whisper 轉寫，【執行】補上 The Birds 的內容與可辨認的書名，一句話補足字數；轉寫中聽不清的人名不寫。圖：YouTube 縮圖全黑（只有剪輯軟體浮水印），沒圖。 2026-12-11 照 Fable 審核修正：一句話「Kobo 的廣播」後加逗號，解掉連續中文 16 字，舊句存 idea_one_liner_r1。",
+    "idea_one_liner_r0": "樂天 Kobo 把多本書名串成一段河邊故事，讓旁白一路念到結尾，再帶出所有書都能收在同一處",
+    "idea_one_liner_r1": "樂天電子書 Kobo 的廣播把一串書名接成一段河邊故事，讓旁白一路念下去，最後才帶出所有書都在同一處"
   },
   {
     "id": "ltwm-08532",
@@ -283,22 +287,25 @@
       }
     ],
     "awards_unverified": [],
-    "idea_one_liner": "表達訓練機構 Toronto Speakers Academy 用廣播演出生活小情境，讓人聽見會說服別人、日子能輕鬆多少",
+    "idea_one_liner": "口才訓練班 Toronto Speakers Academy 的廣播播出荒唐留言，像富太太把遊艇全送前夫，結尾才說前夫很會說服人",
     "brand_display": "The Toronto Speakers Academy 多倫多口語表達學院",
-    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜Radio類銅獅 Radio Bronze Lion｜代理商：J. WALTER THOMPSON CANADA Toronto\n\n【背景】The Toronto Speakers Academy 提供簡報與溝通訓練。參與創作的 Brian Quittenton 在作品集中，把公開表達形容為人人都應該學會的生活技能；這組廣告的方向，是讓人看見學會有說服力地說話，生活可以變得多容易。\n\n【點子】系列把說服力帶進生活情境，用廣播表現會說話所帶來的差別，再連回學院的表達訓練。這個方向來自創作者公開的作品說明。\n\n【執行】本筆官方報名的兩支作品為〈Femme-a-pooloza〉與〈Give Him Everything〉。創作者頁面也列有名稱相對應的兩個播放器，前者在該站拼作「Femme-a-palooza」。目前頁面文字只說明系列方向，嵌入的 Vimeo 影片無法取得內容，因此無法逐段核對這兩支的對話、人物關係及笑點轉折。\n\n本稿先保留可確認的創意方向與作品對應；各支具體如何進行說服，仍需原音或腳本補齊，不能僅由片名推測故事。\n\n資料來源：\nhttps://brian-quittenton.squarespace.com/toronto-speakers\nhttps://www.lovethework.com/en/work/entries/give-him-everything-53257",
-    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, The Toronto Speakers Academy, 多倫多口語表達學院, J. WALTER THOMPSON CANADA Toronto, 教育, 溝通訓練, 表達課程, 簡報訓練, 廣播廣告, 聲音廣告, 說服力, Persuasion, 加拿大, Canada",
+    "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜Radio類銅獅 Radio Bronze Lion｜代理商：J. WALTER THOMPSON CANADA Toronto\n\n【背景】The Toronto Speakers Academy 提供簡報與溝通訓練。參與創作的 Brian Quittenton 在作品集中，把公開表達形容為人人都應該學會的生活技能；這組廣告的方向，是讓人聽見學會有說服力地說話，生活可以變得多容易。\n\n【點子】不直接說口才有多重要，而是讓聽眾聽到「被說服的人」留下的荒唐留言：留言的人做了明顯吃虧或違背本性的決定，最後旁白才點出幕後那位很會說話的人，並說到學院就能學到同樣的說服力。\n\n【執行】聽到的版本每支約 15 秒，聽起來像一通語音留言。\n〈Femme-a-pooloza〉：Josh 打給好兄弟，說週末的男生聚會去不了，因為他買了 Femme-a-palooza 的票，一個有 37 位女歌手的音樂節，他要去「接觸自己的感受」。旁白接著說：學著當個更有說服力的講者，就像 Josh 的太太 Cheryl。\n〈Give Him Everything〉：Evelyn 留言給她的律師，說謝謝他的法律建議，但她決定把紡織事業、巴黎的公寓、遊艇都給「他」，還有她隆乳假體的共同監護權。旁白：學著當個更有說服力的講者，就像 Evelyn 的前夫 Bernard。\n兩支都收在 Toronto Speakers Academy 的名字。\n\n資料來源：\nhttps://www.youtube.com/watch?v=zFx6-QST-nw\nhttps://www.youtube.com/watch?v=P1Y7CQjUp5I\nhttps://brian-quittenton.squarespace.com/toronto-speakers\nhttps://www.lovethework.com/en/work/entries/give-him-everything-53257",
+    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, The Toronto Speakers Academy, 多倫多口語表達學院, J. WALTER THOMPSON CANADA Toronto, 教育, 溝通訓練, 表達課程, 簡報訓練, 廣播廣告, 聲音廣告, 說服力, Persuasion, 加拿大, Canada, 語音留言, Voicemail, 離婚, 音樂節, 反轉, 黑色幽默",
     "category": "行銷案例",
     "references": [
+      "https://www.youtube.com/watch?v=zFx6-QST-nw",
+      "https://www.youtube.com/watch?v=P1Y7CQjUp5I",
       "https://brian-quittenton.squarespace.com/toronto-speakers",
       "https://www.lovethework.com/en/work/entries/give-him-everything-53257"
     ],
     "image_url": "",
     "image_shows": "",
     "text_source_level": 3,
-    "uncertain": true,
-    "needs_audio": true,
-    "note": "缺兩支完整原音或腳本，作者頁僅確認以生活情境表現說服力的系列方向，故細節待補。Squarespace 作者頁已正常抓取存 tmp；LTW 已開啟外殼，僅核對作品標題。作者頁 Femme-a-palooza 與官方 Femme-a-pooloza 拼法不同，照官方作品名辨識。Vimeo 頁與公開播放器設定均不可取用，未繞阻擋；作者頁縮圖下載後是全黑，官方候選為音訊圖示，均不採用。逐件爭議搜尋未找到符合規則的指控。 2026-11-06 Opus 驗：一句話去掉「待原音核對」的說明句；作者頁再讀只有系列方向與三支片名，仍無腳本，維持 uncertain。",
-    "idea_one_liner_r0": "多倫多口語表達學院製作廣播，以生活情境呈現說服力的好處，推廣表達課程；完整對話待原音核對"
+    "uncertain": false,
+    "needs_audio": false,
+    "note": "缺兩支完整原音或腳本，作者頁僅確認以生活情境表現說服力的系列方向，故細節待補。Squarespace 作者頁已正常抓取存 tmp；LTW 已開啟外殼，僅核對作品標題。作者頁 Femme-a-palooza 與官方 Femme-a-pooloza 拼法不同，照官方作品名辨識。Vimeo 頁與公開播放器設定均不可取用，未繞阻擋；作者頁縮圖下載後是全黑，官方候選為音訊圖示，均不採用。逐件爭議搜尋未找到符合規則的指控。 2026-11-06 Opus 驗：一句話去掉「待原音核對」的說明句；作者頁再讀只有系列方向與三支片名，仍無腳本，維持 uncertain。 2026-12-10 留住件補查：創作者頁的三個 Vimeo（Femme-a-palooza、Give Him Everything、Off To The Convent）對程式回 401；改在 YouTube 找到 Henry Park 頻道 2017 年上傳的三支 Toronto Speakers Academy 原音，標題是 Lilith Fair、Divorce、Monastery，與官方作品名不同，但轉寫內容對得上：Lilith Fair 那支台詞說出「Femme-a-palooza」，Divorce 那支是「decided to give him」整串財產，與創作者頁三支片名一一對應（Monastery＝Off To The Convent，未報名）。依內容比對寫入，uncertain 改 false。製作公司 Pirate Toronto 的 SoundCloud 檔名標「15 Radio」，聽到的可能是 15 秒剪短版，得獎版本長度未確認。圖：YouTube 縮圖是一般汽車音響的素材照，不是作品，沒圖。",
+    "idea_one_liner_r0": "多倫多口語表達學院製作廣播，以生活情境呈現說服力的好處，推廣表達課程；完整對話待原音核對",
+    "idea_one_liner_r1": "表達訓練機構 Toronto Speakers Academy 用廣播演出生活小情境，讓人聽見會說服別人、日子能輕鬆多少"
   },
   {
     "id": "ltwm-08533",

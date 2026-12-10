@@ -278,9 +278,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "祕魯水泥公司 Unacem 做了防災 App，事先設好最多十位親友的安全群組，地震斷訊後能看到彼此最後的位置",
+  "idea_one_liner": "祕魯水泥公司 Unacem 做防災 App，親友組成安全群組，每六分鐘同步位置，地震斷訊時，仍查得到彼此位置與建議集合點",
   "brand_display": "Unacem",
-  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類銅獅 Creative Data Bronze Lion、行動類銅獅 Mobile Bronze Lion｜代理商：CIRCUS GREY Lima\n\n【背景】祕魯是地震頻繁的國家。地震發生後，通訊常常中斷，家人不知道彼此在哪、是否平安。祕魯水泥公司 Unacem（Unión Andina de Cementos）找 Circus Grey 利馬分公司，做一個和水泥本業無關、而是服務防災的工具。\n\n【點子】做一個手機 App「Life Signal」（生命訊號）：使用者事先設好最多十位親近聯絡人組成的「安全群組」，地震後即使網路和訊號中斷，群組成員也能知道彼此最後的位置，讓家人更快會合，搜救人員也更容易找人。\n\n【執行】據 Ads of the World，這個 App 於 2016 年 5 月在祕魯推出，由 Picnic 開發，影片由 Sangre 製作、Toño Sarria 執導。YouTube 上的影片畫面是一張利馬街區地圖，上面插著一個個群組成員的大頭照，每個頭像下方有紅色圈圈標出位置。據一篇 2016 年的科技部落格報導，App 會連接美國地質調查局（USGS）的資料，規模 4.5 以上的地震偵測到後才啟動即時回報；地震後，群組成員會收到彼此最後的位置，這份定位報告有效 24 小時；Circus Grey 創意總監說蒐集的資料會加密。這些技術細節只出自該部落格，官方案例文字未取得。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/life-signal-81429\nhttps://www.adsoftheworld.com/campaigns/life-signal\nhttps://sothetechnology.blogspot.com/2016/09/this-app-promises-to-locate-people.html\nhttps://www.youtube.com/watch?v=QlX8C1NOs8U",
+  "full_text": "【得獎】2016 坎城獅子獎（Cannes Lions 2016）｜創意數據類銅獅 Creative Data Bronze Lion、行動類銅獅 Mobile Bronze Lion｜代理商：CIRCUS GREY Lima\n\n【背景】依官方案例影片：地震發生時，行動網路被摧毀、通訊中斷，混亂中找不到家人與所愛的人，是造成恐慌的原因。祕魯水泥公司 Unacem（Unión Andina de Cementos）和 Circus Grey 利馬分公司針對這個情況做了一個防災工具。\n\n【點子】做一個手機 App「Life Signal」（生命訊號），標語是「在什麼都不能用的時候還能用的 App」。使用者事先選好家人與最親近的人，組成一個「安全群組」；App 在背景運作，每六分鐘透過雲端同步所有成員的座標，並存在每個人自己的手機裡。因為地震前幾分鐘才剛更新過，網路斷了也還看得到彼此最後的位置。App 還會從救災機關核可的避難地點清單中，算出最適合的集合點，讓成員在彼此聯絡不上時也能會合，避免慌亂中做出要命的決定。\n\n【執行】據 Ads of the World，這個 App 於 2016 年 5 月在祕魯推出，由 Picnic 開發，影片由 Sangre 製作、Toño Sarria 執導。官方案例影片畫面是一張利馬街區地圖，上面插著一個個群組成員的大頭照，每個頭像下方有紅色圈圈標出位置。據一篇 2016 年的科技部落格報導，App 會連接美國地質調查局（USGS）的資料，規模 4.5 以上的地震偵測到後才啟動即時回報；地震後，群組成員會收到彼此最後的位置，這份定位報告有效 24 小時；Circus Grey 創意總監說蒐集的資料會加密。這些技術細節只出自該部落格，官方案例影片沒有提到。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/life-signal-81429\nhttps://www.adsoftheworld.com/campaigns/life-signal\nhttps://sothetechnology.blogspot.com/2016/09/this-app-promises-to-locate-people.html\nhttps://www.youtube.com/watch?v=QlX8C1NOs8U",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2016, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 即時數據運用, Use of Real-time Data, 行動類, Mobile, 公用事業, Utilities, 銅獅, Bronze Lion, Unacem, UNACEM, Unión Andina de Cementos, 水泥, 水泥公司, 建材, CIRCUS GREY, CIRCUS GREY Lima, Grey, 利馬, 祕魯, Peru, App, 手機 App, 行動應用程式, 防災, 地震, 災難, 緊急應變, 安全群組, 親友, 家人, GPS, 定位, 最後位置, 即時資料, 地圖, 斷訊, 公益, 數據, 大頭照",
   "category": "行銷案例",
   "references": [
@@ -291,10 +291,11 @@
   ],
   "image_url": "https://i.ytimg.com/vi/QlX8C1NOs8U/maxresdefault.jpg",
   "image_shows": "YouTube 影片畫面：利馬街區地圖上，五個圓形大頭照釘選在不同位置，每個頭像下有紅色定位圈與勾選符號",
-  "text_source_level": 2,
-  "uncertain": true,
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方案例全文與 LTW 條目內容取不到（頁面只有標題），只靠 Ads of the World 與一篇科技部落格整理，所以標 uncertain：缺官方背景與策略文字；技術細節（USGS、4.5 級、24 小時）只出自部落格，讀稿已註明。搜尋摘要提到的下載數等成效未寫入。LTW 官方案例板圖是 CCTV 監視器畫面、看不出點子，改用 YouTube 縮圖。搜尋未找到相關爭議。 2026-11-06 Opus 驗：再查：LTW 兩張報名卡片（Mobile、Direct）都只有標題，無內文；搜尋摘要說位置每五分鐘在背景更新，沒打開原頁，未寫入。仍缺官方文字，維持 uncertain。"
+  "note": "官方案例全文與 LTW 條目內容取不到（頁面只有標題），只靠 Ads of the World 與一篇科技部落格整理，所以標 uncertain：缺官方背景與策略文字；技術細節（USGS、4.5 級、24 小時）只出自部落格，讀稿已註明。搜尋摘要提到的下載數等成效未寫入。LTW 官方案例板圖是 CCTV 監視器畫面、看不出點子，改用 YouTube 縮圖。搜尋未找到相關爭議。 2026-11-06 Opus 驗：再查：LTW 兩張報名卡片（Mobile、Direct）都只有標題，無內文；搜尋摘要說位置每五分鐘在背景更新，沒打開原頁，未寫入。仍缺官方文字，維持 uncertain。 2026-12-10 留住件補查：下載 Grey Latam 上傳的官方案例影片（YouTube QlX8C1NOs8U，標題 \"Life Signal\" - UNACEM (Circus Grey Perú)），用 whisper 轉寫英文旁白，補上「每六分鐘雲端同步、存在各人手機」「從救災機關核可的避難點算出集合點」，背景改依案例影片；一句話改寫。部落格的 USGS、4.5 級、24 小時說法仍只出自部落格並已註明。uncertain 改 false。",
+  "idea_one_liner_r0": "祕魯水泥公司 Unacem 做了防災 App，事先設好最多十位親友的安全群組，地震斷訊後能看到彼此最後的位置"
  },
  {
   "id": "ltwm-08420",
