@@ -71,3 +71,13 @@
 - 仍 uncertain：b025 03411 RELIEF（無作品說明）、03412 TOON（廣播，needs_audio）、03415 IPINT（缺圖、來源薄）；b026 03416 DISCLAIMER（RACV 廣播，needs_audio）、03419 F**K OFF（缺網路廣告做法）；b027 03428 STORIES（廣播，needs_audio）、03429 WAKE UP THAILAND、03430 Diet 7UP（缺劇情）；b028 03447 LE COURAGE（缺網站畫面）。
 - 圖：沒圖 b025 03412、03415；b026 03416、BRUSHING、03421 TEST、03419、03417；b027 03428；b028 03448、03447、03446、03444、03440。偏弱：b027 03437 BALLOONS One Show 截圖 596×475、03429 只有字卡。
 - 參考：b025 03403 官方代理商 CONTRAPUNTO（in 檔 BBDO MADRID）、03405 官方 SAATCHI & SAATCHI AMSTERDAM（in 檔 LEO BURNETT）、03415 官方廣告主 COORS BREWERS（in 檔 CARLING），稿依官方；b028 13748 in 檔標題與代理商欄位填反，稿依官方（標題 SOCIAL MEDIA SAVE THE EARTH、代理商 HAKUHODO KETTLE）；b027 03432 官方類別 Corporate or Brand Identity，稿照 in 檔。
+
+## 2026-12-11 雲端第 1 輪：b029、b031、b032
+- 驗收員改不收為收（找到內容補寫，請本機確認）：b029 ltwm-03450 EXECUTION（postkiwi 劇情與對白）、03453 SCREENSAVER（找到三張平面作品圖；網路版螢幕保護程式本身仍查不到，標 uncertain）。
+- 【爭議】：b031 ltwm-03470 Coopers BREASTS, FACE 已加【爭議】段（Adweek AgencySpy：Coopers 說從未委託、從未刊登，疑似假稿），沒查到撤獎、照收，請本機確認。b032 ltwm-03495 Volvo【爭議】候選（MediaPost 報導 SS+K 指控報名資料用了他們 NewsBreaker 的截圖；文章打不開，沒寫進稿），請本機查證決定是否加。
+- 不收：b032 ltwm-03492 BRAND NEW（福斯 Golf，找不到內容，不是撤獎；本機能看片可補寫改收）。
+- 建議決定：b032 ltwm-03486 THE BRIDE'S SPEECH（廣播，只有占位稿，找不到音檔）——改不收或交本機找音檔轉寫。
+- 仍 uncertain：b029 03452 HAND（巧思是推測）、03458 MUFFIN TOP（缺影片畫面）、03461 TENTACLE（缺劇情）、03453 SCREENSAVER（缺網路版內容）；b031 03470 Coopers（看不出巧思）、03482 PUPPET（缺另兩支）、03483 EXPANDO（缺內容）、03475 TV NEWS（廣播，needs_audio）；b032 03485 Wonderbra（缺說明）、03486（廣播，needs_audio）。
+- 圖：沒圖或偏弱 b029 03458 MUFFIN TOP 沒圖、SEA／TENTACLE 用 YouTube 低解析縮圖（TENTACLE 有浮水印）；b031 03483、03475 沒圖、03472 LAWYERS 圖只看到一張臉；b032 03486 沒圖。
+- 參考：b032 03495 官方代理商 NITRO London（in 檔 MINDSHARE LONDON），稿依官方；b029 03457 MEET YOUR HERO 兩座直效銅獅同名只收一件。
+- 重複候選 0、撤獎 0。

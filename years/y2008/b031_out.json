@@ -142,21 +142,24 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "奧迪 Audi R8 的影片 Construction，案例截圖是一座空曠、冷色調的工廠廠房，地面中間只有一小件組裝中的東西",
+  "idea_one_liner": "奧迪把最快的 R8 說成「我們造過最慢的車」，90 秒影片只拍它靠人手，一步步組裝出來的過程",
   "brand_display": "Audi R8",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜影片類銅獅 Film Bronze Lion｜代理商：BBH, London\n\n【點子】官方報名作品名是 CONSTRUCTION，為奧迪 R8 的影片廣告，獲影片類汽車組銅獅。目前沒有打開任何文字說明，來源不足以寫出劇情與創意。\n\n【執行】官方案例圖是影片截圖：一座寬敞、燈光偏冷的工廠廠房，地面中央只看得到一小件放在地上的東西，四周空蕩。影片的旁白、流程與畫面變化，目前沒有可讀的來源，故不寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/construction-336902\nhttps://cdn.filespin.io/api/v1/conversion/48ffa537213f495faf6564d6a7bc728f",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 汽車, Cars, Audi, Audi R8, 奧迪, 跑車, BBH London, BBH, 影片, 工廠, 廠房, 英國, United Kingdom",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜影片類銅獅 Film Bronze Lion｜代理商：BBH, London\n\n【背景】2007 年 10 月，奧迪英國替跑車 R8 推出電視廣告。R8 是當時奧迪最快的量產車，0 到 100 公里加速 4.6 秒。奧迪英國行銷主管 Peter Duffy 說，這次「必須講這台車是怎麼造出來的」。\n\n【點子】一般跑車廣告講速度、規格和稀有，這支反過來，用一句帶點自嘲的標語：「The slowest car we've ever built」（我們造過最慢的車）。最快的車，偏偏是造得最慢的車，因為它大部分靠人手組裝，廣告把這個反差當成賣點。\n\n【執行】影片長 90 秒，內容就是 R8 被一步步組裝起來的過程，在德國拍了 8 天。New Atlas 寫，每一格畫面至少要用 20 個不同鏡頭、疊 4 層才做得出效果；Motor1 則說每一格畫面動用了 20 台攝影機。官方案例圖是片中一景：冷色調、空曠的廠房，地面中央只有一小件零件。廣告在 2007 年 10 月英國對俄羅斯的歐國盃資格賽轉播時首播，R8 實車也排進英國大型火車站展示兩天。\n\n資料來源：\nhttps://newatlas.com/audis-r8-the-slowest-car-weve-ever-built/8199/\nhttps://www.motor1.com/news/3249/the-r8-the-slowest-car-audi-ever-built/\nhttps://www.adsoftheworld.com/campaigns/the-slowest-car-we-ve-ever-built\nhttps://www.lovethework.com/en/work/entries/construction-336902",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 汽車, Cars, Audi, Audi R8, 奧迪, 跑車, BBH London, BBH, 影片, 工廠, 廠房, 英國, United Kingdom, The slowest car we've ever built, 最慢的車, 手工打造, 組裝過程, 反差, 自嘲",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/construction-336902",
-   "https://cdn.filespin.io/api/v1/conversion/48ffa537213f495faf6564d6a7bc728f"
+   "https://newatlas.com/audis-r8-the-slowest-car-weve-ever-built/8199/",
+   "https://www.motor1.com/news/3249/the-r8-the-slowest-car-audi-ever-built/",
+   "https://www.adsoftheworld.com/campaigns/the-slowest-car-we-ve-ever-built",
+   "https://www.lovethework.com/en/work/entries/construction-336902"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/48ffa537213f495faf6564d6a7bc728f",
   "image_shows": "影片截圖：冷色調的空曠工廠廠房，地面中央有一件小型物件，右上角有坎城獅子浮水印",
-  "text_source_level": 1,
-  "uncertain": true,
+  "text_source_level": 2,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：只打開官方卡片（無文字）與案例截圖，缺劇情與創意說明。官方有兩張卡片（336902、338876），內容同為影片，未區分。adsspot、bestadsontv 與 adforum 皆 403；搜尋摘要提到『最慢造出的一台車』之類說法，未打開原文，未寫入。已搜爭議：搜「Audi R8 Construction BBH controversy」，只有 2016 年另一支 R8 廣告被禁的資料，與本作無關。"
+  "note": "uncertain：只打開官方卡片（無文字）與案例截圖，缺劇情與創意說明。官方有兩張卡片（336902、338876），內容同為影片，未區分。adsspot、bestadsontv 與 adforum 皆 403；搜尋摘要提到『最慢造出的一台車』之類說法，未打開原文，未寫入。已搜爭議：搜「Audi R8 Construction BBH controversy」，只有 2016 年另一支 R8 廣告被禁的資料，與本作無關。 2026-12-10 Opus 驗：找到 New Atlas、Motor1（皆 2007-10）與 Ads of the World（BBH London、標題 The slowest car we've ever built）三個來源，改寫並拿掉 uncertain。Audi UK 投入 600 萬英鎊屬預算背景，未寫；兩來源對「20 個鏡頭／20 台攝影機」說法不同，兩者並列。搜尋摘要提到的「無塵室、縮時」畫面未打開原文，未寫入。",
+  "idea_one_liner_r0": "奧迪 Audi R8 的影片 Construction，案例截圖是一座空曠、冷色調的工廠廠房，地面中間只有一小件組裝中的東西"
  },
  {
   "id": "ltwm-03472",
@@ -532,19 +535,20 @@
   "awards_unverified": [],
   "idea_one_liner": "Coopers Premium Light 啤酒平面廣告，畫面是廚房裡上臂特別粗的女子，標語 Only 2.9% alcohol",
   "brand_display": "Coopers Beer",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類銅獅 Press Bronze Lion｜代理商：JWT SINGAPORE\n\n【點子】官方報名作品是 BREASTS 與 FACE 兩件平面廣告，產品為 Coopers Premium Light。目前沒有任何文字說明，以下只依作品畫面解讀。\n\n【執行】打開的這張海報是在昏暗的家中廚房拍的：一位金髮女子一手舉到櫥櫃門，一手拿著空玻璃杯，眼神斜看向旁邊，上臂與肩膀畫得特別粗大；背景有幾瓶酒與零食。右下角是一瓶 Coopers Premium Light，旁邊手寫字樣「Only 2.9% alcohol」。另一張 FACE 與 BREASTS 沒有打開，其畫面未寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/breasts-331704\nhttps://portal-assets.imgix.net/archive/2008/stitched/afa94c483d9dcc5e7fd35b36a653dbbd.jpg",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銅獅, Bronze Lion, 酒精飲料, Alcoholic Drinks, Coopers, Coopers Beer, Coopers Premium Light, 啤酒, 低酒精啤酒, JWT Singapore, JWT, I-Brew, 平面廣告, 海報, 派對, 廚房, 酒精濃度, 新加坡, Singapore, 澳洲, Australia",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類銅獅 Press Bronze Lion｜代理商：JWT SINGAPORE\n\n【點子】官方報名作品是 BREASTS 與 FACE 兩件平面廣告，產品為 Coopers Premium Light。目前沒有任何文字說明，以下只依作品畫面解讀。\n\n【執行】打開的這張海報是在昏暗的家中廚房拍的：一位金髮女子一手舉到櫥櫃門，一手拿著空玻璃杯，眼神斜看向旁邊，上臂與肩膀顯得特別粗壯；背景有幾瓶酒與零食。右下角是一瓶 Coopers Premium Light，旁邊手寫字樣「Only 2.9% alcohol」。另一張 FACE 與 BREASTS 沒有打開，其畫面未寫。\n\n【爭議】Adweek 旗下 AgencySpy 報導，這組 JWT 新加坡掛名 Coopers Premium Light 的平面廣告，後來在網路上流傳，Coopers 的發言人 Frank Akers 表示公司從未委託、也從未刊登這些廣告，並說 Coopers 不鼓勵、也不容許任何不尊重女性的內容，要求移除圖片；報導因此把它列為又一件「scam ad」（為參賽而做、沒有真正替客戶刊登的廣告）。報導沒有提到坎城撤銷獎項。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/breasts-331704\nhttps://portal-assets.imgix.net/archive/2008/stitched/afa94c483d9dcc5e7fd35b36a653dbbd.jpg\nhttps://www.adweek.com/agencyspy/jwt-singapore-at-the-center-of-cannes-scam-ad-snafu/",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 銅獅, Bronze Lion, 酒精飲料, Alcoholic Drinks, Coopers, Coopers Beer, Coopers Premium Light, 啤酒, 低酒精啤酒, JWT Singapore, JWT, I-Brew, 平面廣告, 海報, 派對, 廚房, 酒精濃度, 新加坡, Singapore, 澳洲, Australia, 爭議, Scam Ad, 假廣告",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/breasts-331704",
-   "https://portal-assets.imgix.net/archive/2008/stitched/afa94c483d9dcc5e7fd35b36a653dbbd.jpg"
+   "https://portal-assets.imgix.net/archive/2008/stitched/afa94c483d9dcc5e7fd35b36a653dbbd.jpg",
+   "https://www.adweek.com/agencyspy/jwt-singapore-at-the-center-of-cannes-scam-ad-snafu/"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2008/stitched/afa94c483d9dcc5e7fd35b36a653dbbd.jpg",
-  "image_shows": "海報：昏暗廚房裡一位金髮女子手拿空玻璃杯，上臂畫得特別粗大，右下角 Coopers Premium Light 酒瓶與手寫字 Only 2.9% alcohol",
+  "image_shows": "海報：昏暗廚房裡一位金髮女子手拿空玻璃杯，上臂顯得特別粗壯，右下角 Coopers Premium Light 酒瓶與手寫字 Only 2.9% alcohol",
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：依作品畫面解讀，無文字說明；只看到一張，看不出『BREASTS』『FACE』兩件與畫面的對應，巧思（粗大上臂與低酒精的關係）不能確認。疑點交驗收員：搜尋摘要提到 Adweek 引 Copyranter 稱此為 scam ad、Coopers 表示未委託也沒刊登，但我打開的 adweek 連結內容不符，無法確認，因此未寫【爭議】，請驗收員查證（若屬實依規則應加【爭議】）。已搜爭議：搜「Coopers Premium Light JWT Singapore Cannes bronze press scam ad」，只有上述未證實的摘要。"
+  "note": "uncertain：依作品畫面解讀，無文字說明；只看到一張，看不出『BREASTS』『FACE』兩件與畫面的對應，巧思（粗大上臂與低酒精的關係）不能確認。疑點交驗收員：搜尋摘要提到 Adweek 引 Copyranter 稱此為 scam ad、Coopers 表示未委託也沒刊登，但我打開的 adweek 連結內容不符，無法確認，因此未寫【爭議】，請驗收員查證（若屬實依規則應加【爭議】）。已搜爭議：搜「Coopers Premium Light JWT Singapore Cannes bronze press scam ad」，只有上述未證實的摘要。 2026-12-10 Opus 驗：查證寫手提的疑點：打開 Adweek AgencySpy〈JWT Singapore at the Center of Cannes Scam Ad Snafu〉，確認 Coopers 發言人 Frank Akers 說廣告從未委託、從未刊登，已加【爭議】段；報導沒有坎城撤獎，照收。原 adweek ?p=5405 連結會轉到別篇文章。官方品牌欄是 I-BREW（產品 COOPERS BEER），可能是新加坡的經銷或自釀商，未查證，未寫入。巧思仍看不出（只看到一張），維持 uncertain。"
  },
  {
   "id": "ltwm-03471",
@@ -607,21 +611,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 Akatu 責任消費協會的海報傳單 Promotions Flyer，官方報名在設計類，內容待補",
+  "idea_one_liner": "巴西責任消費協會 Akatu 仿超市特價傳單，但上面的食物全都爛掉，由假扮店員的演員在超市門口發",
   "brand_display": "Akatu",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜設計類銅獅 Design Bronze Lion｜代理商：LEO BURNETT BRASIL, Sao Paulo\n\n【點子】官方報名作品名是 PROMOTIONS FLYER，客戶為 The Akatu Institute for Conscious Consumption（巴西責任消費協會），由 Leo Burnett Brasil（聖保羅）製作，獲設計類海報傳單票券邀請函組銅獅。目前沒有打開任何說明這張傳單的來源，點子與執行無法寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/promotions-flyer-313415\nhttps://storage.googleapis.com/adforum-media/12655254/LEOB_05869_12655254A.JPG",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 設計類, Design, 銅獅, Bronze Lion, 海報傳單票券邀請函, Posters Flyers Tickets Invitations, Akatu, Akatu Institute, 責任消費, Conscious Consumption, Leo Burnett Brasil, Leo Burnett, 傳單, 平面設計, 巴西, Brazil, 聖保羅, Sao Paulo",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜設計類銅獅 Design Bronze Lion｜代理商：LEO BURNETT BRASIL, Sao Paulo\n\n【背景】Instituto Akatu 是巴西推動「有意識消費」的非營利組織，想讓消費者更注意自己的選擇。據他們估計，買回家的食物有三分之一還沒吃就壞掉了。\n\n【點子】借用每個人都收過的超市每週特價傳單，版面、排法完全照抄，唯一不同的是：傳單上的食物全都是腐爛的。民眾拿到「特價」以為要買更多，看到的卻是自己最後會丟掉的東西。\n\n【執行】演員假扮成超市員工，站在超市門口把傳單發給要進去買東西的人。世界銀行部落格 2008 年 7 月的文章介紹了這件作品，說活動是「幾個月前」做的。\n\n資料來源：\nhttps://blogs.worldbank.org/en/eastasiapacific/food-waste-awareness-guilty-of-housing-that-ugly-peach\nhttps://www.lovethework.com/en/work/entries/promotions-flyer-313415",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 設計類, Design, 銅獅, Bronze Lion, 海報傳單票券邀請函, Posters Flyers Tickets Invitations, Akatu, Akatu Institute, 責任消費, Conscious Consumption, Leo Burnett Brasil, Leo Burnett, 傳單, 平面設計, 巴西, Brazil, 聖保羅, Sao Paulo, 超市傳單, 特價傳單, 腐爛食物, 食物浪費, Food Waste, 仿冒格式, 假扮店員, 超市門口, 傳單",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/promotions-flyer-313415",
-   "https://storage.googleapis.com/adforum-media/12655254/LEOB_05869_12655254A.JPG"
+   "https://blogs.worldbank.org/en/eastasiapacific/food-waste-awareness-guilty-of-housing-that-ugly-peach",
+   "https://www.lovethework.com/en/work/entries/promotions-flyer-313415"
   ],
   "image_url": "",
   "image_shows": "",
   "text_source_level": 1,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺作品內容與圖。官方候選圖 404；in 檔的 adforum 圖片連結（storage.googleapis.com）未取得，故 references 的第二個網址是未打開成功的連結，請驗收員決定是否移除。搜尋摘要提到 Akatu『一件商品三分之一變垃圾』之類，未打開原文也不確定是否本件，未寫入。已搜爭議：搜「Akatu Promotions Flyer Leo Burnett controversy／fake／scam」，沒有相關結果。"
+  "note": "uncertain：缺作品內容與圖。官方候選圖 404；in 檔的 adforum 圖片連結（storage.googleapis.com）未取得，故 references 的第二個網址是未打開成功的連結，請驗收員決定是否移除。搜尋摘要提到 Akatu『一件商品三分之一變垃圾』之類，未打開原文也不確定是否本件，未寫入。已搜爭議：搜「Akatu Promotions Flyer Leo Burnett controversy／fake／scam」，沒有相關結果。 2026-12-10 Opus 驗：找到世界銀行部落格（Claudia Gabarain，2008-07-25）描述 Akatu 的爛食物超市傳單，補寫並拿掉 uncertain。該文沒寫代理商與作品名，與官方 PROMOTIONS FLYER（設計類海報傳單組、Leo Burnett Brasil、2008）的對應是依客戶、形式、年份判斷。移除未打開成功的 storage.googleapis 連結。仍沒有可用圖（官方候選 404、部落格縮圖 404）。",
+  "idea_one_liner_r0": "巴西 Akatu 責任消費協會的海報傳單 Promotions Flyer，官方報名在設計類，內容待補"
  },
  {
   "id": "ltwm-03475",
@@ -763,20 +768,21 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "英國藥妝零售 Boots 的影片 Moment of Truth，官方報名在影片類零售組，內容目前找不到文字來源，待補",
+  "idea_one_liner": "英國藥妝 Boots 的影片：女生最怕到海灘第一次脫掉衣服、被大家盯著看，有 Boots 先打理好就能大方亮相",
   "brand_display": "Boots",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜影片類銅獅 Film Bronze Lion｜代理商：MOTHER, London\n\n【點子】官方報名作品名是 MOMENT OF TRUTH，客戶為英國藥妝零售商 Boots，由 Mother London 製作，獲影片類零售商店組銅獅。目前沒有打開任何說明這支影片內容的來源，點子與執行無法寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/moment-of-truth-338407\nhttps://vimeo.com/11942974",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 零售商店, Retail Stores, Boots, 藥妝, 零售, Mother London, Mother, 影片, 英國, United Kingdom",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜影片類銅獅 Film Bronze Lion｜代理商：MOTHER, London\n\n【背景】Boots 是英國的連鎖藥妝零售商，2005 年起和代理商 Mother 合作。Mother 的說法是，Boots 八成的顧客和員工是女性，所以廣告毫不掩飾地以女性為對象，而且常從生活裡的小觀察找笑點；不管賣止痛藥還是口紅，主題都是「感覺好」（feel good）。\n\n【洞察】一年裡最讓女生害怕的一刻：夏天到了海灘，第一次脫下外衣，而且所有人都在看。\n\n【點子】把這一刻拍成影片的高潮，叫它「Moment of Truth」（真相時刻）。有了 Boots 事先的準備與美黑，她不但不怕，還樂意亮出打理好的身材。\n\n【執行】這是 Boots 夏季的電視廣告，由 Mother London 製作。shots 的報導只描述了上述的情境與轉折，影片的具體畫面、配樂與每個鏡頭，目前沒有文字來源，這裡不推測。\n\n資料來源：\nhttps://shots.net/news/view/66004-boots\nhttps://www.lovethework.com/en/work/entries/moment-of-truth-338407",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 零售商店, Retail Stores, Boots, 藥妝, 零售, Mother London, Mother, 影片, 英國, United Kingdom, 海灘, 夏天, 比基尼, 身材焦慮, 美黑, 女性, 幽默, 生活洞察",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/moment-of-truth-338407",
-   "https://vimeo.com/11942974"
+   "https://shots.net/news/view/66004-boots",
+   "https://www.lovethework.com/en/work/entries/moment-of-truth-338407"
   ],
   "image_url": "",
   "image_shows": "",
   "text_source_level": 1,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺影片內容與圖。官方卡片只有標題；Vimeo 頁被驗證畫面擋住，縮圖是色條預留圖；官方案例圖僅 260×146。adforum 搜尋摘要提到『Get beach gorgeous』與海灘情境，未打開原文，未寫入。已搜爭議：搜「Boots Moment of Truth Mother controversy」，只有 Boots 其他年份的聖誕廣告與無關事件，與本作無關。"
+  "note": "uncertain：缺影片內容與圖。官方卡片只有標題；Vimeo 頁被驗證畫面擋住，縮圖是色條預留圖；官方案例圖僅 260×146。adforum 搜尋摘要提到『Get beach gorgeous』與海灘情境，未打開原文，未寫入。已搜爭議：搜「Boots Moment of Truth Mother controversy」，只有 Boots 其他年份的聖誕廣告與無關事件，與本作無關。 2026-12-10 Opus 驗：用 curl 打開 shots.net 的 Boots／Mother 專文，裡面有這支的情境說明（shots 寫成 2007 年的廣告，坎城報名年 2008），補寫並拿掉 uncertain；Vimeo 頁先前被驗證擋住，改從 references 拿掉。adforum 403；搜尋摘要的「Get beach gorgeous」標語與 Cannes 頁的 brief 文字未打開，未寫入。仍沒有可用圖。",
+  "idea_one_liner_r0": "英國藥妝零售 Boots 的影片 Moment of Truth，官方報名在影片類零售組，內容目前找不到文字來源，待補"
  }
 ]

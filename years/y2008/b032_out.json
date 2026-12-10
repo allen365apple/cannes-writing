@@ -218,7 +218,7 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "來源是 lovethework 條目頁（只有標題與獎項）與官方案例板圖上文字。案例板上的成效（媒體報導篇數、問卷）依規則不寫。官方代理商為 NITRO, London，in 檔寫 MINDSHARE LONDON，兩個名字都在各處出現，讀稿的【得獎】行照官方。搜尋摘要提到 MediaPost 報導 2008 年有 SS+K 指控這件的坎城報名資料裡有一張截圖是他們的 NewsBreaker 裝置、不是英國觀眾玩 Volvo 遊戲（對方回應：遊戲是開發給代理商用的），但 MediaPost 兩篇文章打不開（403），未寫入讀稿，請驗收員判斷是否補【爭議】段；沒有看到撤獎。已搜爭議：「Volvo XC70 cinema game Cannes Lions controversy」，見上。"
+  "note": "來源是 lovethework 條目頁（只有標題與獎項）與官方案例板圖上文字。案例板上的成效（媒體報導篇數、問卷）依規則不寫。官方代理商為 NITRO, London，in 檔寫 MINDSHARE LONDON，兩個名字都在各處出現，讀稿的【得獎】行照官方。搜尋摘要提到 MediaPost 報導 2008 年有 SS+K 指控這件的坎城報名資料裡有一張截圖是他們的 NewsBreaker 裝置、不是英國觀眾玩 Volvo 遊戲（對方回應：遊戲是開發給代理商用的），但 MediaPost 兩篇文章打不開（403），未寫入讀稿，請驗收員判斷是否補【爭議】段；沒有看到撤獎。已搜爭議：「Volvo XC70 cinema game Cannes Lions controversy」，見上。 2026-12-10 Opus 驗：MediaPost 兩篇（85431、85463）curl／WebFetch 都 403，Wayback 也連不上，仍無法打開原文；依規則不從搜尋摘要寫【爭議】，列為【爭議】候選回報主對話（指控內容：SS+K 稱報名資料用了他們 NewsBreaker 的截圖、Brand Experience Lab 先替 MSNBC.com 做過同技術）。沒有撤獎紀錄。"
  },
  {
   "id": "ltwm-03485",
@@ -241,13 +241,14 @@
   ],
   "awards_unverified": [],
   "decision": "收",
-  "idea_one_liner": "法國 Wonderbra 海報：超市肉品櫃前爸爸遮著臉，推車裡的幼兒拿著一盒雞肉，網址為 wonderbra-nipples.fr",
+  "idea_one_liner": "法國 Wonderbra 海報：在超市、遊樂場，帶著小孩的爸爸都用手遮住眼睛，角落網址是 wonderbra-nipples.fr",
   "brand_display": "Wonderbra",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類銅獅 Press Bronze Lion｜代理商：PUBLICIS CONSEIL, Paris\n\n【執行】官方報名作品有三支：PARK、SUPERMARKET、PLAYGROUND。我只打開到一張超市的畫面：在生鮮冷藏櫃前，一名穿棕色皮外套、綠色 T 恤的男人一手遮住眼睛、表情像在受不了，他一手推著購物車，車上坐著一個穿條紋衣的幼兒，幼兒看著鏡頭、手裡拿著一盒包好的雞肉。貨架上排滿包裝好的雞肉與肉品。右上角是黃底的 Wonderbra 標誌與網址 www.wonderbra-nipples.fr。\n\n目前找不到文字說明，看不出這組廣告想講的創意點，讀稿只能寫看得到的畫面；PARK 與 PLAYGROUND 兩張沒有打開。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/park-330352\nhttps://portal-assets.imgix.net/archive/2008/stitched/17fbb4599cbc5228ddf6d66e72876189.jpg",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜Press類銅獅 Press Bronze Lion｜代理商：PUBLICIS CONSEIL, Paris\n\n【執行】官方報名作品有三支：PARK、SUPERMARKET、PLAYGROUND。我只打開到一張超市的畫面：在生鮮冷藏櫃前，一名穿棕色皮外套、綠色 T 恤的男人一手遮住眼睛、表情像在受不了，他一手推著購物車，車上坐著一個穿條紋衣的幼兒，幼兒看著鏡頭、手裡拿著一盒包好的雞肉。貨架上排滿包裝好的雞肉與肉品。右上角是黃底的 Wonderbra 標誌與網址 www.wonderbra-nipples.fr。\n\n另一張遊樂場（PLAYGROUND）的畫面：一個男人蹲在兒童彈簧搖搖馬旁，一手遮住眼睛，坐在搖搖馬上的小孩伸手去撥他的手、看著鏡頭；右上角同樣是 Wonderbra 標誌與 wonderbra-nipples.fr。Ads of the World 登錄這張為 Publicis Conseil（巴黎）的作品，2008 年 2 月刊出。\n\n目前找不到文字說明，看不出這組廣告想講的創意點，讀稿只能寫看得到的畫面；PARK 那張沒有打開。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/park-330352\nhttps://www.adsoftheworld.com/campaigns/playground-961629e0-3da3-423a-82b2-97b4f5843814\nhttps://portal-assets.imgix.net/archive/2008/stitched/17fbb4599cbc5228ddf6d66e72876189.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, 平面類, Press, 銅獅, Bronze Lion, Wonderbra, Publicis Conseil, Publicis, 內衣, Lingerie, 服飾, Clothing, 平面廣告, 報紙雜誌廣告, Print, 超市, Supermarket, 公園, 遊樂場, 幼兒, 爸爸, 幽默, 法國, France",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/park-330352",
+   "https://www.adsoftheworld.com/campaigns/playground-961629e0-3da3-423a-82b2-97b4f5843814",
    "https://portal-assets.imgix.net/archive/2008/stitched/17fbb4599cbc5228ddf6d66e72876189.jpg"
   ],
   "image_url": "https://portal-assets.imgix.net/archive/2008/stitched/17fbb4599cbc5228ddf6d66e72876189.jpg",
@@ -255,7 +256,8 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：lovethework 三張條目頁（PARK、SUPERMARKET、PLAYGROUND）只有標題與獎項；Ads of the World 條目頁（playground）未打開；沒有任何文字說明，只能依一張超市畫面描述，看不出創意巧思（網址 wonderbra-nipples.fr 與畫面的關係找不到說明）。缺：這組廣告的說明文字，以及 PARK、PLAYGROUND 兩張的畫面。需要本機或其他來源補。已搜爭議：「Wonderbra Publicis 2008 Cannes Bronze Lion print controversy」，沒找到這件的爭議（搜尋結果是別件的撤獎，與本件無關）。"
+  "note": "uncertain：lovethework 三張條目頁（PARK、SUPERMARKET、PLAYGROUND）只有標題與獎項；Ads of the World 條目頁（playground）未打開；沒有任何文字說明，只能依一張超市畫面描述，看不出創意巧思（網址 wonderbra-nipples.fr 與畫面的關係找不到說明）。缺：這組廣告的說明文字，以及 PARK、PLAYGROUND 兩張的畫面。需要本機或其他來源補。已搜爭議：「Wonderbra Publicis 2008 Cannes Bronze Lion print controversy」，沒找到這件的爭議（搜尋結果是別件的撤獎，與本件無關）。 2026-12-10 Opus 驗：打開 Ads of the World 的 Playground（Publicis Conseil、2008-02，無說明文字）並看圖，補 PLAYGROUND 畫面；兩張共通點是爸爸遮眼睛，但為何遮眼、和網址 nipples 的關係仍沒有來源，維持 uncertain。缺 PARK 畫面與文字說明。",
+  "idea_one_liner_r0": "法國 Wonderbra 海報：超市肉品櫃前爸爸遮著臉，推車裡的幼兒拿著一盒雞肉，網址為 wonderbra-nipples.fr"
  },
  {
   "id": "ltwm-03489",
@@ -316,9 +318,9 @@
   ],
   "awards_unverified": [],
   "decision": "收",
-  "idea_one_liner": "車庫酒進口商 de la Croix 的海報，在名莊酒標上圈出旁邊小屋，標語是 Wines 500 yards cheaper",
+  "idea_one_liner": "車庫酒進口商 de la Croix 在名莊酒標上圈出隔壁小屋，標語 Wines 500 yards cheaper：同產區更便宜",
   "brand_display": "de la Croix",
-  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：LEW'LARA\\TBWA, Sao Paulo\n\n【執行】官方報名作品有兩支：FOUNTAIN LAFERVRE、TISSOT-MARTIN。我只打開到 TISSOT-MARTIN 這一張：整張是一瓶波美侯（Pomerol）名莊酒標的特寫，標籤上是城堡與葡萄園的版畫，寫著「CHATEAU TISSOT-MARTIN」「GRAND CRU CLASSE EN 1855」。標籤左邊畫出一個虛線放大圈，圈裡是城堡旁邊的一棟小石屋。左側白字寫「Wines 500 yards cheaper.」（酒便宜 500 碼），下方是 de la Croix 標誌與小字「Importation de vin de garage」（車庫酒進口）。\n\n目前找不到文字說明，這組廣告想講的意思（500 碼的距離與價格的關係）沒有來源能證實，讀稿只描述畫面。FOUNTAIN LAFERVRE 那張沒有打開。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/fountain-lafervre-325515\nhttps://www.adsoftheworld.com/campaigns/wines-500-yards-cheaper\nhttps://portal-assets.imgix.net/archive/2008/stitched/241b00bd5469121031dc26f7aacc8122.jpg",
+  "full_text": "【得獎】2008 坎城獅子獎（Cannes Lions 2008）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：LEW'LARA\\TBWA, Sao Paulo\n\n【執行】官方報名作品有兩支：FOUNTAIN LAFERVRE、TISSOT-MARTIN。我只打開到 TISSOT-MARTIN 這一張：整張是一瓶波美侯（Pomerol）名莊酒標的特寫，標籤上是城堡與葡萄園的版畫，寫著「CHATEAU TISSOT-MARTIN」「GRAND CRU CLASSE EN 1855」。標籤左邊畫出一個虛線放大圈，圈裡是城堡旁邊的一棟小石屋。左側白字寫「Wines 500 yards cheaper.」（酒便宜 500 碼），下方是 de la Croix 標誌與小字「Importation de vin de garage」（車庫酒進口）。\n\n【點子】依作品畫面解讀：「車庫酒」（vin de garage）指波爾多一帶在小房舍、甚至車庫裡少量釀造的酒。海報在名莊酒標上，把城堡旁邊的小屋圈出來，意思是：同一片土地、離名莊只有 500 碼的小酒莊，酒的價格便宜得多。目前沒有找到官方文字說明，FOUNTAIN LAFERVRE 那張沒有打開。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/fountain-lafervre-325515\nhttps://www.adsoftheworld.com/campaigns/wines-500-yards-cheaper\nhttps://portal-assets.imgix.net/archive/2008/stitched/241b00bd5469121031dc26f7aacc8122.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2008, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 銅獅, Bronze Lion, de la Croix, LEW'LARA\\TBWA, Lew'Lara, TBWA, TBWA Sao Paulo, 葡萄酒, Wine, 車庫酒, Garage Wine, Vin de Garage, 進口商, 酒標, Label, 名莊, 波美侯, Pomerol, Chateau, 放大圈, 視覺雙關, 戶外廣告, 平面廣告, 海報, 巴西, Brazil",
   "category": "行銷案例",
   "references": [
@@ -329,9 +331,10 @@
   "image_url": "https://portal-assets.imgix.net/archive/2008/stitched/241b00bd5469121031dc26f7aacc8122.jpg",
   "image_shows": "黑底特寫一瓶 Chateau Tissot-Martin（Pomerol）酒標，標籤上城堡版畫旁有虛線放大圈指出一棟小石屋，左側白字 Wines 500 yards cheaper. 與 de la Croix 標誌",
   "text_source_level": 1,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：官方條目頁與 Ads of the World 條目頁都沒有說明文字，只有標題、創意人員名單；依作品畫面解讀，標語與畫面的關係（小屋、500 碼、便宜）沒有來源證實，所以讀稿只描述畫面，沒寫創意解釋。缺：官方說明或報導；FOUNTAIN LAFERVRE 那張的畫面。已搜爭議：「de la Croix garage wines 500 yards cheaper TBWA Sao Paulo」，沒找到爭議。"
+  "note": "uncertain：官方條目頁與 Ads of the World 條目頁都沒有說明文字，只有標題、創意人員名單；依作品畫面解讀，標語與畫面的關係（小屋、500 碼、便宜）沒有來源證實，所以讀稿只描述畫面，沒寫創意解釋。缺：官方說明或報導；FOUNTAIN LAFERVRE 那張的畫面。已搜爭議：「de la Croix garage wines 500 yards cheaper TBWA Sao Paulo」，沒找到爭議。 2026-12-10 Opus 驗：看圖確認：小字寫「Importation de vin de garage」，標語與圈出的小屋可以讀出「隔壁小酒莊、便宜」的巧思，依作品畫面解讀補【點子】並拿掉 uncertain（車庫酒定義為一般常識，無文字說明）。",
+  "idea_one_liner_r0": "車庫酒進口商 de la Croix 的海報，在名莊酒標上圈出旁邊小屋，標語是 Wines 500 yards cheaper"
  },
  {
   "id": "ltwm-03486",
@@ -368,6 +371,6 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": true,
-  "note": "uncertain，needs_audio：lovethework 條目頁（the-brides-speech-316762）與其 Full Campaign 頁（womens-shelter-365706）只有標題、類別、代理商、客戶與獎項；adsspot 頁（https://adsspot.me/media/radio/norsk-krisesenterforbund-the-brides-speech-ecff2574fcd2）被擋（403），不確定有沒有音檔；搜尋也找不到這支的文字內容（搜尋摘要提到同客戶其他年份的廣播作品 Annie、Sara Wildenwey、Emergency Call，與本件不同，未寫入）。圖片：候選圖是 lovethework 預留圖示（SVG），沒有可用圖，這件沒有圖。缺：音檔或逐字稿。若音檔也找不到，建議改 `decision: 不收`。已搜爭議：「Norsk Krisesenterforbund The Bride's Speech radio TRY Oslo」，沒找到爭議。"
+  "note": "uncertain，needs_audio：lovethework 條目頁（the-brides-speech-316762）與其 Full Campaign 頁（womens-shelter-365706）只有標題、類別、代理商、客戶與獎項；adsspot 頁（https://adsspot.me/media/radio/norsk-krisesenterforbund-the-brides-speech-ecff2574fcd2）被擋（403），不確定有沒有音檔；搜尋也找不到這支的文字內容（搜尋摘要提到同客戶其他年份的廣播作品 Annie、Sara Wildenwey、Emergency Call，與本件不同，未寫入）。圖片：候選圖是 lovethework 預留圖示（SVG），沒有可用圖，這件沒有圖。缺：音檔或逐字稿。若音檔也找不到，建議改 `decision: 不收`。已搜爭議：「Norsk Krisesenterforbund The Bride's Speech radio TRY Oslo」，沒找到爭議。 2026-12-10 Opus 驗：再搜英文、挪威文（brudetale、Krisesenterforbundet radioreklame）都找不到音檔或逐字稿（只找到同客戶 2009 Annie 等別支）；維持占位稿，建議主對話決定改不收或等本機找音檔。"
  }
 ]
