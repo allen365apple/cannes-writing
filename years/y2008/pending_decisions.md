@@ -63,3 +63,11 @@
 - 仍 uncertain：b023 03387 KARATE, YARD WORK, COMEDY CLUB（NTRA 廣播，needs_audio）、03388 THE BIG TEST（Secom，缺劇情）；b024 03391 HEARING TEST（缺測驗流程）、03397 SEE SOMETHING. FEEL SOMETHING.（Foxtel，缺網站形式）、03629 WAR（缺結尾）。
 - 圖：沒圖 b023 03387、03379；b024 03391、03397；b022 03374。偏弱：b022 03371、03540 用 YouTube 縮圖 480×360；b024 03395 KILL THE GUN 用 One Show 影格縮圖。
 - 參考：b023 03386 Heinz LTW 卡片寫 Heinz Egypt，依官方為比利時。
+
+## 2026-12-10 雲端第 2 輪：b025–b028
+- 不收（找不到內容，不是撤獎；本機可補查）：b028 ltwm-03443 CREATION OF THE LIST（Bouygues Telecom，可能是「Mathieu 通訊錄」系列，未確認）、ltwm-03444 DOG（Netcom，只有製作名單）、ltwm-03440 STUCK TUNE（UHU 廣播，無腳本無音檔）。
+- 重複候選：b026 ltwm-03417 BIRTHDAY GIRL（影片銀獅）與 ltwm-03652 THAT'S THRIFTY THINKING（媒體銅獅）同屬 Thrifty 活動，後者案例板列了前者。建議：獎項類別不同，各自保留，請本機決定。
+- 【爭議】處理：b025 03415 IPINT 保留【爭議】段（Hottrix 指 iPint 抄 iBeer，屬抄襲類）；b027 03437 BALLOONS 驗收員拿掉【爭議】段（假素人影片是官方寫的手法，部落格留言只算一般評論）。
+- 仍 uncertain：b025 03411 RELIEF（無作品說明）、03412 TOON（廣播，needs_audio）、03415 IPINT（缺圖、來源薄）；b026 03416 DISCLAIMER（RACV 廣播，needs_audio）、03419 F**K OFF（缺網路廣告做法）；b027 03428 STORIES（廣播，needs_audio）、03429 WAKE UP THAILAND、03430 Diet 7UP（缺劇情）；b028 03447 LE COURAGE（缺網站畫面）。
+- 圖：沒圖 b025 03412、03415；b026 03416、BRUSHING、03421 TEST、03419、03417；b027 03428；b028 03448、03447、03446、03444、03440。偏弱：b027 03437 BALLOONS One Show 截圖 596×475、03429 只有字卡。
+- 參考：b025 03403 官方代理商 CONTRAPUNTO（in 檔 BBDO MADRID）、03405 官方 SAATCHI & SAATCHI AMSTERDAM（in 檔 LEO BURNETT）、03415 官方廣告主 COORS BREWERS（in 檔 CARLING），稿依官方；b028 13748 in 檔標題與代理商欄位填反，稿依官方（標題 SOCIAL MEDIA SAVE THE EARTH、代理商 HAKUHODO KETTLE）；b027 03432 官方類別 Corporate or Brand Identity，稿照 in 檔。
