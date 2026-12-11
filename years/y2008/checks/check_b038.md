@@ -8,7 +8,6 @@
 - uncertain：Hillbrow advert controversy／fake／withdrawn／criticism」，只找到 MTN 後來其他廣告的審查紀錄，與這件無關。
 
 ## b038 ltwm-03553 SAY MUCH MORE
-- 一句話 66 字
 - uncertain：搜「Credo Mobile Say Much More SS+K controversy／fake／withdrawn」，只出現客服抱怨，沒有這件作品的爭議。
 - 沒有圖
 
