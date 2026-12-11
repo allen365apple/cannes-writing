@@ -163,7 +163,7 @@
     "text_source_level": 2,
     "uncertain": false,
     "needs_audio": false,
-    "note": "已搜爭議：EPER Doctor Saatchi controversy／fake／fraud／withdrawn，未找到本作造假、抄襲或撤獎指控。作者網站 juliendepreux.com DNS 失敗；改依 One Club 與波蘭案例報導，後者有完整情節文字，無須待轉寫。音檔：https://player.vimeo.com/video/121340685（MCSAATCHI Geneva，30 秒）；另有報導內嵌 https://kampaniespoleczne.pl/wp-content/themes/Kampaniespoleczne/pliki/plik_mp4_20150428101003_791.mp4。兩張候選縮圖下載親看，均僅 EPER logo，不能呈現點子，故 image_url 留空，找不到好圖。 2026-11-08 Opus 驗：一句話補品牌名；One Club 與波蘭報導核對情節（手套、鉗子、剪刀→牛奶、披薩、沙拉；Yusuf 波士尼亞醫師）相符。Vimeo 1280 縮圖也只有 EPER logo，廣播作品無可代表點子的圖，image_url 維持留空。",
+    "note": "已搜爭議：EPER Doctor Saatchi controversy／fake／fraud／withdrawn，未找到本作造假、抄襲或撤獎指控。作者網站 juliendepreux.com DNS 失敗；改依 One Club 與波蘭案例報導，後者有完整情節文字，無須待轉寫。音檔：https://player.vimeo.com/video/121340685（MCSAATCHI Geneva，30 秒）；另有報導內嵌 https://kampaniespoleczne.pl/wp-content/themes/Kampaniespoleczne/pliki/plik_mp4_20150428101003_791.mp4。兩張候選縮圖下載親看，均僅 EPER logo，不能呈現點子，故 image_url 留空，找不到好圖。 2026-11-08 Opus 驗：一句話補品牌名；One Club 與波蘭報導核對情節（手套、鉗子、剪刀→牛奶、披薩、沙拉；Yusuf 波士尼亞醫師）相符。Vimeo 1280 縮圖也只有 EPER logo，廣播作品無可代表點子的圖，image_url 維持留空。 2026-12-11 留住件補查：再找圖：kampaniespoleczne 報導內嵌 mp4 逐格看全是 EPER logo、og:image 只有 100px；One Club 頁只有預設音訊圖示；Vimeo 封面也只有 logo。仍沒有能呈現點子的圖，image_url 留空；內容已查清、uncertain 維持 false。",
     "idea_one_liner_r0": "瑞士援助組織用廣播營造開刀場景，再揭露嗶聲其實來自收銀機，邀請同業當導師，幫移民重返專業"
   },
   {
