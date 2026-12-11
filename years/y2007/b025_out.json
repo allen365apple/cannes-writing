@@ -60,18 +60,21 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "",
+  "idea_one_liner": "美國反菸組織 truth 的廣播，用輕快小調唱「抽菸不一定會死，有時只是少了一邊肺」，把病痛唱得像兒歌",
   "brand_display": "truth／美國遺產基金會 American Legacy Foundation",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Radio類銅獅 Radio Bronze Lion｜代理商：ARNOLD, Boston",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, truth, 反菸",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Radio類銅獅 Radio Bronze Lion｜代理商：ARNOLD, Boston\n\n【背景】truth 是美國遺產基金會（American Legacy Foundation）的青少年反菸活動。這支廣播由 Arnold Boston 製作，文案 Roger Baldacci 與 John Kearse，音樂 Harry Frost／Sound Lounge。\n\n【點子】反過來講「菸不會讓你死」：用一首聽起來輕鬆的歌，唱出抽菸沒死也會付出的代價。\n\n【執行】依官方腳本：男聲唱「You don't always die from tobacco. Sometimes you just lose a lung（抽菸不一定會死，有時只是少了一邊肺）」，接著唱有時他們只是把你的舌頭剪掉；脖子上開了一個大洞，你也唱不好歌了；「因為抽菸不一定會死」。旁白收尾：「Knowledge is contagious. Infect truth.（知識會傳染，把真相傳出去）」\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/radiobronze/\nhttps://www.sostav.ru/articles/rus/2007/columns/cannes2007/radio/scripts/00349.htm",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, truth, 反菸, 公益與公共衛生, Charities Public Health & Safety Public Awareness Messages, American Legacy Foundation, 美國遺產基金會, 公益, 公共衛生, 菸害, 吸菸, Anti-Smoking, Arnold, Arnold Boston, 波士頓, Boston, 美國, USA, 歌曲, 反諷, 黑色幽默, 肺, 喉癌, 青少年",
   "category": "行銷案例",
-  "references": [],
+  "references": [
+   "https://www.sostav.ru/columns/cannes2007/2007/radiobronze/",
+   "https://www.sostav.ru/articles/rus/2007/columns/cannes2007/radio/scripts/00349.htm"
+  ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 0,
-  "uncertain": true,
-  "needs_audio": true,
-  "note": "廣播作品「SONG」（Radio 銅獅，Arnold Boston）。LTW 卡片只有標題，adsspot 403，搜尋沒有逐字稿或描述；候選圖是預留 SVG。音檔：https://adsspot.me/media/radio/american-legacy-foundation-song-e9845f5649bf （我這邊打不開，需本機確認並用 whisper 轉寫）。已搜爭議：搜 truth 廣播 Song 無相關爭議。 2026-12-11 Opus 驗：Sostav 廣播銅獅頁有這件的官方報名資料，只有製作名單（文案 Roger Baldacci、John Kearse，音樂 Harry Frost／Sound Lounge，錄音 Bartradio），沒有內容簡介，一句話無法補，仍待本機轉音檔：https://www.sostav.ru/columns/cannes2007/2007/radiobronze/"
+  "text_source_level": 2,
+  "uncertain": false,
+  "needs_audio": false,
+  "note": "廣播作品「SONG」（Radio 銅獅，Arnold Boston）。LTW 卡片只有標題，adsspot 403，搜尋沒有逐字稿或描述；候選圖是預留 SVG。音檔：https://adsspot.me/media/radio/american-legacy-foundation-song-e9845f5649bf （我這邊打不開，需本機確認並用 whisper 轉寫）。已搜爭議：搜 truth 廣播 Song 無相關爭議。 2026-12-11 Opus 驗：Sostav 廣播銅獅頁有這件的官方報名資料，只有製作名單（文案 Roger Baldacci、John Kearse，音樂 Harry Frost／Sound Lounge，錄音 Bartradio），沒有內容簡介，一句話無法補，仍待本機轉音檔：https://www.sostav.ru/columns/cannes2007/2007/radiobronze/ 2026-12-12 Opus 補強：Sostav 廣播銅獅頁附官方腳本（scripts/00349.htm），依腳本補寫一句話與讀稿，拿掉 uncertain、needs_audio。"
  },
  {
   "id": "ltwm-13139",
