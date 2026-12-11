@@ -59,3 +59,10 @@
 - 圖：沒圖 b016 13024、13026、13031、13027、13028；b014 12984 Bedroom（廣播）、12992、12990、12994、12995（官方 case board 只有 240–260px 或只有字卡）。
 - 參考：b015 IKEA COME IN TO THE CLOSET 與 2009 ltwm-03988 判斷不同件；b015 12996 HAPPINESS FACTORY 與 2008 ltwm-03474 判斷不同件；b015 13112 官方代理商 GLUE LONDON（in 寫 ISOBAR）；b014 HOW TO REMOVE 地名改正為八打靈再也。
 - 撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b011–b013
+- 不收（找不到內容，不是撤獎）：b011 ltwm-13018 FUN（Jontex 保險套；案例板只有 260×146，本機若找到葡萄牙文或代理商來源可重評）。
+- 仍 uncertain：b013 ltwm-12979 Lotus Spa（Traffic Therapy 音檔在 YouTube AOfid4UJToo，Corporitual 仍缺）、12981 Combos、12980 Senokot（缺廣播稿，要本機轉寫；可先試 Sostav 官方腳本）；b011 12948 DANGEROUS LIASONS（劇情只有一篇部落格）。b013 12976 Bud Light Real Men of Genius 已依 Wikipedia 寫系列手法、拿掉 uncertain，但仍 needs_audio（各支台詞）。
+- 圖：沒圖 b013 4 件廣播（12976、12979、12981、12980）；偏弱 b011 13158 Levi's NEWS STORY（偏暗高速公路畫面）。
+- 參考：b013 Rubber Floors 的 LTW 另一張卡 360874 是同一筆報名的第二支，已補寫，不算重複；b012 PHONE LEGENDS 與 BLOODY LEGENDS 在同一筆，不是重複；b011 GLAMOUR STILETTO RUN 官方品牌 G&J Publishers（in 寫 Johnson & Johnson）；b011 PRELIMINARIES 2006 官方代理商 FiRe Advertainment。
+- 【爭議】0、撤獎 0、重複候選 0。
