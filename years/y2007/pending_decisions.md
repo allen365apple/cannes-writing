@@ -34,3 +34,11 @@
 - 圖：沒圖 b026 13142、13155，b025 13282、13138；偏弱 b028 13175 GREAT POCKETS（案例板幾乎全黑，請本機補圖）、13180 PIG（260×146 縮圖）、b027 13165 MEMORIALS（240×180）、13168 HOSTEL、b026 13147（YouTube 縮圖）。
 - 參考：in 檔拼錯 b028 AMNESTRY（官方 AMNESTY INTERNATIONAL HONG KONG）；b028 NOSTALGIA 官方代理商 MRM Partners Norway McCann Direkte；b025 13132 官方案例板是 Panasonic 圖（掛錯），已換；b027 13161 abvv 來源程式回 418 但實際打得開。
 - 撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b021–b024
+- 【爭議】候選：b024 Sunglass Catch（驗收員補到 4 個來源、從不收改收，並加【爭議】段：有作者指影片是假的、偽裝成素人影片）。請本機判斷算爭議還是一般評論。
+- 驗收員刪掉的【爭議】：b024 Hypnomarketing（假公司就是作品點子本身，不算）、b021 Cordaid（只是部落格評論，移到 note）。
+- 不收（找不到內容，不是撤獎）：b024 ltwm-13116 HALF & HALF（三支，要看影片 https://www.youtube.com/watch?v=wHEy6uQiwM4）、ltwm-13152 CURIOUSLY CHOCOLATE（官方 2007 名單查無、也查不到坎城得獎紀錄，請本機確認這筆是否該在名單上）。
+- 仍 uncertain：b021 ltwm-13083 Foxtel（廣播 needs_audio；官方只有 STABBING、GIRL，in 標題多 SHOOTING）；b023 ltwm-13104 NAIL（Frank，缺影片情節）。兩件都沒圖。
+- 參考：b024 Transport Network 看板被漢堡交通當局撤下（禁播，寫在 note）；b023 13096 TREES 其他來源標 2006；b021 代理商依官方（Cordaid、Comedy Central、Little Boys 與其他來源不同）。
+- 撤獎 0、重複候選 0。
