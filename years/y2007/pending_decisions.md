@@ -66,3 +66,10 @@
 - 圖：沒圖 b013 4 件廣播（12976、12979、12981、12980）；偏弱 b011 13158 Levi's NEWS STORY（偏暗高速公路畫面）。
 - 參考：b013 Rubber Floors 的 LTW 另一張卡 360874 是同一筆報名的第二支，已補寫，不算重複；b012 PHONE LEGENDS 與 BLOODY LEGENDS 在同一筆，不是重複；b011 GLAMOUR STILETTO RUN 官方品牌 G&J Publishers（in 寫 Johnson & Johnson）；b011 PRELIMINARIES 2006 官方代理商 FiRe Advertainment。
 - 【爭議】0、撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b008–b010
+- 重複：b009 ltwm-12933 BUS STOP 照 in 檔指示標重複、併入 ltwm-12934 DOG WALKER（Fight Network 系列），驗收員維持。
+- 仍 uncertain：b010 ltwm-13022 TUG（glue London；缺兩個廣告版位怎麼連動）；b009 ltwm-12934 DOG WALKER（缺對白，影片網址在 note，可本機轉寫）。
+- 規則卡沒有定義 text_source_level：驗收員暫照 2012 用法填（2＝兩個以上文字來源，3＝單一來源或只靠畫面），請維護者補定義。
+- 參考：b009 BEETLE 與 WHALE 是同一個 Clio iPod 銅獅的兩支，已併寫，WHALE 全年沒有另列，不算重複；b009 SEE MORE SIDE EFFECTS 兩筆同名卡是網站和橫幅兩種報名，已併寫；b010 代理商依官方（FOLLOW THE WHITE RABBIT Profero London、TUG Glue London、LAW OF GRAVITY Long Beach）；b008 Doritos 官方得獎代理商 OMD USA。
+- 【爭議】0、撤獎 0。
