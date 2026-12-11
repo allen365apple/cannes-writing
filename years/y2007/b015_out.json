@@ -154,7 +154,7 @@
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/outdoor/high/02617.jpg",
   "image_shows": "作品照片：搭滿鷹架的建築外牆掛著大帆布，帆布上有灰色 Boxer 廂型車，標語與小字都是左右反印的鏡像字",
-  "note": "依作品畫面解讀，無文字說明（官方 lovethework 頁只有標題與獎項，Ads of the World 只有團隊名單、日期 2007-02-23 與「Ambient」分類，D&AD 紀錄只有標題）。標語「for builders and other hard working people」與「new heavy duty cargo van」是從照片上讀出來的。帆布為什麼要鏡像印、實際怎麼安裝，來源都沒說，所以 uncertain。照片只有 424×600，是目前找到最好的圖。Ads of the World 的頁面沒提到 Boxer，品牌對應靠官方名單。官方代理商名稱與 in 檔不同，已照官方（Uncle Grey Aarhus）。已搜爭議：搜「Peugeot Boxer Reverse outdoor Uncle Grey controversy」，沒有找到爭議。 2026-12-11 Opus 驗：打開作品圖核對畫面描述無誤；刪掉讀稿裡「依作品畫面解讀」與「看圖的推測」這類寫稿過程與推測的句子、以及內文重複講得獎的部分。Sostav 戶外類頁沒有作品說明，仍找不到為何鏡像印的文字來源，維持 uncertain。"
+  "note": "依作品畫面解讀，無文字說明（官方 lovethework 頁只有標題與獎項，Ads of the World 只有團隊名單、日期 2007-02-23 與「Ambient」分類，D&AD 紀錄只有標題）。標語「for builders and other hard working people」與「new heavy duty cargo van」是從照片上讀出來的。帆布為什麼要鏡像印、實際怎麼安裝，來源都沒說，所以 uncertain。照片只有 424×600，是目前找到最好的圖。Ads of the World 的頁面沒提到 Boxer，品牌對應靠官方名單。官方代理商名稱與 in 檔不同，已照官方（Uncle Grey Aarhus）。已搜爭議：搜「Peugeot Boxer Reverse outdoor Uncle Grey controversy」，沒有找到爭議。 2026-12-11 Opus 驗：打開作品圖核對畫面描述無誤；刪掉讀稿裡「依作品畫面解讀」與「看圖的推測」這類寫稿過程與推測的句子、以及內文重複講得獎的部分。Sostav 戶外類頁沒有作品說明，仍找不到為何鏡像印的文字來源，維持 uncertain。 2026-12-12 Opus 補強：查無：Sostav 戶外類（outdor3）只有 REVERSE 的報名名單（Peugeot Boxer、Uncle Grey Aarhus、ECD Per Pedersen、文案 Kristian Eilertsen、美術 Jonas Nørregaard），沒有作品說明，圖與現用的同一張；仍找不到為何鏡像印的來源，維持原狀。"
  },
  {
   "id": "ltwm-13013",
@@ -385,17 +385,19 @@
   "uncertain": true,
   "needs_audio": false,
   "brand_display": "Coca-Cola 可口可樂",
-  "idea_one_liner": "英國 Coca-Cola Zero 上市的網路廣告主打「好東西沒有壞處」，把「沒有男子團體的音樂」做成 Flash 廣告",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：GLUE LONDON\n\n【背景】可口可樂在英國推出零糖的 Coca-Cola Zero，這是品牌二十多年來最大的新品上市。Glue London 負責數位廣告，對象是讀 Nuts、Zoo 這類男性週刊的 20～29 歲男性。\n\n【點子】整個上市活動的核心是「人生裡的好東西，卻沒有壞處」（Great things in life without the downsides），就像 Coca-Cola Zero 是可樂卻不含糖。Glue London 把它延伸成一組生活裡的例子，其中一則是「有音樂，但沒有男子團體」（music without boybands），作品名 Boyband 由此而來。\n\n【執行】官方報名說明提到，這組網路廣告用 Flash 製作，並特別講究音效。案例板截圖是一個男性娛樂網站的頁面，導覽列有 GIRLS、GAMES、FHMTV 等分類；右側的影音廣告區裡，兩個男子的黑色剪影在紅色舞台上舉手，旁邊有麥克風架，舞台前緣冒著火光。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/cyberbronze/\nhttps://www.lovethework.com/en/work/entries/boyband-343285\nhttps://adlatina.com/publicidad/cannes-2007",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銅獅, Bronze Lion, 食品與飲料類, Foods and Drinks, Coca-Cola, 可口可樂, Coke, GLUE LONDON, Glue, 飲料, 汽水, 網路廣告, 線上廣告, Online Advertising, 網站, 男孩團體, Boyband, 剪影, 舞台, 麥克風, 英國, United Kingdom, 倫敦, London",
+  "idea_one_liner": "英國 Coca-Cola Zero 主打「好東西沒有壞處」，Flash 廣告把「沒有男團的音樂」做成互動舞台，要網友拉下拉桿",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Cyber類銅獅 Cyber Bronze Lion｜代理商：GLUE LONDON\n\n【背景】可口可樂在英國推出零糖的 Coca-Cola Zero，這是品牌二十多年來最大的新品上市。Glue London 負責數位廣告，對象是讀 Nuts、Zoo 這類男性週刊的 20～29 歲男性。\n\n【點子】整個上市活動的核心是「人生裡的好東西，卻沒有壞處」（Great things in life without the downsides），就像 Coca-Cola Zero 是可樂卻不含糖。Glue London 把它延伸成一組生活裡的例子，其中一則是「有音樂，但沒有男子團體」（music without boybands），作品名 Boyband 由此而來。\n\n【執行】官方報名說明提到，這組網路廣告用 Flash 製作，並特別講究音效。官方報名圖是廣告畫面：紅色燈光打在舞台上，兩個男歌手的黑色剪影站在麥克風前，舞台邊有一排拉桿，左邊竄著火焰，右下角寫著「PULL THE LEVERS」（拉下拉桿）。另一張案例板截圖是一個男性娛樂網站的頁面，導覽列有 GIRLS、GAMES、FHMTV 等分類；右側的影音廣告區裡，兩個男子的黑色剪影在紅色舞台上舉手，旁邊有麥克風架，舞台前緣冒著火光。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/cyberbronze/\nhttps://www.lovethework.com/en/work/entries/boyband-343285\nhttps://adlatina.com/publicidad/cannes-2007\nhttps://www.sostav.ru/articles/rus/2007/columns/cannes2007/ciber/02263.jpg",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銅獅, Bronze Lion, 食品與飲料類, Foods and Drinks, Coca-Cola, 可口可樂, Coke, GLUE LONDON, Glue, 飲料, 汽水, 網路廣告, 線上廣告, Online Advertising, 網站, 男孩團體, Boyband, 剪影, 舞台, 麥克風, 英國, United Kingdom, 倫敦, London, 拉桿, Pull the Levers, Coca-Cola Zero, 零糖",
   "references": [
    "https://www.sostav.ru/columns/cannes2007/2007/cyberbronze/",
    "https://www.lovethework.com/en/work/entries/boyband-343285",
-   "https://adlatina.com/publicidad/cannes-2007"
+   "https://adlatina.com/publicidad/cannes-2007",
+   "https://www.sostav.ru/articles/rus/2007/columns/cannes2007/ciber/02263.jpg"
   ],
-  "image_url": "https://cdn.filespin.io/api/v1/conversion/750248d819bf4da9b32f1ea6b5c0c62e",
-  "image_shows": "官方案例板：男性娛樂網站首頁截圖，右側影片區塊裡兩個舉手的男子黑色剪影站在紅色舞台上，旁邊有麥克風架，下方有「hottest girl band」橫幅",
-  "note": "uncertain：找不到這件作品的任何文字說明（lovethework 卡片只有標題與獎項，adlatina 只有得獎清單，Adsspot 被 Cloudflare 擋、未繞過）。搜尋摘要沒有可用內容，未寫入。讀稿只描述案例板上看得到的畫面，一句話也因此沒有點子；請本機補查（代理商 Glue London 作品集、Campaign 或 Marketing 的 2007 報導）或決定是否收。官方客戶、代理商與 in 檔相同，in 檔寫的代理商是 ISOBAR LONDON，官方是 GLUE LONDON，已照官方。已搜爭議：搜「Coca-Cola Boyband Glue London controversy」，沒有找到相關資料。 2026-12-11 Opus 驗：補強：Sostav 的 Cyber 銅獅頁有官方報名說明（Coca-Cola Zero 英國上市、對象 Nuts／Zoo 讀者 20～29 歲男性、主軸 Great things in life without the downsides、洞察例「music without boybands」、Flash 與音效），已改寫一句話與讀稿。仍缺廣告實際怎麼演（官方網址 bestofg.com 403），維持 uncertain。",
-  "idea_one_liner_r0": "英國可口可樂網路廣告 Boyband，只找到案例板截圖：網站影片區裡，兩個舉手男子的剪影站在紅色舞台"
+  "image_url": "https://www.sostav.ru/articles/rus/2007/columns/cannes2007/ciber/02263.jpg",
+  "image_shows": "官方報名圖：廣告畫面，紅色舞台上兩個男歌手剪影站在麥克風前，旁邊一排拉桿與火焰，右下寫 PULL THE LEVERS",
+  "note": "uncertain：找不到這件作品的任何文字說明（lovethework 卡片只有標題與獎項，adlatina 只有得獎清單，Adsspot 被 Cloudflare 擋、未繞過）。搜尋摘要沒有可用內容，未寫入。讀稿只描述案例板上看得到的畫面，一句話也因此沒有點子；請本機補查（代理商 Glue London 作品集、Campaign 或 Marketing 的 2007 報導）或決定是否收。官方客戶、代理商與 in 檔相同，in 檔寫的代理商是 ISOBAR LONDON，官方是 GLUE LONDON，已照官方。已搜爭議：搜「Coca-Cola Boyband Glue London controversy」，沒有找到相關資料。 2026-12-11 Opus 驗：補強：Sostav 的 Cyber 銅獅頁有官方報名說明（Coca-Cola Zero 英國上市、對象 Nuts／Zoo 讀者 20～29 歲男性、主軸 Great things in life without the downsides、洞察例「music without boybands」、Flash 與音效），已改寫一句話與讀稿。仍缺廣告實際怎麼演（官方網址 bestofg.com 403），維持 uncertain。 2026-12-12 Opus 補強：補上 Sostav 的官方報名圖（廣告畫面：舞台、男團剪影、拉桿、PULL THE LEVERS），改寫一句話、補進執行，圖改用這張；拉下拉桿後發生什麼仍無文字來源（bestofg.com 403），不推測，維持 uncertain。舊一句話存 idea_one_liner_r1（r0 已有）。",
+  "idea_one_liner_r0": "英國可口可樂網路廣告 Boyband，只找到案例板截圖：網站影片區裡，兩個舉手男子的剪影站在紅色舞台",
+  "idea_one_liner_r1": "英國 Coca-Cola Zero 上市的網路廣告主打「好東西沒有壞處」，把「沒有男子團體的音樂」做成 Flash 廣告"
  }
 ]

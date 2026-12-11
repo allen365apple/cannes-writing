@@ -87,3 +87,9 @@
 - 圖：b006 ltwm-12916 LIKE A DOLL 只有 260×146 縮圖，請本機補圖；b007 13100 Gypsy Cab 用作品集實景照（490×326）。
 - 參考：b005 ltwm-12896 EARTH HOUR（2007 雪梨首屆）與 2009 ltwm-03703 判斷不同版本，不算重複；b006 13268 Touareg 的 in 檔候選圖 06861 其實是 smart ECO 海報（LTW 掛錯），已換；b005 12902 SPCA COUCH 的 LTW 卡片附的是 Milk-Bone 圖，已在官方圖庫找到正確圖（03421）；b005 13067 官方代理商 CONTRAPUNTO Madrid（in 寫 BBDO）；b007 13179 Short Car Songs 創作者作品集署名與官方 DDB Sydney 不同（寫在 note）。
 - 【爭議】0、撤獎 0。
+
+## 2026-12-12 週六加跑：已驗批次補強（b025–b029、b033、b034 的 uncertain／不收）
+- 補齊並拿掉 uncertain 10 件（依 Sostav 官方影片抽格與英文字幕）：b026 13151 HAIRDRESSER、13148 SPEECH、13155 ON THE GO；b027 13159 PLASTIC SURGERY、13160 LONG GOODNIGHT、13165 MEMORIALS；b025 13138 MATERIALISM、13131 PLACARD、13136 THE FOLDER（對白是照英文字幕譯成中文）。
+- 仍 uncertain：b026 13142 ITALY WALES、b025 13137 TRANSFORMER BOXES（笑點在對白，needs_audio）；b028 13180 PIG、b029 13185 TISSUE（已換官方大圖，原作品網址失效，橫幅互動仍缺）；b033 13239 BEACH、b034 13253 WEDDING RING（官方報名頁只有名單）。
+- 維持不收：b026 13149 CHAIR、13150 STICKERS（官方報名頁與影片只有 SPEECH 一支，查不到這兩筆的得獎紀錄，請本機確認是否該在名單上）；b025 13127 IN A MAN'S LIFE（影片找到但全靠旁白，needs_audio，轉寫後再決定收不收）。
+- 圖：沒圖 b026 13155 ON THE GO、13142 ITALY WALES、b025 13138 MATERIALISM；偏小 b027 13165 MEMORIALS（240×180）。
