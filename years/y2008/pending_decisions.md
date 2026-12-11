@@ -96,3 +96,12 @@
 - 參考：b038 03557 HOSPITAL 官方代理商 DINAMO Lysaker（in 檔 Verdens Sterkeste Mann Oslo），稿依官方；b038 03563 MIKHA 官方四張、in 檔只有三張卡片；b036 03534 ROBOT、03585 WEATHER 與 b039 03577 RABBIT 在 D&AD 列 2009，稿依坎城 2008。
 - 圖：沒圖 b037 03547、b038 03553、b039 03573；偏弱 b036 03585 WEATHER（480×360）、b039 03579 Blue Cross（模糊影格）、b037 03538 ROBOBOY（偏暗）。
 - 重複候選 0、【爭議】0、撤獎 0。
+
+## 2026-12-11 雲端第 2 輪：b040–b042
+- 內容尺度待決：b042 ltwm-03620 AIDES（GIRL, BOY）插畫（James Jean）含裸露與性器官造型，是本件作品圖，依規則照收、沒換圖，請本機決定要不要上線、要不要換圖。
+- in 檔問題：b040 ltwm-03581 Head & Shoulders 的 in 檔候選圖（d158f3）與 ltw 卡片 pool-333479 其實是 Prime 保險套作品，稿已改用 pool-334062（驗收員確認是 H&S），請本機修正 in 檔來源。
+- 仍 uncertain：b041 03601 Dolormin（三張圖都看了，缺笑點說明）、03606 Cycle Agarbatti（廣播，needs_audio，音檔未找到）；b042 03614 Lulu MADE FOR TODAY（缺設計說明與圖）、03621 TEAM BUILDING（沒看到影片，缺完整劇情）。
+- 驗收員補強拿掉 uncertain：b041 03594 Diesel；b042 03609 補進 GENEROUS DONATIONS 海報。
+- 圖：沒圖 b041 03606、b042 03614。
+- 參考：b040 03580 FBTO Bokito 案例板寫 2007-05-18、Ads of the World 標 2008-05，稿依案例板；b040 03584 動物園官方作品名 FROG、INSECT、CHAMELEON、BIRD 與 in 檔標題不完全一致。
+- 不收 0、重複候選 0、【爭議】0、撤獎 0。
