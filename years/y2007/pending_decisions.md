@@ -17,3 +17,10 @@
 - 圖：沒圖 b029 13185 TISSUE、13190 ABSOLUT LOMO（候選圖只有 240～260px）；偏小 b032 13233 PILOTS WANTED（260×146）、13225 AFTERLIFE（365×600）、b029 13191 SUPERMAN ELEVATOR（600×369）。
 - 參考：b032 13228 品牌欄 in 檔拼成 GREENOMATO（官方 GREENTOMATOCARS）；b032 13235 in 檔 admcom.net 連結轉址到不相干網域；b030 13204 官方代理商 LG&F Brussels（in 檔寫 Grey Brussels）；b029 13187 官方作品名 THE ARISS BROS（in 多 PROPANE）；b030 13195 官方只報 BATHROOM。
 - 【爭議】0、撤獎 0、不收 0。
+
+## 2026-12-12 週六加跑：b033–b036
+- 不收（找不到內容，不是撤獎；都是廣播，adsspot 有音檔連結但雲端 403）：b036 ltwm-13283 SCRIPT（Fairy）、13285 TALK LIKE YOU TYPE（TypingMaster）、13286 HARD CORE（Semp Toshiba，官方報名 BLUES、RAP、HARD CORE 三支）、13280 BIG WAVE（Miller）；b035 13278 GIRLS FART TOO（Sprite Zero）、13274 CONCERT（Sears）。驗收員提醒：b004 ANSWERING MACHINE 同樣情況是收成 uncertain，要不要比照改收請本機決定（本機可聽音檔補寫）。
+- 仍 uncertain：b036 13284 SWITCH（Lexus 廣播，needs_audio）；b033 13239 BEACH（Berlitz，警告牌的意思沒有來源）；b034 13253 WEDDING RING（戒痕和金色筆的關係沒有來源）。
+- 圖：沒圖 b036 全部 5 件（官方候選只有預留圖示）、b035 13278、13274；b034 13249 jobsintown 用 One Show 圖（LTW 沒掛圖）。
+- 參考：b035 13272 Hubba Bubba 的 in 檔候選圖 03395.jpg 其實是 Panasonic 作品（LTW 卡片疑似掛錯），已改用 01603；b035 13273 Economist 另一座銅獅 BIG PICTURE（AMV BBDO）找不到作品，沒寫；b033 13237 LTW 卡片掛的圖與作品名對錯；b034 13251 STELLA 只寫官方的 Bomb。
+- 【爭議】0、撤獎 0、重複候選 0。

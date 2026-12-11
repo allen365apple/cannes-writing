@@ -1,6 +1,6 @@
 # 2007 程式檢查 b019（2026-12-11 20:33）
 
-共 10 件，被標 10 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
+共 10 件，被標 9 件。「疑似成效」是關鍵字比對，背景數字也會被標，要人判斷。
 
 ## b019 ltwm-13049 ACTION HERO
 - 沒有圖
@@ -30,9 +30,6 @@
 - uncertain：音檔：https://adsspot.me/media/radio/duracell-batteries-dumb-ab2ee4dc4b3c（403 未打開）。
 - 資料來源只有 1 個
 - 沒有圖
-
-## b019 ltwm-13059 LIVING ROOM, PLAY ROOM, SOFA
-- 一句話連續中文 16 字
 
 ## b019 ltwm-13060 SHORTEN YOUR LIFE
 - uncertain：檔：https://adsspot.me/media/radio/bullzi-shorten-your-life-ed74c6c04ed3（403 未打開）。
