@@ -42,3 +42,11 @@
 - 仍 uncertain：b021 ltwm-13083 Foxtel（廣播 needs_audio；官方只有 STABBING、GIRL，in 標題多 SHOOTING）；b023 ltwm-13104 NAIL（Frank，缺影片情節）。兩件都沒圖。
 - 參考：b024 Transport Network 看板被漢堡交通當局撤下（禁播，寫在 note）；b023 13096 TREES 其他來源標 2006；b021 代理商依官方（Cordaid、Comedy Central、Little Boys 與其他來源不同）。
 - 撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b017–b020
+- 驗收員找到 Sostav 官方報名頁（廣播腳本在 /radio/scripts/<編號>.htm、影片有 .mov），據此把下列件從不收改收，請本機確認：b018 ltwm-13043 Kamasutra 1.000 Positions、ltwm-13048 Travelling with Children（StuffIt 廣播，YOUR MARRIAGE 與 TRAVELLING WITH CHILDREN 兩支合一筆）；b017 ltwm-13202 STEAM, BEACH, DOVES（smart，找到原件圖 03484–03486；LTW 卡片 beach-348755 與 in 檔候選圖 05314 其實是 DDB 的 Berlitz）。
+- 建議：b035、b036 與 b001 那幾件「廣播找不到內容」而不收的件（13283、13285、13286、13280、13278、13274、13091、13261 等），可能也能在 Sostav 找到官方腳本改收。
+- 仍 uncertain：b018 ltwm-13039 Christmas Table（缺網站實際玩法）。
+- 圖：沒圖 b019 8 件（7 件廣播＋13049 ACTION HERO 官方圖只有 260×146）、b018 13043、13048、b017 13050（廣播）；偏小 b020 13071 巴哈馬（240×180）。
+- 參考：b019 MORNING VISITOR 代理商依官方 DraftFCB（GayNZ 寫 TBWA\Whybin）；b019 SUMMER HIT 的 nokia 是腳本裡的 Nokia 5200；b017 GHOST PHOTOS 依官方 Silver（LTW 寫 Bronze）。
+- 【爭議】0、撤獎 0、重複候選 0。
