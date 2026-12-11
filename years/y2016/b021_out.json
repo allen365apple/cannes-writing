@@ -182,7 +182,7 @@
     "links": [
       "https://www.dandad.org/awards/professional/2017/film-advertising/26140/its-what-you-do/"
     ],
-    "decision": "收",
+    "decision": "重複",
     "awards": [
       {
         "level": "Silver",
@@ -213,7 +213,8 @@
     "text_source_level": 2,
     "uncertain": true,
     "needs_audio": false,
-    "note": "uncertain：官方作品頁沒有文字內容。四支報名片中只確認 Fisherman（iSpot 的 Fishermen Tell Tales）與 Directions（D&AD 列出泰山與珍吵方向的那支，但 D&AD 那筆是 2017 年的別筆報名）的內容，Reunion 與 Check 找不到來源；iSpot 的 Alligator Arms 是在餐廳搶付帳的一支，無法確認就是 Check，所以沒寫入。in 檔的 agency 欄是製作公司 Hungry Man，廣告公司是 The Martin Agency，以官方獎項代理商為準。另一則 Adweek 評論說這系列的「理所當然」常顯得隨機，屬一般評論，未寫入。 2026-11-06 Opus 驗：Reunion 的官方分鏡格（LTW reunion-43472）看過 12 格，讀稿只描述畫面；搜尋摘要說它是「小飛俠彼得潘出現在老友的同學會」，未打開可靠原頁，未寫入。Check 仍找不到，維持 uncertain。代理商欄：官方獎項只列 HUNGRY MAN Los Angeles（製作公司），【得獎】行照官方；同系列另一筆 b020 ltwm-08145 官方代理商是 The Martin Agency，請主對話確認代理商欄。重複候選：與 b020 ltwm-08145 同屬「It's What You Do」系列。 2026-12-10 留住件補查：Check 找到了：用 LTW 卡片網址逐號試，check-43455 是 GEICO CHECK，官方分鏡格是鱷魚在餐廳吃飯；The Drum 2016-03-29 的 Alligator Arms 介紹（鱷魚手短拿不到帳單）與畫面對得上，補進讀稿。Reunion：Goodreads 上一篇個人部落格說是「彼得潘參加第 30 次高中同學會」，但文中沒點名品牌，且官方分鏡的布條是 Class of 1965（對不上 30 週年），不可靠，未寫入；The Drum 等也沒找到這支的介紹。iSpot 的 Alligator Arms 頁 403 打不開，未列。Directions、Fisherman、Check 三支有來源，Reunion 仍缺文字來源，維持 uncertain。代理商欄仍照官方（Hungry Man）；重複候選：與 b020 ltwm-08145 同屬「It’s What You Do」系列，請主對話決定。"
+    "note": "uncertain：官方作品頁沒有文字內容。四支報名片中只確認 Fisherman（iSpot 的 Fishermen Tell Tales）與 Directions（D&AD 列出泰山與珍吵方向的那支，但 D&AD 那筆是 2017 年的別筆報名）的內容，Reunion 與 Check 找不到來源；iSpot 的 Alligator Arms 是在餐廳搶付帳的一支，無法確認就是 Check，所以沒寫入。in 檔的 agency 欄是製作公司 Hungry Man，廣告公司是 The Martin Agency，以官方獎項代理商為準。另一則 Adweek 評論說這系列的「理所當然」常顯得隨機，屬一般評論，未寫入。 2026-11-06 Opus 驗：Reunion 的官方分鏡格（LTW reunion-43472）看過 12 格，讀稿只描述畫面；搜尋摘要說它是「小飛俠彼得潘出現在老友的同學會」，未打開可靠原頁，未寫入。Check 仍找不到，維持 uncertain。代理商欄：官方獎項只列 HUNGRY MAN Los Angeles（製作公司），【得獎】行照官方；同系列另一筆 b020 ltwm-08145 官方代理商是 The Martin Agency，請主對話確認代理商欄。重複候選：與 b020 ltwm-08145 同屬「It's What You Do」系列。 2026-12-10 留住件補查：Check 找到了：用 LTW 卡片網址逐號試，check-43455 是 GEICO CHECK，官方分鏡格是鱷魚在餐廳吃飯；The Drum 2016-03-29 的 Alligator Arms 介紹（鱷魚手短拿不到帳單）與畫面對得上，補進讀稿。Reunion：Goodreads 上一篇個人部落格說是「彼得潘參加第 30 次高中同學會」，但文中沒點名品牌，且官方分鏡的布條是 Class of 1965（對不上 30 週年），不可靠，未寫入；The Drum 等也沒找到這支的介紹。iSpot 的 Alligator Arms 頁 403 打不開，未列。Directions、Fisherman、Check 三支有來源，Reunion 仍缺文字來源，維持 uncertain。代理商欄仍照官方（Hungry Man）；重複候選：與 b020 ltwm-08145 同屬「It’s What You Do」系列，請主對話決定。 2026-12-11 柏文決定：與 ltwm-08145 同系列，併入 08145（獎項、Directions／Fisherman／Check 三支內容與來源都已搬過去），本件 decision 改「重複」。",
+    "same_as": "ltwm-08145"
   },
   {
     "id": "ltwm-08151",

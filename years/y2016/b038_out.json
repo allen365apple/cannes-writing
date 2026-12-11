@@ -160,7 +160,7 @@
   "links": [
    "https://www.adsoftheworld.com/media/film/fabogesic_break_up"
   ],
-  "decision": "收",
+  "decision": "重複",
   "awards": [
    {
     "level": "Bronze",
@@ -187,8 +187,9 @@
   "text_source_level": 1,
   "uncertain": false,
   "needs_audio": false,
-  "note": "缺：這支影片的劇情與笑點。LTW 卡片、Ads of the World 只有名單，Shots 只有系列概念；Vimeo／YouTube 無法在這裡看影片，建議本機看片補寫。一句話只寫到系列概念與分手痛被拖長的喜劇，沒有寫本支具體劇情。圖是 storyboard 分鏡格，看不出點子。搜尋摘要提到的另一支 Savant 作品（2017、離婚簽字）不是同一支，未寫入。已搜爭議：Fabogesic Break Up JWT Buenos Aires controversy fake scam ad，沒有看到相關爭議（搜到的 JWT 前 CEO 事件與本作無關）。 2026-11-08 Opus 驗：逐格看官方 storyboard 第 1～49 格（50 起 404），英文字幕與結尾字卡都看得到，據此補寫劇情（分手後車門打不開、邊石擋門）與一句話，拿掉 uncertain；圖改用第 47 格（結尾字卡＋藥盒）。重複候選：與 b027 ltwm-08213 MOVING 同品牌、同代理商、同導演、同一系列「The pain doesn't have to last that long」的另一支影片，兩支各自報名得獎；依「同一個點子的不同版本」原則建議合併，保留獎項較多的 08213（影片銀獅＋健康與保健銅獅），本件影片類銅獅併入；decision 未動，交主對話決定。",
-  "idea_one_liner_r0": "阿根廷止痛藥 Fabogesic 的影片系列，把分手時，痛苦被拖長的倒楣場面，拍成笑料，讓人從失戀的痛分心"
+  "note": "缺：這支影片的劇情與笑點。LTW 卡片、Ads of the World 只有名單，Shots 只有系列概念；Vimeo／YouTube 無法在這裡看影片，建議本機看片補寫。一句話只寫到系列概念與分手痛被拖長的喜劇，沒有寫本支具體劇情。圖是 storyboard 分鏡格，看不出點子。搜尋摘要提到的另一支 Savant 作品（2017、離婚簽字）不是同一支，未寫入。已搜爭議：Fabogesic Break Up JWT Buenos Aires controversy fake scam ad，沒有看到相關爭議（搜到的 JWT 前 CEO 事件與本作無關）。 2026-11-08 Opus 驗：逐格看官方 storyboard 第 1～49 格（50 起 404），英文字幕與結尾字卡都看得到，據此補寫劇情（分手後車門打不開、邊石擋門）與一句話，拿掉 uncertain；圖改用第 47 格（結尾字卡＋藥盒）。重複候選：與 b027 ltwm-08213 MOVING 同品牌、同代理商、同導演、同一系列「The pain doesn't have to last that long」的另一支影片，兩支各自報名得獎；依「同一個點子的不同版本」原則建議合併，保留獎項較多的 08213（影片銀獅＋健康與保健銅獅），本件影片類銅獅併入；decision 未動，交主對話決定。 2026-12-11 柏文決定：與 ltwm-08213《Moving》同系列，併入 08213（獎項、劇情與來源都已搬過去），本件 decision 改「重複」。",
+  "idea_one_liner_r0": "阿根廷止痛藥 Fabogesic 的影片系列，把分手時，痛苦被拖長的倒楣場面，拍成笑料，讓人從失戀的痛分心",
+  "same_as": "ltwm-08213"
  },
  {
   "id": "ltwm-08324",
