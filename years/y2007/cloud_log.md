@@ -54,3 +54,5 @@
 - 2026-12-12 05:14 週六加跑：廣播補強完成——Sostav 官方腳本／說明補到 17 件（不收改收 9、拿掉 uncertain／needs_audio 8；仍 uncertain 1：13283）。改了 b001 b003 b004 b013 b021 b025 b035 b036。程式檢查沒掃到違規。
 - 2026-12-12 05:16 週六加跑：驗完 b007 b006 b005（30 件全收；驗收員在官方圖庫補齊 Tulipán、Panasonic、Glide、SPCA 缺的圖並補寫，THERMO 寫錯改正，拿掉 uncertain 5 件；仍 uncertain 2）。待決新增 3 項（重複候選 1 組）。程式檢查沒掃到違規。2007 全部 36 批寫完驗完。
 - 2026-12-12 05:21 週六加跑：b025–b029、b033、b034 補強完成（18 件：補齊 10、有補但仍 uncertain 4、查無 5〔含維持不收 3〕）。程式檢查沒掃到違規。
+- 2026-12-12 05:22 週六加跑結尾：這輪寫完並驗完 b005–b036 共 32 批 315 件（收 310、不收 4、重複 1），另用 Sostav 官方資料補強已驗批次 52 件（不收改收 11、拿掉 uncertain 約 35）。2007 全部 36 批寫完驗完——全部寫完，等本機收尾／交下一年（隊伍沒有更早的年份）。仍 uncertain 18、needs_audio 8、收但沒圖 38。【爭議】3 件待確認。連不上：adsspot、adeevee、Ads of the World（curl）、Behance、Vimeo、YouTube、adforum、Ad Age、LBB、Luerzer's、mediapost、exchange4media 等（都沒繞過）；wppstream.com、indiantelevision、insideag.wpp.com 不在雲端允許清單。沒撞額度。問題：b020 寫手曾嘗試用 web.archive.org 抓 adeevee，被權限擋下沒再試；程式檢查各組都沒掃到違規；一次中途暫存 commit 帶進 b001 b003 b004 縮排暫時變動（只是格式，已改回）。
+- 2026-12-12 05:22 全部寫完，等本機收尾／交下一年。

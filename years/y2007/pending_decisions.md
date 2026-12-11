@@ -93,3 +93,15 @@
 - 仍 uncertain：b026 13142 ITALY WALES、b025 13137 TRANSFORMER BOXES（笑點在對白，needs_audio）；b028 13180 PIG、b029 13185 TISSUE（已換官方大圖，原作品網址失效，橫幅互動仍缺）；b033 13239 BEACH、b034 13253 WEDDING RING（官方報名頁只有名單）。
 - 維持不收：b026 13149 CHAIR、13150 STICKERS（官方報名頁與影片只有 SPEECH 一支，查不到這兩筆的得獎紀錄，請本機確認是否該在名單上）；b025 13127 IN A MAN'S LIFE（影片找到但全靠旁白，needs_audio，轉寫後再決定收不收）。
 - 圖：沒圖 b026 13155 ON THE GO、13142 ITALY WALES、b025 13138 MATERIALISM；偏小 b027 13165 MEMORIALS（240×180）。
+
+## 2026-12-12 週六加跑：已驗批次補強（b002 b004 b011 b014–b016 b018 b023 b024）
+- 補齊並拿掉 uncertain 7 件：b002 13128 ENDURE、b004 12985 BULLET、13167 CRASHES、b011 12948 DANGEROUS LIASONS、b014 12992 SLIM JIM、b016 13031 THE SIXTH SENSE、b018 13039 UPDATE THE CHRISTMAS TABLE。
+- 從不收改收：b024 ltwm-13116 HALF & HALF（三支官方影片抽格寫稿）、b011 ltwm-13018 FUN（官方說明＋橫幅圖，互動方式仍不明，保留 uncertain）。上面 b011、b024 這兩件的「不收」待決已因此解決。
+- 仍 uncertain：b004 12894 AXE 3（只補進電視廣告）、b015 13112 BOYBAND、13017 REVERSE、b016 13024 EVOLUTION、13020 DAYDREAM（缺網站互動）、b023 13104 NAIL（點子在旁白，needs_audio，音檔網址在 note）。
+- 維持不收：b024 ltwm-13152 CURIOUSLY CHOCOLATE（查無）。
+- 參考：b018 CHRISTMAS TABLE、b015 BOYBAND 的圖從官方 case board 換成 Sostav 官方報名圖（較看得出點子），檢查報告會標「case board 沒用」。
+
+## 2007 全年現況（2026-12-12 05:22 週六加跑結束時）
+- 36 批全部寫完驗完。全年不收 4 件（13152 CURIOUSLY CHOCOLATE、13149 CHAIR、13150 STICKERS、13127 IN A MAN'S LIFE）、重複 1 件（12933）；仍 uncertain 18 件、needs_audio 8 件、收但沒圖 38 件（多為廣播）。
+- 【爭議】3 件待本機確認：b015 13002 2 DAY RULE、b024 13110 Sunglass Catch、b027 13163 MONTANA METH。
+- 重複候選待決：b004 三組（見最上面）、b005 WOMBLEMINKI／FLANGERATI；b026 13147 LITTLE RICHARD 同報名另兩支要不要另收；b030 Henckels 疑似與 Grey 的 Zwilling 書籤同概念。
