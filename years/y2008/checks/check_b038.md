@@ -8,8 +8,7 @@
 - uncertain：Hillbrow advert controversy／fake／withdrawn／criticism」，只找到 MTN 後來其他廣告的審查紀錄，與這件無關。
 
 ## b038 ltwm-03553 SAY MUCH MORE
-- 一句話 68 字
-- 一句話連續中文 17 字
+- 一句話 66 字
 - uncertain：搜「Credo Mobile Say Much More SS+K controversy／fake／withdrawn」，只出現客服抱怨，沒有這件作品的爭議。
 - 沒有圖
 
@@ -23,11 +22,8 @@
 - decision＝不收
 
 ## b038 ltwm-03560 COP
-- 一句話 66 字
 - uncertain：d 只有製作名單。已搜爭議：搜「Lux Cop JWT Sydney controversy／fake／scam／withdrawn」，沒有找到這件作品的爭議。
 
 ## b038 ltwm-03561 HAIL
-- 一句話 67 字
-- 一句話連續中文 18 字
 - uncertain：ann Colombia controversy／fake／hoax／withdrawn」，沒有找到這件作品的爭議（影片是仿家庭錄影的廣告，來源未提造假指控）。
 
