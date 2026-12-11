@@ -8,7 +8,6 @@
 - 沒有圖
 
 ## b016 ltwm-13024 EVOLUTION
-- 一句話 67 字
 - uncertain：thletica Evolution DDB controversy／fake／withdrawn，無相關報導（搜到的是別家 DDB 網絡的撤獎，與本件無關）。
 - 沒有圖
 
