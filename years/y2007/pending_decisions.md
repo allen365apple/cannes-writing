@@ -10,3 +10,10 @@
 - 圖：沒圖 b003 12891 HOEDOWN、b004 12968；偏弱 b001 XBOX KING GAMES（256×367 盒封）、b002 NIKE+（網站載入畫面）、PRETTY（低畫質）、b003 YELENA ISINBAYEVA（非官方 YouTube 縮圖）、TATE TRACKS（美術館外觀）、b004 GRAND PRIX、FALLUJAH（偏小）。
 - 參考：b001 DOVE EVOLUTION 類別被評審改到 Corporate Image（評審程序，不算爭議，寫在 note）；b001 INTERVIEW 在 D&AD 標 2008，驗收員依 SHOOT 2007-07 報導確認是 2007 作品；TBWA Paris 為 Amnesty France 另一支平面被撤銅獅，不是本批作品。
 - 【爭議】0、撤獎 0。
+
+## 2026-12-12 週六加跑：b029–b032
+- 疑似抄襲／重複候選：b030 ltwm-13203 Henckels（書籤）與 Grey 替 Zwilling 做的食譜書書籤（Squid, Salmon, Cucumber）疑似同概念，驗收員找不到原頁比對，請本機判斷。
+- 仍 uncertain：b029 ltwm-13185 TISSUE（Coristina D 橫幅，缺作品影片或大圖）。
+- 圖：沒圖 b029 13185 TISSUE、13190 ABSOLUT LOMO（候選圖只有 240～260px）；偏小 b032 13233 PILOTS WANTED（260×146）、13225 AFTERLIFE（365×600）、b029 13191 SUPERMAN ELEVATOR（600×369）。
+- 參考：b032 13228 品牌欄 in 檔拼成 GREENOMATO（官方 GREENTOMATOCARS）；b032 13235 in 檔 admcom.net 連結轉址到不相干網域；b030 13204 官方代理商 LG&F Brussels（in 檔寫 Grey Brussels）；b029 13187 官方作品名 THE ARISS BROS（in 多 PROPANE）；b030 13195 官方只報 BATHROOM。
+- 【爭議】0、撤獎 0、不收 0。
