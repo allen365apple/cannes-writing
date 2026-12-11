@@ -15,7 +15,7 @@
 - 沒有圖
 
 ## b019 ltwm-13053 LIVER TRANSPLANT
-- uncertain：繞過）。搜尋摘要（含 One Show 2007 同名廣播入圍紀錄）未寫入。two reference 中的 campaign 頁只有標題「HOSPITAL」。
+- uncertain：開，未繞過）。搜尋摘要（含 One Show 2007 同名廣播入圍紀錄）未寫入。references 中的 campaign 頁只有標題「HOSPITAL」。
 - 沒有圖
 
 ## b019 ltwm-13054 SUMMER HIT
@@ -32,7 +32,7 @@
 - 沒有圖
 
 ## b019 ltwm-13059 LIVING ROOM, PLAY ROOM, SOFA
-- 一句話連續中文 18 字
+- 一句話連續中文 16 字
 
 ## b019 ltwm-13060 SHORTEN YOUR LIFE
 - uncertain：檔：https://adsspot.me/media/radio/bullzi-shorten-your-life-ed74c6c04ed3（403 未打開）。
