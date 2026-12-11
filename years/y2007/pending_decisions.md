@@ -73,3 +73,10 @@
 - 規則卡沒有定義 text_source_level：驗收員暫照 2012 用法填（2＝兩個以上文字來源，3＝單一來源或只靠畫面），請維護者補定義。
 - 參考：b009 BEETLE 與 WHALE 是同一個 Clio iPod 銅獅的兩支，已併寫，WHALE 全年沒有另列，不算重複；b009 SEE MORE SIDE EFFECTS 兩筆同名卡是網站和橫幅兩種報名，已併寫；b010 代理商依官方（FOLLOW THE WHITE RABBIT Profero London、TUG Glue London、LAW OF GRAVITY Long Beach）；b008 Doritos 官方得獎代理商 OMD USA。
 - 【爭議】0、撤獎 0。
+
+## 2026-12-12 週六加跑：已驗批次補強（廣播與找不到內容的件）
+- Opus 補強員在 Sostav 官方報名頁找到 17 件的官方腳本或說明，改動如下，請本機確認：
+  - 從不收改收 9 件：b036 ltwm-13285 TALK LIKE YOU TYPE、13286 HARD CORE（BLUES／RAP／HARD CORE 三支）、13280 BIG WAVE、13283 SCRIPT；b035 13278 GIRLS FART TOO（五支）、13274 CONCERT；b001 13091 PLANE、13261 PARENT-TEACHER DISCUSSION（依官方說明＋影片逐格）。上面 b035、b036、b001 的「不收」待決已因此解決。
+  - 補寫並拿掉 uncertain／needs_audio 8 件：b036 13284 SWITCH、b025 13282 SONG、b021 13083 Foxtel、b013 12976 Bud Light（十支腳本）、12979 Lotus Spa、12981 Combos、12980 Senokot、b004 12968 ANSWERING MACHINE、b003 12891 HOEDOWN。
+- 仍待本機：b036 ltwm-13283 SCRIPT（Fairy）已改收，但腳本太短看不出笑點，保留 uncertain、needs_audio，音檔網址在 note。
+- 圖：b001 13261 Cup-a-Soup 沒有可用的圖；廣播件都沒圖。
