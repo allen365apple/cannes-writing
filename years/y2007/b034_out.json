@@ -34,7 +34,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "依官方案例板文字與 This is not ADVERTISING 部落格整理；官方卡片頁沒有說明文字。案例板與部落格寫的成效（新開戶數、登入次數、媒體報導）都未寫入。已搜爭議：搜「Banco do Brasil Artplan entrance banners controversy／fake／withdrawn」，沒找到造假、撤獎或抄襲的報導。"
+  "note": "依官方案例板文字與 This is not ADVERTISING 部落格整理；官方卡片頁沒有說明文字。案例板與部落格寫的成效（新開戶數、登入次數、媒體報導）都未寫入。已搜爭議：搜「Banco do Brasil Artplan entrance banners controversy／fake／withdrawn」，沒找到造假、撤獎或抄襲的報導。 2026-12-11 Opus 驗：事實抽查：重開 This is not ADVERTISING，核對 300 間分行、九個州、全國約 15,000 間分行、免費轉銀行的背景，相符。"
  },
  {
   "id": "ltwm-13262",
@@ -57,21 +57,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "i-mobile 902 手機平面廣告：整面細小圖塊，一角是拆開的蝴蝶零件，標語「Never a bit missing」",
+  "idea_one_liner": "i-mobile 902 拍照手機海報，把螢幕上的蝴蝶拆成上千個小色塊，標語 Never a bit missing",
   "brand_display": "i-mobile",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：BANGKOK SHOWCASE, Bangkok\n\n【點子】這是一組兩張的平面廣告（Butterfly、Snake）。官方卡片頁與廣告資料庫頁都沒有文字說明，以下依我實際看到的蝴蝶那張海報畫面描述。\n\n【執行】海報是白底，中間一大塊淺米色方格區，畫面左上角排著一隻蝴蝶被拆開的各個部分（頭、觸角、腿、身體節段、翅膀碎片等）的小圖，下方是密密麻麻的小圖塊，分成黃、橘、褐等幾條色帶，整體像一張被拆成無數小單位的影像。右下角是 i-mobile 手機，螢幕上顯示一隻蝴蝶；海報右側有一行很小的直排字，大意是 i-mobile 902 的 8.0 百萬畫素相機；手機左邊的標語是「NEVER A BIT MISSING」（一點都不缺）。這張的畫素與「一點都不缺」之間如何對應，文字來源沒有說明，這裡不再推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/snake-354440\nhttps://www.adsoftheworld.com/campaigns/snake-eee277e6-7483-4af6-b2fd-278164bf66d6",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電子與視聽設備, Home Electronics & Audio-Visual, 銅獅, Bronze Lion, Samart I-Mobile, i-mobile, i-mobile 902, 手機, 行動電話, 相機手機, 8.0 百萬畫素, 畫素, 像素, Pixel, BANGKOK SHOWCASE, 平面, 海報, 蝴蝶, Butterfly, 蛇, Snake, 資訊圖表, Infographic, 泰國, Thailand, 曼谷, Bangkok",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：BANGKOK SHOWCASE, Bangkok\n\n【背景】i-mobile 是泰國 Samart 集團的手機品牌，這組平面廣告推 i-mobile 902，海報側邊一行小字介紹它的相機畫素。\n\n【點子】把一張動物照片「拆開」給你看：手機螢幕上是一隻完整的動物，海報主畫面則是把牠拆成的所有零件和上千個細小單位，一格一格整齊排好，像在清點照片裡的每一點細節，標語是「Never a bit missing」（一點都不少，bit 也有「位元」的意思）。（依作品畫面解讀）\n\n【執行】兩張都是白底橫式：BUTTERFLY 最上排是蝴蝶的頭、觸角、腳與翅膀碎片，下面是上千個細小色點，依淺黃、橘、粉橘、褐色分成幾大區；SNAKE 最上排是蛇頭、蛇身與各種鱗片，下面是成千上萬片紅褐、黑與米白色的鱗片排成的方陣。右下角都是 i-mobile 手機，螢幕上就是那隻完整的蝴蝶或蛇，手機左邊寫著「NEVER A BIT MISSING」。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/butterfly-354439\nhttps://www.lovethework.com/en/work/entries/snake-354440\nhttps://www.adsoftheworld.com/campaigns/snake-eee277e6-7483-4af6-b2fd-278164bf66d6",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電子與視聽設備, Home Electronics & Audio-Visual, 銅獅, Bronze Lion, Samart I-Mobile, i-mobile, i-mobile 902, 手機, 行動電話, 相機手機, 8.0 百萬畫素, 畫素, 像素, Pixel, BANGKOK SHOWCASE, 平面, 海報, 蝴蝶, Butterfly, 蛇, Snake, 資訊圖表, Infographic, 泰國, Thailand, 曼谷, Bangkok, 拆解",
   "category": "行銷案例",
   "references": [
+   "https://www.lovethework.com/en/work/entries/butterfly-354439",
    "https://www.lovethework.com/en/work/entries/snake-354440",
    "https://www.adsoftheworld.com/campaigns/snake-eee277e6-7483-4af6-b2fd-278164bf66d6"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/01668.jpg",
   "image_shows": "平面海報：白底，中間大片由黃、橘、褐色小圖塊排成的方格區，左上角排著蝴蝶被拆開的零件小圖，右下角是 i-mobile 手機，螢幕上是蝴蝶，標語寫 NEVER A BIT MISSING",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "沒找到 Butterfly、Snake 的文字說明（官方卡片只有得獎資訊；adeevee 連結內容抓不到），只看得到 Butterfly 一張圖（解析度 600×419，小字不清楚），Snake 那張沒看到，所以一句話只寫畫面看得到的部分，設為 uncertain。缺：作品說明或兩張完整畫面。已搜爭議：搜「i-mobile 902 Bangkok Showcase butterfly snake Cannes controversy／fake／plagiarism」，沒找到相關爭議報導。"
+  "note": "沒找到 Butterfly、Snake 的文字說明（官方卡片只有得獎資訊；adeevee 連結內容抓不到），只看得到 Butterfly 一張圖（解析度 600×419，小字不清楚），Snake 那張沒看到，所以一句話只寫畫面看得到的部分，設為 uncertain。缺：作品說明或兩張完整畫面。已搜爭議：搜「i-mobile 902 Bangkok Showcase butterfly snake Cannes controversy／fake／plagiarism」，沒找到相關爭議報導。 2026-12-11 Opus 驗：打開兩張官方圖（01667 SNAKE／01668 BUTTERFLY），兩張都是把動物拆成零件與上千個小單位排滿版面、手機螢幕上是完整的動物，巧思看得出來；依作品畫面解讀，無文字說明。改寫一句話與讀稿、拿掉 uncertain；側邊畫素小字看不清，不寫數字。",
+  "idea_one_liner_r0": "i-mobile 902 手機平面廣告：整面細小圖塊，一角是拆開的蝴蝶零件，標語「Never a bit missing」"
  },
  {
   "id": "ltwm-13263",
@@ -94,22 +96,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 Havaianas 夾腳拖的平面廣告，整面是藍紫花卉印花圖樣，只在角落放品牌字樣",
+  "idea_one_liner": "巴西夾腳拖 Havaianas 的雜誌廣告，整頁鋪滿繽紛印花，側邊一句俏皮話，如「民主，就是小腳趾享有大腳趾的特權」",
   "brand_display": "Havaianas",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：ALMAPBBDO, Sao Paulo\n\n【點子】這個組合共四個作品名（Shoes say a lot、Democracy、Flowers、Southern Hemisphere）。官方卡片頁與廣告資料庫頁都沒有文字說明，我只看得到其中一張的畫面，因此只能描述畫面。\n\n【執行】我看到的這張海報整面是藍紫與灰白兩色的大朵花卉圖樣，花瓣層層疊疊，像一塊印花布；右上角直排寫著 havaianas 品牌字樣，底部有一行極小的字，解析度太低無法辨認。其他三張的畫面與文案我沒有看到，因此這裡不推測四張之間的關係或標語的意思。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/shoes-say-a-lot-359851\nhttps://www.adsoftheworld.com/campaigns/southern-hemisphere\nhttps://www.adsoftheworld.com/campaigns/flowers-0854b034-e8c6-4caf-8fcf-e5a495176ce6",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 服飾鞋類與配件, Clothing Footwear & Accessories, 銅獅, Bronze Lion, Havaianas, 夾腳拖, 拖鞋, 涼鞋, Flip-flops, 鞋, SAO PAULO ALPARGATAS, ALMAPBBDO, AlmapBBDO, 平面, 海報, 花朵, Flowers, 花卉圖樣, 圖樣, 印花, 民主, Democracy, 南半球, Southern Hemisphere, 巴西, Brazil, 聖保羅, Sao Paulo",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：ALMAPBBDO, Sao Paulo\n\n【點子】廣告不放模特兒、也不放產品照，整頁只鋪滿一塊像布料的繽紛印花，側邊用一行小字講一句和腳有關的俏皮話，再放上 havaianas 字樣。（依作品畫面解讀）\n\n【執行】四張橫式，各一種印花配一句話：FLOWERS 是藍底上大朵彩色花朵，小字「Flowers. But they should be watered with sea water.」（是花，但要用海水來澆）；DEMOCRACY 是綠底上黃色藤蔓與白花，花叢間藏著幾隻紅白夾腳拖，小字「Democracy is the little toe having the same privileges as the big one」（民主，就是小腳趾享有和大腳趾一樣的特權）；SOUTHERN HEMISPHERE 是桃紅底上橘黃與白色的葉片，小字「In your body's southern hemisphere, it's springtime all year long.」（在你身體的南半球，一整年都是春天）；SHOES SAY A LOT 是深紫與灰白的大朵菊花，小字「Shoes say a lot about a person, but it's sandals that reveal the intimacies.」（鞋子透露一個人的很多事，但涼鞋才會洩露私密）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/flowers-359854\nhttps://www.lovethework.com/en/work/entries/democracy-359853\nhttps://www.lovethework.com/en/work/entries/southern-hemisphere-359852\nhttps://www.lovethework.com/en/work/entries/shoes-say-a-lot-359851\nhttps://www.adsoftheworld.com/campaigns/southern-hemisphere",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 服飾鞋類與配件, Clothing Footwear & Accessories, 銅獅, Bronze Lion, Havaianas, 夾腳拖, 拖鞋, 涼鞋, Flip-flops, 鞋, SAO PAULO ALPARGATAS, ALMAPBBDO, AlmapBBDO, 平面, 海報, 花朵, Flowers, 花卉圖樣, 圖樣, 印花, 民主, Democracy, 南半球, Southern Hemisphere, 巴西, Brazil, 聖保羅, Sao Paulo, 俏皮話",
   "category": "行銷案例",
   "references": [
+   "https://www.lovethework.com/en/work/entries/flowers-359854",
+   "https://www.lovethework.com/en/work/entries/democracy-359853",
+   "https://www.lovethework.com/en/work/entries/southern-hemisphere-359852",
    "https://www.lovethework.com/en/work/entries/shoes-say-a-lot-359851",
-   "https://www.adsoftheworld.com/campaigns/southern-hemisphere",
-   "https://www.adsoftheworld.com/campaigns/flowers-0854b034-e8c6-4caf-8fcf-e5a495176ce6"
+   "https://www.adsoftheworld.com/campaigns/southern-hemisphere"
   ],
-  "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/04440.jpg",
-  "image_shows": "平面海報：整面藍紫與灰白色的大朵花卉印花圖樣，右上角直排 havaianas 字樣，底部有極小的字",
+  "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/04438.jpg",
+  "image_shows": "DEMOCRACY 那張：綠底上黃色藤蔓與白花的印花，花叢間藏著紅白夾腳拖，右側直排 havaianas 字樣與小字 Democracy is the little toe having the same privileges as the big one",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片頁與廣告資料庫頁都沒有文字說明（adeevee 連結內容抓不到），只看得到一張圖（600×412，底部小字看不清），看不出巧思與其他三張的內容，所以設為 uncertain。缺：四張作品的畫面與標語，或代理商說明。已搜爭議：搜「Havaianas AlmapBBDO Democracy Flowers Southern Hemisphere controversy／fake／scam」，沒找到這組作品的爭議（只找到 2025 年別支新年廣告引發的抵制，屬同品牌別支廣告，不算）。"
+  "note": "官方卡片頁與廣告資料庫頁都沒有文字說明（adeevee 連結內容抓不到），只看得到一張圖（600×412，底部小字看不清），看不出巧思與其他三張的內容，所以設為 uncertain。缺：四張作品的畫面與標語，或代理商說明。已搜爭議：搜「Havaianas AlmapBBDO Democracy Flowers Southern Hemisphere controversy／fake／scam」，沒找到這組作品的爭議（只找到 2025 年別支新年廣告引發的抵制，屬同品牌別支廣告，不算）。 2026-12-11 Opus 驗：打開四張官方圖（04437–04440），放大讀出每張側邊的英文小字，補寫四句文案、改寫一句話與讀稿、拿掉 uncertain；圖換成看得到夾腳拖的 DEMOCRACY。依作品畫面解讀，無文字說明。",
+  "idea_one_liner_r0": "巴西 Havaianas 夾腳拖的平面廣告，整面是藍紫花卉印花圖樣，只在角落放品牌字樣"
  },
  {
   "id": "ltwm-13253",
@@ -132,9 +137,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Pilot 金色油性筆的戶外廣告，拍一隻男人的手，無名指上有一圈戒指痕跡，旁邊標語寫「permanent」",
+  "idea_one_liner": "Pilot 金色油性筆的戶外海報，只拍一隻沒戴戒指的男人手，無名指上留著一圈戒痕，旁邊寫「permanent」",
   "brand_display": "Pilot Gold Marker",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：GREY Barcelona\n\n【點子】官方卡片頁與廣告資料庫頁都沒有文字說明；Ads of the World 只把作品歸在辦公用品類。以下只描述海報上看得到的畫面。\n\n【執行】海報是特寫：一隻男人的手垂在深色西裝旁，袖口露出白襯衫，無名指根部有一圈淺色的環狀痕跡，位置像戒指。右下角是 Pilot Gold Marker 金色筆的圖，筆旁邊用斜體字寫著「permanent」（永久的）。作品名是「Wedding Ring」（婚戒）。這圈痕跡的由來，來源沒有說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/wedding-ring-350895\nhttps://www.adsoftheworld.com/campaigns/wedding-ring",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：GREY Barcelona\n\n【點子】Pilot 金色油性筆（Gold Marker）的戶外海報，畫面只有一隻男人的手，配上一個字「permanent」（永久的）。官方報名作品名是 WEDDING RING（婚戒）。\n\n【執行】畫面是特寫：男人的手垂在深色西裝旁，袖口露出白襯衫，無名指根部有一圈比膚色淺的環狀痕跡，位置就是戴婚戒的地方，手上卻沒有戒指。右下角是一支 Pilot Gold Marker 金色筆，筆旁用金色斜體字寫著「permanent」。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/wedding-ring-350895\nhttps://www.adsoftheworld.com/campaigns/wedding-ring",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 雜項, Miscellaneous, 銅獅, Bronze Lion, Comercial Arge Pilot, Pilot, Pilot Gold Marker, 金色筆, 油性筆, 簽字筆, 文具, Permanent Gold Pen, GREY Barcelona, Grey, 戶外廣告, 海報, 手, 無名指, 戒指, 婚戒, Wedding Ring, 戒痕, 永久, Permanent, 婚姻, 西裝, 西班牙, Spain, 巴塞隆納, Barcelona",
   "category": "行銷案例",
   "references": [
@@ -146,7 +151,8 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "沒有文字說明（官方卡片只有得獎資訊；adsspot 頁被擋、adeevee 抓不到），一句話與讀稿只寫畫面看得到的部分，看不出「戒痕」與金色筆之間的關係，設為 uncertain。缺：作品說明。依作品畫面解讀，無文字說明。已搜爭議：搜「Pilot Gold Marker Wedding Ring Grey Barcelona Cannes controversy／fake／scam」，沒找到這件的爭議（搜尋結果只有別家 Grey 辦公室的撤獎案例，與本件無關）。"
+  "note": "沒有文字說明（官方卡片只有得獎資訊；adsspot 頁被擋、adeevee 抓不到），一句話與讀稿只寫畫面看得到的部分，看不出「戒痕」與金色筆之間的關係，設為 uncertain。缺：作品說明。依作品畫面解讀，無文字說明。已搜爭議：搜「Pilot Gold Marker Wedding Ring Grey Barcelona Cannes controversy／fake／scam」，沒找到這件的爭議（搜尋結果只有別家 Grey 辦公室的撤獎案例，與本件無關）。 2026-12-11 Opus 驗：清掉讀稿裡寫稿過程的話（「官方卡片沒說明」「這裡不推測」等改寫進 note）。仍 uncertain：戒痕與金色筆、permanent 之間的關係沒有來源說明。",
+  "idea_one_liner_r0": "Pilot 金色油性筆的戶外廣告，拍一隻男人的手，無名指上有一圈戒指痕跡，旁邊標語寫「permanent」"
  },
  {
   "id": "ltwm-13257",
@@ -169,21 +175,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "泰國 Super Lock 保鮮盒的平面廣告，男人的八字鬍換成魷魚觸手，右下角放保鮮盒",
+  "idea_one_liner": "泰國保鮮盒 Super Lock 的海報，皺眉男人的鼻子下長出魚鰭、蛤殼、魷魚腳做的鬍子，標語「鎖在對的地方」",
   "brand_display": "Super Lock",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：McCANN ERICKSON THAILAND, Bangkok\n\n【點子】這是一組三張的平面廣告（Squid、Cockle、Fish），官方卡片頁與廣告資料庫頁都沒有文字說明，我只看得到魷魚那一張，因此只描述畫面。\n\n【執行】海報是白底，一位皺著眉頭的中年男人臉部特寫，嘴巴上方的鬍子位置換成魷魚觸手，一端還延伸到耳朵旁，吸盤清楚可見。右下角是一個 Super Lock 保鮮盒，旁邊有一行很小的標語，解析度太低，字句無法完整辨認。畫面如何對應保鮮盒的功能，來源沒有說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/squid-354490\nhttps://www.lovethework.com/en/work/entries/cockle-354491",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, JCP PLASTIC PART, Super Lock, 保鮮盒, 食物容器, Food Containers, 廚房用品, McCANN ERICKSON THAILAND, McCann, 平面, 海報, 魷魚, Squid, 蛤蜊, Cockle, 魚, Fish, 海鮮, 觸手, 鬍子, 誇張, 泰國, Thailand, 曼谷, Bangkok",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：McCANN ERICKSON THAILAND, Bangkok\n\n【點子】海鮮的腥味沒收好，就會一直黏在鼻子底下。海報把魚、蛤蜊、魷魚直接變成男人的鬍子，貼在鼻子下方，每個人都皺著眉、一臉受不了，再告訴你：把它鎖在對的地方，也就是 Super Lock 保鮮盒裡。（依作品畫面解讀）\n\n【執行】三張都是白底，男人的臉部特寫擺在一側：FISH 是一個光頭留山羊鬍的壯漢，鼻子下方是兩片魚鰭排成的八字鬍；COCKLE 是一位年長男子，鼻下貼著一片扇形的蛤殼，像一撮小鬍子；SQUID 是一位白髮男子，魷魚觸手從鼻下往兩側捲成翹鬍子，一邊一路延伸到耳朵。畫面另一側放一個透明保鮮盒，旁邊小字寫「Lock it in the right place.」（把它鎖在對的地方）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/fish-354492\nhttps://www.lovethework.com/en/work/entries/cockle-354491\nhttps://www.lovethework.com/en/work/entries/squid-354490",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, JCP PLASTIC PART, Super Lock, 保鮮盒, 食物容器, Food Containers, 廚房用品, McCANN ERICKSON THAILAND, McCann, 平面, 海報, 魷魚, Squid, 蛤蜊, Cockle, 魚, Fish, 海鮮, 觸手, 鬍子, 誇張, 泰國, Thailand, 曼谷, Bangkok, 腥味",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/squid-354490",
-   "https://www.lovethework.com/en/work/entries/cockle-354491"
+   "https://www.lovethework.com/en/work/entries/fish-354492",
+   "https://www.lovethework.com/en/work/entries/cockle-354491",
+   "https://www.lovethework.com/en/work/entries/squid-354490"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/01155.jpg",
   "image_shows": "平面海報：白底，皺眉的中年男人臉部特寫，鬍子位置換成魷魚觸手，右下角是 Super Lock 保鮮盒與一行小字",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "沒有文字說明（官方卡片只有得獎資訊；adeevee 連結內容抓不到），只看得到魷魚那一張（600×299，小字看不清），所以設為 uncertain。缺：標語全文與作品說明。依作品畫面解讀，無文字說明。已搜爭議：搜「Super Lock McCann Bangkok squid cockle fish Cannes controversy／fake／scam」，沒找到這件的爭議。"
+  "note": "沒有文字說明（官方卡片只有得獎資訊；adeevee 連結內容抓不到），只看得到魷魚那一張（600×299，小字看不清），所以設為 uncertain。缺：標語全文與作品說明。依作品畫面解讀，無文字說明。已搜爭議：搜「Super Lock McCann Bangkok squid cockle fish Cannes controversy／fake／scam」，沒找到這件的爭議。 2026-12-11 Opus 驗：打開三張官方圖（01153 FISH、01154、01155 SQUID；COCKLE 卡片沒掛圖，01154 是蛤殼鬍子那張），讀出標語 Lock it in the right place.；依作品畫面解讀，無文字說明。改寫一句話與讀稿、拿掉 uncertain。",
+  "idea_one_liner_r0": "泰國 Super Lock 保鮮盒的平面廣告，男人的八字鬍換成魷魚觸手，右下角放保鮮盒"
  },
  {
   "id": "ltwm-13256",
@@ -206,22 +214,25 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Mul-T-Lock 門鎖的平面廣告，把大門換成整面磚牆，只留門把與門牌，暗示鎖到打不開",
+  "idea_one_liner": "門鎖品牌 Mul-T-Lock 的海報，房子大門和牆壁融成一片，磚牆、木板牆、水泥牆上只剩門把，門跟牆一樣打不開",
   "brand_display": "Mul-T-Lock",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：LOWE BANGKOK\n\n【點子】這是一組三張的平面廣告（Brick Door、Wooden Door、Concrete Door），分別以磚、木、水泥當門。官方卡片頁與廣告資料庫頁都沒有文字說明，我只看得到磚牆這一張，以下依畫面描述。\n\n【執行】海報是一棟房子的正面：整面紅磚牆，左下角有一排黑色矮鐵欄杆與藤蔓，牆上有雨棚、壁燈、門牌「905」，雨棚下本來該是門的位置沒有門，只剩一個門把和台階，磚牆直接把門封死。右下角是 Mul-T-Lock 標誌。畫面想表達的意思，來源沒有文字說明，「暗示鎖得夠牢」是依作品名與畫面的解讀，不是官方說法。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/brick-door-354621\nhttps://www.adsoftheworld.com/campaigns/brick-door\nhttps://www.adsoftheworld.com/campaigns/concrete-door",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, V.T.C. ENTERPRISE CO., Mul-T-Lock, 門鎖, 鎖, 安全, 防盜, 五金, LOWE BANGKOK, Lowe, 平面, 海報, 門, Door, 磚牆, Brick Door, 木門, Wooden Door, 水泥, Concrete Door, 門把, 房子, 泰國, Thailand, 曼谷, Bangkok",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：LOWE BANGKOK\n\n【點子】最安全的門，就是和牆一樣、根本看不出是門。三張海報裡，房子的大門和牆壁完全融為一體，只剩門把、台階與門燈告訴你這裡原本是入口。官方品牌欄寫的是代理商 V.T.C. Enterprise，產品是 Mul-T-Lock 門鎖。（依作品畫面解讀）\n\n【執行】三張都是夜晚的房屋正面：BRICK DOOR 是一整面紅磚牆，有雨棚、壁燈、門牌 905、黑色矮鐵欄杆與台階，門的位置只有一個金色門把嵌在磚牆上；WOODEN DOOR 是白色橫木板牆，雨棚、兩盞門燈、白色柵欄與小門廊都在，門卻變成和牆一樣的橫木板，只剩門把；CONCRETE DOOR 是昏暗的水泥牆，上方一盞燈照著，下方有台階，牆上只剩一個門把。右下角都是 Mul-T-Lock 標誌。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/brick-door-354621\nhttps://www.lovethework.com/en/work/entries/wooden-door-354622\nhttps://www.lovethework.com/en/work/entries/concrete-door-354623\nhttps://www.adsoftheworld.com/campaigns/brick-door\nhttps://www.adsoftheworld.com/campaigns/concrete-door",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, V.T.C. ENTERPRISE CO., Mul-T-Lock, 門鎖, 鎖, 安全, 防盜, 五金, LOWE BANGKOK, Lowe, 平面, 海報, 門, Door, 磚牆, Brick Door, 木門, Wooden Door, 水泥, Concrete Door, 門把, 房子, 泰國, Thailand, 曼谷, Bangkok, 木板牆, 水泥牆",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/brick-door-354621",
+   "https://www.lovethework.com/en/work/entries/wooden-door-354622",
+   "https://www.lovethework.com/en/work/entries/concrete-door-354623",
    "https://www.adsoftheworld.com/campaigns/brick-door",
    "https://www.adsoftheworld.com/campaigns/concrete-door"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/05567.jpg",
   "image_shows": "平面海報：整面紅磚牆的房子正面，左下有黑色矮鐵欄杆，牆上有雨棚、壁燈、門牌 905 與一個門把，門的位置被磚牆取代，右下角是 Mul-T-Lock 標誌",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "沒有文字說明（官方卡片與廣告資料庫頁都只有得獎或製作資料；adeevee 連結內容抓不到），一句話是依畫面與作品名的解讀，並非來源說法；只看到磚門那一張，所以設為 uncertain。缺：作品說明或標語。依作品畫面解讀，無文字說明。官方品牌欄寫 V.T.C. ENTERPRISE CO.，產品為 Mul-T-Lock。已搜爭議：搜「Mul-T-Lock Lowe Bangkok door print Cannes controversy／fake／scam」，沒找到這件的爭議（搜到的是 Lowe Singapore 的另一批廣告被質疑，與本件無關）。"
+  "note": "沒有文字說明（官方卡片與廣告資料庫頁都只有得獎或製作資料；adeevee 連結內容抓不到），一句話是依畫面與作品名的解讀，並非來源說法；只看到磚門那一張，所以設為 uncertain。缺：作品說明或標語。依作品畫面解讀，無文字說明。官方品牌欄寫 V.T.C. ENTERPRISE CO.，產品為 Mul-T-Lock。已搜爭議：搜「Mul-T-Lock Lowe Bangkok door print Cannes controversy／fake／scam」，沒找到這件的爭議（搜到的是 Lowe Singapore 的另一批廣告被質疑，與本件無關）。 2026-12-11 Opus 驗：打開三張官方圖（05565 CONCRETE／05566 WOODEN／05567 BRICK），三張都是門和牆融成一片、只剩門把，巧思看得出來；依作品畫面解讀，無文字說明。改寫一句話與讀稿、拿掉 uncertain。",
+  "idea_one_liner_r0": "Mul-T-Lock 門鎖的平面廣告，把大門換成整面磚牆，只留門把與門牌，暗示鎖到打不開"
  },
  {
   "id": "ltwm-13251",
@@ -246,7 +257,7 @@
   "awards_unverified": [],
   "idea_one_liner": "Stella Artois 啤酒插畫海報：炸彈砸向地下碉堡，文案說二戰只有邱吉爾、艾森豪和 Stella 酵母有碉堡",
   "brand_display": "Stella Artois",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：LOWE LONDON\n\n【背景】資料庫頁對這支作品的描述是「宣傳 Stella Artois 的傳承（heritage）」。官方資料寫的廣告主是 InBev，代理商是 Lowe London，Ads of the World 列插畫者為 Aesthetic Apparatus。\n\n【點子】海報用二戰的碉堡當比喻：只有最重要的人才能躲進碉堡，而 Stella Artois 把自己釀酒用的酵母菌種也放在這個等級。文案是：「ONLY THE MOST IMPORTANT HAD BUNKERS IN WW2: CHURCHILL, EISENHOWER AND OUR STRAIN OF YEAST.」（二戰時只有最重要的人有碉堡：邱吉爾、艾森豪，還有我們的酵母菌種。）\n\n【執行】這是一幅版畫風格的插畫，灰藍色底、粗糙的紙紋。上方是一顆黑色炸彈垂直落下，彈頭砸在地面上一座小小的米色碉堡，炸彈尖端裂開。碉堡下方是黑色的地底，文案寫在地底的對話框裡，旁邊另一個小對話框放 Stella Artois 的標誌。這件作品名單只列「Bomb」，同系列的其他張（如 Bottles、Severed Head）不在官方報名作品名內，因此不寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/bomb-357831\nhttps://dandad.org/awards/professional/2007/illustration/16008/bomb",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：LOWE LONDON\n\n【背景】資料庫頁對這支作品的描述是「宣傳 Stella Artois 的傳承（heritage）」。官方資料寫的廣告主是 InBev，代理商是 Lowe London，Ads of the World 列插畫者為 Aesthetic Apparatus。\n\n【點子】海報用二戰的碉堡當比喻：只有最重要的人才能躲進碉堡，而 Stella Artois 把自己釀酒用的酵母菌種也放在這個等級。文案是：「ONLY THE MOST IMPORTANT HAD BUNKERS IN WW2: CHURCHILL, EISENHOWER AND OUR STRAIN OF YEAST.」（二戰時只有最重要的人有碉堡：邱吉爾、艾森豪，還有我們的酵母菌種。）\n\n【執行】這是一幅版畫風格的插畫，灰藍色底、粗糙的紙紋。上方是一顆黑色炸彈垂直落下，彈頭砸在地面上一座小小的米色碉堡，炸彈尖端裂開。碉堡下方是黑色的地底，文案寫在地底的對話框裡，旁邊另一個小對話框放 Stella Artois 的標誌。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/bomb-357831\nhttps://dandad.org/awards/professional/2007/illustration/16008/bomb",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 酒精飲料, Alcoholic Drinks, 銅獅, Bronze Lion, InBev, Stella Artois, 啤酒, Beer, LOWE LONDON, Lowe, 平面, 海報, 插畫, Illustration, 版畫風格, 炸彈, Bomb, 碉堡, Bunker, 二戰, WW2, 邱吉爾, Churchill, 艾森豪, Eisenhower, 酵母, Yeast, 品牌傳承, Heritage, 歷史, 英國, United Kingdom, 倫敦, London",
   "category": "行銷案例",
   "references": [
@@ -258,7 +269,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "文案取自海報圖上的文字（解析度 400×600，字句清楚），官方卡片頁與廣告資料庫頁無說明文字；D&AD 資料庫頁只有「宣傳品牌傳承」一句。作品名「BOMB, BOTTLES, SEVERED HEAD」中只有 Bomb 是官方報名作品，所以只寫這張。已搜爭議：搜「Stella Artois Bomb Lowe London controversy／fake／withdrawn」，沒找到這件的爭議；找到英國廣告標準局（ASA）裁定同期另一則「family」平面廣告的說法不實，屬同品牌別支廣告，不算，只寫 note。"
+  "note": "文案取自海報圖上的文字（解析度 400×600，字句清楚），官方卡片頁與廣告資料庫頁無說明文字；D&AD 資料庫頁只有「宣傳品牌傳承」一句。作品名「BOMB, BOTTLES, SEVERED HEAD」中只有 Bomb 是官方報名作品，所以只寫這張。已搜爭議：搜「Stella Artois Bomb Lowe London controversy／fake／withdrawn」，沒找到這件的爭議；找到英國廣告標準局（ASA）裁定同期另一則「family」平面廣告的說法不實，屬同品牌別支廣告，不算，只寫 note。 2026-12-11 Opus 驗：清掉讀稿裡寫稿過程的話；打開官方圖 01193 確認文案與畫面相符。"
  },
  {
   "id": "ltwm-13260",
@@ -281,21 +292,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "STIHL 修草機的平面廣告，庭院植物長滿落地窗，小男孩困在草叢玩遙控飛機，標語「Don't wait too long」",
+  "idea_one_liner": "STIHL 修草機海報，從客廳看出去，院子雜草瘋長，把曬太陽、烤肉、玩飛機的家人困在草叢裡，標語「別等太久」",
   "brand_display": "STIHL",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：PUBLICIS CONSEIL, Paris\n\n【點子】這是一組三張的平面廣告（Man、Woman、Boy），產品是修草機系列（Trimmer Range）。官方卡片頁沒有說明文字，我只看得到 Boy 這一張，以下依畫面描述。\n\n【執行】畫面是從室內往外拍的落地窗：窗外的植物長得又密又高，把整個窗框塞滿，一個穿黃色上衣的小男孩站在植物之間，手拿遙控器，抬頭看著一架在葉叢裡飛的紅白色遙控飛機。窗外的植物像是不修剪就會一路長進生活空間。窗前左邊有一張藤椅與外套，畫面右下角是標語「DON'T WAIT TOO LONG」（別等太久）和 STIHL 標誌與修草機圖示。Man、Woman 兩張的畫面我沒有看到。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/boy-358629\nhttps://www.lovethework.com/en/work/entries/man-358630",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, STIHL, 修草機, 割草機, 園藝工具, Trimmer, 電動工具, PUBLICIS CONSEIL, Publicis, 平面, 海報, 落地窗, 庭院, 草叢, 植物, 雜草, 遙控飛機, 小孩, 男孩, Boy, Man, Woman, Don't wait too long, 誇張, 法國, France, 巴黎, Paris",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜Press類銅獅 Press Bronze Lion｜代理商：PUBLICIS CONSEIL, Paris\n\n【點子】院子的草太久沒修，就會長成一片叢林，把人吞掉。海報從室內看向落地窗，窗外的植物長得密不透風，原本在院子裡活動的家人被困在枝葉之間、貼在玻璃上，旁邊標語是「DON'T WAIT TOO LONG」（別等太久）。產品是 STIHL 的修草機系列（Trimmer Range）。（依作品畫面解讀）\n\n【執行】三張都是客廳落地窗的構圖，窗外塞滿綠色植物，窗內是一般的客廳擺設：WOMAN 是一位穿比基尼的女子，和一張藍白條紋躺椅、一個條紋包包一起卡在草叢裡，伸手掙扎；MAN 是一位男子手拿烤肉用具、仰倒在枝葉間，旁邊卡著烤肉架、烤肉串與一包木炭；BOY 是一個穿黃上衣的小男孩拿著遙控器，抬頭看卡在葉叢裡的紅白遙控飛機。右下角是標語、STIHL 標誌與修草機圖示。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/woman-358631\nhttps://www.lovethework.com/en/work/entries/man-358630\nhttps://www.lovethework.com/en/work/entries/boy-358629",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面廣告, 家用電器與家具, Home Appliances & Furnishings, 銅獅, Bronze Lion, STIHL, 修草機, 割草機, 園藝工具, Trimmer, 電動工具, PUBLICIS CONSEIL, Publicis, 平面, 海報, 落地窗, 庭院, 草叢, 植物, 雜草, 遙控飛機, 小孩, 男孩, Boy, Man, Woman, Don't wait too long, 誇張, 法國, France, 巴黎, Paris, 叢林, 比基尼, 烤肉",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/boy-358629",
-   "https://www.lovethework.com/en/work/entries/man-358630"
+   "https://www.lovethework.com/en/work/entries/woman-358631",
+   "https://www.lovethework.com/en/work/entries/man-358630",
+   "https://www.lovethework.com/en/work/entries/boy-358629"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/press/high/06595.jpg",
   "image_shows": "平面海報：從室內看落地窗外，植物塞滿窗框，穿黃色上衣的小男孩站在草叢中抬頭看一架遙控飛機，右下角是 DON'T WAIT TOO LONG 與 STIHL 標誌",
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片頁與廣告資料庫頁沒有說明文字（adeevee 連結內容抓不到），只看得到 Boy 這一張（600×428），Man、Woman 沒看到，所以讀稿只寫 Boy 畫面；畫面意思是依標語與構圖解讀，依作品畫面解讀，無文字說明。官方品牌 STIHL，代理商 Publicis Conseil Paris。已搜爭議：搜「Stihl Publicis Conseil trimmer Man Woman Boy 2007 Cannes controversy／fake／scam」，沒找到這件的爭議。"
+  "note": "官方卡片頁與廣告資料庫頁沒有說明文字（adeevee 連結內容抓不到），只看得到 Boy 這一張（600×428），Man、Woman 沒看到，所以讀稿只寫 Boy 畫面；畫面意思是依標語與構圖解讀，依作品畫面解讀，無文字說明。官方品牌 STIHL，代理商 Publicis Conseil Paris。已搜爭議：搜「Stihl Publicis Conseil trimmer Man Woman Boy 2007 Cannes controversy／fake／scam」，沒找到這件的爭議。 2026-12-11 Opus 驗：打開三張官方圖（06593 WOMAN／06594 MAN／06595 BOY），補寫 Man、Woman 兩張並改寫一句話；清掉寫稿過程的話。依作品畫面解讀，無文字說明。",
+  "idea_one_liner_r0": "STIHL 修草機的平面廣告，庭院植物長滿落地窗，小男孩困在草叢玩遙控飛機，標語「Don't wait too long」"
  },
  {
   "id": "ltwm-13250",
@@ -318,20 +331,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "StuffIt Deluxe 壓縮軟體的戶外海報，標題「LIFE compressed by」，整面排滿密密麻麻的小縮圖",
+  "idea_one_liner": "StuffIt Deluxe 壓縮軟體的海報，標題「LIFE compressed by」，把人生壓成上千張小縮圖，排滿一張海報",
   "brand_display": "StuffIt Deluxe",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：SAATCHI & SAATCHI New York\n\n【點子】官方卡片頁沒有說明文字，作品名全名是「LIFE, 20TH CENTURY, 2/23/07」（官方報名作品名為 LIFE）。以下只寫海報上看得到的畫面。\n\n【執行】海報是深灰底的直式大圖，最上方寫著「LIFE」，下面一行小字寫「compressed by」，再下面是 STUFFIT DELUXE 標誌。整張海報幾乎被排成格狀的成千上萬張極小縮圖占滿，上方有綠色、棕色與藍色的色塊，中段以後多是灰色的小圖塊，圖塊間夾著幾條藍色的細線，底部有黃綠色橫帶，海報左右邊緣有一排排小頭像。縮圖內容在這個解析度（434×600）看不清楚，所以這裡不描述每張圖的內容，也不推測「LIFE」或「20th Century」想講什麼。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/life-348594",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：SAATCHI & SAATCHI New York\n\n【點子】壓縮軟體能把很大的東西變小，海報就拿最大的東西來壓縮：標題寫「LIFE」（人生），下面一行「compressed by STUFFIT DELUXE」（由 StuffIt Deluxe 壓縮），整張海報就是壓縮後的成果，上千張迷你縮圖密密麻麻排成格子。（依作品畫面解讀）\n\n【執行】深灰底的直式海報，最上方是金色的「LIFE」、小字「compressed by」與白色的 STUFFIT DELUXE 標誌。下面是一整面格狀排列的極小縮圖：上段有成片的綠色、棕色與藍色縮圖，中段大多是重複的灰色縮圖，偶爾夾著幾張藍色小圖，底部有一條黃綠色橫帶；左右邊緣各有一排更小的圖示。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/life-348594\nhttps://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/outdoor/high/05481.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 商業設備與服務, Business Equipment & Services, 銅獅, Bronze Lion, Smith Micro Software, StuffIt Deluxe, StuffIt, 壓縮軟體, 檔案壓縮, Compression Software, 軟體, 電腦, SAATCHI & SAATCHI New York, Saatchi & Saatchi, 戶外廣告, 海報, 縮圖, 馬賽克, 資訊圖表, Infographic, 壓縮, Compressed, LIFE, 人生, 美國, United States, 紐約, New York",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/life-348594"
+   "https://www.lovethework.com/en/work/entries/life-348594",
+   "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/outdoor/high/05481.jpg"
   ],
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2007/outdoor/high/05481.jpg",
   "image_shows": "直式海報：深灰底，上方寫 LIFE compressed by STUFFIT DELUXE，整面是排成格狀的成千上萬張極小縮圖，夾著綠、棕、藍色塊與藍色細線，底部有黃綠色橫帶",
   "text_source_level": 3,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "沒有文字說明（官方卡片頁只有得獎資訊；adeevee 連結內容抓不到），只看到一張 434×600 的小圖，縮圖內容看不清，看不出這張海報的巧思，所以設為 uncertain，資料來源也只有 1 個可打開的頁面。缺：作品說明與清楚的大圖。官方作品名只有 LIFE，與 in 檔標題「LIFE, 20TH CENTURY, 2/23/07」不同，請驗收員確認是否為同一件。依作品畫面解讀，無文字說明。已搜爭議：搜「StuffIt Deluxe LIFE compressed poster Saatchi controversy／fake／scam」，沒找到這件的爭議。"
+  "note": "沒有文字說明（官方卡片頁只有得獎資訊；adeevee 連結內容抓不到），只看到一張 434×600 的小圖，縮圖內容看不清，看不出這張海報的巧思，所以設為 uncertain，資料來源也只有 1 個可打開的頁面。缺：作品說明與清楚的大圖。官方作品名只有 LIFE，與 in 檔標題「LIFE, 20TH CENTURY, 2/23/07」不同，請驗收員確認是否為同一件。依作品畫面解讀，無文字說明。已搜爭議：搜「StuffIt Deluxe LIFE compressed poster Saatchi controversy／fake／scam」，沒找到這件的爭議。 2026-12-11 Opus 驗：確認是同一件：LTW 相鄰條目有同格式的 20TH CENTURY（05480）與 2/23/07（05482）兩張海報（in 檔標題把三張列在一起），官方得獎作品名只有 LIFE，讀稿只寫 LIFE。「LIFE compressed by StuffIt Deluxe」的標題清楚，巧思看得出來，依作品畫面解讀，無文字說明；改寫一句話與讀稿、拿掉 uncertain。縮圖內容看不清，不寫。",
+  "idea_one_liner_r0": "StuffIt Deluxe 壓縮軟體的戶外海報，標題「LIFE compressed by」，整面排滿密密麻麻的小縮圖"
  },
  {
   "id": "ltwm-13249",
@@ -356,7 +371,7 @@
   "awards_unverified": [],
   "idea_one_liner": "求職網站 jobsintown.de 把苦命工人塞進加油機等機器裡，勸人別做錯的工作",
   "brand_display": "jobsintown.de",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：SCHOLZ & FRIENDS Berlin\n\n【背景】資料庫頁寫的活動目標是在媒體預算很小的情況下提高 jobsintown.de 的品牌知名度，目標對象是大學畢業生，以及對現職不滿、想過換工作或有理由換卻還沒行動的人。\n\n【點子】在街頭的服務機器上，用整面看板呈現「在錯的工作環境裡工作」。資料庫頁說，看板上是人在令人毛骨悚然的惡劣條件下工作，位置就是香菸販賣機、加油機與洗衣機的機身（官方報名作品名：Cigarette Machine、Petrol Pump、Washing Machine）。\n\n【執行】我看到的是加油機這張：一位客人正在加油，旁邊加油機的側面像被打開，裡面站著一位滿身油汙、穿紅色吊帶工作褲的工人，嘴裡叼著菸，被窄小的機箱擠在一起，周圍堆著油桶、滅火器與工具。機箱上貼著一塊紅色標語：「Life's too short for the wrong job.」（人生太短，不要做錯的工作），旁邊是 jobsintown.de 標誌。洗衣機與香菸販賣機兩張的畫面我沒有完整看到，這裡不描述。\n\n資料來源：\nhttps://www.dandad.org/awards/professional/2007/graphic-design/15882/the-wrong-working-environment-campaign-washing-machine-petrol-pump-cigarette-automat/\nhttps://www.oneclub.org/awards/theoneshow/-award/6384/the-wrong-working-environment-campaign",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜戶外類銅獅 Outdoor Bronze Lion｜代理商：SCHOLZ & FRIENDS Berlin\n\n【背景】資料庫頁寫的活動目標是在媒體預算很小的情況下提高 jobsintown.de 的品牌知名度，目標對象是大學畢業生，以及對現職不滿、想過換工作或有理由換卻還沒行動的人。\n\n【點子】在街頭的服務機器上，用整面看板呈現「在錯的工作環境裡工作」。資料庫頁說，看板上是人在令人毛骨悚然的惡劣條件下工作，位置就是香菸販賣機、加油機與洗衣機的機身（官方報名作品名：Cigarette Machine、Petrol Pump、Washing Machine）。\n\n【執行】以加油機這張為例：一位客人正在加油，旁邊加油機的側面像被打開，裡面站著一位滿身油汙、穿紅色吊帶工作褲的工人，嘴裡叼著菸，被窄小的機箱擠在一起，周圍堆著油桶、滅火器與工具。機箱上貼著一塊紅色標語：「Life's too short for the wrong job.」（人生太短，不要做錯的工作），旁邊是 jobsintown.de 標誌。\n\n資料來源：\nhttps://www.dandad.org/awards/professional/2007/graphic-design/15882/the-wrong-working-environment-campaign-washing-machine-petrol-pump-cigarette-automat/\nhttps://www.oneclub.org/awards/theoneshow/-award/6384/the-wrong-working-environment-campaign",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 戶外類, Outdoor, 場景裝置, Ambient: Special Build, 銅獅, Bronze Lion, JOBSINTOWN.DE, jobsintown.de, 求職網站, 人力銀行, 徵才, 轉職, Employment Website, SCHOLZ & FRIENDS Berlin, Scholz & Friends, 戶外廣告, 看板, 加油機, Petrol Pump, 洗衣機, Washing Machine, 香菸販賣機, Cigarette Machine, 販賣機, 街頭裝置, 真人, 工作環境, The Wrong Working Environment, 幽默, 誇張, 德國, Germany, 柏林, Berlin",
   "category": "行銷案例",
   "references": [
@@ -368,6 +383,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方卡片頁沒有說明文字；活動說明取自 D&AD 頁與 One Show 頁，圖是 One Show 頁的作品圖（cloudfront 640×905 的加油機那張）。in 檔候選圖沒有可用的，所以自己找圖。官方作品名三張（Washing Machine、Petrol Pump、Cigarette Machine），只看到加油機畫面。One Show 頁的說明需登入，未寫入。已搜爭議：搜「jobsintown.de Scholz & Friends Life's too short for the wrong job petrol pump controversy／fake／scam」，沒找到這件的爭議。"
+  "note": "官方卡片頁沒有說明文字；活動說明取自 D&AD 頁與 One Show 頁，圖是 One Show 頁的作品圖（cloudfront 640×905 的加油機那張）。in 檔候選圖沒有可用的，所以自己找圖。官方作品名三張（Washing Machine、Petrol Pump、Cigarette Machine），只看到加油機畫面。One Show 頁的說明需登入，未寫入。已搜爭議：搜「jobsintown.de Scholz & Friends Life's too short for the wrong job petrol pump controversy／fake／scam」，沒找到這件的爭議。 2026-12-11 Opus 驗：事實抽查：重開 D&AD 頁，核對目標（小預算提高知名度）、目標對象、三種機器的做法，相符；清掉寫稿過程的話。LTW 三張卡片沒掛圖，One Show 作品圖可用。"
  }
 ]

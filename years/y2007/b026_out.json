@@ -49,7 +49,7 @@
   "links": [
    "https://adsspot.me/media/tv-commercials/amena-hairdresser-719e77005e3f"
   ],
-  "decision": "不收",
+  "decision": "收",
   "awards": [
    {
     "level": "Bronze",
@@ -59,18 +59,20 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "",
+  "idea_one_liner": "西班牙 Sitges 奇幻影展的廣告：理髮店裡，五十來歲的理髮師剪到一半停手，像想通了什麼，接著笑了起來",
   "brand_display": "Sitges 科幻奇幻影展",
-  "full_text": "",
-  "tags": "",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：VITRUVIO LEO BURNETT, Madrid\n\n【背景】Sitges 科幻與奇幻影展（Sitges Sci-Fi & Fantasy Film Festival）是西班牙的類型片影展，這支是它的宣傳影片。\n\n【點子】官方簡介寫：理髮店裡平常的一天，一位五十歲左右的理髮師正在替客人剪頭髮；他想著想著停下剪刀，突然意會到什麼，然後開始微笑。\n\n【執行】影片由 Vitruvio Leo Burnett（馬德里）創作，Yuri Alemani 執導、Lee Films International 製作。官方案例板是一格影片截圖：理髮店裡，一位老先生坐在椅子上看報紙。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/videobronze/",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Sitges, Sitges 影展, 科幻奇幻影展, Sitges Film Festival, 影展, Film Festival, 奇幻, 科幻, Vitruvio Leo Burnett, Leo Burnett, 理髮店, 理髮師, Barber, 剪刀, 懸疑, 電視廣告, TV Commercial, 影片, 西班牙, Spain",
   "category": "行銷案例",
-  "references": [],
-  "image_url": "",
-  "image_shows": "",
-  "text_source_level": 0,
-  "uncertain": false,
+  "references": [
+   "https://www.sostav.ru/columns/cannes2007/2007/videobronze/"
+  ],
+  "image_url": "https://cdn.filespin.io/api/v1/conversion/8422ba259d444e05b26f9fa9091895ad",
+  "image_shows": "官方案例板影片截圖：理髮店內，一位老先生坐在椅子上看報紙",
+  "text_source_level": 1,
+  "uncertain": true,
   "needs_audio": false,
-  "note": "官方報名：Sitges Sci-Fi & Fantasy Film Festival《Hairdresser》，影片類銅獅，Vitruvio Leo Burnett Madrid。查不到任何描述劇情的文字來源：LTW 卡片只有基本資料，adsspot 403，Ads of the World 有一筆 2007 年 Vitruvio Leo Burnett Spain《Hairdresser》（標 NSFW，只有製作名單：創意總監 Rafa Antón、Javier Álvarez 等，沒有劇情與品牌）。官方案例板畫面只看到理髮廳內一位老先生在看報紙，無法確定劇情，依規則『所有來源都找不到內容』不收；若主管希望收，需要有人看影片補寫（影片連結 https://adsspot.me/media/tv-commercials/amena-hairdresser-719e77005e3f，我這邊 403）。另：in 檔 links 的 adsspot 網址寫 amena，與官方品牌 Sitges 不一致，請留意。已搜爭議：搜「Sitges Hairdresser Leo Burnett controversy／fake／withdrawn」，沒有相關報導。"
+  "note": "官方報名：Sitges Sci-Fi & Fantasy Film Festival《Hairdresser》，影片類銅獅，Vitruvio Leo Burnett Madrid。查不到任何描述劇情的文字來源：LTW 卡片只有基本資料，adsspot 403，Ads of the World 有一筆 2007 年 Vitruvio Leo Burnett Spain《Hairdresser》（標 NSFW，只有製作名單：創意總監 Rafa Antón、Javier Álvarez 等，沒有劇情與品牌）。官方案例板畫面只看到理髮廳內一位老先生在看報紙，無法確定劇情，依規則『所有來源都找不到內容』不收；若主管希望收，需要有人看影片補寫（影片連結 https://adsspot.me/media/tv-commercials/amena-hairdresser-719e77005e3f，我這邊 403）。另：in 檔 links 的 adsspot 網址寫 amena，與官方品牌 Sitges 不一致，請留意。已搜爭議：搜「Sitges Hairdresser Leo Burnett controversy／fake／withdrawn」，沒有相關報導。 2026-12-11 Opus 驗：原為不收（找不到內容）；驗收找到 Sostav 轉載的官方報名簡介，依規則改收。仍 uncertain：缺理髮師想通了什麼（點子的關鍵）；案例板只看得到理髮店，看不出點子。"
  },
  {
   "id": "ltwm-13142",
@@ -83,7 +85,7 @@
   "links": [
    "https://adsspot.me/media/tv-commercials/pot-noodle-italy-wales-58fa2ee18f03"
   ],
-  "decision": "不收",
+  "decision": "收",
   "awards": [
    {
     "level": "Bronze",
@@ -93,18 +95,21 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "",
+  "idea_one_liner": "英國泡麵 Pot Noodle 的工廠就在威爾斯，廣告乾脆虛構一群礦工，在威爾斯山底下開採一條條泡麵礦脈",
   "brand_display": "Pot Noodle",
-  "full_text": "",
-  "tags": "",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：MOTHER, London\n\n【背景】Pot Noodle 是 Unilever 旗下的英國杯裝泡麵，工廠設在威爾斯 Crumlin 附近的 Croespenmaen。\n\n【點子】既然泡麵真的「產自」威爾斯，Mother 就把它說成一種從地底挖出來的礦產。官方簡介寫：Pot Noodle 的礦工在威爾斯 Crumlin 的山底下，挖出一道道細緻的泡麵礦脈，供應全英國人吃。\n\n【執行】官方在同一個獎項報名 INTRO 與 ITALY WALES 兩支，兩支的官方簡介相同，由 Stacy Wall 執導、Epoch London 製作。Wikipedia 記載，2006 年 Pot Noodle 推出虛構威爾斯泡麵礦坑的廣告活動。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/videobronze/\nhttps://en.wikipedia.org/wiki/Pot_Noodle",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Pot Noodle, 杯麵, 泡麵, 速食麵, Instant Noodles, Unilever, 聯合利華, Mother, Mother London, 食品, 礦工, 礦坑, Miners, 礦脈, 威爾斯, Wales, Crumlin, 產地, 虛構故事, 幽默, 誇張, 電視廣告, TV Commercial, 影片, 英國, United Kingdom",
   "category": "行銷案例",
-  "references": [],
+  "references": [
+   "https://www.sostav.ru/columns/cannes2007/2007/videobronze/",
+   "https://en.wikipedia.org/wiki/Pot_Noodle"
+  ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 0,
-  "uncertain": false,
+  "text_source_level": 1,
+  "uncertain": true,
   "needs_audio": false,
-  "note": "官方報名：Unilever Pot Noodle，影片類銅獅，Mother London，報名作品名 INTRO 與 ITALY WALES（同一獎項下兩支）。查不到任何描述《Italy Wales》劇情的文字來源：LTW 卡片只有基本資料、adsspot 403、搜尋只找到 2006 年 Mother 的威爾斯礦工 Pot Noodle 廣告的旁證（Wikipedia、Marketing Week 提到 ASA 收到 81 件投訴、裁定不算種族歧視），無法確定與這支的關係。官方案例板只有 240×180 的縮圖，已被體檢標 ✗，且沒有其他可用圖。依規則不收；若主管希望收，需要有人看影片補寫（https://adsspot.me/media/tv-commercials/pot-noodle-italy-wales-58fa2ee18f03，我這邊 403）。已搜爭議：搜 Pot Noodle 與 Mother 的相關廣告，只見 2006 年礦工廣告的 ASA 投訴（同品牌別支廣告，不算）。"
+  "note": "官方報名：Unilever Pot Noodle，影片類銅獅，Mother London，報名作品名 INTRO 與 ITALY WALES（同一獎項下兩支）。查不到任何描述《Italy Wales》劇情的文字來源：LTW 卡片只有基本資料、adsspot 403、搜尋只找到 2006 年 Mother 的威爾斯礦工 Pot Noodle 廣告的旁證（Wikipedia、Marketing Week 提到 ASA 收到 81 件投訴、裁定不算種族歧視），無法確定與這支的關係。官方案例板只有 240×180 的縮圖，已被體檢標 ✗，且沒有其他可用圖。依規則不收；若主管希望收，需要有人看影片補寫（https://adsspot.me/media/tv-commercials/pot-noodle-italy-wales-58fa2ee18f03，我這邊 403）。已搜爭議：搜 Pot Noodle 與 Mother 的相關廣告，只見 2006 年礦工廣告的 ASA 投訴（同品牌別支廣告，不算）。 2026-12-11 Opus 驗：原為不收（找不到內容）；驗收找到 Sostav 轉載的官方報名簡介，依規則改收，寫成讀稿。仍 uncertain：缺片中劇情，片名 Italy Wales 的意思不明；圖只有 240×180，image_url 留空待本機補。Wikipedia 記 2006 年礦工廣告遭 ASA 81 件投訴（說有種族歧視、輕看礦工辛苦），ASA 不成立，屬一般投訴，不寫【爭議】。"
  },
  {
   "id": "ltwm-13147",
@@ -129,7 +134,7 @@
   "awards_unverified": [],
   "idea_one_liner": "美國 GEICO 保險廣告，讓真實客戶講自己的理賠經驗，再請歌手 Little Richard 坐在她旁邊大聲回應",
   "brand_display": "GEICO",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：THE MARTIN AGENCY, Richmond\n\n【背景】GEICO 是美國的汽車保險公司，廣告由 The Martin Agency（Richmond）自 1996 年起製作，同一時間會同時跑好幾個系列。這支《Little Richard》屬於其中「真實客戶搭配名人」的一組。\n\n【點子】保險公司的客戶見證通常很無聊，所以 GEICO 先在旁白交代：這位是真正的 GEICO 客戶，不是付費演員；接著說公司請了一位名人，來幫她把故事講得更好看。名人在客戶身邊，用自己的方式回應她的經歷。\n\n【執行】這一支的客戶是 Denise Bazic，她坐在自家廚房餐桌前，神情平靜地說，感恩節晚上她撞到一隻鹿。歌手 Little Richard 就坐在她旁邊，在她每說一句時插嘴：「Woo! Look out, look out!」（哇，小心，小心！）她說打給 GEICO 本來以為只會聽到錄音，結果有人接起來幫忙，Little Richard 就喊「Help me! Somebody help me!」（救命啊，誰來救我）；她說 GEICO 馬上開始處理理賠，讓她能安心過感恩節，他最後以「Mashed potatoes, gravy and cranberry sauce! Woo!」（馬鈴薯泥、肉汁、蔓越莓醬！）收尾。系列廣告以一鏡到底的方式拍攝。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/little-richard-363531\nhttps://www.wusf.org/2006-08-19/geico-ads-go-beyond-the-gecko\nhttps://www.spokesman.com/stories/2006/aug/25/new-geico-ads-raise-company-to-pop-culture-status",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：THE MARTIN AGENCY, Richmond\n\n【背景】GEICO 是美國的汽車保險公司，廣告由 The Martin Agency（Richmond）自 1996 年起製作，同一時間會同時跑好幾個系列。這支《Little Richard》屬於其中「真實客戶搭配名人」的一組。\n\n【點子】GEICO 先在旁白交代：這位是真正的 GEICO 客戶，不是付費演員；接著說公司請了一位名人，來幫她把故事講得更好看。名人在客戶身邊，用自己的方式回應她的經歷。\n\n【執行】這一支的客戶是 Denise Bazic，她坐在自家廚房餐桌前，神情平靜地說，感恩節晚上她撞到一隻鹿。歌手 Little Richard 就坐在她旁邊，在她每說一句時插嘴：「Woo! Look out, look out!」（哇，小心，小心！）她說打給 GEICO 本來以為只會聽到錄音，結果有人接起來幫忙，Little Richard 就喊「Help me! Somebody help me!」（救命啊，誰來救我）；她說 GEICO 馬上開始處理理賠，讓她能安心過感恩節，他最後以「Mashed potatoes, gravy and cranberry sauce! Woo!」（馬鈴薯泥、肉汁、蔓越莓醬！）收尾。系列廣告以一鏡到底的方式拍攝。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/little-richard-363531\nhttps://www.wusf.org/2006-08-19/geico-ads-go-beyond-the-gecko\nhttps://www.spokesman.com/stories/2006/aug/25/new-geico-ads-raise-company-to-pop-culture-status",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 銀行、投資與保險, Banking Investment & Insurance, GEICO, The Martin Agency, Martin Agency, 保險, 汽車保險, Insurance, Car Insurance, 理賠, 客戶見證, Testimonial, 真實客戶, 名人代言, Celebrity, Little Richard, 歌手, 感恩節, Thanksgiving, 撞鹿, 鹿, 廚房, 餐桌, 幽默, 反差, 一鏡到底, 電視廣告, TV Commercial, 影片, 美國, United States, Burt Bacharach, Movie Guy",
   "category": "行銷案例",
   "references": [
@@ -142,7 +147,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 卡片只有基本資料；劇情依 WUSF（NPR 節目逐字稿）與 Spokesman-Review 整理。官方此獎項報名三支（BURT BACHARACH、LITTLE RICHARD、MOVIE GUY），本批只寫 LITTLE RICHARD；其餘兩支屬同系列同獎項，請驗收員決定是否另收或視為重複（Spokesman 另有寫 Burt Bacharach 版，未寫入）。圖用 YouTube hqdefault（480×360，case board 只有 240×180 已被體檢排除），是這支作品的影片截圖。已搜爭議：搜「GEICO Little Richard Denise Bazic ad controversy／fake／scripted／complaint」，這支沒有爭議報導；同系列的 Charo 版曾遭康乃狄克州檢察長投訴（同系列別支，不算）。"
+  "note": "官方 LTW 卡片只有基本資料；劇情依 WUSF（NPR 節目逐字稿）與 Spokesman-Review 整理。官方此獎項報名三支（BURT BACHARACH、LITTLE RICHARD、MOVIE GUY），本批只寫 LITTLE RICHARD；其餘兩支屬同系列同獎項，請驗收員決定是否另收或視為重複（Spokesman 另有寫 Burt Bacharach 版，未寫入）。圖用 YouTube hqdefault（480×360，case board 只有 240×180 已被體檢排除），是這支作品的影片截圖。已搜爭議：搜「GEICO Little Richard Denise Bazic ad controversy／fake／scripted／complaint」，這支沒有爭議報導；同系列的 Charo 版曾遭康乃狄克州檢察長投訴（同系列別支，不算）。 2026-12-11 Opus 驗：刪去來源沒有的推論（客戶見證很無聊）；事實抽查：打開 WUSF 逐字稿核對 Denise Bazic、感恩節撞鹿與 Little Richard 台詞，相符；圖打開看是兩人坐在餐桌前，是這支。官方同一報名另有 BURT BACHARACH、MOVIE GUY，已回報主對話。"
  },
  {
   "id": "ltwm-13156",
@@ -165,21 +170,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "挪威 Norsk Tipping 彩券廣告，畫面是攝影團隊，在街上採訪一名男子，字幕寫他弄丟了，價值一百萬美元的中獎彩券",
+  "idea_one_liner": "挪威彩券 Norsk Tipping 拍一名男子以為弄丟中獎彩券，引來大批「淘金客」湧進小鎮；他發現只是放錯地方，卻決定不說",
   "brand_display": "Norsk Tipping",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：TRY ADVERTISING AGENCY, Oslo\n\n【點子】Norsk Tipping 是挪威的國家彩券與運動彩券機構。目前只看得到官方案例板上的一張影片截圖：在一條有木造房屋的街上，一名攝影師扛著攝影機，一位穿橘色外套、手拿毛茸茸收音麥克風的人與一位戴毛帽的男子站在一起，畫面字幕寫著「with a man who lost his 1 million dollar winning ticket.」（跟一位弄丟價值一百萬美元中獎彩券的男人）。\n\n【執行】這支廣告的劇情、台詞與結尾，我們目前找不到文字來源，以上只描述截圖看得到的畫面，其餘不寫，待有人看過影片後補寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/klondyke-363972\nhttps://www.youtube.com/watch?v=xvXa5sTUysY",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 娛樂與休閒, Entertainment & Leisure, Norsk Tipping, 挪威國家彩券, TRY, TRY Advertising Agency, 彩券, Lottery, 樂透, 中獎, 中獎彩券, 採訪, 電視採訪, 攝影機, 收音麥克風, 字幕, 木造房屋, 電視廣告, TV Commercial, 影片, 挪威, Norway, Klondyke",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：TRY ADVERTISING AGENCY, Oslo\n\n【背景】Norsk Tipping 是挪威的國營彩券與運動彩券公司，這支是它的樂透（Lotto）廣告，由 Try 廣告公司創作、Harald Zwart 執導、Motion Blur 製作。\n\n【點子】官方簡介寫：一名男子以為自己弄丟了中獎的樂透彩券，鎮上隨即湧進一群「淘金客」想撿到它；後來他發現彩券只是放錯地方，卻決定不告訴任何人。片名 Klondyke 讓人聯想到 19 世紀末加拿大的克朗代克（Klondike）淘金潮，把一張遺失的彩券拍成引來人潮的金礦。\n\n【執行】官方案例板是一格影片截圖：在一條有木造房屋的街上，一名攝影師扛著攝影機，一位穿橘色外套、手拿收音麥克風的人與一位戴毛帽的男子站在一起，像是新聞採訪，字幕寫著「with a man who lost his 1 million dollar winning ticket.」（採訪一位弄丟價值一百萬美元中獎彩券的男人）。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/videobronze/\nhttps://www.lovethework.com/en/work/entries/klondyke-363972",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 娛樂與休閒, Entertainment & Leisure, Norsk Tipping, 挪威國家彩券, TRY, TRY Advertising Agency, 彩券, Lottery, 樂透, 中獎, 中獎彩券, 採訪, 電視採訪, 攝影機, 收音麥克風, 字幕, 木造房屋, 電視廣告, TV Commercial, 影片, 挪威, Norway, Klondyke, 淘金潮, Gold Rush, 中獎彩券, 遺失, 小鎮, 樂透, Lotto, Harald Zwart",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/klondyke-363972",
-   "https://www.youtube.com/watch?v=xvXa5sTUysY"
+   "https://www.sostav.ru/columns/cannes2007/2007/videobronze/",
+   "https://www.lovethework.com/en/work/entries/klondyke-363972"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/d356c75e10dc4a0e8f9b7736f99ae2d0",
   "image_shows": "影片截圖：木造房屋的街上，攝影師扛著攝影機，穿橘色外套拿毛茸茸麥克風的人與戴毛帽的男子站在一起，字幕寫著「with a man who lost his 1 million dollar winning ticket.」",
   "text_source_level": 1,
-  "uncertain": true,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺劇情文字來源。LTW 卡片只有基本資料；YouTube 頁面 WebFetch 讀不到內容（只有頁首頁尾）；adsspot 以外找不到《Klondyke》的報導，搜尋只得到 Norsk Tipping 其他年份作品。讀稿與一句話只寫官方案例板截圖看得到的畫面與字幕，沒有推測劇情。需本機看影片補寫（https://www.youtube.com/watch?v=xvXa5sTUysY）。已搜爭議：搜「Norsk Tipping Klondyke ad controversy／fake／withdrawn」，沒有相關報導（只有 Norsk Tipping 近年的其他事件，不算）。"
+  "note": "uncertain：缺劇情文字來源。LTW 卡片只有基本資料；YouTube 頁面 WebFetch 讀不到內容（只有頁首頁尾）；adsspot 以外找不到《Klondyke》的報導，搜尋只得到 Norsk Tipping 其他年份作品。讀稿與一句話只寫官方案例板截圖看得到的畫面與字幕，沒有推測劇情。需本機看影片補寫（https://www.youtube.com/watch?v=xvXa5sTUysY）。已搜爭議：搜「Norsk Tipping Klondyke ad controversy／fake／withdrawn」，沒有相關報導（只有 Norsk Tipping 近年的其他事件，不算）。 2026-12-11 Opus 驗：找到 Sostav 轉載的官方報名簡介（劇情與製作名單），改寫一句話與讀稿，拿掉 uncertain；YouTube 網址未打開，移出資料來源。「像是新聞採訪」依截圖畫面描述。",
+  "idea_one_liner_r0": "挪威 Norsk Tipping 彩券廣告，畫面是攝影團隊，在街上採訪一名男子，字幕寫他弄丟了，價值一百萬美元的中獎彩券"
  },
  {
   "id": "ltwm-13148",
@@ -204,10 +210,11 @@
   "awards_unverified": [],
   "idea_one_liner": "阿根廷 Nextel 用虛構的活動公司 Pedro y Marcelo Eventos 演中小企業老闆，這支拍兩人站講台前致詞",
   "brand_display": "Nextel Argentina",
-  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：WM UNITED, Buenos Aires\n\n【背景】Nextel Argentina 把中小企業（pymes）當作重要客群。Mercado 雜誌報導一組 Nextel 廣告以虛構的兩位夥伴 Pedro 與 Marcelo 經營的小型活動公司為主角，故事描寫阿根廷中小企業的處境，用幽默但不嘲笑目標對象，標語是「Pequeñas y medianas, Nextel está de su lado」（中小企業，Nextel 站在你這邊）。報導寫這組廣告 2006 年播出九支、2007 年播出六支。\n\n【點子】用兩個不存在的小公司老闆，演出中小企業會遇到的場面。報導列出的場面包括：把花園桌椅搬來當會議室桌子、隨口估價、到巴西買外幣、親手送信封給客戶；這篇報導沒有提到《Speech》這支的內容。\n\n【執行】官方案例板（影片截圖）上，兩位穿西裝的男子站在講台後，背後的布條與講台上都印著「Pedro y Marcelo Eventos」，布條上方還有一句西班牙文標語的一部分；站在麥克風前的男子單手向外攤開，像在致詞，另一位站在他後方微笑，右側有一束花。台詞與劇情我們目前沒有文字來源，故不再推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/speech-361068\nhttps://mercado.com.ar/revista/numero-1078/nextel-toma-partido/",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：WM UNITED, Buenos Aires\n\n【背景】Nextel Argentina 把中小企業（pymes）當作重要客群。Mercado 雜誌報導一組 Nextel 廣告以虛構的兩位夥伴 Pedro 與 Marcelo 經營的小型活動公司為主角，故事描寫阿根廷中小企業的處境，用幽默但不嘲笑目標對象，標語是「Pequeñas y medianas, Nextel está de su lado」（中小企業，Nextel 站在你這邊）。報導寫這組廣告 2006 年播出九支、2007 年播出六支。\n\n【點子】官方簡介寫：Peter 和 Mark（即 Pedro 與 Marcelo）是剛創業的合夥人，兩個熱情的創業家，每天用各種巧思解決遇到的難題。用兩個不存在的小公司老闆，演出中小企業會遇到的場面。報導列出的場面包括：把花園桌椅搬來當會議室桌子、隨口估價、到巴西買外幣、親手送信封給客戶；這篇報導沒有提到《Speech》這支的內容。\n\n【執行】官方案例板（影片截圖）上，兩位穿西裝的男子站在講台後，背後的布條與講台上都印著「Pedro y Marcelo Eventos」，布條上方還有一句西班牙文標語的一部分；站在麥克風前的男子單手向外攤開，像在致詞，另一位站在他後方微笑，右側有一束花。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/videobronze/\nhttps://www.lovethework.com/en/work/entries/speech-361068\nhttps://mercado.com.ar/revista/numero-1078/nextel-toma-partido/",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 商業公共服務, Commercial Public Services, Nextel, Nextel Argentina, WM United, 電信, Telecommunications, 中小企業, Pymes, SME, Pedro y Marcelo, Pedro y Marcelo Eventos, 活動公司, 致詞, Speech, 講台, 麥克風, 布條, 花束, 西裝, 幽默, 虛構人物, 電視廣告, TV Commercial, 影片, 阿根廷, Argentina",
   "category": "行銷案例",
   "references": [
+   "https://www.sostav.ru/columns/cannes2007/2007/videobronze/",
    "https://www.lovethework.com/en/work/entries/speech-361068",
    "https://mercado.com.ar/revista/numero-1078/nextel-toma-partido/"
   ],
@@ -216,7 +223,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：缺《Speech》劇情文字來源。LTW 卡片只有基本資料、adsspot 403；Mercado 報導講的是整個 Pedro y Marcelo 系列（也寫成 Pedro y Miguel），沒有提到 Speech。圖上的「Pedro y Marcelo Eventos」與此系列吻合，但報導說系列代理商是 La Negra，與官方獎項的 WM United Buenos Aires 不同，請驗收員留意是否同一件作品，讀稿已避免推測劇情與台詞。需本機看影片補寫（https://adsspot.me/media/tv-commercials/nextel-speech-9089ba55822f）。已搜爭議：搜「Nextel Argentina Pedro y Marcelo Speech ad controversy／fake／withdrawn」，沒有相關報導。"
+  "note": "uncertain：缺《Speech》劇情文字來源。LTW 卡片只有基本資料、adsspot 403；Mercado 報導講的是整個 Pedro y Marcelo 系列（也寫成 Pedro y Miguel），沒有提到 Speech。圖上的「Pedro y Marcelo Eventos」與此系列吻合，但報導說系列代理商是 La Negra，與官方獎項的 WM United Buenos Aires 不同，請驗收員留意是否同一件作品，讀稿已避免推測劇情與台詞。需本機看影片補寫（https://adsspot.me/media/tv-commercials/nextel-speech-9089ba55822f）。已搜爭議：搜「Nextel Argentina Pedro y Marcelo Speech ad controversy／fake／withdrawn」，沒有相關報導。 2026-12-11 Opus 驗：確認同一件：Sostav 官方報名資料的簡介就是 Peter&Mark 兩位創業夥伴，且客戶窗口 Marina Gomel 與 Mercado 報導中的 Nextel 廣告協調人同一人，製作公司 Krakatoa；Mercado 寫的 La Negra 與官方報名公司 WM United 不同，【得獎】行照官方。打開案例板確認是 Pedro y Marcelo Eventos 講台畫面。刪去寫稿過程的話。仍 uncertain：缺 Speech 這支的劇情。"
  },
  {
   "id": "ltwm-13149",
@@ -283,7 +290,7 @@
   "links": [
    "https://adsspot.me/media/tv-commercials/marktplaatsnl-e-bay-on-the-go-aa42786c0f4b"
   ],
-  "decision": "不收",
+  "decision": "收",
   "awards": [
    {
     "level": "Bronze",
@@ -293,18 +300,20 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "",
+  "idea_one_liner": "荷蘭分類廣告網站 Marktplaats.nl 站上有 400 萬則廣告，影片就從裡面挑出幾則，串起來說成一個故事",
   "brand_display": "Marktplaats.nl",
-  "full_text": "",
-  "tags": "",
+  "full_text": "【得獎】2007 坎城獅子獎（Cannes Lions 2007）｜影片類銅獅 Film Bronze Lion｜代理商：Y&R NOT JUST FILM, Amsterdam\n\n【背景】Marktplaats.nl 是荷蘭的線上分類廣告與二手交易網站，屬 eBay 旗下，站上有約 400 萬則廣告。\n\n【點子】官方簡介寫：網站上的商品與服務多到什麼都有，隨便挑幾則就能拼出一個故事。所以這組影片的素材，就是從站上 400 萬則廣告裡選出來的那幾則。\n\n【執行】這組影片由 Y&R Not Just Film（阿姆斯特丹）創作，Nils Gerbens 執導、Dr. Film 製作；官方在同一個獎項報名 TRAMPOLINE 與 ON THE GO 兩支，兩支的官方簡介相同。\n\n資料來源：\nhttps://www.sostav.ru/columns/cannes2007/2007/videobronze/",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2007, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Marktplaats.nl, Marktplaats, eBay, 分類廣告, 二手交易, 拍賣網站, Classifieds, 電子商務, E-commerce, Y&R, Y&R Not Just Film, 網站廣告, 用戶刊登, 說故事, Storytelling, 電視廣告, TV Commercial, 影片, 荷蘭, Netherlands",
   "category": "行銷案例",
-  "references": [],
+  "references": [
+   "https://www.sostav.ru/columns/cannes2007/2007/videobronze/"
+  ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 0,
-  "uncertain": false,
+  "text_source_level": 1,
+  "uncertain": true,
   "needs_audio": false,
-  "note": "官方報名：Marktplaats.nl (eBay)，影片類銅獅，Y&R Not Just Film Amsterdam，報名作品名 TRAMPOLINE 與 ON THE GO（同一獎項下兩支）。查不到任何描述劇情的文字來源：LTW 卡片只有基本資料、adsspot 403，搜尋找不到這支廣告；Ads of the World 的同名《On the go》是法國 Euro RSCG 的平面廣告，不是這件。官方案例板只有 240×180 的縮圖（體檢標 ✗），沒有其他可用圖。依規則不收；若主管希望收，需要有人看影片補寫（https://adsspot.me/media/tv-commercials/marktplaatsnl-e-bay-on-the-go-aa42786c0f4b，我這邊 403）。已搜爭議：搜尋沒有相關報導。"
+  "note": "官方報名：Marktplaats.nl (eBay)，影片類銅獅，Y&R Not Just Film Amsterdam，報名作品名 TRAMPOLINE 與 ON THE GO（同一獎項下兩支）。查不到任何描述劇情的文字來源：LTW 卡片只有基本資料、adsspot 403，搜尋找不到這支廣告；Ads of the World 的同名《On the go》是法國 Euro RSCG 的平面廣告，不是這件。官方案例板只有 240×180 的縮圖（體檢標 ✗），沒有其他可用圖。依規則不收；若主管希望收，需要有人看影片補寫（https://adsspot.me/media/tv-commercials/marktplaatsnl-e-bay-on-the-go-aa42786c0f4b，我這邊 403）。已搜爭議：搜尋沒有相關報導。 2026-12-11 Opus 驗：原為不收（找不到內容）；驗收找到 Sostav 轉載的官方報名簡介，依規則改收。仍 uncertain：缺 On the Go 這支用了哪些廣告、說了什麼故事；圖只有 240×180，image_url 留空待本機補。Sostav 只有一個資料來源。"
  },
  {
   "id": "ltwm-13144",
@@ -342,6 +351,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 LTW 卡片只有基本資料；內容依 Wikipedia（Carlton Draught 條目，劇情與 2006 年 9 月）與 Rian Swart 文章（Flashdance 戲仿、音樂）整理。代理商：Rian Swart 寫 Y&R ANZ Sydney（前 George Patterson Y&R），官方名單寫 George Patterson Y&R Melbourne，讀稿用官方名單，兩者可能是同一網絡不同稱呼。Wikipedia 寫主角被『拒絕後』跳舞再被錄取，Rian Swart 寫試鏡情境，兩者說法大致吻合，細節以較簡略的 Wikipedia 為準。案例圖是影片截圖，看得到評審團與啤酒杯，是這支作品。已搜爭議：搜「Carlton Draught Flashbeer ad controversy／fake／withdrawn／plagiarism」，沒有針對這支的爭議報導（Carlton 其他廣告被撤的事件是別支，不算）。"
+  "note": "官方 LTW 卡片只有基本資料；內容依 Wikipedia（Carlton Draught 條目，劇情與 2006 年 9 月）與 Rian Swart 文章（Flashdance 戲仿、音樂）整理。代理商：Rian Swart 寫 Y&R ANZ Sydney（前 George Patterson Y&R），官方名單寫 George Patterson Y&R Melbourne，讀稿用官方名單，兩者可能是同一網絡不同稱呼。Wikipedia 寫主角被『拒絕後』跳舞再被錄取，Rian Swart 寫試鏡情境，兩者說法大致吻合，細節以較簡略的 Wikipedia 為準。案例圖是影片截圖，看得到評審團與啤酒杯，是這支作品。已搜爭議：搜「Carlton Draught Flashbeer ad controversy／fake／withdrawn／plagiarism」，沒有針對這支的爭議報導（Carlton 其他廣告被撤的事件是別支，不算）。 2026-12-11 Opus 驗：事實抽查：打開 Wikipedia 核對 2006 年 9 月、Kevin Kavendish（Aaron Bertram）、被拒後跳 Flashdance 獲錄取，相符。"
  }
 ]
