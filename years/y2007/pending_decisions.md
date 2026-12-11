@@ -50,3 +50,12 @@
 - 圖：沒圖 b019 8 件（7 件廣播＋13049 ACTION HERO 官方圖只有 260×146）、b018 13043、13048、b017 13050（廣播）；偏小 b020 13071 巴哈馬（240×180）。
 - 參考：b019 MORNING VISITOR 代理商依官方 DraftFCB（GayNZ 寫 TBWA\Whybin）；b019 SUMMER HIT 的 nokia 是腳本裡的 Nokia 5200；b017 GHOST PHOTOS 依官方 Silver（LTW 寫 Bronze）。
 - 【爭議】0、撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b014–b016
+- 【爭議】候選：b015 ltwm-13002 2 DAY RULE（Cingular）：驗收員加了【爭議】段——Sprint 向美國 NAD 投訴「斷話最少」說法，Cingular 改告上法院、NAD 停審。請本機決定算不算爭議。
+- 從不收改收（驗收員找到 Sostav 官方腳本／說明／影片，請本機確認）：b016 ltwm-13027 AUCTIONEER（廣播腳本）、ltwm-13028 BALD（看過影片）、ltwm-13031 THE SIXTH SENSE（只有官方說明，uncertain、沒圖）。
+- 寫錯版本已改：b016 ltwm-13030 THE HUNT 官方說明是 2006 年《神鬼奇航2》埋 XC90 的版本，原稿寫成 2007 沉寶箱版，已重寫。
+- 仍 uncertain：b016 13024 EVOLUTION、13020 DAYDREAM（缺網站畫面）、13031 THE SIXTH SENSE；b015 13017 REVERSE（Peugeot，帆布鏡像印的原因沒有來源）、13112 BOYBAND（Coca-Cola）；b014 12992 SLIM JIM TRAP BANNER（缺橫幅玩法）。
+- 圖：沒圖 b016 13024、13026、13031、13027、13028；b014 12984 Bedroom（廣播）、12992、12990、12994、12995（官方 case board 只有 240–260px 或只有字卡）。
+- 參考：b015 IKEA COME IN TO THE CLOSET 與 2009 ltwm-03988 判斷不同件；b015 12996 HAPPINESS FACTORY 與 2008 ltwm-03474 判斷不同件；b015 13112 官方代理商 GLUE LONDON（in 寫 ISOBAR）；b014 HOW TO REMOVE 地名改正為八打靈再也。
+- 撤獎 0、重複候選 0。
