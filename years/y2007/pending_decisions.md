@@ -24,3 +24,13 @@
 - 圖：沒圖 b036 全部 5 件（官方候選只有預留圖示）、b035 13278、13274；b034 13249 jobsintown 用 One Show 圖（LTW 沒掛圖）。
 - 參考：b035 13272 Hubba Bubba 的 in 檔候選圖 03395.jpg 其實是 Panasonic 作品（LTW 卡片疑似掛錯），已改用 01603；b035 13273 Economist 另一座銅獅 BIG PICTURE（AMV BBDO）找不到作品，沒寫；b033 13237 LTW 卡片掛的圖與作品名對錯；b034 13251 STELLA 只寫官方的 Bomb。
 - 【爭議】0、撤獎 0、重複候選 0。
+
+## 2026-12-12 週六加跑：b025–b028
+- 同報名多支：b026 ltwm-13147 LITTLE RICHARD（官方同一筆報名還有 BURT BACHARACH、MOVIE GUY 兩支，只寫了 LITTLE RICHARD），要不要另收請本機決定。
+- 不收（找不到內容，不是撤獎）：b026 ltwm-13149 CHAIR、13150 STICKERS（in 檔註明官方名單找不到，也查不到得獎紀錄）；b025 13127 IN A MAN'S LIFE（只有一句標語式簡介，驗收員維持不收，請確認）。
+- 驗收員把 b026 13142 ITALY WALES、13155 ON THE GO、13151 HAIRDRESSER 與 b025 13131 PLACARD、13136 THE FOLDER、13137 TRANSFORMER BOXES 從不收改收（找到官方簡介，標 uncertain），本機看片可補強。
+- 【爭議】新增 1：b027 ltwm-13163 MONTANA METH（有學者指計畫選擇性報告成效），驗收員已在讀稿加【爭議】段，照收。
+- 仍 uncertain 13 件：b028 13180 PIG（缺橫幅互動方式）；b027 13159 PLASTIC SURGERY、13160 LONG GOODNIGHT、13165 MEMORIALS（缺劇情）；b026 13142、13155、13151、另 1 件；b025 13131、13136、13137、13138 MATERIALISM、13282 SONG（truth 廣播，一句話留空，needs_audio）。
+- 圖：沒圖 b026 13142、13155，b025 13282、13138；偏弱 b028 13175 GREAT POCKETS（案例板幾乎全黑，請本機補圖）、13180 PIG（260×146 縮圖）、b027 13165 MEMORIALS（240×180）、13168 HOSTEL、b026 13147（YouTube 縮圖）。
+- 參考：in 檔拼錯 b028 AMNESTRY（官方 AMNESTY INTERNATIONAL HONG KONG）；b028 NOSTALGIA 官方代理商 MRM Partners Norway McCann Direkte；b025 13132 官方案例板是 Panasonic 圖（掛錯），已換；b027 13161 abvv 來源程式回 418 但實際打得開。
+- 撤獎 0、重複候選 0。
