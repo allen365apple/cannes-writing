@@ -31,7 +31,7 @@
   "text_source_level": 0,
   "uncertain": false,
   "needs_audio": false,
-  "note": "所有來源都找不到這三件（Scientist、Spy、General）的畫面與文字說明：lovethework 的三張卡片與 Full Campaign 頁只有類別與獎項、沒有說明；adeevee、adsspot、adforum 擋爬蟲（403 或空頁）；Craverolanis 官網 Bonafide 專案頁的三張圖是同品牌 2007 年的 Truck Driver、Motorhome、Security，不是這三件，未採用。搜尋摘要有『Keeps you awake』之類說法，但只是摘要、沒打開過原頁，未寫入。另外 Reporte Publicidad 的官方得獎紀錄顯示只有 Scientist 是銅獅、General 與 Spy 沒有獎牌，與官方報名資料三件同列銅獅不一致，請主對話確認。已搜爭議：搜 Bonafide Scientist Spy General Cannes，無相關爭議。"
+  "note": "所有來源都找不到這三件（Scientist、Spy、General）的畫面與文字說明：lovethework 的三張卡片與 Full Campaign 頁只有類別與獎項、沒有說明；adeevee、adsspot、adforum 擋爬蟲（403 或空頁）；Craverolanis 官網 Bonafide 專案頁的三張圖是同品牌 2007 年的 Truck Driver、Motorhome、Security，不是這三件，未採用。搜尋摘要有『Keeps you awake』之類說法，但只是摘要、沒打開過原頁，未寫入。另外 Reporte Publicidad 的官方得獎紀錄顯示只有 Scientist 是銅獅、General 與 Spy 沒有獎牌，與官方報名資料三件同列銅獅不一致，請主對話確認。已搜爭議：搜 Bonafide Scientist Spy General Cannes，無相關爭議。 2026-12-11 Opus 驗：維持不收，理由是「所有來源都找不到內容」而不是獎項：官方 in 檔 awards 一筆 Press 銅獅、entry_titles 三件同列，2008 年平面系列以系列報名、一起得獎，照官方算三件同列銅獅；Reporte Publicidad 只列 Scientist 應是逐件列名的差異，不構成「只入圍」。補強未成：搜西文（Científico、Espía、General、Craverolanis）無內容；官方板圖 404；lovethework campaign coffee-330047 的圖是 Delta 咖啡的別件作品。"
  },
  {
   "id": "ltwm-03651",
@@ -141,7 +141,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "內容只有 Horizont 一篇有實質描述（官方 lovethework 卡片與 Postkiwi 只有得獎登錄），所以參考與資料來源只列這兩個打開過的頁面。找不到可用的圖：官方 case board 只有 240x180 且是空白灰畫面，adeevee 圖擋爬蟲，AdForum 也 403，image_url 留空，請本機補圖。官方卡片類別寫 Media / Recruitment，獎項是 Cyber 類 Interactive Campaigns，以官方得獎名單為準。創意團隊與日期以 Horizont 為準；網站實際看不到，只依文章描述。這是自家公司對外假裝的行銷惡作劇，揭曉後公開承認，不屬於造假指控，故未加【爭議】。已搜爭議：搜 Shen International Advertising Serviceplan hoax／fake，只有 Horizont 報導的自爆，無其他指控。"
+  "note": "內容只有 Horizont 一篇有實質描述（官方 lovethework 卡片與 Postkiwi 只有得獎登錄），所以參考與資料來源只列這兩個打開過的頁面。找不到可用的圖：官方 case board 只有 240x180 且是空白灰畫面，adeevee 圖擋爬蟲，AdForum 也 403，image_url 留空，請本機補圖。官方卡片類別寫 Media / Recruitment，獎項是 Cyber 類 Interactive Campaigns，以官方得獎名單為準。創意團隊與日期以 Horizont 為準；網站實際看不到，只依文章描述。這是自家公司對外假裝的行銷惡作劇，揭曉後公開承認，不屬於造假指控，故未加【爭議】。已搜爭議：搜 Shen International Advertising Serviceplan hoax／fake，只有 Horizont 報導的自爆，無其他指控。 2026-12-11 Opus 驗：事實抽查 Horizont（2007-12-17）：Serviceplan 與 Plan.net、shen-ia.cn 中英網站、YouTube 介紹 Ad Configurator、email 揭曉、Mr. Shen 從箱子跳出、「Only new ideas are good ideas」、創意團隊三人，都對得上。補找圖未成（Horizont og:image 只是網站 logo、官方板 240×180），image_url 仍空，請本機補。"
  },
  {
   "id": "ltwm-13750",
@@ -178,6 +178,6 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方頁面只有得獎登錄；內容全部依官方 case board 圖上的英文文字整理（Mission／Solution／Visual／Tips／Interactivity），背景詞義補自 Wikipedia。板上的 Result（引發社會現象）屬成效，未寫入。十二個月的小技巧是照板上英文小字翻譯，togijiru 譯為淘米水、kabosu 為卡波斯柑，若要更精確需看原圖。官方 in 檔品牌欄是空的，品牌依官方資料為 Yomiko Advertising 自家年曆。已搜爭議：搜 Yomiko Waste Me Not Calendar Mottainai controversy／fake／withdrawn，無爭議。"
+  "note": "官方頁面只有得獎登錄；內容全部依官方 case board 圖上的英文文字整理（Mission／Solution／Visual／Tips／Interactivity），背景詞義補自 Wikipedia。板上的 Result（引發社會現象）屬成效，未寫入。十二個月的小技巧是照板上英文小字翻譯，togijiru 譯為淘米水、kabosu 為卡波斯柑，若要更精確需看原圖。官方 in 檔品牌欄是空的，品牌依官方資料為 Yomiko Advertising 自家年曆。已搜爭議：搜 Yomiko Waste Me Not Calendar Mottainai controversy／fake／withdrawn，無爭議。 2026-12-11 Opus 驗：已打開官方 case board 核對：十二個月的廢棄物與小技巧、封面剪成便條紙盒、月底裁成便條紙、馬塔伊在聯合國介紹 Mottainai，都與讀稿相符。"
  }
 ]

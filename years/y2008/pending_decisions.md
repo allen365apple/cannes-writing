@@ -105,3 +105,10 @@
 - 圖：沒圖 b041 03606、b042 03614。
 - 參考：b040 03580 FBTO Bokito 案例板寫 2007-05-18、Ads of the World 標 2008-05，稿依案例板；b040 03584 動物園官方作品名 FROG、INSECT、CHAMELEON、BIRD 與 in 檔標題不完全一致。
 - 不收 0、重複候選 0、【爭議】0、撤獎 0。
+
+## 2026-12-12 雲端第 1 輪：b043–b045（2008 最後三批）
+- 不收（都是找不到內容，不是撤獎；本機能看片／聽音檔可補寫改收）：b043 ltwm-03627 ANGELO, MARIA（Gondola Veneziana，板圖 404）、ltwm-03631 CHURCHILL（Unibanco 廣播）、ltwm-03628 WHAT'S NEW?（Jean Lacasse 廣播）、ltwm-03632 SCHOOL YARD（挪威難民委員會廣播；三支廣播 needs_audio）；b045 ltwm-03663 SCIENTIST, GENERAL, SPY（Bonafide，無畫面或說明；官方三件同列銅獅，Reporte Publicidad 只列 Scientist，驗收員認為以官方為準）、ltwm-03654 RADIO SPOT（La Vache qui rit 廣播，無腳本音檔）。
+- 仍 uncertain：b043 03630 CATS: IMPOTENCE（缺標語或文案說明）；b044 03647 TANTRUM（缺劇情，要看片）、03641 FADED FILMS（廣播 needs_audio，音檔 https://www.youtube.com/watch?v=HFa02iw82CE）、03638 BUSH（廣播，缺腳本音檔，只有 1 個來源）。
+- 圖：沒圖 b044 03641、03638，b045 13749 SHEN（官方板只有空白灰圖，請本機補）；偏弱 b044 03650 SKYTROOP（縮圖看不出點子，建議換）、b043 03622 Kellogg、b044 03647 TANTRUM（只有 480×360 縮圖）。
+- 參考：b043 03633 Audi 只寫 FANS 戲院這支，平面 COW／ELVIS／SPEED CAMERA 找不到內容（板圖 404）；in 檔產品寫 AUDI S5、案例板是 TT Roadster，驗收員確認板子就是 FANS。b044 03644 EATING IN TOILET 引用的立法會 PDF 在雲端 SSL 驗證失敗，網址官方、內容核對過。
+- 重複候選 0、【爭議】0、撤獎 0。
