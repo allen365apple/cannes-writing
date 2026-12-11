@@ -216,9 +216,9 @@
   "image_url": "https://portal-assets.imgix.net/archive/2008/stitched/63e046a08e4bf25cbbfa65cffa54c77e.jpg",
   "image_shows": "案例板：左側 The Idea 等文字與剪報，右側六張畫面（戲院感應攝影機、How to play、銀幕上的 XC70 遊戲畫面、舉手的觀眾、各戲院位置圖）",
   "text_source_level": 1,
-  "uncertain": false,
+  "uncertain": true,
   "needs_audio": false,
-  "note": "來源是 lovethework 條目頁（只有標題與獎項）與官方案例板圖上文字。案例板上的成效（媒體報導篇數、問卷）依規則不寫。官方代理商為 NITRO, London，in 檔寫 MINDSHARE LONDON，兩個名字都在各處出現，讀稿的【得獎】行照官方。搜尋摘要提到 MediaPost 報導 2008 年有 SS+K 指控這件的坎城報名資料裡有一張截圖是他們的 NewsBreaker 裝置、不是英國觀眾玩 Volvo 遊戲（對方回應：遊戲是開發給代理商用的），但 MediaPost 兩篇文章打不開（403），未寫入讀稿，請驗收員判斷是否補【爭議】段；沒有看到撤獎。已搜爭議：「Volvo XC70 cinema game Cannes Lions controversy」，見上。 2026-12-10 Opus 驗：MediaPost 兩篇（85431、85463）curl／WebFetch 都 403，Wayback 也連不上，仍無法打開原文；依規則不從搜尋摘要寫【爭議】，列為【爭議】候選回報主對話（指控內容：SS+K 稱報名資料用了他們 NewsBreaker 的截圖、Brand Experience Lab 先替 MSNBC.com 做過同技術）。沒有撤獎紀錄。"
+  "note": "來源是 lovethework 條目頁（只有標題與獎項）與官方案例板圖上文字。案例板上的成效（媒體報導篇數、問卷）依規則不寫。官方代理商為 NITRO, London，in 檔寫 MINDSHARE LONDON，兩個名字都在各處出現，讀稿的【得獎】行照官方。搜尋摘要提到 MediaPost 報導 2008 年有 SS+K 指控這件的坎城報名資料裡有一張截圖是他們的 NewsBreaker 裝置、不是英國觀眾玩 Volvo 遊戲（對方回應：遊戲是開發給代理商用的），但 MediaPost 兩篇文章打不開（403），未寫入讀稿，請驗收員判斷是否補【爭議】段；沒有看到撤獎。已搜爭議：「Volvo XC70 cinema game Cannes Lions controversy」，見上。 2026-12-10 Opus 驗：MediaPost 兩篇（85431、85463）curl／WebFetch 都 403，Wayback 也連不上，仍無法打開原文；依規則不從搜尋摘要寫【爭議】，列為【爭議】候選回報主對話（指控內容：SS+K 稱報名資料用了他們 NewsBreaker 的截圖、Brand Experience Lab 先替 MSNBC.com 做過同技術）。沒有撤獎紀錄。 2026-12-11 本機（排程）：【爭議】候選查不到原文（MediaPost 兩篇本機也 403），先標 uncertain 留住，等柏文決定要不要加【爭議】段再上線。"
  },
  {
   "id": "ltwm-03485",
