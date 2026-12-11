@@ -80,3 +80,10 @@
   - 補寫並拿掉 uncertain／needs_audio 8 件：b036 13284 SWITCH、b025 13282 SONG、b021 13083 Foxtel、b013 12976 Bud Light（十支腳本）、12979 Lotus Spa、12981 Combos、12980 Senokot、b004 12968 ANSWERING MACHINE、b003 12891 HOEDOWN。
 - 仍待本機：b036 ltwm-13283 SCRIPT（Fairy）已改收，但腳本太短看不出笑點，保留 uncertain、needs_audio，音檔網址在 note。
 - 圖：b001 13261 Cup-a-Soup 沒有可用的圖；廣播件都沒圖。
+
+## 2026-12-12 週六加跑：b005–b007
+- 重複候選（驗收員判斷，沒改 decision，請本機決定）：b005 ltwm-12900 WOMBLEMINKI（金獅）與 ltwm-12988 FLANGERATI 都是 Taxi 替 Viagra 做的「編造語言」同一個點子（銀獅報名 CHUCKWUBBLE、FLANGERATI、WUBBLEFLAPPS 三支）。建議留 12900，12988 標重複、same_as＝ltwm-12900，獎項併入。
+- 仍 uncertain：b007 ltwm-12927 FOUR HOURS、12930 CRITIQUE（VW Passat，缺車內對白；needs_audio，mov 網址在 note，可本機轉寫）。
+- 圖：b006 ltwm-12916 LIKE A DOLL 只有 260×146 縮圖，請本機補圖；b007 13100 Gypsy Cab 用作品集實景照（490×326）。
+- 參考：b005 ltwm-12896 EARTH HOUR（2007 雪梨首屆）與 2009 ltwm-03703 判斷不同版本，不算重複；b006 13268 Touareg 的 in 檔候選圖 06861 其實是 smart ECO 海報（LTW 掛錯），已換；b005 12902 SPCA COUCH 的 LTW 卡片附的是 Milk-Bone 圖，已在官方圖庫找到正確圖（03421）；b005 13067 官方代理商 CONTRAPUNTO Madrid（in 寫 BBDO）；b007 13179 Short Car Songs 創作者作品集署名與官方 DDB Sydney 不同（寫在 note）。
+- 【爭議】0、撤獎 0。
