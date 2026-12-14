@@ -217,21 +217,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "麥當勞德國請 TRACK 把電子化顧客關係管理（eCRM）改版升級，屬創意數據類的資料應用",
-  "brand_display": "麥當勞德國 McDonald's Germany",
-  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜創意數據類銀獅 Creative Data Silver Lion｜代理商：TRACK Hamburg\n\n【背景】委託人是麥當勞德國，代理商是 Track Hamburg，報名項目是 Creative Data 類的 Creative Data Collection & Research。官方報名名稱是「McDonald's Germany - eCRM Evolution」，eCRM 即以電子方式經營顧客關係。\n\n【點子】從名稱看，這是一件把顧客關係管理持續演進的案例，但打開過的頁面只有標題、類別與年份，沒有說明它做了哪些事、用了哪些資料、顧客看到什麼。\n\n【執行】來源缺少說明，這裡不推測。官方案例板（影片畫面）只有麥當勞標誌與 i'm lovin' it 標語，看不出做法。\n\n資料來源：\nhttps://www.lovethework.com/work-awards/entries/97834\nhttps://www.lovethework.com/work-awards/entries/97824",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 銀獅, Silver Lion, 創意數據蒐集與研究, Creative Data Collection & Research, 麥當勞, McDonald's, McDonald's Germany, TRACK, TRACK Hamburg, 速食, 餐飲, eCRM, CRM, 顧客關係管理, 電子郵件, 會員, 數據, 德國, Germany, 漢堡, Hamburg",
+  "idea_one_liner": "麥當勞德國在包裝印上單品代碼，顧客輸入 McVIP App 抽獎，品牌藉此累積每人點餐資料，再推播他可能愛吃的優惠",
+  "brand_display": "麥當勞德國 McDonald's Germany（McVIP）",
+  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜創意數據類銀獅 Creative Data Silver Lion｜代理商：TRACK Hamburg\n\n【背景】麥當勞在德國經營六十多年，每天有大量客人上門，但品牌只知道他們吃得開心，對每個人的用餐習慣所知不多。TRACK Hamburg 的案例影片說，任務是讓客人持續上門、更常來，並重新贏回顧客的喜愛。\n\n【策略】目標是做出更個人化、更創新的用餐體驗，但前提是先快速認識每一位客人。\n\n【點子】麥當勞德國史上第一次在產品包裝上印代碼，而且每組代碼對應客人買的那一樣單品。品牌舉辦有大獎的抽獎活動，客人把每件產品附的促銷碼輸入麥當勞的 McVIP App 參加抽獎，麥當勞也就知道這位客人點了哪些東西。\n\n【執行】案例影片用一位 32 歲的客人 Gregor 示範：他買餐、掃描杯子上的代碼、在 App 裡收集代碼，系統就替他建立個人行為資料，例如加入日期、常去的門市、互動程度和最適合他的優惠類型。這些個人資料再和數十億筆交易紀錄比對，找出和 Gregor 口味相近的人；如果這群人也愛 McFlurry 冰淇淋，系統就推斷 Gregor 也會喜歡，知道他下一餐可能想吃什麼。接著用地理圍欄（geofencing），每位會員對應離他最近的 10 家門市，當 Gregor 走到其中一家 100 公尺內，手機就跳出專屬他的優惠，引他走進店裡。案例影片把這套做法稱為麥當勞德國 eCRM（以電子方式經營顧客關係）的演進。\n\n資料來源：\nhttps://www.youtube.com/watch?v=T7wWMDVZ_W0\nhttps://www.lovethework.com/work-awards/entries/97834\nhttps://www.lovethework.com/work-awards/entries/97824",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 銀獅, Silver Lion, 創意數據蒐集與研究, Creative Data Collection & Research, 麥當勞, McDonald's, McDonald's Germany, TRACK, TRACK Hamburg, 速食, 餐飲, eCRM, CRM, 顧客關係管理, 電子郵件, 會員, 數據, 德國, Germany, 漢堡, Hamburg, McVIP, App, 手機 App, 促銷碼, 包裝代碼, 包裝, 抽獎, Sweepstakes, 個人化, 個人化推播, 推薦, 預測, 地理圍欄, Geofencing, 定位, McFlurry, 會員資料, 行為資料",
   "category": "行銷案例",
   "references": [
+   "https://www.youtube.com/watch?v=T7wWMDVZ_W0",
    "https://www.lovethework.com/work-awards/entries/97834",
    "https://www.lovethework.com/work-awards/entries/97824"
   ],
-  "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/199437aa74564e33a4a0ba6cf017a815",
-  "image_shows": "官方案例影片畫面：綠色漸層背景上的麥當勞金拱門標誌與 i'm lovin' it 字樣（只有標誌，看不出作品內容）",
-  "text_source_level": 0,
-  "uncertain": true,
+  "image_url": "",
+  "image_shows": "",
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：官方卡片頁（entries/97834、97824）只有標題、代理商、年份與類別，沒有做法說明；YouTube 連結被 Google 擋住（要求驗證），沒打開。缺：eCRM 做了什麼、資料怎麼用、顧客端的呈現。讀稿一句話只寫得出「eCRM 升級、屬資料應用」，需要官方影片或案例頁補寫。另一頁 casestudies.com（Millennial Media）是麥當勞德國的手機定位廣告，來源未提 TRACK，不能確定是同一件，未採用。搜尋摘要提到的 McVIP 與成效數字不是打開過的頁面，未寫入。圖只有標誌，不算好圖。已搜爭議：搜「McDonald's Germany eCRM Evolution Track controversy／fake／fraud／withdrawn Cannes」，沒有相關指控。"
+  "note": "uncertain：官方卡片頁（entries/97834、97824）只有標題、代理商、年份與類別，沒有做法說明；YouTube 連結被 Google 擋住（要求驗證），沒打開。缺：eCRM 做了什麼、資料怎麼用、顧客端的呈現。讀稿一句話只寫得出「eCRM 升級、屬資料應用」，需要官方影片或案例頁補寫。另一頁 casestudies.com（Millennial Media）是麥當勞德國的手機定位廣告，來源未提 TRACK，不能確定是同一件，未採用。搜尋摘要提到的 McVIP 與成效數字不是打開過的頁面，未寫入。圖只有標誌，不算好圖。已搜爭議：搜「McDonald's Germany eCRM Evolution Track controversy／fake／fraud／withdrawn Cannes」，沒有相關指控。 2026-12-14 留住件補查：找到 DDB Worldwide 頻道上傳的官方案例影片「McDonald's: ECRM Evolution」（T7wWMDVZ_W0，2 分鐘，說明寫 TRACK Hamburg），用 yt-dlp 抓英文原音、whisper 轉寫，並逐格看畫面（包裝代碼、App 收集、Gregor 個人資料、geofencing 地圖），依此重寫讀稿與一句話，改 uncertain=false。影片裡 3 個月累積的購買筆數、顧客數、ROI、營收是成效，未寫入。圖：官方 conversion 圖只有金拱門標誌，依規則不能用，已清空；YouTube 縮圖最大只有 640x480 加黑邊（促銷碼字牆、吃漢堡的人），看不出點子，沒用；ascentialcdn storyboard 回同一張空白圖。沒圖。舊圖網址 https://ascentialcdn.filespin.io/api/v1/conversion/199437aa74564e33a4a0ba6cf017a815 。",
+  "idea_one_liner_r0": "麥當勞德國請 TRACK 把電子化顧客關係管理（eCRM）改版升級，屬創意數據類的資料應用"
  },
  {
   "id": "ltwm-07747",
