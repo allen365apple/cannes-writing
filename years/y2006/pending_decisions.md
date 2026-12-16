@@ -10,3 +10,13 @@
 - 仍 uncertain：b001 13294 REAL MEN OF GENIUS（廣播 needs_audio，缺八支逐字稿）、13335 REASSURINGLY SAFE（缺橫幅機制）；b003 13307 FIGURINE（Axe 廣播 needs_audio，音檔 adsspot 403）；b004 13475 CONEMAN（缺互動玩法）、13312 GOLF（廣播 needs_audio）。
 - 圖：沒圖 b001 13294、b003 13307、b004 13312；偏弱 b001 13290（320×240）、13621（240×180）；b002 13298 DESIGN BARCODE（官方板全黑，改用部落格 320×240）、13299 CAMERAPHONE（515×249）；b003 13303／13505（共用 YouTube 480×360）。
 - 參考：b002 13300 Harley「太太騎車去了」是依作品名與海報推得，已在稿中標明；b003 13302 沃達豐四支只寫到 Wedding。
+
+## 2026-12-17 雲端第 1 輪：b005–b007
+- 重複候選（驗收員判斷，沒改 decision，請本機決定）：
+  - b005 ltwm-13439 +10 與 ltwm-13519 PARTIDO, EQUIPO：同屬 adidas +10 活動、同代理商，官方是兩筆不同報名。建議 13439 標重複，same_as＝ltwm-13519（13519 內容較完整）。
+  - b007 ltwm-13548 LOVE LETTER 與 ltwm-13323 ASK MILK!：同屬日本牛乳「牛乳に相談だ。」活動，一支電視片、一支整合促銷。建議 13548 併入 13323。
+- 不收（找不到內容，不是撤獎；本機可補查改收）：b005 ltwm-13490 MUSIC, MORNING（無內文、無音檔）、ltwm-13537 JUST IN CASE（雷諾，只看得到一張 320×240 圖，看不出做法）。
+- 【爭議】：b006 ltwm-13363 R10 CROSSBAR（Ronaldinho 擊橫桿影片被質疑剪輯）已加【爭議】段，驗收員建議保留，但真假之爭本身是病毒片設計，請確認算不算爭議。撤獎 0。
+- 仍 uncertain：b005 13439 +10（缺四支片劇情）；b006 13544 PRESS CONFERENCE（無圖；同名同代理商片是 Lance Armstrong 記者會，但坎城案例圖是一群人圍桌，矛盾）；b007 13548 LOVE LETTER（缺劇情）。
+- 圖：沒圖 b006 13544；偏弱 b005 Y-3 CUBES（320×240）、13519 PARTIDO（非官方 YouTube 480×360）；b006 R10 CROSSBAR（480×360）、RUN BAREFOOT（糊）；b007 13548（480×360）、13638（非官方 515×265）、13324 COMCASTIC（看不出玩法）。
+- 參考：b007 13326 GHOST TROLLEY 與 2007 的 12918 是不同年、不同作品，寫手與驗收員都判斷兩筆都收。
