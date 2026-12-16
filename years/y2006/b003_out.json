@@ -140,7 +140,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 case board 只有 240×180 縮圖，改用官方卡片列的 YouTube 影片截圖（hqdefault，maxres 沒有），畫質差，且是否正是網站那支需人確認。網站內容依 Shoot 報導整理，ltw 兩張卡都沒有文字說明。官方報名標題 WHOPPERETTES 是網站，與 ltwm-13505（America's Favorite 等三支電視廣告，同一場 Whopperettes 創意）疑似重疊，請主對話決定是否併筆。已搜爭議：搜『Burger King Whopperettes controversy／fake』，未發現與這支相關的造假或撤獎指控；搜尋結果裡的『Cannes 紀錄列另一代理商 STIMMUNG』未寫入，也未打開求證。"
+  "note": "官方 case board 只有 240×180 縮圖，改用官方卡片列的 YouTube 影片截圖（hqdefault，maxres 沒有），畫質差，且是否正是網站那支需人確認。網站內容依 Shoot 報導整理，ltw 兩張卡都沒有文字說明。官方報名標題 WHOPPERETTES 是網站，與 ltwm-13505（America's Favorite 等三支電視廣告，同一場 Whopperettes 創意）疑似重疊，請主對話決定是否併筆。已搜爭議：搜『Burger King Whopperettes controversy／fake』，未發現與這支相關的造假或撤獎指控；搜尋結果裡的『Cannes 紀錄列另一代理商 STIMMUNG』未寫入，也未打開求證。 2026-12-16 Opus 驗：抽查 Shoot 的網站功能描述屬實；YouTube 截圖已打開，是 Whopperettes 舞者畫面。疑似重複：建議保留本筆、併入 13505 的影片銀獅與三支電視廣告內容，由主對話決定。"
  },
  {
   "id": "ltwm-13304",
@@ -178,7 +178,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 case board 只有 240×180 縮圖，改用官方卡片列的 YouTube 影片（fy8Naq7Onok）maxres 截圖，已打開確認是黑武士與漢堡王國王。ltw 卡片沒有文字；內容依 ClickZ 與 One Show 條目整理（One Show 只有作品名與工作人員）。已搜爭議：搜『Burger King Sith Sense controversy／fake』，沒有針對 Sith Sense 網站的爭議；只查到同期漢堡王《星際大戰》玩具促銷被基金會批評不適合兒童（別支促銷，只寫 note，未寫入讀稿）。"
+  "note": "官方 case board 只有 240×180 縮圖，改用官方卡片列的 YouTube 影片（fy8Naq7Onok）maxres 截圖，已打開確認是黑武士與漢堡王國王。ltw 卡片沒有文字；內容依 ClickZ 與 One Show 條目整理（One Show 只有作品名與工作人員）。已搜爭議：搜『Burger King Sith Sense controversy／fake』，沒有針對 Sith Sense 網站的爭議；只查到同期漢堡王《星際大戰》玩具促銷被基金會批評不適合兒童（別支促銷，只寫 note，未寫入讀稿）。 2026-12-16 Opus 驗：抽查 ClickZ：20Q 資料庫、Firstborn、國王在 15～20 題時耳語、Subservient Chicken、Summon a Friend 都對得上。"
  },
  {
   "id": "ltwm-13302",
@@ -223,7 +223,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入。內容依官方案例圖板（entry 365125，Promo 類）、D&AD 條目與 Shoot 報導整理。官方報名的作品名有四個（Gay、Son、Wedding、Pregnant），只在圖板看到 Wedding 的畫面，其餘三支的內容讀稿未寫。圖板上『Results』段（成效）未寫入。Shoot 報導的 Affair 一支屬同系列，讀稿沒寫其劇情。已搜爭議：搜『Vodafone Stop the Clock Gay Wedding Son complaint／controversy／ASA』，沒有這支系列的投訴、撤檔或爭議。"
+  "note": "官方全文需登入。內容依官方案例圖板（entry 365125，Promo 類）、D&AD 條目與 Shoot 報導整理。官方報名的作品名有四個（Gay、Son、Wedding、Pregnant），只在圖板看到 Wedding 的畫面，其餘三支的內容讀稿未寫。圖板上『Results』段（成效）未寫入。Shoot 報導的 Affair 一支屬同系列，讀稿沒寫其劇情。已搜爭議：搜『Vodafone Stop the Clock Gay Wedding Son complaint／controversy／ASA』，沒有這支系列的投訴、撤檔或爭議。 2026-12-16 Opus 驗：案例板已打開核對（新娘「It's off.」、新郎「No problem.」、結尾卡與旁白一致）；程式標的「疑似成效」是背景洞察與系列名，不是成效，保留。"
  },
  {
   "id": "ltwm-13307",
@@ -261,7 +261,7 @@
   "text_source_level": 0,
   "uncertain": true,
   "needs_audio": true,
-  "note": "廣播作品，查不到文字內容。ltw 三張卡只有作品名；官方卡片列的音檔頁 adsspot.me/media/radio/axe-deodorant-figurine-4d6e2a40661f 回 403 打不開，內容未讀到。音檔：https://adsspot.me/media/radio/axe-deodorant-figurine-4d6e2a40661f（需本機 whisper 轉寫後補寫）。沒找到可用的圖（ltw 只有廣播預設圖）。代理商只依官方名單列 LOWE BULL；搜尋結果出現的 Lowe Johannesburg 之說明未打開、未寫入。已搜爭議：搜『Axe Figurine Burp Count radio Lowe Bull controversy』沒有找到爭議紀錄。"
+  "note": "廣播作品，查不到文字內容。ltw 三張卡只有作品名；官方卡片列的音檔頁 adsspot.me/media/radio/axe-deodorant-figurine-4d6e2a40661f 回 403 打不開，內容未讀到。音檔：https://adsspot.me/media/radio/axe-deodorant-figurine-4d6e2a40661f（需本機 whisper 轉寫後補寫）。沒找到可用的圖（ltw 只有廣播預設圖）。代理商只依官方名單列 LOWE BULL；搜尋結果出現的 Lowe Johannesburg 之說明未打開、未寫入。已搜爭議：搜『Axe Figurine Burp Count radio Lowe Bull controversy』沒有找到爭議紀錄。 2026-12-16 Opus 驗：補查 Figurine／Burp／Count 的文字來源與官方頁內嵌文字，仍無內容，維持 uncertain 等音檔轉寫。"
  },
  {
   "id": "ltwm-13309",
@@ -311,7 +311,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依官方案例圖板整理（三張卡共用同一支作品，只讀了第一張卡的圖板，另外兩張未讀到額外文字）。邀請小卡拼起來是『鞋的線框』是依圖板說明（an overdimensional wire frame of the never seen before wondershoe），尺寸與拼法圖板沒細說。圖板『Result』段（訂單、完售）屬成效，未寫入。已搜爭議：搜『Asics Kinsei Helsinki Nordpol+ controversy／fake／withdrawn』，沒有這支作品的爭議。"
+  "note": "官方全文需登入，內容依官方案例圖板整理（三張卡共用同一支作品，只讀了第一張卡的圖板，另外兩張未讀到額外文字）。邀請小卡拼起來是『鞋的線框』是依圖板說明（an overdimensional wire frame of the never seen before wondershoe），尺寸與拼法圖板沒細說。圖板『Result』段（訂單、完售）屬成效，未寫入。已搜爭議：搜『Asics Kinsei Helsinki Nordpol+ controversy／fake／withdrawn』，沒有這支作品的爭議。 2026-12-16 Opus 驗：案例板已打開核對；程式標的句子是點子描述不是成效，保留。"
  },
  {
   "id": "ltwm-13505",
@@ -349,7 +349,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 case board 只有 240×180 縮圖，且 ltw 卡片都是影片、沒有文字。圖：沒找到這三支廣告各自的截圖，暫用 ltwm-13303 同一個 Whopperettes 影片截圖，是否為這支需人確認，建議本機另補圖。官方報名標題含 AMERICAS FAVORITE、MORE MAYO、EXTRA CHEESE 三支，只有第一支畫面有資料。與 ltwm-13303（Whopperettes 網站）是同一場創意，疑似重疊，請主對話決定。已搜爭議：搜『Burger King America's Favorite Whopperettes controversy』，沒有針對這支廣告的造假或撤獎指控。"
+  "note": "官方 case board 只有 240×180 縮圖，且 ltw 卡片都是影片、沒有文字。圖：沒找到這三支廣告各自的截圖，暫用 ltwm-13303 同一個 Whopperettes 影片截圖，是否為這支需人確認，建議本機另補圖。官方報名標題含 AMERICAS FAVORITE、MORE MAYO、EXTRA CHEESE 三支，只有第一支畫面有資料。與 ltwm-13303（Whopperettes 網站）是同一場創意，疑似重疊，請主對話決定。已搜爭議：搜『Burger King America's Favorite Whopperettes controversy』，沒有針對這支廣告的造假或撤獎指控。 2026-12-16 Opus 驗：抽查 Shoot：睽違 11 年超級盃、Bryan Buckley、里約七天拍攝、More Mayo 2/8、Extra Cheese 2/14 都對。疑似重複：與 13303 是同一個 Whopperettes 點子的電視版與網站版，建議本筆 decision: 重複、same_as ltwm-13303，影片銀獅併入 13303（13303 獎多：Cyber 金×2），由主對話決定。"
  },
  {
   "id": "ltwm-13513",

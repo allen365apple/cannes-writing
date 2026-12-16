@@ -62,7 +62,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「MINI Size Jung von Matt controversy／fake／withdrawn」，無爭議結果。官方 case board 文字與部落格說明一致；成效句未寫。官方卡片分類為 Use of Media。"
+  "note": "已搜爭議：搜「MINI Size Jung von Matt controversy／fake／withdrawn」，無爭議結果。官方 case board 文字與部落格說明一致；成效句未寫。官方卡片分類為 Use of Media。 2026-12-16 Opus 驗：抽查 thisisnotadvertising 與案例板：原寸車頭、敞開車門、地下道與手扶梯出入口、瑞士多個城市都對得上。"
  },
  {
   "id": "ltwm-13312",
@@ -100,7 +100,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": true,
-  "note": "已搜爭議：搜「Pioneer Golf McCann Oslo」加 controversy／fake／withdrawn，無爭議結果。查不到文字內容：lovethework 頁無腳本；音檔：https://adsspot.me/media/radio/pioneer-golf-c8a466881a69（此環境 403，未能下載）。搜尋摘要有零星腳本片段，未寫入。沒有可用圖片（官方圖是預留圖示 SVG），需補。tags 只含已確認資訊。"
+  "note": "已搜爭議：搜「Pioneer Golf McCann Oslo」加 controversy／fake／withdrawn，無爭議結果。查不到文字內容：lovethework 頁無腳本；音檔：https://adsspot.me/media/radio/pioneer-golf-c8a466881a69（此環境 403，未能下載）。搜尋摘要有零星腳本片段，未寫入。沒有可用圖片（官方圖是預留圖示 SVG），需補。tags 只含已確認資訊。 2026-12-16 Opus 驗：補查官方頁原始 HTML 沒有腳本，搜尋摘要提到的腳本片段無法在打開的頁面核實，維持 uncertain。"
  },
  {
   "id": "ltwm-13317",
@@ -153,7 +153,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「Papa John's Door Viewer Nazca Saatchi controversy／fake／withdrawn」，無爭議結果。官方三筆獎項（直效×2、Promo & Activation）為同一作品。案例板與網頁只有說明、無影片；成效句（案例板有）未寫。依案例板畫面描述貓眼裡的海報，實際貼法以案例板圖為準。"
+  "note": "已搜爭議：搜「Papa John's Door Viewer Nazca Saatchi controversy／fake／withdrawn」，無爭議結果。官方三筆獎項（直效×2、Promo & Activation）為同一作品。案例板與網頁只有說明、無影片；成效句（案例板有）未寫。依案例板畫面描述貓眼裡的海報，實際貼法以案例板圖為準。 2026-12-16 Opus 驗：案例板已打開核對畫面與標題。"
  },
  {
   "id": "ltwm-13311",
@@ -231,7 +231,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「ASB Bootscraper Tequila Auckland controversy／fake／scam／withdrawn」，無爭議結果（成效數字為案例板自述，未寫入）。"
+  "note": "已搜爭議：搜「ASB Bootscraper Tequila Auckland controversy／fake／scam／withdrawn」，無爭議結果（成效數字為案例板自述，未寫入）。 2026-12-16 Opus 驗：抽查 Ads of the World：鑄鐵刮泥器、承諾走遍農場再進屋都對得上。"
  },
  {
   "id": "ltwm-13475",
@@ -257,7 +257,7 @@
   "awards_unverified": [],
   "idea_one_liner": "MINI 在汽車社群網站旁放互動橫幅，畫面有個拿交通錐的男人，對話框叫瀏覽者把其他 6 個錐子擺到定位",
   "brand_display": "MINI（美國）",
-  "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜Cyber類銀獅 Cyber Silver Lion｜代理商：BEAM\n\n【點子】這是 BEAM Interactive 為 MINI USA 做的網頁橫幅廣告《Coneman》。\n\n【執行】目前能確認的只有案例板的一張畫面：一個汽車社群網站首頁，右側直欄是黑底的 MINI 橫幅，上方有 MINI 標誌；一位拿著橘色交通錐的男人站在欄中，上方的對話框寫著「That's it. Now get those other 6 in position.」（好了，現在把另外 6 個也擺到定位），下方有 4 個橘色交通錐，旁邊有「CLEAR」按鈕。這張畫面看來是互動橫幅，使用者似乎要擺放交通錐；但互動玩法與結局，目前沒有文字說明可以確認，因此不在此推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/coneman-368151\nhttps://www.oneclub.org/awards/theoneshow/-award/4711/coneman/\nhttps://cdn.filespin.io/api/v1/conversion/91f2921296a64449ac9b4c0d2231312b",
+  "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜Cyber類銀獅 Cyber Silver Lion｜代理商：BEAM\n\n【點子】這是 BEAM Interactive 為 MINI USA 做的網頁橫幅廣告《Coneman》。\n\n【執行】目前能確認的只有案例板的一張畫面：汽車社群網站 CarDomain 的首頁，右側直欄是黑底的 MINI 橫幅，上方有 MINI 標誌；一位拿著橘色交通錐的男人站在欄中，上方的對話框寫著「That's it. Now get those other 6 in position.」（好了，現在把另外 6 個也擺到定位），下方有 4 個橘色交通錐，旁邊有「CLEAR」按鈕。這張畫面看來是互動橫幅，使用者似乎要擺放交通錐；但互動玩法與結局，目前沒有文字說明可以確認，因此不在此推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/coneman-368151\nhttps://www.oneclub.org/awards/theoneshow/-award/4711/coneman/\nhttps://cdn.filespin.io/api/v1/conversion/91f2921296a64449ac9b4c0d2231312b",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2006, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Cyber類, Cyber, 銀獅, Silver Lion, MINI, MINI Cooper, MINI USA, BEAM, BEAM Interactive, 汽車, 橫幅廣告, Banner, 互動橫幅, Rich Media, 網頁廣告, 交通錐, Cone, 美國, United States, 波士頓, 互動",
   "category": "行銷案例",
   "references": [
@@ -270,7 +270,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "已搜爭議：搜「MINI Coneman Beam Interactive controversy／fake／withdrawn」，無爭議結果。查不到文字說明：lovethework 頁只有基本資料，adsspot（影片）403，網路搜尋沒有此作案例報導（搜尋摘要未寫入）；One Show 頁只有分類與製作人員（Art Director Jamie Bakum，CD Birch Norton／Jeff Benjamin）。依作品畫面解讀，無文字說明，互動玩法缺。影片：https://adsspot.me/media/tv-commercials/bmw-mini-cooper-coneman-aee96f71f45e"
+  "note": "已搜爭議：搜「MINI Coneman Beam Interactive controversy／fake／withdrawn」，無爭議結果。查不到文字說明：lovethework 頁只有基本資料，adsspot（影片）403，網路搜尋沒有此作案例報導（搜尋摘要未寫入）；One Show 頁只有分類與製作人員（Art Director Jamie Bakum，CD Birch Norton／Jeff Benjamin）。依作品畫面解讀，無文字說明，互動玩法缺。影片：https://adsspot.me/media/tv-commercials/bmw-mini-cooper-coneman-aee96f71f45e 2026-12-16 Opus 驗：案例板已打開，網站是 CarDomain，已補；互動玩法仍無文字來源，維持 uncertain。"
  },
  {
   "id": "ltwm-13428",
@@ -361,6 +361,6 @@
   "awards_unverified": [],
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜「MINI Have a Word」加 controversy，無結果。所有來源都找不到內容：Vimeo 頁被驗證擋住，只拿到標題「Mini 'Av a Word' - Interactive Film」；lovethework 頁只有基本資料；網路搜尋摘要提到是 glue London 的個人化影片電郵，但沒有打開過原頁（bannerblog 403），未寫入。官方 case board 太小（240x180）。依規則不收；本機可補查。"
+  "note": "已搜爭議：搜「MINI Have a Word」加 controversy，無結果。所有來源都找不到內容：Vimeo 頁被驗證擋住，只拿到標題「Mini 'Av a Word' - Interactive Film」；lovethework 頁只有基本資料；網路搜尋摘要提到是 glue London 的個人化影片電郵，但沒有打開過原頁（bannerblog 403），未寫入。官方 case board 太小（240x180）。依規則不收；本機可補查。 2026-12-16 Opus 驗：補查到內容：Vimeo oEmbed（https://vimeo.com/api/oembed.json?url=https://vimeo.com/17328550，上傳者 Dentsu Creative）描述為「Online viral messaging application featuring a loveable east-end hardnut who seems to know rather a lot. Users could create personalised films to send to their friends, featuring lots of customisable video elements.」：倫敦東區硬漢角色，使用者可自訂影片元素、做成個人化影片寄給朋友。已不算「所有來源都找不到內容」，建議改為收（uncertain，內容偏少），依指示未改 decision，交主對話決定。"
  }
 ]
