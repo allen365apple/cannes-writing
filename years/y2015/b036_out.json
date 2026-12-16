@@ -338,12 +338,12 @@
    "https://www.lovethework.com/work-awards/entries/123436",
    "https://www.lovethework.com/work-awards/entries/the-fun-queue-128925"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/116e9c314169445c9a1e3b70922fad7e",
+  "image_shows": "官方案例板（坎城活動頁 og:image）：上方 Liseberg 標誌、「THE FUN QUEUE」標題與 Helix 雲霄飛車乘客尖叫照，中間是 Challenge／Solution 文字與 Helix App 小遊戲、得到 VIP 通道票的手機畫面，下方五格說明排隊、同步遊戲、最高分者走 VIP 通道；左側有一塊 Result 成效數字（未寫入讀稿）",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "找不到好圖：lovethework 沒有候選圖，Eurobest 頁的 og:image 只是活動標誌，Liseberg 官方頁 404，image_url 留空。文字依 Eurobest 得獎頁（該頁標的是 2014 年 Eurobest 的同一支作品，內容吻合）；lovethework 兩個頁面只有基本資料。成效數字（下載、遊戲次數、回訪率）未寫。已搜爭議：Liseberg Helix Fun Queue game Shout controversy／fake／withdrawn／fraud，沒找到；有論壇留言說新的排隊區讓遊戲停用，無官方來源，不算。搜尋摘要未寫入。 2026-11-10 Opus 驗：再找圖：Eurobest 頁只有活動標誌、Liseberg 新聞室 og:image 是隔年 AeroSpin，搜不到 Helix 遊戲的案例影片，仍無圖。Eurobest 原文抽查相符（每 15 分鐘最高分者走 VIP 通道免排隊）。"
+  "note": "找不到好圖：lovethework 沒有候選圖，Eurobest 頁的 og:image 只是活動標誌，Liseberg 官方頁 404，image_url 留空。文字依 Eurobest 得獎頁（該頁標的是 2014 年 Eurobest 的同一支作品，內容吻合）；lovethework 兩個頁面只有基本資料。成效數字（下載、遊戲次數、回訪率）未寫。已搜爭議：Liseberg Helix Fun Queue game Shout controversy／fake／withdrawn／fraud，沒找到；有論壇留言說新的排隊區讓遊戲停用，無官方來源，不算。搜尋摘要未寫入。 2026-11-10 Opus 驗：再找圖：Eurobest 頁只有活動標誌、Liseberg 新聞室 og:image 是隔年 AeroSpin，搜不到 Helix 遊戲的案例影片，仍無圖。Eurobest 原文抽查相符（每 15 分鐘最高分者走 VIP 通道免排隊）。 2026-12-16 留住件補查：補圖。坎城作品頁 the-fun-queue-128925 的 og:image（conversion dc62b7…，2048×1273，打開看過）是 Helix 排隊遊戲 App 畫面，採用。另一張官方案例板（活動頁 the-fun-queue-234401 的 og:image，conversion 116e9c…）更能看出點子（雲霄飛車、排隊、每 15 分鐘一位贏家走 VIP 通道），但左側有一整塊成效數字（搭乘、下載、遊戲次數、回訪率），依規則沒採用；若柏文接受可改用。案例板文字與讀稿內容相符（每 15 分鐘最高分者走 VIP 通道）。內容原已查清，uncertain 維持 false。 二次修：依規則卡「case board 上印成效數字可以用」，圖改用官方案例板 conversion 116e9c…（2048×1448，打開看過，最能看出排隊遊戲與 VIP 通道的點子），上一版的 App 畫面 dc62b7… 作備用。"
  },
  {
   "id": "ltwm-07535",
@@ -436,7 +436,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "uncertain：找不到文字說明，點子的『冰淇淋讓孩子連打針都開心』是依畫面推測。lovethework 卡片、Bizcommunity 得獎表只有基本資料，Luerzer's Archive 被擋、Ads of the World 與 Poster House 搜到的 Freddo 是別支作品（Boyfriend 等，2018），不採用；缺的是代理商或品牌對這件作品的說明。依作品畫面解讀，無文字說明。已搜爭議：Freddo Little Girl Y&R São Paulo Cannes 2015 controversy／fake／spec／scam，沒找到任何相關報導。搜尋摘要未寫入。 2026-11-10 Opus 驗：補搜「Freddo vacina menina Y&R」「Freddo Little Girl injection」、Ads of the World、Folha Vitória（403）都沒有這件的文字說明，只確認 Y&R 替 Freddo 拿 Press 銀獅；仍 uncertain，缺代理商或品牌說明。一句話補品牌身分。",
+  "note": "uncertain：找不到文字說明，點子的『冰淇淋讓孩子連打針都開心』是依畫面推測。lovethework 卡片、Bizcommunity 得獎表只有基本資料，Luerzer's Archive 被擋、Ads of the World 與 Poster House 搜到的 Freddo 是別支作品（Boyfriend 等，2018），不採用；缺的是代理商或品牌對這件作品的說明。依作品畫面解讀，無文字說明。已搜爭議：Freddo Little Girl Y&R São Paulo Cannes 2015 controversy／fake／spec／scam，沒找到任何相關報導。搜尋摘要未寫入。 2026-11-10 Opus 驗：補搜「Freddo vacina menina Y&R」「Freddo Little Girl injection」、Ads of the World、Folha Vitória（403）都沒有這件的文字說明，只確認 Y&R 替 Freddo 拿 Press 銀獅；仍 uncertain，缺代理商或品牌說明。一句話補品牌身分。 2026-12-16 留住件補查：坎城活動頁 ice-cream-223292（現行頁要登入、Wayback 沒存檔）的 og:image 是同系列另一張（當鋪裡小男孩拿 1 元美鈔換變形機器人），作品頁 little-girl-132324 的 og:image 是本件直式原稿（conversion 874d62…）；兩張都只有畫面沒有文字說明。另查到 Wayback 存的 Freddo 2015 活動頁 freddo-223173 是 Y&R 布宜諾斯艾利斯的電影「Brain Freeze」，不是這件。葡文、英文再搜仍無代理商或報導說明。維持 uncertain，缺能證實畫面意思的文字來源。 Wayback CDX 以前綴查 work-awards/entries/（bestdayever、jackpot-119163、little-girl-13、mirtes／noemia／judite、man-youre-so-beautiful）都查無存檔（服務恢復後重查，同批 couples 查詢有結果，可確認不是逾時）。",
   "idea_one_liner_r0": "Freddo 冰淇淋的海報，小女孩笑得開心，手臂卻正被針筒注射，用打針也開心的反差，推銷冰淇淋的快樂"
  }
 ]

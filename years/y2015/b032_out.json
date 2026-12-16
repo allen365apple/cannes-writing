@@ -116,12 +116,12 @@
    "https://prnewswire.com/news-releases/regency-beauty-institute-celebrates-and-empowers-people-who-make-the-world-a-more-beautiful-place-in-new-campaign-and-video-266093781.html",
    "https://thebook.theshowmn.org/2015/40D-97020-08-AFM"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://i.vimeocdn.com/video/481516171-b2c215f86b19722bf66a6a009030f89a1624e84080179d468fbb761fe9a8fc11-d_1280x720",
+  "image_shows": "動畫影片畫面（製作公司 Hornet 官方 Vimeo 縮圖）：水彩線稿風格的海灘場景，戴眼鏡的熊在躺椅上看報，旁邊兩位女子做出粉紅大波浪與紫色高髮髻造型，背景有紅鶴、棕櫚樹和陽傘",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Regency Beauty Institute Beauty Grew All Around controversy/plagiarism/complaint，未見針對此作的爭議（Regency 2016 年關閉全部校區，與此作無關，未寫入）。找不到好圖：lovethework 無圖，YouTube 搜不到影片 ID，image_url 留空。Show MN 頁影片沒載入，只取到團隊名單，未用於內容。讀稿來源為 PR Newswire 新聞稿（品牌自述，所以只寫影片內容、不寫成效）。 2026-11-10 Opus 驗：再找圖：MediaPost 403、Show MN 頁無圖，YouTube 找不到官方影片，仍沒圖，請本機補。"
+  "note": "已搜爭議：搜 Regency Beauty Institute Beauty Grew All Around controversy/plagiarism/complaint，未見針對此作的爭議（Regency 2016 年關閉全部校區，與此作無關，未寫入）。找不到好圖：lovethework 無圖，YouTube 搜不到影片 ID，image_url 留空。Show MN 頁影片沒載入，只取到團隊名單，未用於內容。讀稿來源為 PR Newswire 新聞稿（品牌自述，所以只寫影片內容、不寫成效）。 2026-11-10 Opus 驗：再找圖：MediaPost 403、Show MN 頁無圖，YouTube 找不到官方影片，仍沒圖，請本機補。 2026-12-16 留住件補查：補圖。AWN 報導（Wayback 2025/8 存檔）嵌的影片是製作公司 Hornet 官方 Vimeo 100130311，oEmbed 確認標題「Julia Pott for Regency Beauty Institute」、片長 83 秒、代理商 COLLE + McVOY；採用其 1280×720 縮圖（打開看過，是片中水彩動畫畫面）。導演 Julia Pott、插畫 Julia Rothman 未寫入讀稿。PR Newswire 新聞稿列的 YouTube gI96YF49a_g 已下架。內容原已查清，uncertain 維持 false。"
  },
  {
   "id": "ltwm-07498",
@@ -145,21 +145,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "巴西 DDB 替 Johnson's Baby 防蚊乳液做的動畫短片，畫面是一隻蚊子擺出霹靂舞姿勢",
+  "idea_one_liner": "嬌生嬰兒防蚊乳液的動畫，一隻蚊子跳霹靂舞，引來一群蚊子一起做「隱形牆」舞步，鏡頭拉開，原來牠們全被擋在熟睡寶寶外",
   "brand_display": "Johnson's Baby 嬌生嬰兒",
-  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜影片工藝類銀獅 Film Craft Silver Lion｜代理商：DDB BRASIL São Paulo\n\n【點子】這是 Johnson's 旗下嬰兒防蚊產品的動畫影片「Breakdance」，畫面主角是一隻蚊子。（只確認到片名、畫面與官方作品資料，劇情細節缺來源，待補。）\n\n【執行】YouTube 上由 DDB Worldwide 頻道發布，標題為「Johnson & Johnson: Breakdance」。取到的畫面是深藍色背景裡一隻蚊子，單腳站立，另一隻腳高高舉起，像在擺舞蹈姿勢。官方資料列的產品是 JOHNSON'S BABY、INSECT REPELLENT，報名類別為動畫。\n\n資料來源：\nhttps://www.youtube.com/watch?v=47xS4t7YDi0\nhttps://www.lovethework.com/en/work/entries/breakdance-100867",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片工藝類銀獅, Film Craft Silver Lion, 動畫, Animation, Johnson & Johnson, 嬰兒用品, Johnson's Baby, 防蚊, 驅蚊, 蚊子, Insect Repellent, 霹靂舞, Breakdance, 擬人化, DDB BRASIL, DDB, 巴西, Brazil, 舞蹈",
+  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜影片工藝類銀獅 Film Craft Silver Lion｜代理商：DDB BRASIL São Paulo\n\n【點子】巴西 DDB 替 Johnson & Johnson 的嬌生嬰兒防蚊乳液（Johnson's Anti-mosquito Lotion）做了一支動畫短片。片子借用霹靂舞裡的經典動作「隱形牆」（invisible wall，舞者雙手像貼在一面看不見的牆上摸索）：蚊子們跳著跳著都卡在同一面看不見的牆前，鏡頭拉開才揭曉牠們其實是被擋在熟睡寶寶外面，接著帶出防蚊乳液。\n\n【執行】根據坎城官方的作品說明，影片一開始，一隻蚊子在屋子裡飛，停在一件看起來像家具的東西上。突然響起霹靂舞音樂，這隻蚊子跟著節拍跳起舞來，動作像真正的 B-Boy，跳了月球漫步（moonwalk）、手臂波浪（arm wave）等招式。接著牠指向其他蚊子，大家開始一起跳。\n\n然後牠們跳起「隱形牆」：先是一隻做，接著一大群都在做，而且這個動作持續得比前面的舞步都久。這時鏡頭拉開，觀眾才看到所有蚊子都圍在一個熟睡的寶寶旁邊做「隱形牆」，怎樣都靠近不了。最後畫面帶出嬌生防蚊乳液，字卡寫著「Keep Them Away」（讓牠們離遠一點）。\n\n官方作品資料列的產品是 JOHNSON'S BABY 防蚊產品，報名的是影片工藝類的動畫項目。YouTube 上 DDB Worldwide 頻道發布的版本，縮圖是深藍背景裡一隻蚊子單腳站立、另一腳高舉的舞姿。\n\n資料來源：\nhttps://web.archive.org/web/20240722081033/https://www.lovethework.com/work-awards/campaigns/breakdance-232051\nhttps://www.youtube.com/watch?v=47xS4t7YDi0\nhttps://www.lovethework.com/en/work/entries/breakdance-100867",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片工藝類銀獅, Film Craft Silver Lion, 動畫, Animation, 動畫短片, Johnson & Johnson, 嬌生, Johnson's Baby, 嬌生嬰兒, 嬰兒用品, 防蚊液, 防蚊乳液, 驅蚊, Insect Repellent, Mosquito Repellent, 蚊子, 霹靂舞, Breakdance, 街舞, B-Boy, 隱形牆, Invisible Wall, 月球漫步, Moonwalk, 擬人化, 幽默, 反轉結局, 產品示範, 寶寶, 嬰兒, DDB BRASIL, DDB, 巴西, Brazil, 舞蹈",
   "category": "行銷案例",
   "references": [
+   "https://web.archive.org/web/20240722081033/https://www.lovethework.com/work-awards/campaigns/breakdance-232051",
    "https://www.youtube.com/watch?v=47xS4t7YDi0",
    "https://www.lovethework.com/en/work/entries/breakdance-100867"
   ],
   "image_url": "https://i.ytimg.com/vi/47xS4t7YDi0/maxresdefault.jpg",
   "image_shows": "深藍背景裡一隻蚊子單腳站立、另一腳高舉，像擺出舞蹈姿勢",
-  "text_source_level": 1,
-  "uncertain": true,
+  "text_source_level": 0,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜 Johnson's Baby Breakdance mosquito DDB Brasil controversy/fake/withdrawn，未見相關報導（只有搜尋摘要，其中 DDB Brazil 的 9/11 平面廣告爭議是另一支作品，未寫入）。uncertain：lovethework 頁只有得獎資料；YouTube 頁文字讀不到，只有 oembed 標題與縮圖。搜尋摘要提到「蚊子在嬰兒周圍排成隱形牆、結尾 Keep Them Away」，頁面沒打開，未寫入。缺：影片完整劇情，需看影片。 2026-11-10 Opus 驗：再找：lovethework 活動頁只有一張模糊的室內畫面（conversion fe57d8…，看不出點子，未採用）；DDB Worldwide 另有 YouTube yvKaJ9YjzDc「Breakdance Repelente」，頁面讀不到說明；Acontecendo Aqui 只列名單。劇情仍缺，維持 uncertain。"
+  "note": "已搜爭議：搜 Johnson's Baby Breakdance mosquito DDB Brasil controversy/fake/withdrawn，未見相關報導（只有搜尋摘要，其中 DDB Brazil 的 9/11 平面廣告爭議是另一支作品，未寫入）。uncertain：lovethework 頁只有得獎資料；YouTube 頁文字讀不到，只有 oembed 標題與縮圖。搜尋摘要提到「蚊子在嬰兒周圍排成隱形牆、結尾 Keep Them Away」，頁面沒打開，未寫入。缺：影片完整劇情，需看影片。 2026-11-10 Opus 驗：再找：lovethework 活動頁只有一張模糊的室內畫面（conversion fe57d8…，看不出點子，未採用）；DDB Worldwide 另有 YouTube yvKaJ9YjzDc「Breakdance Repelente」，頁面讀不到說明；Acontecendo Aqui 只列名單。劇情仍缺，維持 uncertain。 2026-12-16 留住件補查：打開坎城官方案例頁的 Wayback 存檔（work-awards/campaigns/breakdance-232051，2024/7），讀到官方作品說明全文（蚊子跳霹靂舞、群體做隱形牆、鏡頭拉開是圍著熟睡寶寶、片尾 Keep Them Away），依此重寫一句話與讀稿，改 uncertain=false。YouTube 影片本機 yt-dlp 下載被擋（403），未逐格看片。圖沿用 YouTube 縮圖（蚊子舞姿，是片中畫面）；官方 conversion fe57d8… 仍是模糊室內畫面，不換。 二次修：【點子】拿掉「牆是塗在寶寶身上的乳液」這個推論，只寫官方說明有的（被擋在寶寶外、片尾帶出產品）；text_source_level 依定義改 0（官方報獎說明）。",
+  "idea_one_liner_r0": "巴西 DDB 替 Johnson's Baby 防蚊乳液做的動畫短片，畫面是一隻蚊子擺出霹靂舞姿勢"
  },
  {
   "id": "ltwm-07506",
@@ -183,23 +185,24 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "嬌生 K-Y Touch 按摩油兼潤滑液的廣播廣告《Man Boobs》《Bald Spot》，內容待聽音檔補寫",
+  "idea_one_liner": "嬌生 K-Y Touch 潤滑液的廣播，用 R&B 慢情歌深情讚美中年伴侶的禿頭、男人胸和口臭，要讓老夫老妻的愛重新變新鮮",
   "brand_display": "K-Y Touch（嬌生）",
-  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜健康與保健類銀獅 Health & Wellness Silver Lion｜代理商：DDB CANADA Toronto\n\n【背景】K-Y Touch 2 合 1 溫感按摩油兼潤滑液，由 DDB Canada 多倫多辦公室替 Johnson & Johnson 推出「Warm Up To Love Again」活動。Adweek 報導，活動的電視與網路短片是讓女性在伴侶做日常小事（例如發動割草機、做仰臥起坐）時，配上慢動作與節奏藍調，對他們重新產生好感。\n\n【點子】廣播部分官方報名為兩支作品《Man Boobs》與《Bald Spot》。這兩支廣播的台詞與聲音做法缺來源，這裡先不寫。\n\n【執行】Strategy、Marketing 與 Bizcommunity 的得獎名單都把兩支列為 DDB Canada Toronto 為 K-Y Touch 製作的廣播作品。\n\n資料來源：\nhttps://www.adweek.com/?p=1726042\nhttps://www.bizcommunity.com/Article/196/111/130198.html\nhttps://marketingmag.ca/cannes/jwt-ddb-in-the-running-for-canadas-first-lions-of-2015-149704/",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 健康與保健類銀獅, Health & Wellness Silver Lion, K-Y, KY, K-Y Touch, Johnson & Johnson, 潤滑液, 按摩油, 溫感, 情趣, 親密關係, 中年夫妻, 廣播, Radio, 廣播廣告, 音效設計, Sound Design, 幽默, 加拿大, Canada, DDB CANADA, DDB, Warm Up To Love Again, 男人胸部, 禿頭",
+  "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜健康與保健類銀獅 Health & Wellness Silver Lion｜代理商：DDB CANADA Toronto\n\n【背景】K-Y Touch 2 合 1 是嬌生（Johnson & Johnson）旗下的溫感按摩油兼潤滑液。坎城官方案例頁說明，有許多 45～55 歲的女性處在長期、一對一的關係裡，其中不少已經少了點火花。另外，這支廣播必須符合加拿大廣告標準委員會（ASC）的規範，不能誇大，也不能對產品效果做具體宣稱。\n\n【點子】既然不能直接說產品多有效，DDB Canada 就寫了三首原創的 R&B 慢板情歌（slow jam），每首都在描述 K-Y 怎麼讓一對伴侶重燃激情。笑點在歌詞：情歌照樣唱得纏綿，被深情讚美的卻是中年伴侶身上一點也不性感的地方。坎城得獎的是其中兩首：《Man Boobs》與《Bald Spot》。\n\n【執行】兩首都用纏綿的慢板 R&B 唱法。《Man Boobs》把變薄的髮線、多毛的屁股、男人胸、垮下的肩膀、體味和晨間口氣一一唱成情話，副歌一再重複「你的男人胸好迷人」。《Bald Spot》則唱伴侶灰白的頭髮、狂流的汗、亮到能照出臉的禿頭、牙縫裡的菠菜、香港腳和拔鼻毛的樣子，最後邀對方先把孩子送去托兒所。\n\n兩首最後都由旁白收尾：「Make old love feel new again with KY Touch 2-in-1 Lubricant.」（用 K-Y Touch 2 合 1 潤滑液，讓老夫老妻的愛重新變新鮮。）官方報名把這兩首列在健康與保健類的 OTC 應用項目。\n\n資料來源：\nhttps://web.archive.org/web/20240716031102/https://www.lovethework.com/work-awards/campaigns/ky-touch-2-in-1-warming-massage-oil-and-personal-lubricant-222517\nhttps://web.archive.org/web/20241005092255/https://www.lovethework.com/work-awards/entries/man-boobs-120737\nhttps://web.archive.org/web/20240916135749/https://www.lovethework.com/work-awards/entries/bald-spot-120734",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 健康與保健類銀獅, Health & Wellness Silver Lion, K-Y, KY, K-Y Touch, Johnson & Johnson, 嬌生, 潤滑液, Lubricant, 按摩油, Massage Oil, 情趣用品, 性健康, 親密關係, 中年夫妻, 老夫老妻, 伴侶, 廣播, Radio, 廣播廣告, 原創歌曲, 情歌, R&B, 慢歌, Slow Jam, 歌詞, 幽默, 反差, 自嘲, 法規限制, 禿頭, 男人胸, Man Boobs, Bald Spot, 加拿大, Canada, DDB CANADA, DDB",
   "category": "行銷案例",
   "references": [
-   "https://www.adweek.com/?p=1726042",
-   "https://www.bizcommunity.com/Article/196/111/130198.html",
-   "https://marketingmag.ca/cannes/jwt-ddb-in-the-running-for-canadas-first-lions-of-2015-149704/"
+   "https://web.archive.org/web/20240716031102/https://www.lovethework.com/work-awards/campaigns/ky-touch-2-in-1-warming-massage-oil-and-personal-lubricant-222517",
+   "https://web.archive.org/web/20241005092255/https://www.lovethework.com/work-awards/entries/man-boobs-120737",
+   "https://web.archive.org/web/20240916135749/https://www.lovethework.com/work-awards/entries/bald-spot-120734"
   ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 1,
-  "uncertain": true,
-  "needs_audio": true,
-  "note": "已搜爭議：搜 K-Y Touch radio Man Boobs Bald Spot controversy/fake/withdrawn Cannes，未見相關報導。uncertain：廣播內容讀不到（adsspot 頁 403，domeniqueraso.com 作品集只列片名；domeniqueraso 頁面另寫「2023」製作年，與 2015 得獎不符，未採用）。音檔頁：https://adsspot.me/media/radio/k-y-man-boobs-0ffc472bacdc（搜尋結果給的，頁面打不開，本機用 whisper 補寫）。另注意：官方 entry_titles 有兩支（MAN BOOBS、BALD SPOT），lovethework 兩張卡 bald-spot-120734、man-boobs-120737。沒有可用圖。讀稿的電視短片內容來自 Adweek（活動背景），不是這兩支廣播。 2026-11-10 Opus 驗：再找：adsspot 音檔頁、Strategy 得獎報導 403，London International Awards 頁 401，仍沒有逐字稿；搜尋摘要說是「妻子對發福禿頭的丈夫唱情歌」，未打開來源，未寫入。維持 uncertain、needs_audio。",
-  "idea_one_liner_r0": "K-Y Touch 潤滑按摩油的廣播廣告《Man Boobs》《Bald Spot》，內容待補"
+  "text_source_level": 0,
+  "uncertain": false,
+  "needs_audio": false,
+  "note": "已搜爭議：搜 K-Y Touch radio Man Boobs Bald Spot controversy/fake/withdrawn Cannes，未見相關報導。uncertain：廣播內容讀不到（adsspot 頁 403，domeniqueraso.com 作品集只列片名；domeniqueraso 頁面另寫「2023」製作年，與 2015 得獎不符，未採用）。音檔頁：https://adsspot.me/media/radio/k-y-man-boobs-0ffc472bacdc（搜尋結果給的，頁面打不開，本機用 whisper 補寫）。另注意：官方 entry_titles 有兩支（MAN BOOBS、BALD SPOT），lovethework 兩張卡 bald-spot-120734、man-boobs-120737。沒有可用圖。讀稿的電視短片內容來自 Adweek（活動背景），不是這兩支廣播。 2026-11-10 Opus 驗：再找：adsspot 音檔頁、Strategy 得獎報導 403，London International Awards 頁 401，仍沒有逐字稿；搜尋摘要說是「妻子對發福禿頭的丈夫唱情歌」，未打開來源，未寫入。維持 uncertain、needs_audio。 2026-12-16 留住件補查：打開坎城官方案例頁與兩支報名作品頁的 Wayback 存檔（campaigns/ky-touch-…-222517、entries/man-boobs-120737、entries/bald-spot-120734），讀到官方說明（45～55 歲女性、三首原創 R&B 慢歌、ASC 不能誇大的限制）與兩支英文歌詞全文；另開 ADCC 頁（Man Boobs 廣播單支、文案 Domenique Raso）。依此重寫一句話與讀稿（只轉述大意），拿掉原稿的電視片背景與 Adweek／Bizcommunity／Marketing 名單來源，改 uncertain=false、needs_audio=false。音檔仍沒下載到（官方頁音檔不可下載），讀稿只依官方歌詞，沒寫演唱者是誰。沒圖：官方案例頁的 Presentation Image（conversion 7d1d3f…）現在打開是別件（Sainsbury's Spooky Speaker），不能用；兩支作品頁只有音檔圖示。 二次修：【執行】兩首歌詞改成摘要轉述（不逐句翻譯），拿掉 ADCC 的別獎說法與來源；另看過官方活動頁其餘三張 conversion 圖與一格 storyboard（Gillette Movember、模糊藍色畫面、營火劇照），都是別件，確定沒圖。官方活動頁寫「2 Silver Cannes Lions」（兩支各一座銀獅），【得獎】行照 in 檔 award_line 未改，請主對話留意。text_source_level 依定義改 0。",
+  "idea_one_liner_r0": "K-Y Touch 潤滑按摩油的廣播廣告《Man Boobs》《Bald Spot》，內容待補",
+  "idea_one_liner_r1": "嬌生 K-Y Touch 按摩油兼潤滑液的廣播廣告《Man Boobs》《Bald Spot》，內容待聽音檔補寫"
  },
  {
   "id": "ltwm-07496",

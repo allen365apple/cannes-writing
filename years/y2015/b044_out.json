@@ -191,22 +191,24 @@
       }
     ],
     "awards_unverified": [],
-    "idea_one_liner": "美國保險公司 Liberty Mutual 請親友在臉書寫加油話，系統即時送到馬拉松賽道旁的螢幕，給跑者看",
+    "idea_one_liner": "美國保險公司 Liberty Mutual 讀取跑者號碼布晶片，即時替他在臉書發文求加油，親友回覆會秀在他經過的賽道螢幕",
     "brand_display": "Liberty Mutual（Bank of America 芝加哥馬拉松贊助）",
-    "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜創意數據類銅獅 Creative Data Bronze Lion｜代理商：HAVAS WORLDWIDE NEW YORK\n\n【背景】Liberty Mutual 是芝加哥馬拉松的長期贊助商。創作者作品頁寫道，品牌不想只靠旗幟、紙杯和毛巾這類常見的贊助物，而是希望贊助能表現出對跑者整段賽程的關心。\n\n【點子】讓跑者在比賽當下，就能收到親友的即時加油。\n\n【執行】這是 2014 年芝加哥馬拉松的活動。Havas 為 Liberty Mutual 做了一個以臉書為基礎的網頁與手機 App「Moving Words」（軟體測試公司 SOASTA 的案例說明）。跑者穿戴一套可穿戴式裝置；家人和朋友在臉書上寫下個人化的加油留言，系統在比賽進行時把留言傳到賽道上，顯示在沿途的大型影像螢幕，讓每位跑者在需要鼓勵的時候看到寫給自己的話。\n\n（能打開的來源只有作品集頁面與 SOASTA 案例摘要，裝置如何辨識跑者、留言何時出現的細節沒有說明。）\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/chicago-marathon-moving-words-97692\nhttps://www.igarber.com/liberty-mutual-moving-words2014-chicago-marathon\nhttps://www.casestudies.com/company/soasta/case-study/chicago-marathoners-receive-digital-encouragement-with-moving-words-app-road-tested-by-soasta",
-    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 銅獅, Bronze Lion, 創意數據類銅獅, Creative Data Bronze Lion, Social Data, 社群數據, Liberty Mutual, Liberty Mutual Insurance, 保險, Havas, Havas Worldwide, Havas Worldwide New York, 芝加哥馬拉松, Chicago Marathon, 馬拉松, 跑者, 運動贊助, 贊助, 加油, 鼓勵, 臉書, Facebook, 社群, 即時, 即時互動, 可穿戴裝置, 穿戴式科技, 大型螢幕, 賽道, 美國, United States, 芝加哥, Chicago, 溫暖",
+    "full_text": "【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜創意數據類銅獅 Creative Data Bronze Lion｜代理商：HAVAS WORLDWIDE NEW YORK\n\n【背景】美國保險公司 Liberty Mutual 是芝加哥馬拉松的長期贊助商。官方案例板寫的任務是：利用這次馬拉松贊助，讓更多人認識品牌，並表現品牌想幫助人們，不論是在路上、在車裡，還是穿著跑鞋的時候。創作者作品頁也提到，品牌不想只靠旗幟、紙杯和毛巾這類常見的贊助物。\n\n【點子】「Moving Words」（標語 Give Your Run a Voice，讓你的跑步說話）把跑者在賽道上的數據，即時翻成一句句「像本人在說話」的臉書貼文，讓親友知道他現在跑得怎樣、好回應他；再把親友的回覆搬到賽道旁，在跑者最需要的時候出現在他眼前。官方案例板稱這是第一個在比賽途中、即時進行的對話。\n\n【執行】根據官方案例板，做法分四步。一、追蹤：讀取每位跑者號碼布上的 RFID 晶片。二、判讀：從這些數據看出跑者是在變慢、加速，還是維持配速。三、發文：系統即時把數據翻成描述跑者感受的貼文，發到臉書，例如「18.6 英里、1:03:30，我快燒起來了，很需要一些加油」，讓親友的回應更有針對性。四、鼓舞：親友的回覆顯示在賽道旁的大螢幕上，同樣靠 RFID 對準那位跑者經過的時機，例如螢幕上寫著「GOOD LUCK JIM!!! YOU ARE AMAZING!!!」並署名留言的人。\n\n這是 2014 年芝加哥馬拉松的活動，Havas 為 Liberty Mutual 做了以臉書為基礎的網頁與手機 App；軟體測試公司 SOASTA 的案例說明提到，他們在比賽前替這套系統做過負載測試。\n\n資料來源：\nhttps://ascentialcdn.filespin.io/api/v1/conversion/8e2bbeeabd4b47cdbb7f5894121027a6\nhttps://www.lovethework.com/work-awards/campaigns/chicago-marathon-moving-words-225388\nhttps://www.igarber.com/liberty-mutual-moving-words2014-chicago-marathon\nhttps://www.casestudies.com/company/soasta/case-study/chicago-marathoners-receive-digital-encouragement-with-moving-words-app-road-tested-by-soasta",
+    "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2015, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創意數據類, Creative Data, 銅獅, Bronze Lion, 創意數據類銅獅, Creative Data Bronze Lion, Social Data, 社群數據, 即時數據, Real-time Data, Liberty Mutual, Liberty Mutual Insurance, 保險, 保險公司, Havas, Havas Worldwide, Havas Worldwide New York, 芝加哥馬拉松, Chicago Marathon, 馬拉松, 跑者, 路跑, 運動贊助, 贊助, 加油, 鼓勵, 臉書, Facebook, 社群貼文, 手機 App, App, RFID, 晶片, 號碼布, 配速, 即時, 即時互動, 數據轉文字, 大型螢幕, 戶外螢幕, 數位看板, 賽道, Give Your Run a Voice, 美國, United States, 芝加哥, Chicago, 溫暖",
     "category": "行銷案例",
     "references": [
-      "https://www.lovethework.com/en/work/entries/chicago-marathon-moving-words-97692",
+      "https://ascentialcdn.filespin.io/api/v1/conversion/8e2bbeeabd4b47cdbb7f5894121027a6",
+      "https://www.lovethework.com/work-awards/campaigns/chicago-marathon-moving-words-225388",
       "https://www.igarber.com/liberty-mutual-moving-words2014-chicago-marathon",
       "https://www.casestudies.com/company/soasta/case-study/chicago-marathoners-receive-digital-encouragement-with-moving-words-app-road-tested-by-soasta"
     ],
-    "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/034d672be2384a6df4559f74c75c2511",
-    "image_shows": "官方案例影片截圖：Bank of America Chicago Marathon 起跑拱門下，擠滿穿號碼布的跑者，賽道護欄上印著 Nike、Abbott 等贊助商字樣；看不出點子本身",
+    "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/8e2bbeeabd4b47cdbb7f5894121027a6",
+    "image_shows": "官方案例板（坎城案例頁 og:image）：左側 Liberty Mutual Insurance「Moving Words – Give Your Run a Voice」標誌與跑者插圖，右側四格步驟 Track（號碼布 RFID）、Process（配速）、Post（臉書貼文「18.6 MILES I'M FEELING THE BURN」）、Inspire（賽道旁螢幕顯示「GOOD LUCK JIM!!! YOU ARE AMAZING!!!」），下方有 Challenge／Idea／Results 文字欄（右下一欄是成效數字，未寫入讀稿）",
     "text_source_level": 2,
-    "uncertain": true,
+    "uncertain": false,
     "needs_audio": false,
-    "note": "資料不足：官方 lovethework 頁與 Cannes 活動頁沒有內文，只有作品集 igarber 一頁寫得到機制，缺跑者如何被辨識（搜尋摘要稱用號碼布 RFID、依預計完賽時間挑選顯示時機，但未能打開原始頁面，未寫入）、規模與時間年份。成效數字（留言數、讚數、曝光）與搜尋摘要提到的「近一成跑者報名」都未寫入。圖片只有影片截圖，找不到更能呈現點子的圖。已搜爭議：搜「Liberty Mutual Moving Words Chicago Marathon controversy／fake／fraud／withdrawn」，沒有找到相關指控（結果只有 2026 年無關的 Liberty Biberty 吉祥物抗議）。 2026-11-11 Opus 驗：補 SOASTA 案例頁（2014 年、臉書網頁與手機 App）。再搜仍打不開寫 RFID 號碼布與目標完賽時間的原始頁（lovethework 兩頁無內文、creativepool 擋、Chief Marketer 404），維持 uncertain：缺跑者辨識方式與留言觸發時機。SOASTA 的曝光、留言數、完賽率屬成效未寫。圖：case board 只是起跑畫面，YouTube sddefault 是 0101 字卡更差，維持 case board。"
+    "note": "資料不足：官方 lovethework 頁與 Cannes 活動頁沒有內文，只有作品集 igarber 一頁寫得到機制，缺跑者如何被辨識（搜尋摘要稱用號碼布 RFID、依預計完賽時間挑選顯示時機，但未能打開原始頁面，未寫入）、規模與時間年份。成效數字（留言數、讚數、曝光）與搜尋摘要提到的「近一成跑者報名」都未寫入。圖片只有影片截圖，找不到更能呈現點子的圖。已搜爭議：搜「Liberty Mutual Moving Words Chicago Marathon controversy／fake／fraud／withdrawn」，沒有找到相關指控（結果只有 2026 年無關的 Liberty Biberty 吉祥物抗議）。 2026-11-11 Opus 驗：補 SOASTA 案例頁（2014 年、臉書網頁與手機 App）。再搜仍打不開寫 RFID 號碼布與目標完賽時間的原始頁（lovethework 兩頁無內文、creativepool 擋、Chief Marketer 404），維持 uncertain：缺跑者辨識方式與留言觸發時機。SOASTA 的曝光、留言數、完賽率屬成效未寫。圖：case board 只是起跑畫面，YouTube sddefault 是 0101 字卡更差，維持 case board。 2026-12-16 留住件補查：坎城官方案例頁（work-awards/campaigns/chicago-marathon-moving-words-225388）現在要登入看不到內文、Wayback 沒有存檔，但頁面 og:image 是官方案例板（conversion 8e2bbe…，2048×1448，打開看過），板上文字寫清楚四步驟：號碼布 RFID 追蹤 → 判讀變慢／加速／配速 → 即時翻成描述跑者感受的臉書貼文 → 親友回覆依 RFID 顯示在賽道螢幕。補上原本缺的跑者辨識方式與留言觸發時機，拿掉原稿「跑者穿戴一套可穿戴式裝置」（板上寫的是號碼布晶片），重寫一句話與讀稿，改 uncertain=false。圖換成此案例板（右下有一欄成效數字，讀稿未寫）；舊圖是起跑拱門影片截圖 conversion 034d67…。 二次核對：重開 SOASTA 案例頁，確認 SOASTA 在賽前用 CloudTest 替這套臉書 App 做負載測試；text_source_level 依定義改 2（官方案例板）。",
+    "idea_one_liner_r0": "美國保險公司 Liberty Mutual 請親友在臉書寫加油話，系統即時送到馬拉松賽道旁的螢幕，給跑者看"
   },
   {
     "id": "ltwm-07628",
