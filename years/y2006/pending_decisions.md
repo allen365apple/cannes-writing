@@ -50,3 +50,10 @@
   - b018 13416 FAIR ENOUGH（缺三支片劇情，沒圖）、13483 TV, MICROWAVE, CAR（只看到微波爐那則）、13412 STORE, MOTO, BUILDING（點子是看圖推測）、13607 OLD DJ（廣播 needs_audio，音檔 soundcloud jamute/radio-hsbc-old-dj，沒圖）。
 - 圖：沒圖 b016 13713；b017 13407；b018 13416、13607。偏弱 b018 13413 SUGAR BABY LOVE（只有 YouTube 480×360 縮圖）。
 - 參考：b017 13718 GUNS FOR SALE 已確認就是 Amnesty UK 的 Teleshop；b018 13410 官方 case board 錯配，已改用 Ads of the World 圖；b016 PIRATED DVD 依官方寫《Tsotsi》（Adweek 寫 RV 不採用）。
+
+## 2026-12-18 雲端第 3 輪：b019–b021
+- 重複候選 0；【爭議】候選 0；坎城撤獎 0。
+- 不收（找不到內容，不是撤獎；本機可補查改收，6 件）：b019 DUCK & PIG（Electrolux 廣播，沒腳本沒音檔）、POST（皇家海軍陸戰隊）、SPANISHRUSSIAN（Knorr；官方有 VLADIMIR、SPANISHRUSSIAN 兩支名稱，補查時要對清楚）、SUICIDE（Electrolux 上海）；b021 SAVIOUR（Traxx FM 廣播）、FEEL VOLVO C70（可試 campaignlive.co.uk/article/volvo-puts-itv-centre-c70-push/545211，雲端 403）。
+- 仍 uncertain（2 件）：b020 13434 TRAMPOLINE（Discover，缺這支的玩法）、13549 SPOON（Economist，缺巧思說明）。
+- 圖：沒圖 b019 STARBURST。偏弱 b020 13426 PJOTRO.COM（網友 YouTube 截圖）、13427 20LIVES（影片縮圖看不出遊戲）、13434 TRAMPOLINE（只有 240×180）；b019 BEST CIGARETTE（只有標題畫面）。
+- 參考：b020 13436 LATIN PUPPET 案例板自述「為符合影展規定先在自家節目播出」，沒有外界指控，驗收員判斷不算【爭議】，只寫 note；b021 13448 in 檔標題與官方報名名稱不同，稿寫的是官方 YANOMAMI／BUSHMAN／ABORIGINE 那組。
