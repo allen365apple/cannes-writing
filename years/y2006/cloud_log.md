@@ -1,2 +1,3 @@
 - 2026-12-17 02:07（台北）開工：b001 b002 b003 b004 b005 b006 b007
 - 2026-12-17 02:07 雲端 2006 第 1 輪（台北 02:00）收尾：寫完並驗完 b001–b007（7 批 70 件：收 61、不收 9，都不是撤獎；收的件中仍 uncertain 8）。2006 累計驗完 7／44 批，剩 b008–b044。待決新增 21 件（重複候選 3：13505／13303 Whopperettes、13439／13519 adidas +10、13548／13323 牛乳に相談だ；改收建議 1：13474；找不到內容不收 7；【爭議】2：STILLFREE、R10 CROSSBAR；仍 uncertain 8，其中廣播缺音檔 3），另有圖不理想約 15 件。連不上：adsspot、adforum、bannerblog、commarts、Lürzer's、Vimeo（驗證）、YouTube 內文、mediapost、adage、web.archive.org、Snopes、WARC、ifdesign、campaignbrief 等；www2.wam.go.jp、demo.fb.se 不在允許網域；lovethework 2006 條目沒有內文。寫手、驗收員都沒有違規，程式檢查也沒掃到違規。沒撞額度。（收尾時間 2026-12-17 02:33 台北）
+- 2026-12-17 14:08（台北）開工：b008 b009 b010 b011 b012 b013 b014
