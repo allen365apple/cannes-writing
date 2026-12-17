@@ -39,3 +39,14 @@
 - 仍 uncertain（7 件）：b013 13371 CRASH（Itaú 橫幅，缺按鍵後發生什麼）、13373 LOCATION、13378 BACKYARD BBQ（兩支廣播 needs_audio）；b014 13383 SHORTEST（金氏廣播 needs_audio）、13385 3356／26 EMIL（海報文字讀不到）、13382 HER PAST（缺動畫內容）、13707 WELCOME（缺劇情）。
 - 圖：沒圖 b013 13373、13378；b014 13383 SHORTEST、DREAM KITCHENS。偏弱 b013 13372（官方板全黑，用 468×351 小圖）、13379 CHOIR、13380（官方板不是這支，改用 YouTube 縮圖）；b012 13360、13368（600px）。
 - 參考：b012 13368 日期疑點已查清（先刊 Blood 雜誌，9 月是之後部長推的餐廳募款）；b014 CRASHED ICE 官方代理商 DIESEL 是 Sid Lee 2006 年前的舊名，同一家。
+
+## 2026-12-18 雲端第 3 輪：b015–b018
+- 重複候選（驗收員判斷，沒改 decision，請本機決定）：b016 ltwm-13399 LORD OF THE RINGS 與 ltwm-13507 WHICH BOOK：同一組 Midland 小書，《魔戒》小書就是 WHICH BOOK 三本中的 Story 1。建議留 13399、13507 改「重複」，獎項併進 13399。
+- 【爭議】候選 0；坎城撤獎 0。
+- 仍 uncertain（10 件）：
+  - b015 13393 FRIDGE, COUCH, CAR（杜蕾斯，缺文字說明或有標語的原圖）。
+  - b016 13401 LOVE STORY（缺各集劇情）、13629 UNDERWORLD GAME（缺玩法）、13713 PSP（判斷與 D&AD Duke 網站同一件，但缺同時寫兩個名稱的來源，也沒圖）。
+  - b017 13407 JetBlue FIRST CLASS, DIRECT TV（廣播 needs_audio，沒圖）、13695 FOTOSENTIMIENTOS.COM（缺網站怎麼把家暴訊息放進賀卡）。
+  - b018 13416 FAIR ENOUGH（缺三支片劇情，沒圖）、13483 TV, MICROWAVE, CAR（只看到微波爐那則）、13412 STORE, MOTO, BUILDING（點子是看圖推測）、13607 OLD DJ（廣播 needs_audio，音檔 soundcloud jamute/radio-hsbc-old-dj，沒圖）。
+- 圖：沒圖 b016 13713；b017 13407；b018 13416、13607。偏弱 b018 13413 SUGAR BABY LOVE（只有 YouTube 480×360 縮圖）。
+- 參考：b017 13718 GUNS FOR SALE 已確認就是 Amnesty UK 的 Teleshop；b018 13410 官方 case board 錯配，已改用 Ads of the World 圖；b016 PIRATED DVD 依官方寫《Tsotsi》（Adweek 寫 RV 不採用）。
