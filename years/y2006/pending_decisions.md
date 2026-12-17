@@ -31,3 +31,11 @@
   - b011 13597 TOWN, BEACH, PARK（只看到 TOWN 一則）。
 - 圖：沒圖 b009 13340、13435；b010 13691；b011 13356 CHECK UP。偏弱 b008 13499 WALLABY（240×180，建議補大圖）、13332 GORILLA（oneclub 模糊圖）；b010 13341（YouTube 480×360，官方板只是黑底說明卡）。
 - 參考：b008 13331 ARIEL ROUTE 有來源說只入圍，以官方金獅為準；b009 13365 ENJOY RESPONSIBLY 是品牌自編假事件，無人指控，未加【爭議】；b011 13356 CHECK UP 2005 年曾被英國廣播審查限時段播出，只寫 note。
+
+## 2026-12-17 雲端第 2 輪：b012–b014
+- 重複候選（驗收員判斷，沒改 decision，請本機決定）：b014 ltwm-13707 WELCOME 與 ltwm-13486 IKEA 戶外海報：同屬 SCPF 為 IKEA 西班牙做的「Independent Republic of your Home」活動。建議 13707 改「重複」、same_as＝ltwm-13486，影片銅獅併進 13486。
+- 【爭議】候選：b012 ltwm-13368 番茄醬包（紐西蘭）：刊在 Blood 雜誌的這組廣告曾被紐西蘭 Axis Awards 拒於參賽，原因不明；目前只寫在 note，請決定要不要加【爭議】段。撤獎 0。
+- 不收（找不到內容，不是撤獎；本機可補查改收）：b012 ltwm-13359 OOPS（Poliflor，只有 240×180 圖，adsspot 擋）、ltwm-13744 NEW YORK, BARCELONA（Monopoly，DDB Madrid，無圖無內文）。
+- 仍 uncertain（7 件）：b013 13371 CRASH（Itaú 橫幅，缺按鍵後發生什麼）、13373 LOCATION、13378 BACKYARD BBQ（兩支廣播 needs_audio）；b014 13383 SHORTEST（金氏廣播 needs_audio）、13385 3356／26 EMIL（海報文字讀不到）、13382 HER PAST（缺動畫內容）、13707 WELCOME（缺劇情）。
+- 圖：沒圖 b013 13373、13378；b014 13383 SHORTEST、DREAM KITCHENS。偏弱 b013 13372（官方板全黑，用 468×351 小圖）、13379 CHOIR、13380（官方板不是這支，改用 YouTube 縮圖）；b012 13360、13368（600px）。
+- 參考：b012 13368 日期疑點已查清（先刊 Blood 雜誌，9 月是之後部長推的餐廳募款）；b014 CRASHED ICE 官方代理商 DIESEL 是 Sid Lee 2006 年前的舊名，同一家。
