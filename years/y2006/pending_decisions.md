@@ -20,3 +20,14 @@
 - 仍 uncertain：b005 13439 +10（缺四支片劇情）；b006 13544 PRESS CONFERENCE（無圖；同名同代理商片是 Lance Armstrong 記者會，但坎城案例圖是一群人圍桌，矛盾）；b007 13548 LOVE LETTER（缺劇情）。
 - 圖：沒圖 b006 13544；偏弱 b005 Y-3 CUBES（320×240）、13519 PARTIDO（非官方 YouTube 480×360）；b006 R10 CROSSBAR（480×360）、RUN BAREFOOT（糊）；b007 13548（480×360）、13638（非官方 515×265）、13324 COMCASTIC（看不出玩法）。
 - 參考：b007 13326 GHOST TROLLEY 與 2007 的 12918 是不同年、不同作品，寫手與驗收員都判斷兩筆都收。
+
+## 2026-12-17 雲端第 2 輪：b008–b011
+- 重複候選：無（驗收員確認 b010 13589 TED ON TAP 與案例板 Stolen Glasses 是同一件、b011 13357 與 Irish Times「Various Sizes」是同一組，都不是重複）。【爭議】0、撤獎 0。
+- 不收（找不到內容，不是撤獎；本機可補查改收）：b010 ltwm-13347 SLOW, SPANISH, FADO（PT Prime 廣播，無內文無音檔）；b011 ltwm-13354 CAR WRECK（廣播金獅，adsspot 403，無音檔）。
+- 仍 uncertain（14 件）：
+  - b008 13332 GORILLA（缺橫幅互動玩法）、13330 DIRECTIONS（無文字說明）、13438 DRAIN, CHIMNEYS（缺 DRAIN 畫面）。
+  - b009 13340 BUTTERCUP（Twist Lemon 廣播 needs_audio，四支）、13435 POSTER（Virgin Money，無任何說明、無圖）、13525 BIRD（Virgin Trains，缺影片內容）、13336 DO IT YOURSELF（42Below，來源薄）、13580（Virgin Atlantic 三張只看到一張）。
+  - b010 13342 WORLD MAP、13343 VISIT SWEDEN、13345 BUGGER ALL、13346 SCROLL、13691 HUSBANDS FOR SALE（都缺作品說明；13691 無圖）。
+  - b011 13597 TOWN, BEACH, PARK（只看到 TOWN 一則）。
+- 圖：沒圖 b009 13340、13435；b010 13691；b011 13356 CHECK UP。偏弱 b008 13499 WALLABY（240×180，建議補大圖）、13332 GORILLA（oneclub 模糊圖）；b010 13341（YouTube 480×360，官方板只是黑底說明卡）。
+- 參考：b008 13331 ARIEL ROUTE 有來源說只入圍，以官方金獅為準；b009 13365 ENJOY RESPONSIBLY 是品牌自編假事件，無人指控，未加【爭議】；b011 13356 CHECK UP 2005 年曾被英國廣播審查限時段播出，只寫 note。
