@@ -57,3 +57,12 @@
 - 仍 uncertain（2 件）：b020 13434 TRAMPOLINE（Discover，缺這支的玩法）、13549 SPOON（Economist，缺巧思說明）。
 - 圖：沒圖 b019 STARBURST。偏弱 b020 13426 PJOTRO.COM（網友 YouTube 截圖）、13427 20LIVES（影片縮圖看不出遊戲）、13434 TRAMPOLINE（只有 240×180）；b019 BEST CIGARETTE（只有標題畫面）。
 - 參考：b020 13436 LATIN PUPPET 案例板自述「為符合影展規定先在自家節目播出」，沒有外界指控，驗收員判斷不算【爭議】，只寫 note；b021 13448 in 檔標題與官方報名名稱不同，稿寫的是官方 YANOMAMI／BUSHMAN／ABORIGINE 那組。
+
+## 2026-12-18 雲端第 4 輪：b022–b025
+- 重複候選 1：b024 13482 GOOD, BAD（AOL 影片）／13724（AOL 戶外看板）——驗收員判斷是同一個 AOL 討論區活動的影片版與戶外版，請決定要不要合併或兩件都收。
+- 【爭議】候選 1：b023 13463 TRUTH（Recrear）——Adweek 報導評審質疑播出語言與真實性，沒有撤獎；驗收員建議保留【爭議】段。這件同時是 uncertain（缺點子的關鍵：片中提示文字倒過來讀意思相反，沒有可驗證來源）。
+- 坎城撤獎 0。
+- 不收（找不到內容，不是撤獎；本機可補查改收，6 件）：b023 13468 WELCOME（Wrigley）、13461 PILLINGS（Kerrang!/Too Far）、13460 WALRUS（Monster.com 廣播，adsspot 403）、13467 VALENTINE'S DAY（Pedigree 廣播；in 檔候選圖其實是南非器官捐贈那件，那件在 b036）；b025 13559 BOOTS（McDonald's，DDB Amsterdam）、13733 INNER CHILD（McDonald's Australia）。
+- 仍 uncertain（8 件，含 TRUTH）：b022 13451 HUMANITY（缺逐場景劇情）、13450 BOOK, TRUCK, BIKE（缺文字說明）；b023 13463 TRUTH；b024 13477 VAN、13480 NAMES（廣播 needs_audio，音檔在 adsspot，需本機轉寫）；b025 13485 LITTLE RABBIT, DOG（缺畫面與標語）、13491 PATHS（缺橫幅互動方式）、13487 KILLING DEATH（缺劇情）。
+- 圖：b022 13453 BRAVO、13451 改用影片縮圖，程式標「太小」，請決定是否接受；b025 13488 AMORA 圖幾乎全黑；b025 13485 只有空白螢幕；b024 13481 MAYDAY 暗色畫面看不出點子。
+- 參考：b022 13453 BRAVO 驗收員確認是 Tango Clear 仿 Sony Bravia，已拿掉 uncertain；b024 13481 MAYDAY 笑點已改正（sinking 聽成 thinking）。
