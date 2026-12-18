@@ -104,3 +104,12 @@
 - 仍 uncertain（12 件）：b037 13647 PINT（缺官方說明）、13645 MOUNTAIN（只有案例板）、13649（占位）；b039 13664、13671、13675、13676（廣播 needs_audio）、13669 SEEDS OF BEAUTY（缺互動說明）、13674 BLEACHERS（星巴克，缺劇情，一句話改占位）；b040 13679 WIN A TV、13686 DESIGN FOR ALL（都只有單一來源；後者是 2005 上線版，是否同得獎版未證實）、13687（占位）。
 - 圖：沒圖 b037 13649；b039 13664、13667（官方圖 240×180）、13671、13675、13676；b040 13679、13686、13687。圖不理想：b040 13688 STICK 用有 Partizan 浮水印的 YouTube 縮圖（官方板 240×180）；b039 13669 偏糊；13674 只有一格畫面。
 - 參考：驗收員補到大圖後拿掉 uncertain：b037 13651 ACTRON、b039 13673 BOUNTY（代理商照官方 Tiempo BBDO）、b040 13684 LEGENDS；b040 13685 SUPERSIZE CONDOM 案例板上印電台與市府標誌，確認是 Tulipan 作品、兩者為合作單位；b039 13674 星巴克官方代理商欄 MJZ、One Show 另列 Fallon。
+
+## 2026-12-19 週六加跑：b036、b038
+- 【爭議】候選 1，已加段請確認：b038 13659 CEMETERY（反菸）。Snopes 2006 文章說流傳的吸菸室天花板圖是仿平面廣告做的海報，懷疑照片是刻意布置、不確定是否真的貼過；並提 2004 年印尼有類似構圖的反菸廣告。驗收員判斷屬「被質疑執行照片造假」，在讀稿最後加了【爭議】段、Snopes 加進資料來源；不算就刪那段。
+- 重複候選 0；坎城撤獎 0；違規 0。
+- 請統一標準（只有一格截圖的件）：b038 13656 BIRD 依 b035 GIRL, BOY 做法收＋uncertain；b036 13626 PAVEMENT 同樣只有一格截圖卻是不收。請和 b034 VACUUM／b033 DUCK 一起定。
+- 不收（找不到內容，不是撤獎，2 件）：b036 13626 PAVEMENT（Auckland City Mission）、13634 WILD FLATULENCE, POO POURRI（Ecomist 廣播，已標 needs_audio 但沒音檔網址）。
+- 仍 uncertain（3 件）：b038 13656 BIRD（缺影片內容，截圖看不出點子）、13653 REQUESTS、13660 CAN'T LIGHT UP（廣播 needs_audio，沒找到音檔網址，占位，各只有 1 個來源）。
+- 圖：沒圖 b038 13653、13660、13715（廣播）；圖不理想 13656 BIRD。
+- 參考：驗收員補到內容後拿掉 uncertain：b036 13635 NUR DIE（原圖正是 YUCCA，官方 YUCCA 卡縮圖錯配）、b038 13657 SORRY MUM（adliterate 全文）、13655 JETSTAR（補看三張）、13715 HIV IS GREAT（D&AD 腳本）；b036 13631 PIGS 用同獎同報名的 COW 案例板。
