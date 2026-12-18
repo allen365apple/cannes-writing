@@ -73,3 +73,10 @@
 - 不收（找不到內容，不是撤獎；本機可補查改收，3 件）：b026 13496 THE AD WITHOUT PAPER（Greenpeace 廣播）；b027 13509 DOG（Bavaria，YouTube 有影片，本機看片可補寫改收）、13665 PARKING SYSTEM（Audi 廣播；官方 product 欄寫 A4 GPS、in 檔寫 A4 APS，疑似打錯）。
 - 仍 uncertain（9 件）：b026 13494 GLOBAL RESEARCH SHOW（單一 D&AD 來源、沒圖）、13504 UNICORN（缺音檔）；b027 13510 BLISTER（缺巧思說明）、13515 THE GUY（缺音檔）、13698 BEARD（缺劇情）；b028 13523 METROPOLIS（單一來源、圖 240×180）、13528 SHOE（點子依畫面推測）、13521 Wonderbra 三張（缺說明，只看到餐廳那張）、13520 TOGETHER（缺劇情）。
 - 其他：b027 13512 CONCERT 的銀獅報名還含 DOCTOR 一支，內容沒找到、稿只寫 CONCERT，CONCERT 也沒圖；b028 13522 TRAILER CRASHERS 判斷是同一件，但沒有文章寫明是 Tequila Digital Sydney 做的；b028 13522 圖只有 240×180；b026 13501 MAN MOM 五支只寫兩支。
+
+## 2026-12-19 雲端第 5 輪：b029–b032
+- 重複候選 0（驗收員確認：b032 13582 WORDS 與 D&AD 頁是同一件；b030 13547 PENGUIN 全年清單沒有其他 Miller 動物條目；National Geographic Kids 的 Tornado 不在清單）；【爭議】候選 0；坎城撤獎 0。
+- 不收（找不到內容，不是撤獎；本機可補查改收，4 件）：b029 13536 VICHY HOMME（Euro RSCG 4D France）、13542 CELEBRATION, POINTER（CareerBuilder 黑猩猩系列；PETA 對整個系列的批評驗收員判斷不算【爭議】）、13539 LULLABY（Pampers）；b030 13554 LESSON 13（Companhia Athletica）。
+- 仍 uncertain（15 件）：b029 13534 CONFIRMED BACHELOR（GNC）、13538 GRENADE（聯合國）——只有圖、看不出巧思；b030 13553 ASHES（KitKat，缺片中內容）、13546 DARTH VADER（Orange，缺台詞劇情）、13558 TRANSVESTITE（Tribeca，只有 Shoot 一篇且日期 2007 年）、13556 DINNER TABLE（Interflora，缺說明）；b031 13566 NEW WORD（廣播 needs_audio，一句話與讀稿是占位）、13569 WILKINSON D.A.R.E.（缺網站內容，占位）、13682 ROUND THE FIRE（Coca-Cola，缺劇情，占位；驗收員建議本機看片仍找不到就改不收）；b032 13576 ASKING DIRECTIONS（VW Polo GTI，缺情節；官方另有 GAS STATION、PARKING）、13582 WORDS（National Geographic，沒看到影片）、13572 DEATH SCENE（廣播 needs_audio；官方另有 ACCEPTANCE SPEECH）、13581 500 SHEETS（Twinsaver 廣播 needs_audio；Ads of the World 標 2007 年 1 月）。
+- 圖：沒圖 b029 13533 LOVE（Smirnoff）、b030 13545 BLACKOUT（Orange，案例板全黑），以及上列 13558、13566、13569、13582、13572、13581。
+- 參考：b029 13533 LOVE 依 D&AD 互動電視版頁面寫，驗收員判斷同一案；b030 13550 BAG OF SMILES 改用 postkiwi 影片截圖（程式會標有 case board 沒用）；b032 Simpsons 改用台灣譯名。
