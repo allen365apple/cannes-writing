@@ -116,7 +116,7 @@
   "text_source_level": 1,
   "uncertain": true,
   "needs_audio": false,
-  "note": "只找到 D&AD 作品頁一個文字來源（講 Dentsu 為 Tokyo FM 節目做的語音部落格）；lovethework 卡片頁只有標題與獎項，沒有說明文字。D&AD 頁是 D&AD 的資料，沒有明講就是坎城得獎的同一版，標題與客戶、代理商相符才採用，缺官方案例板或第二個說明來源，故 uncertain。官方候選圖只有 240×180 的空圖（✗），其他來源找不到這件作品的圖（D&AD 頁只有通用橫幅），image_url 留空，缺圖。「Global Research Show」節目名稱的含義沒有來源，不寫。已搜爭議：搜「Tokyo FM Global Research Show Dentsu controversy／fake／withdrawn」，沒有針對此作品的爭議（出現的是 Dentsu 東京奧運案，與此無關，不算）。"
+  "note": "只找到 D&AD 作品頁一個文字來源（講 Dentsu 為 Tokyo FM 節目做的語音部落格）；lovethework 卡片頁只有標題與獎項，沒有說明文字。D&AD 頁是 D&AD 的資料，沒有明講就是坎城得獎的同一版，標題與客戶、代理商相符才採用，缺官方案例板或第二個說明來源，故 uncertain。官方候選圖只有 240×180 的空圖（✗），其他來源找不到這件作品的圖（D&AD 頁只有通用橫幅），image_url 留空，缺圖。「Global Research Show」節目名稱的含義沒有來源，不寫。已搜爭議：搜「Tokyo FM Global Research Show Dentsu controversy／fake／withdrawn」，沒有針對此作品的爭議（出現的是 Dentsu 東京奧運案，與此無關，不算）。 2026-12-18 Opus 驗：事實抽查：重開 D&AD 頁核對，語音部落格、音量轉人偶動作、留言轉電腦語音都與原文相符；另搜仍只有這一個說明來源、沒有圖，維持 uncertain。"
  },
  {
   "id": "ltwm-13500",
@@ -139,9 +139,9 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "比利時平權機構發 4.6 萬張貼紙給身障駕駛，貼在違停車上，卡片問：想再停這，要選截肢還是癱瘓？",
+  "idea_one_liner": "布魯塞爾平權機構發 4.6 萬張「罰單」給身障駕駛，夾在違停車的雨刷下，卡片問：想再停這，要選截肢還是癱瘓？",
   "brand_display": "布魯塞爾平權機構",
-  "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜媒體類銀獅 Media Silver Lion｜代理商：LG&F\n\n【背景】案例板寫道，還是有太多人把車停在身障駕駛專用的車位。布魯塞爾平權機構（The Brussels Equal Rights Organisation，官方客戶名 Cellule Egalité des Chances）想傳達一個清楚的訊息，制止這種不顧他人的行為。\n\n【點子】罰單不由警察開，而是讓身障者自己貼給違停的人。卡片上的話帶著反諷：違停的人若「想再停在這裡」，就得先從清單裡挑一種身障。\n\n【執行】機構發出 4.6 萬張貼紙（案例板稱 tickets，像罰單），交給身障者，讓他們貼在停在自己車位的車的擋風玻璃雨刷下。卡片大字寫「YES I would like to park here again」（是的，我想再停在這裡），下面接「SO I CHOOSE:」（所以我選），列出五個勾選框：截肢左腿、截肢右腿、癱瘓、多發性硬化症、脊柱裂；底下小字是「Keep this space free for those who really need it」（把這個位子留給真正需要的人）。案例板的照片是並排兩張：一邊是被水泥塊擋住的空車位，標著輪椅圖示，一邊是一輛銀色小車停在同一個位子，擋風玻璃上貼著這張卡片。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/parking-ticket-370906\nhttps://portal-assets.imgix.net/archive/2006/stitched/6606d0f1d599d3e63619f647ad6befd0.jpg",
+  "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜媒體類銀獅 Media Silver Lion｜代理商：LG&F\n\n【背景】案例板寫道，還是有太多人把車停在身障駕駛專用的車位。布魯塞爾平權機構（The Brussels Equal Rights Organisation，官方客戶名 Cellule Egalité des Chances）想傳達一個清楚的訊息，制止這種不顧他人的行為。\n\n【點子】罰單不由警察開，而是讓身障者自己貼給違停的人。卡片上的話帶著反諷：違停的人若「想再停在這裡」，就得先從清單裡挑一種身障。\n\n【執行】機構把 4.6 萬張卡片（案例板稱 tickets，也就是「罰單」）發給身障駕駛，讓他們夾在占用身障車位的車子雨刷下。卡片大字寫「YES I would like to park here again」（是的，我想再停在這裡），下面接「SO I CHOOSE:」（所以我選），列出五個勾選框：截肢左腿、截肢右腿、癱瘓、多發性硬化症、脊柱裂；底下小字是「Keep this space free for those who really need it」（把這個位子留給真正需要的人）。案例板的照片是並排兩張：一邊是被水泥塊擋住的空車位，標著輪椅圖示，一邊是一輛銀色小車停在同一個位子，擋風玻璃上貼著這張卡片。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/parking-ticket-370906\nhttps://portal-assets.imgix.net/archive/2006/stitched/6606d0f1d599d3e63619f647ad6befd0.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2006, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 媒體類, Media, 公益與議題行銷, Pro Bono and Cause Marketing, 銀獅, Silver Lion, 布魯塞爾平權機構, Cellule Egalité des Chances, Brussels Equal Rights, LG&F, LG&F Brussels, Grey Brussels, 身障, 身心障礙, 身障駕駛, Disabled Drivers, 身障車位, 無障礙車位, 違規停車, 違停, 停車, 罰單, Parking Ticket, 貼紙, 卡片, 雨刷, 擋風玻璃, 輪椅, 輪椅圖示, 公益, 非營利, 公共服務, ⭐卡片, ⭐游擊, 戶外, 街頭, 反諷, 黑色幽默, 比利時, Belgium",
   "category": "行銷案例",
   "references": [
@@ -153,7 +153,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方文字說明需登入，內容依官方案例板整理（4.6 萬張、卡片內容與車位照片都取自圖上文字）；官方代理商名 LG&F，in 檔標題列 Grey Brussels，award_line 照官方。案例板結尾的媒體關注屬成效，未寫入。coolmarketingthoughts 連結 503 打不開。已搜爭議：搜「Parking ticket disabled drivers Brussels LG&F Cannes 2006 silver controversy／fake／scam／withdrawn」，沒有針對此作品的爭議報導。"
+  "note": "官方文字說明需登入，內容依官方案例板整理（4.6 萬張、卡片內容與車位照片都取自圖上文字）；官方代理商名 LG&F，in 檔標題列 Grey Brussels，award_line 照官方。案例板結尾的媒體關注屬成效，未寫入。coolmarketingthoughts 連結 503 打不開。已搜爭議：搜「Parking ticket disabled drivers Brussels LG&F Cannes 2006 silver controversy／fake／scam／withdrawn」，沒有針對此作品的爭議報導。 2026-12-18 Opus 驗：看案例板原圖，卡片是夾在雨刷下的 ticket，不是貼紙，一句話與讀稿改「卡片」；客戶是布魯塞爾的機構，一句話「比利時」改「布魯塞爾」。",
+  "idea_one_liner_r0": "比利時平權機構發 4.6 萬張貼紙給身障駕駛，貼在違停車上，卡片問：想再停這，要選截肢還是癱瘓？"
  },
  {
   "id": "ltwm-13504",
@@ -166,7 +167,7 @@
   "links": [
    "https://adsspot.me/media/radio/calpol-childrens-painkilers-unicorn-c382d449b398"
   ],
-  "decision": "不收",
+  "decision": "收",
   "awards": [
    {
     "level": "Silver",
@@ -176,10 +177,10 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "",
+  "idea_one_liner": "英國兒童止痛藥 Calpol 的 Unicorn、Santa 兩支廣播廣告，劇情待取得音檔轉寫後補寫",
   "brand_display": "Calpol",
-  "full_text": "",
-  "tags": "",
+  "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜Radio類銀獅 Radio Silver Lion｜代理商：JWT\n\n【點子】官方報名的作品名是 UNICORN（獨角獸）與 SANTA（聖誕老人），兩支都是輝瑞（Pfizer）旗下兒童止痛藥 Calpol 的廣播廣告，由 JWT 製作。目前沒有找到可以引用的文字內容或逐字稿，點子與執行待音檔轉寫後補寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/unicorn-365599\nhttps://www.lovethework.com/en/work/entries/santa-365598",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2006, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio類, Radio, 廣播類, 銀獅, Silver Lion, Pharmacy, 藥品, Calpol, 輝瑞, Pfizer, JWT, JWT London, 兒童止痛藥, 止痛藥, 醫藥, 兒童, 獨角獸, Unicorn, 聖誕老人, Santa, 廣播, 廣播廣告, 聲音, 英國, UK",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/unicorn-365599",
@@ -188,9 +189,9 @@
   "image_url": "",
   "image_shows": "",
   "text_source_level": 0,
-  "uncertain": false,
+  "uncertain": true,
   "needs_audio": true,
-  "note": "廣播作品，官方報名 UNICORN 與 SANTA 兩支。lovethework 卡片頁（unicorn-365599、santa-365598）只有標題與獎項，沒有說明或音檔；adsspot 的 Unicorn 頁面（https://adsspot.me/media/radio/calpol-childrens-painkilers-unicorn-c382d449b398，in 檔連結）與 adeevee 頁都連不上（403／空白）；lovethework 另一個 CALPOL 頁也無文字。圖片候選是預留圖（✗），無其他圖。目前沒有任何可讀的內容，先標 不收；若主對話要補，需有人用音檔轉逐字稿（adsspot 頁有 Unicorn 音檔，我打不開）。搜尋摘要說同系列有 Easter Bunny、Tooth Fairy 兩支，但沒有 Unicorn 內容，未寫入。已搜爭議：搜「Calpol Unicorn radio JWT 2006」，沒有爭議資料。"
+  "note": "廣播作品，官方報名 UNICORN 與 SANTA 兩支。lovethework 卡片頁（unicorn-365599、santa-365598）只有標題與獎項，沒有說明或音檔；adsspot 的 Unicorn 頁面（https://adsspot.me/media/radio/calpol-childrens-painkilers-unicorn-c382d449b398，in 檔連結）與 adeevee 頁都連不上（403／空白）；lovethework 另一個 CALPOL 頁也無文字。圖片候選是預留圖（✗），無其他圖。目前沒有任何可讀的內容，先標 不收；若主對話要補，需有人用音檔轉逐字稿（adsspot 頁有 Unicorn 音檔，我打不開）。搜尋摘要說同系列有 Easter Bunny、Tooth Fairy 兩支，但沒有 Unicorn 內容，未寫入。已搜爭議：搜「Calpol Unicorn radio JWT 2006」，沒有爭議資料。 2026-12-18 Opus 驗：依規則卡「找不到文字內容但有音檔 → uncertain」改「收」：in 檔連結是 adsspot 的 radio 音檔頁（雲端 403 打不開），比照 b003 13307 FIGURINE 的處理。音檔：https://adsspot.me/media/radio/calpol-childrens-painkilers-unicorn-c382d449b398（需本機 whisper 轉寫後補寫；SANTA 一支的音檔還沒找到）。"
  },
  {
   "id": "ltwm-13495",
@@ -300,7 +301,7 @@
   "text_source_level": 0,
   "uncertain": false,
   "needs_audio": true,
-  "note": "廣播作品。lovethework 卡片頁只有標題與獎項；adeevee 頁抓回來是空的；搜了 adsspot、Luerzer、Ads of the World 都找不到這支的頁面或音檔。圖片候選是預留圖（✗）。沒有任何可讀的內容，標 不收；若有人能找到音檔再補。搜尋摘要曾出現說明「因為廣播不用紙」的片段，但來源頁（lovethework 環境類頁面）打開後沒有這段文字，無法確認，未寫入。已搜爭議：搜「Greenpeace The ad without paper radio LG&F Amsterdam 2006」，沒有爭議資料。"
+  "note": "廣播作品。lovethework 卡片頁只有標題與獎項；adeevee 頁抓回來是空的；搜了 adsspot、Luerzer、Ads of the World 都找不到這支的頁面或音檔。圖片候選是預留圖（✗）。沒有任何可讀的內容，標 不收；若有人能找到音檔再補。搜尋摘要曾出現說明「因為廣播不用紙」的片段，但來源頁（lovethework 環境類頁面）打開後沒有這段文字，無法確認，未寫入。已搜爭議：搜「Greenpeace The ad without paper radio LG&F Amsterdam 2006」，沒有爭議資料。 2026-12-18 Opus 驗：補查 adeevee 頁的 Wayback 存檔，沒有存檔；沒有音檔網址，維持不收。"
  },
  {
   "id": "ltwm-13503",
@@ -360,7 +361,7 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "美國 Combos 脆餅用「男人媽」當廣告主角：她對成年兒子毫不費力，一律拿 Combos 打發，標語是媽媽若是男人會餵你的東西",
+  "idea_one_liner": "美國 Combos 脆餅的主角是「男人媽」：用男人方式帶小孩的媽媽，兒子發燒、打電玩，她都拿 Combos 打發",
   "brand_display": "Combos",
   "full_text": "【得獎】2006 坎城獅子獎（Cannes Lions 2006）｜影片類銀獅 Film Silver Lion｜代理商：TBWA\\CHIAT\\DAY\n\n【背景】D&AD 的作品頁說，Combos 是中間包起司的中空脆餅塊，味道像玉米片或披薩，因此成了「最適合男生的食物」。\n\n【點子】把這個定位推到極端：如果你的媽媽是男人會怎樣。標語是「Combos. What your mom would feed you if your mom were a man.」（Combos，如果你媽是男人，她會餵你的東西），主角 Man Mom 是一位很有男子氣概的媽媽，育兒付出盡量少，永遠只餵兩個還住在家裡的成年兒子吃 Combos。\n\n【執行】TBWA\\Chiat\\Day New York 做了五支電視廣告（Grace、Fever、Dinner、Heart-to-Heart、Video Game），部分結尾打出網址 man-mom.com。D&AD 頁的內容：在「Fever」裡，兒子半夜開燈說自己好像發燒，媽媽摸摸他的額頭，說他只是餓了，從床頭櫃拿出 Combos 給他，說裡面有披薩餡；在「Video Game」裡，媽媽和兒子打戰鬥電玩，把他打得落花流水，兒子伸手拿 Combos 時，她把袋子拿開，說這是給贏家的獎品，自己吃了起來。另外三支（Grace、Dinner、Heart-to-Heart）內容沒有打開確認，未寫。案例板畫面是客廳沙發上三個人：兩位拿著電玩手把，一位坐地上抱著零食袋。\n\n資料來源：\nhttps://www.dandad.org/awards/professional/2007/tv-cinema-advertising/15634/grace-fever-dinner-heart-to-heart-videogame/\nhttps://dandad.org/awards/professional/2007/tv-cinema-advertising/15607/fever\nhttps://dandad.org/awards/professional/2007/tv-cinema-advertising/15608/videogame\nhttps://www.adweek.com/creativity/if-were-your-mom-you-d-have-bigger-issues-what-s-dinner-18889/\nhttps://www.lovethework.com/en/work/entries/video-game-384336",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2006, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 甜點與零食, Sweet Foods & Snacks, 銀獅, Silver Lion, Combos, Combos Pretzels, Masterfoods, Mars, TBWA, TBWA\\Chiat\\Day, TBWA Chiat Day New York, 零食, 點心, 餅乾, 脆餅, 起司餡, 男人媽, Man Mom, 媽媽, 母親, 成年兒子, 啃老, 性別反轉, 反差, 電視廣告, TVC, 系列廣告, 影片, 幽默, 荒謬, 電玩, 遊戲, 發燒, 沙發, 客廳, 美國, United States",
@@ -373,10 +374,11 @@
    "https://www.lovethework.com/en/work/entries/video-game-384336"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/0dd0900b22214b298ed0eb51cdc471f0",
-  "image_shows": "廣告影格：客廳沙發上，右側一位穿粉紅上衣的女性與中間年輕男子都握著電玩手把，左側男子坐在地上抱著零食袋，前方是電視一角",
+  "image_shows": "廣告影格：客廳沙發上，穿粉紅上衣的男人媽與一個兒子握著電玩手把，另一個兒子坐在地上抱著 Combos 袋子，前方是電視一角",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方報名 5 支（GRACE、DINNER、HEART-TO-HEART、FEVER、VIDEO GAME），同一系列，合併一筆。內容依 D&AD 作品頁（總頁、Fever、Video Game）與 Adweek 整理；Grace、Dinner、Heart-to-Heart 三支只確認有這三支，內容未打開，沒寫。D&AD 頁列的是 2007 年 D&AD，只當內容來源，不寫獎項。搜尋摘要提到的 Dinner 劇情因未打開頁面，未寫入。圖是廣告影格，解析度 2048×1536 但畫質偏糊，未確認是 5 支中的哪一支。已搜爭議：搜「Combos Man Mom campaign controversy／complaint／fake／withdrawn」，沒有爭議報導。"
+  "note": "官方報名 5 支（GRACE、DINNER、HEART-TO-HEART、FEVER、VIDEO GAME），同一系列，合併一筆。內容依 D&AD 作品頁（總頁、Fever、Video Game）與 Adweek 整理；Grace、Dinner、Heart-to-Heart 三支只確認有這三支，內容未打開，沒寫。D&AD 頁列的是 2007 年 D&AD，只當內容來源，不寫獎項。搜尋摘要提到的 Dinner 劇情因未打開頁面，未寫入。圖是廣告影格，解析度 2048×1536 但畫質偏糊，未確認是 5 支中的哪一支。已搜爭議：搜「Combos Man Mom campaign controversy／complaint／fake／withdrawn」，沒有爭議報導。 2026-12-18 Opus 驗：一句話原句「毫不費力」語意不清，改寫；Fever 劇情已對 D&AD 頁核對無誤。圖已打開看，是打電玩場景，與 Video Game 一支相符，但未有文字確認，image_shows 未寫支名。",
+  "idea_one_liner_r0": "美國 Combos 脆餅用「男人媽」當廣告主角：她對成年兒子毫不費力，一律拿 Combos 打發，標語是媽媽若是男人會餵你的東西"
  }
 ]

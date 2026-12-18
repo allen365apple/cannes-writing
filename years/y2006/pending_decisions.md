@@ -66,3 +66,10 @@
 - 仍 uncertain（8 件，含 TRUTH）：b022 13451 HUMANITY（缺逐場景劇情）、13450 BOOK, TRUCK, BIKE（缺文字說明）；b023 13463 TRUTH；b024 13477 VAN、13480 NAMES（廣播 needs_audio，音檔在 adsspot，需本機轉寫）；b025 13485 LITTLE RABBIT, DOG（缺畫面與標語）、13491 PATHS（缺橫幅互動方式）、13487 KILLING DEATH（缺劇情）。
 - 圖：b022 13453 BRAVO、13451 改用影片縮圖，程式標「太小」，請決定是否接受；b025 13488 AMORA 圖幾乎全黑；b025 13485 只有空白螢幕；b024 13481 MAYDAY 暗色畫面看不出點子。
 - 參考：b022 13453 BRAVO 驗收員確認是 Tango Clear 仿 Sony Bravia，已拿掉 uncertain；b024 13481 MAYDAY 笑點已改正（sinking 聽成 thinking）。
+
+## 2026-12-18 雲端第 4 輪：b026–b028
+- 重複候選 0；【爭議】候選 0；坎城撤獎 0。
+- 請確認：驗收員把 b026 13504 UNICORN（Calpol 廣播）、b027 13515 THE GUY（ATP Tour 廣播）從寫手的「不收」改成「收＋uncertain＋needs_audio」，依據是規則卡與 b003 FIGURINE 先例（有 adsspot 音檔網址，等本機轉寫）。13515 只有 1 個來源。
+- 不收（找不到內容，不是撤獎；本機可補查改收，3 件）：b026 13496 THE AD WITHOUT PAPER（Greenpeace 廣播）；b027 13509 DOG（Bavaria，YouTube 有影片，本機看片可補寫改收）、13665 PARKING SYSTEM（Audi 廣播；官方 product 欄寫 A4 GPS、in 檔寫 A4 APS，疑似打錯）。
+- 仍 uncertain（9 件）：b026 13494 GLOBAL RESEARCH SHOW（單一 D&AD 來源、沒圖）、13504 UNICORN（缺音檔）；b027 13510 BLISTER（缺巧思說明）、13515 THE GUY（缺音檔）、13698 BEARD（缺劇情）；b028 13523 METROPOLIS（單一來源、圖 240×180）、13528 SHOE（點子依畫面推測）、13521 Wonderbra 三張（缺說明，只看到餐廳那張）、13520 TOGETHER（缺劇情）。
+- 其他：b027 13512 CONCERT 的銀獅報名還含 DOCTOR 一支，內容沒找到、稿只寫 CONCERT，CONCERT 也沒圖；b028 13522 TRAILER CRASHERS 判斷是同一件，但沒有文章寫明是 Tequila Digital Sydney 做的；b028 13522 圖只有 240×180；b026 13501 MAN MOM 五支只寫兩支。
