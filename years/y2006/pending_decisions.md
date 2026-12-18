@@ -82,7 +82,7 @@
 - 參考：b029 13533 LOVE 依 D&AD 互動電視版頁面寫，驗收員判斷同一案；b030 13550 BAG OF SMILES 改用 postkiwi 影片截圖（程式會標有 case board 沒用）；b032 Simpsons 改用台灣譯名。
 
 ## 2026-12-19 雲端第 5 輪：b033–b035
-- 重複候選 0；【爭議】候選 0（b035 13614 BHOPAL GAS 用博帕爾毒氣災難當題材，驗收員判斷只是題材敏感、沒有指控，不算）；坎城撤獎 0。
+- 重複候選 0；【爭議】候選 0（b035 13616 BHOPAL GAS 用博帕爾毒氣災難當題材，驗收員判斷只是題材敏感、沒有指控，不算）；坎城撤獎 0。
 - 請定奪（不一致）：b034 13605 VACUUM（Richmond Centre 廣播）寫手判不收，但 b033 13595 DUCK 情況相同（只有 adsspot 音檔頁、打不開）卻是收＋uncertain＋needs_audio。驗收員沒改 decision，請統一（先例 b026 13504、b027 13515 是改收＋needs_audio）。
 - 不收（找不到內容，不是撤獎，1 件）：b034 13605 VACUUM（見上）。
 - 仍 uncertain（13 件）：b033 13595 DUCK（Svelto Più）、13591 COUNTRY & WESTERN（Toms Guitars；官方另有 ROCK）——廣播 needs_audio，一句話是占位；b034 13604 COW, LORRY, STONES（Smart，缺巧思說明、只看到 Cow）、13601 BODY GEOMETRY（Specialized，沒打開到網站）、13608 SHOES, DOG, HAT（Elliot International，只有 1 張圖）、13611 SAVANA（Reactine，缺影片；搜尋摘要說河馬追獵豹，未證實）；b035 13617 SNOW, NIGHT, DAY（Peugeot GPS，缺 NIGHT、DAY）、13613 GPS（Sørlandschips 廣播 needs_audio）、13622 SPEECH（MultiChoice 廣播 needs_audio）、13612 ARKADENA FILM（沒內容）、13625 GIRL, BOY（Innocence in Danger，缺影片）、13615 TRUE-TO-LIFE PRINTS（HP，缺說明、只有 1 個來源）、13624 WORK OVERALL（Jotun，缺說明）。
