@@ -88,3 +88,11 @@
 - 仍 uncertain（13 件）：b033 13595 DUCK（Svelto Più）、13591 COUNTRY & WESTERN（Toms Guitars；官方另有 ROCK）——廣播 needs_audio，一句話是占位；b034 13604 COW, LORRY, STONES（Smart，缺巧思說明、只看到 Cow）、13601 BODY GEOMETRY（Specialized，沒打開到網站）、13608 SHOES, DOG, HAT（Elliot International，只有 1 張圖）、13611 SAVANA（Reactine，缺影片；搜尋摘要說河馬追獵豹，未證實）；b035 13617 SNOW, NIGHT, DAY（Peugeot GPS，缺 NIGHT、DAY）、13613 GPS（Sørlandschips 廣播 needs_audio）、13622 SPEECH（MultiChoice 廣播 needs_audio）、13612 ARKADENA FILM（沒內容）、13625 GIRL, BOY（Innocence in Danger，缺影片）、13615 TRUE-TO-LIFE PRINTS（HP，缺說明、只有 1 個來源）、13624 WORK OVERALL（Jotun，缺說明）。
 - 圖：沒圖 b033 13595、13591；b035 13613、13612、13622、13625。
 - 參考：b033 RECEPTIONIST 驗收員放大官方圖確認接待員斷臂（Gir 獅子保護區），已拿掉 uncertain；b033 KPN 背景事實已改正（委託 Blauw）；b034 Berlin Recycling 案例板年份自相矛盾（2039／2033），一句話不列年份；b033 LEGLESS ARMLESS HEADLESS 照官方寫 Stubbs the Zombie（Ads of the World 誤列 Xbox）。
+
+## 2026-12-19 週六加跑：b041–b044
+- 重複候選 0（驗收員判斷：b044 13742 官方報名含 COUNTRY ROADS、13738 含 BUS，稿只寫一支，不是重複）；【爭議】候選 0；坎城撤獎 0（b042 13709 EUROPRIDE SPERM 搜尋摘要說影片被撤回，找不到能打開的來源，lovethework 仍列銅獅，照收、不算爭議）。
+- 請統一標準：同樣找不到內容，b042 13714 HANDYCAM REMAKE、13709 EUROPRIDE SPERM、13706 FRUIT & FORM DOOR，b044 13740 TOUR DE FRANCE、13734 TOO LATE!、13738 FAMILY FUNCTION 是「收＋uncertain」（一句話是占位）；b041 13693 KIKI、13692 LAKSA，b043 13722 PHOTOGRAPHER 卻是不收。驗收員沒改 decision。
+- 不收（找不到內容，不是撤獎；本機可補查改收，4 件）：b041 13693 KIKI（note 有影片網址）、13692 LAKSA；b043 13722 PHOTOGRAPHER（Mobiliar）、13725 AGENT, ARCHITECT（Cuatro Cabezas 廣播，沒有音檔網址）。
+- 仍 uncertain（15 件）：缺劇情 b042 13714、13709、13706、13712 HALLS VAPOURS（結尾反轉沒查到），b044 13740、13734、13738；缺音檔 b044 13742 SIX DAYS ON THE ROAD、13729 MOSQUITO（note 已補 adsspot 音檔網址，等本機轉寫；13729 只有 1 個來源）；缺巧思說明 b042 13703 FOOT CARE、13704 FORD LOJACK（只寫 Van，官方另有 Cops、Taxi）、b044 13732 SAN DIEGO；缺網站內容 b044 13736 DOG、b043 13728 LOST UNTOLD；b042 13705 FRAZZLES（圖已換成烤麵包機版，缺熨斗那張）。
+- 圖：沒圖 b042 13714、13709、13706，b044 13740、13734、13735、13742、13738、13729；圖不理想 b043 13721 BAD LUCK TEST（240×180）、13716 TAXI（480×360 影片縮圖）、b044 13736（幾乎空白的郵件截圖）。
+- 參考：驗收員找到官方圖後拿掉 uncertain：b042 13708 GATORADE、b043 13720 INOVA、13726 IONIQUE；b043 13727 WALLPAPER 官方品牌 IAG、案例板寫 NRMA，一句話兩者都提。
