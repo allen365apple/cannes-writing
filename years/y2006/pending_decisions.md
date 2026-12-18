@@ -96,3 +96,11 @@
 - 仍 uncertain（15 件）：缺劇情 b042 13714、13709、13706、13712 HALLS VAPOURS（結尾反轉沒查到），b044 13740、13734、13738；缺音檔 b044 13742 SIX DAYS ON THE ROAD、13729 MOSQUITO（note 已補 adsspot 音檔網址，等本機轉寫；13729 只有 1 個來源）；缺巧思說明 b042 13703 FOOT CARE、13704 FORD LOJACK（只寫 Van，官方另有 Cops、Taxi）、b044 13732 SAN DIEGO；缺網站內容 b044 13736 DOG、b043 13728 LOST UNTOLD；b042 13705 FRAZZLES（圖已換成烤麵包機版，缺熨斗那張）。
 - 圖：沒圖 b042 13714、13709、13706，b044 13740、13734、13735、13742、13738、13729；圖不理想 b043 13721 BAD LUCK TEST（240×180）、13716 TAXI（480×360 影片縮圖）、b044 13736（幾乎空白的郵件截圖）。
 - 參考：驗收員找到官方圖後拿掉 uncertain：b042 13708 GATORADE、b043 13720 INOVA、13726 IONIQUE；b043 13727 WALLPAPER 官方品牌 IAG、案例板寫 NRMA，一句話兩者都提。
+
+## 2026-12-19 週六加跑：b037、b039、b040
+- 重複候選 0；【爭議】候選 0（b039 13667 WaMu 只有一篇評論嫌主題不舒服，不算）；坎城撤獎 0；違規 0。
+- 請確認：驗收員把 b037 13649 VOICE MESSAGE、b040 13687 THE DELIVERY（廣播）從寫手的「不收」改成「收＋uncertain＋needs_audio」（一句話與讀稿是占位，音檔是 adsspot 網址），依據規則卡廣播條款與 b026、b027、b033 先例。請和 b034 13605 VACUUM 一起統一做法。
+- 不收（找不到內容，不是撤獎；本機可補查改收，7 件）：b037 13648 ADAPTATION／MILLION DOLLAR BABY／LOST IN TRANSLATION（案例板全黑）、13642 BIRD（Neosaldina；lovethework 384357 才是這件，384198 是 GOL 航空別支）、13644 MARATHON（Libero，YouTube j_SdRHfUbI0 本機可看片補寫）、13640 LEFT FOOT YELLOW；b040 13683、13680、13677（VILLAGE、TOW TRUCK ACCIDENT、VOODOO XMAS，只有影片截圖）。
+- 仍 uncertain（12 件）：b037 13647 PINT（缺官方說明）、13645 MOUNTAIN（只有案例板）、13649（占位）；b039 13664、13671、13675、13676（廣播 needs_audio）、13669 SEEDS OF BEAUTY（缺互動說明）、13674 BLEACHERS（星巴克，缺劇情，一句話改占位）；b040 13679 WIN A TV、13686 DESIGN FOR ALL（都只有單一來源；後者是 2005 上線版，是否同得獎版未證實）、13687（占位）。
+- 圖：沒圖 b037 13649；b039 13664、13667（官方圖 240×180）、13671、13675、13676；b040 13679、13686、13687。圖不理想：b040 13688 STICK 用有 Partizan 浮水印的 YouTube 縮圖（官方板 240×180）；b039 13669 偏糊；13674 只有一格畫面。
+- 參考：驗收員補到大圖後拿掉 uncertain：b037 13651 ACTRON、b039 13673 BOUNTY（代理商照官方 Tiempo BBDO）、b040 13684 LEGENDS；b040 13685 SUPERSIZE CONDOM 案例板上印電台與市府標誌，確認是 Tulipan 作品、兩者為合作單位；b039 13674 星巴克官方代理商欄 MJZ、One Show 另列 Fallon。
