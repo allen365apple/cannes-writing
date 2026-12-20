@@ -1,1 +1,2 @@
 - 2026-12-21 02:07（台北）雲端第 1 輪開工：b001 b002 b003 b004 b005 b006 b007
+- 2026-12-21 02:29（台北）雲端第 1 輪結束：寫完並驗完 b001–b007（70 件，收 69、不收 1）。待決新增 21 件（重複候選 3 件皆判斷不重複、不收 1、uncertain 16、分類確認 1），另有圖待補 11 件。連不上：adforum、lbbonline、thedrum、adage、marketingweek、mediapost（403）、Vimeo（要驗證）、web.archive.org（被中斷）。沒撞額度。違規：無。
