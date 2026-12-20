@@ -139,7 +139,7 @@
   "awards_unverified": [],
   "idea_one_liner": "英國公司 what3words 把全世界切成 3 公尺方格，每格配一組三個單字當地址，讓沒有街道地址的地方也找得到",
   "brand_display": "what3words",
-  "full_text": "【得獎】2017 坎城獅子獎（Cannes Lions 2017）｜創新類銅獅 Innovation Bronze Lion｜代理商：WHAT3WORDS, London\n\n【背景】what3words 認為傳統街道地址不夠精準：很多地方根本沒有地址（公園、登山步道、貨物裝卸區），一個地址可能指整棟樓，同一區也可能有重複，各國系統又不同、通常只有當地語言。\n\n【點子】把整個地球切成約 57 兆個 3 公尺 × 3 公尺的方格，每一格給一個固定不變的地址，由三個隨機單字組成。官方的說明是：兩個單字只有約 16 億種組合，不夠用，三個單字約 64 兆種，剛好夠。\n\n【執行】地址不會改變，也有 60 多種語言版本。地址比經緯度好念、好寫、好輸入語音系統。App 與線上地圖免費，只要有 GPS 就算沒有網路也能顯示自己所在格子的三個字並導航；商業用途付費串接 API，緊急救援單位和許多非營利組織可免費使用。倫敦的 what3words 以「The World Addressed」參加坎城創新類。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/the-world-addressed-34839\nhttps://what3words.com/about",
+  "full_text": "【得獎】2017 坎城獅子獎（Cannes Lions 2017）｜創新類銅獅 Innovation Bronze Lion｜代理商：WHAT3WORDS, London\n【得獎】2015 坎城獅子獎（Cannes Lions 2015）｜創新類全場大獎 Innovation Grand Prix｜代理商：WHAT3WORDS London\n\n【背景】what3words 認為傳統街道地址不夠精準：很多地方根本沒有地址（公園、登山步道、貨物裝卸區），一個地址可能指整棟樓，同一區也可能有重複，各國系統又不同、通常只有當地語言。\n\n【點子】把整個地球切成約 57 兆個 3 公尺 × 3 公尺的方格，每一格給一個固定不變的地址，由三個隨機單字組成。官方的說明是：兩個單字只有約 16 億種組合，不夠用，三個單字約 64 兆種，剛好夠。\n\n【執行】地址不會改變，也有 60 多種語言版本。地址比經緯度好念、好寫、好輸入語音系統。App 與線上地圖免費，只要有 GPS 就算沒有網路也能顯示自己所在格子的三個字並導航；商業用途付費串接 API，緊急救援單位和許多非營利組織可免費使用。倫敦的 what3words 以「The World Addressed」參加坎城創新類。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/the-world-addressed-34839\nhttps://what3words.com/about",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2017, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 創新類, Innovation, 銅獅, Bronze Lion, 技術工藝與開發, Technological Craft and Development, what3words, W3W, 三個單字, 3 words, 地址, Address, 定位, 地理定位, 導航, Navigation, 地圖, App, 手機 App, API, 新創, 科技, 科技產品, 英國, United Kingdom, 倫敦, London, 網格, 方格, 3公尺, 緊急救援, 物流, 語音, 多語言, 全球",
   "category": "行銷案例",
   "references": [
@@ -151,7 +151,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方全文需登入，內容依 what3words 官網說明整理，作品名 The World Addressed 的影片本身未能打開，讀稿寫的是產品本身而非影片情節。圖為影片分割畫面，看不出點子，是候選裡唯一的圖，未找到更好的圖。搜尋未發現造假、抄襲或撤獎爭議（搜到的其他 what3words 作品是別年別項）。 2026-11-06 Opus 驗：圖原為看不出點子的影片分割畫面；LTW 卡片另一張只有 260 px 縮圖，改用 what3words 官網的方格加三字地址示意圖。"
+  "note": "官方全文需登入，內容依 what3words 官網說明整理，作品名 The World Addressed 的影片本身未能打開，讀稿寫的是產品本身而非影片情節。圖為影片分割畫面，看不出點子，是候選裡唯一的圖，未找到更好的圖。搜尋未發現造假、抄襲或撤獎爭議（搜到的其他 what3words 作品是別年別項）。 2026-11-06 Opus 驗：圖原為看不出點子的影片分割畫面；LTW 卡片另一張只有 260 px 縮圖，改用 what3words 官網的方格加三字地址示意圖。 2026-12-20 補記跨年獎：2015 年 ltwm-07253《3 Words to Address the World》（2015:Innovation:001 創新類全場大獎）是同一平台，獎補進【得獎】行，2015 那筆標重複 same_as 本件（柏文 12-20「都照建議」）。"
  },
  {
   "id": "ltwm-13781",

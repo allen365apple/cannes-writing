@@ -327,12 +327,12 @@
    "https://www.lovethework.com/en/work/entries/tiny-little-boy-113142",
    "https://lovethework.com/work-awards/campaigns/foodaid-228556"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/conversion/a41bc0c8007a4a8daa518d7c4407c6bf",
+  "image_shows": "同一 FoodAid 活動的平面稿：仿舊紙頁，裝飾大寫字母 O 內有一碗食物，內文是「Once upon a time there lived a tiny boy…」的童話體短文，結尾「To a hungry child, a normal meal is a fairy tale.」與新加坡紅十字會標誌",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：這件官方登記的是兩支廣播（Little Girl、Tiny Little Boy），本機版請轉逐字稿補寫。音檔：http://www.sirenawards.com.au/SirenAwards/media/Common/Cannes%20Lion%20Audio/00985_00986.mp3 。缺：廣播的實際台詞與做法；目前讀稿只依同活動平面稿畫面寫，圖也是平面稿，不是廣播本身，LTW 卡片（113142、113163）沒有說明文字。官方候選圖只有音檔圖示，故改用 foodaid-228556 頁面上的圖。已搜爭議：搜「Red Cross FoodAid Lowe Singapore radio controversy／fake／scam ad」，沒有找到相關指控。兩支廣播併為一件。搜尋摘要說的創意說明未寫入。 2026-11-09 Opus 驗：再搜廣播腳本無結果，維持 uncertain，待本機用 whisper 轉音檔（in 檔 links 已有 sirenawards 音檔）。 2026-12-11 留住件補查：在 Wayback 找到 Siren Awards「Cannes Radio Lions」頁列 Little Girl/Tiny Little Boy（Red Cross／Foodaid／Lowe Singapore），下載存檔音檔 00985_00986.mp3 轉寫，兩支內容已確認，重寫一句話、點子與執行，拿掉 uncertain／needs_audio。原圖是同活動的平面稿（麥片故事），不是廣播本身，依規則拿掉，改為無圖；標籤也拿掉麥片、平面廣告。",
+  "note": "uncertain：這件官方登記的是兩支廣播（Little Girl、Tiny Little Boy），本機版請轉逐字稿補寫。音檔：http://www.sirenawards.com.au/SirenAwards/media/Common/Cannes%20Lion%20Audio/00985_00986.mp3 。缺：廣播的實際台詞與做法；目前讀稿只依同活動平面稿畫面寫，圖也是平面稿，不是廣播本身，LTW 卡片（113142、113163）沒有說明文字。官方候選圖只有音檔圖示，故改用 foodaid-228556 頁面上的圖。已搜爭議：搜「Red Cross FoodAid Lowe Singapore radio controversy／fake／scam ad」，沒有找到相關指控。兩支廣播併為一件。搜尋摘要說的創意說明未寫入。 2026-11-09 Opus 驗：再搜廣播腳本無結果，維持 uncertain，待本機用 whisper 轉音檔（in 檔 links 已有 sirenawards 音檔）。 2026-12-11 留住件補查：在 Wayback 找到 Siren Awards「Cannes Radio Lions」頁列 Little Girl/Tiny Little Boy（Red Cross／Foodaid／Lowe Singapore），下載存檔音檔 00985_00986.mp3 轉寫，兩支內容已確認，重寫一句話、點子與執行，拿掉 uncertain／needs_audio。原圖是同活動的平面稿（麥片故事），不是廣播本身，依規則拿掉，改為無圖；標籤也拿掉麥片、平面廣告。 2026-12-20 柏文決定（「都照建議」）：放回原本的同活動平面稿圖（審核員認為看得出同一個點子）。",
   "idea_one_liner_r0": "新加坡紅十字會為兒童餐食計畫 FoodAid 做廣播，同活動平面稿用童話體，說對挨餓的孩子，一頓普通的飯就像童話"
  },
  {

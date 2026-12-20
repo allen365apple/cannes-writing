@@ -290,7 +290,7 @@
   "year": 2015,
   "tier": "BRONZE",
   "categories": [],
-  "title": "NASTY NANNY",
+  "title": "TOO INFORMATIVE",
   "brand": "DU",
   "agency": "LEO BURNETT DUBAI",
   "links": [
@@ -324,7 +324,7 @@
   "text_source_level": 3,
   "uncertain": false,
   "needs_audio": false,
-  "note": "【uncertain】缺這支片的劇情文字說明：官方頁只有標題，D&AD、Ads of the World、Shots 都只寫系列概念與署名，沒有 Too Informative 的內容；YouTube 頁只拿到標題與縮圖。讀稿只寫系列概念與縮圖看得到的畫面，一句話是依縮圖與系列概念寫，需要看影片補寫（影片：https://www.youtube.com/watch?v=2I21reGUTKo）。注意：in 檔的 title 是 NASTY NANNY、links 是 adeevee 上 du 另一組廣告（Nasty Nanny 等），但官方報名作品是 TOO INFORMATIVE，已照官方作品名寫；in 檔作品名可能對錯了，請驗收員確認。圖是 YouTube 官方頻道之外的 Ads of the World 影片頻道縮圖。已搜爭議：搜「du Too Informative Leo Burnett Dubai Cannes controversy」，沒有找到相關爭議。 2026-11-11 Opus 驗：看過 YouTube 影片的三格自動截圖，補上看得到的畫面（麥克風前的西裝男子、片尾獨坐電影院與 du Tuesday 字卡），劇情仍不推測。lovethework campaign 頁（telecommunications-219820）的主圖是 du 的平面海報 The Nasty Nanny（標語 SOME FILMS ARE TOO MACABRE TO WATCH ALONE），可見 in 檔 title 的 NASTY NANNY 是 du 同主題的另一件平面作品，本筆官方得獎作品是 TOO INFORMATIVE 影片，照官方寫正確。仍缺影片劇情，維持 uncertain（影片：https://www.youtube.com/watch?v=2I21reGUTKo，可本機轉寫）。 2026-12-16 留住件補查：用 yt-dlp 下載 YouTube 2I21reGUTKo（Ads of the World 頻道、經 Leo Burnett 授權上傳，68 秒）音檔以 whisper 轉寫，並抽影格逐格看，補寫開場字卡、聽證會台詞與片尾兩張票券字卡；片尾字卡 SOME FILMS ARE TOO INFORMATIVE TO WATCH ALONE 證實系列概念用在這支。改一句話（舊句存 r0），uncertain 改 false。圖沿用 YouTube 縮圖（打字機速記員，看得出是這支）。",
+  "note": "【uncertain】缺這支片的劇情文字說明：官方頁只有標題，D&AD、Ads of the World、Shots 都只寫系列概念與署名，沒有 Too Informative 的內容；YouTube 頁只拿到標題與縮圖。讀稿只寫系列概念與縮圖看得到的畫面，一句話是依縮圖與系列概念寫，需要看影片補寫（影片：https://www.youtube.com/watch?v=2I21reGUTKo）。注意：in 檔的 title 是 NASTY NANNY、links 是 adeevee 上 du 另一組廣告（Nasty Nanny 等），但官方報名作品是 TOO INFORMATIVE，已照官方作品名寫；in 檔作品名可能對錯了，請驗收員確認。圖是 YouTube 官方頻道之外的 Ads of the World 影片頻道縮圖。已搜爭議：搜「du Too Informative Leo Burnett Dubai Cannes controversy」，沒有找到相關爭議。 2026-11-11 Opus 驗：看過 YouTube 影片的三格自動截圖，補上看得到的畫面（麥克風前的西裝男子、片尾獨坐電影院與 du Tuesday 字卡），劇情仍不推測。lovethework campaign 頁（telecommunications-219820）的主圖是 du 的平面海報 The Nasty Nanny（標語 SOME FILMS ARE TOO MACABRE TO WATCH ALONE），可見 in 檔 title 的 NASTY NANNY 是 du 同主題的另一件平面作品，本筆官方得獎作品是 TOO INFORMATIVE 影片，照官方寫正確。仍缺影片劇情，維持 uncertain（影片：https://www.youtube.com/watch?v=2I21reGUTKo，可本機轉寫）。 2026-12-16 留住件補查：用 yt-dlp 下載 YouTube 2I21reGUTKo（Ads of the World 頻道、經 Leo Burnett 授權上傳，68 秒）音檔以 whisper 轉寫，並抽影格逐格看，補寫開場字卡、聽證會台詞與片尾兩張票券字卡；片尾字卡 SOME FILMS ARE TOO INFORMATIVE TO WATCH ALONE 證實系列概念用在這支。改一句話（舊句存 r0），uncertain 改 false。圖沿用 YouTube 縮圖（打字機速記員，看得出是這支）。 2026-12-20 柏文決定（「都照建議」）：title 改成官方作品名「TOO INFORMATIVE」。",
   "idea_one_liner_r0": "阿聯酋電信商 du 推週二電影票買一送一，拍四支惡搞電影類型的短片，這支「資訊量太大」以黑白復古風演出"
  },
  {
