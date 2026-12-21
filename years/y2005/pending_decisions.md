@@ -17,3 +17,11 @@
 - 仍 uncertain（2 件）：b006 03076 Clone（缺劇情，圖只有黑底字卡）、03077 Kids on Steps（缺劇情，看不出與 DSG 變速箱的關係）。
 - 圖待本機補：b006 03076 Clone（只有字卡）、03077 Kids on Steps（YouTube 480×360，官方板 240×180）；b007 02935 Chad（480×360）；b005 02925 Vibrators（官方板 240×180，改用 Postkiwi 劇照）。
 - 請本機確認：b005 02915 Chevrolet 是無線電口播作品，官方類別卻是 Internet/New Media，是否為當年分類方式。
+
+## 2026-12-21 雲端第 2 輪：b008–b010
+- 重複候選（沒改 decision）：b009 ltwm-02954 JINXED（影片）與 ltwm-02955 STUART, JOHN, MORELL（平面）：One Show 把「Jinxed」列為這組平面的系列名，驗收員判斷是同一個點子，建議留 02955、02954 改成重複。
+- 不收（找不到內容，不是撤獎；本機看片可補寫改收）：b008 02941 KICKING（另有 BINGO）、02946 RED-EYED BABY（官方 4 支要併寫）、03025 TENNIS INSTRUCTOR、03129 SCARY HOUSE、03142 CHAMBER OF FEAR（Webby 寫 AKQA、官方寫 R/GA）、03170 WATERING CAN；b010 02970 VENTRILOQUIST（搜尋摘要有劇情，原頁打不開）、03074 POOL。
+- b010 02967 OIL PRICE：in 檔沒有 official、查不到得獎紀錄，驗收員建議維持不收、不併入 02966，請本機確認是否清單誤植。
+- 【爭議】0、撤獎 0。
+- 仍 uncertain（10 件）：b008 02942 DHL、02950 Sounds of Summer、03089 Corletto；b009 02951 Mother（官方含 MOTHER 與 CHILD 兩支）、02954 Jinxed、02955、02958 Prison、02960 Magic、03054 Husky Girls；b010 02966 Mouse Trap（缺三支劇情）。都缺劇情或創意說明。
+- 圖待本機補：b008 02941、03142 沒圖；b010 02961 King Kong 是影片單格看不到金剛、02966 單格看不出點子；b009 02954、02960、02951、03054 影片截圖看不出點子，02957、02955、02958 約 600×420 偏小。
