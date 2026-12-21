@@ -42,3 +42,11 @@
 - 請本機確認：b016 03031 READ IT BEFORE HOLLYWOOD DOES 海報署名「捷克圖書館員協會」，官方品牌欄寫 National Library；b017 PRANK CALL 官方客戶寫 BIC，lovethework／One Show 寫 Golden Star Gifts & Stationery；b017 Krungthai 官方代理商 Euro RSCG Flagship、in 檔寫 Bangkok；b018 03060 官方有 Canopy／Hallway／Helicopter 三支、03064 有 Surprise Dinner／Parking Meter／Mother-in-law 三支，稿只寫一支；b015 BEAR 在 Effie 列為「Beer」，視為同一支屬推測。
 - 仍 uncertain（10 件）：b015 03021 KITCHEN、03028 BEAR；b016 03034 BUNSO（參賽片是整部紀錄片還是節錄）；b017 03046、03047（缺劇情）、03050 BIRDS（無文字說明）、03051 Ariel（看不出巧思）；b018 03060、03070、03075（缺劇情）。
 - 圖待本機補：沒圖 b017 03050 BIRDS；480×360 偏小 03046、03049、03064（03064 有浮水印）；看不出點子 03045（Vimeo CDN 圖，網址可能換）、03047、03070（字卡）。
+
+## 2026-12-22 雲端第 3 輪：b019–b021
+- 重複候選：0。b020 03104 Weru 與 2006 年 13637 是同一長期系列、不同年份不同畫面、兩年各自得獎，驗收員判斷不算重複，沒改 decision。
+- 【爭議】候選：b021 ltwm-03111 Hasbro Risk。搜尋摘要有 Adland〈Hasbro says Singapore Hasbro ads are fake〉（Hasbro 說新加坡代理商的投獎稿沒經正式核准），頁面打不開，也有二手資料說是 2009 年的事，無法確認是否這組；阿拉伯人形象沒找到具體批評。建議本機打開該文確認是否補【爭議】段。
+- 不收（不是撤獎）：b019 03082 MOVING GOODS（＋STAY LONGER）、03087 RAINBOW SITTING（＋ERIC、SHEEPBOYS）、b021 03117 UNDERWEAR——找不到內容，本機看片可補寫改收；b019 03083 BARCODES 補搜後仍不在得獎紀錄，建議維持不收，請本機確認是否清單誤植。
+- 仍 uncertain（13 件）：b019 03090 ESPN（缺 FEET）、03093 Intertool（缺另兩張）、03091 Toyota Bait、03081 Nextel（缺劇情與產品關係）、03096 BERLIN（缺影片版）、03161 THE SQUEEZE（缺分集內容）；b020 03107 Scotch DATE（來源不確定是這支）；b021 03113 BBC、03118 OroVerde、03111 Risk（缺其他幾張）、03114 TAXI、03116 SQUISHED、03120 FLY（寫不出點子，一句話只描述畫面；03116 說明在 lovethework 案例頁 rca-dlp-tv-307346，本機用瀏覽器可補；03114、03120 補不起來建議改不收）。
+- 請本機確認：b019 03161 來源列了 lovethework 的 ESPN SHORTS 卡片（Starcom 另一筆入圍，與內文無關），為湊兩個來源暫留；b021 03116 客戶 THOMPSON／THOMSON 拼法不一，稿用 Thomson。
+- 圖待本機補：沒圖 b019 03081、03096、03161；偏小 03085（480×360）；看不出點子 03091（看不到水怪）、b020 03097 Gandhi（只拍到腳）、b021 03114、03116（影片單格）。
