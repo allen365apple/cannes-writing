@@ -25,3 +25,13 @@
 - 【爭議】0、撤獎 0。
 - 仍 uncertain（10 件）：b008 02942 DHL、02950 Sounds of Summer、03089 Corletto；b009 02951 Mother（官方含 MOTHER 與 CHILD 兩支）、02954 Jinxed、02955、02958 Prison、02960 Magic、03054 Husky Girls；b010 02966 Mouse Trap（缺三支劇情）。都缺劇情或創意說明。
 - 圖待本機補：b008 02941、03142 沒圖；b010 02961 King Kong 是影片單格看不到金剛、02966 單格看不出點子；b009 02954、02960、02951、03054 影片截圖看不出點子，02957、02955、02958 約 600×420 偏小。
+
+## 2026-12-21 雲端第 2 輪：b011–b014
+- 重複候選（沒改 decision）：b012 ltwm-02980 IT'S GONNA GET DIRTY 與 ltwm-02981 HARDCORE 是同一場 Scruffs 行動（02981 就是裡面那張 DVD）。驗收員建議 02980 收（銀獅），02981 改「重複」、same_as 指向 02980，獎項併進 02980。
+- 【爭議】候選：b011 ltwm-02983 CSI:NY KILLER（Five 寄出約 55,000 包假證物郵件，ASA 裁定造成嚴重冒犯與不安、收件人誤以為是真的，Five 停發）。目前依「禁播不算」只寫 note，請決定是否補【爭議】段。
+- 爭議覆核（只在 note）：b012 02987 Velcro 同獎登記的 Pipes 2004-11 遭 ASA 暫停播出；02980 Scruffs 2012 年另一張海報被 ASA 禁（不同廣告）。
+- 不收（找不到內容，不是撤獎；本機看片可補寫改收）：b013 03002 MIDSUMMER、02997 MOUSE TRAP（官方 DOGGY＋MOUSE TRAP 兩支要併寫）、03000 BARCODE CAGE（D&AD 有平面版 Barcode Cage - Bear，官方是影片類，無法確認同一支）、03194 GUMBALLS（官方 FAT BOYS、GUMBALLS、DECAL CONSCIOUS 三支要併寫）。
+- 撤獎 0。
+- 請本機確認：b014 03013 CARNIVAL 官方說明寫 Reina 啤酒、產品欄寫 San Miguel，官方資料本身不一致，稿依說明寫 Reina；b012 02991 Marie 官方代理商 FCB PARIS、in 檔 FCB CLICHY，稿依官方。
+- 仍 uncertain（12 件）：b011 03041 Residue、03088 Evidence、03187 Jeremiah/No（缺劇情）、03186 Grip Pads（缺另兩張）；b012 02987 Velcro、02991 Marie、02985 Umbro、02992 Stairs；b013 03004 Whiteboard、02996 WMF、03001 Air Tahiti Nui；b014 03013 Carnival、03006 Mother's Day。
+- 圖待本機補：沒圖 b012 02990 Parents' Day、b013 02997、03000、b014 03013；偏小或看不出點子 b011 03041（240×180）、03088（480×360）、b012 02992（480×360、沒有寶寶）、02985（600×416）、b013 02999 Voice（480×360 有浮水印）、03002、03194（影片單格）、b014 03006（480×360）、03011、03101（影片截圖看不出點子；03101 用 Vimeo 預覽圖，網址可能過期）。
