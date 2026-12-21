@@ -35,3 +35,10 @@
 - 請本機確認：b014 03013 CARNIVAL 官方說明寫 Reina 啤酒、產品欄寫 San Miguel，官方資料本身不一致，稿依說明寫 Reina；b012 02991 Marie 官方代理商 FCB PARIS、in 檔 FCB CLICHY，稿依官方。
 - 仍 uncertain（12 件）：b011 03041 Residue、03088 Evidence、03187 Jeremiah/No（缺劇情）、03186 Grip Pads（缺另兩張）；b012 02987 Velcro、02991 Marie、02985 Umbro、02992 Stairs；b013 03004 Whiteboard、02996 WMF、03001 Air Tahiti Nui；b014 03013 Carnival、03006 Mother's Day。
 - 圖待本機補：沒圖 b012 02990 Parents' Day、b013 02997、03000、b014 03013；偏小或看不出點子 b011 03041（240×180）、03088（480×360）、b012 02992（480×360、沒有寶寶）、02985（600×416）、b013 02999 Voice（480×360 有浮水印）、03002、03194（影片單格）、b014 03006（480×360）、03011、03101（影片截圖看不出點子；03101 用 Vimeo 預覽圖，網址可能過期）。
+
+## 2026-12-22 雲端第 3 輪：b015–b018
+- 重複候選：0（同品牌的 Microsoft 兩件、Kellogg's 兩件，驗收員判斷是不同作品）。【爭議】候選 0、撤獎 0。
+- 不收（找不到內容，不是撤獎；本機看片可補寫改收）：b016 03037 FIBRE CYCLE（Kellogg's，Vimeo 被人機驗證擋）。
+- 請本機確認：b016 03031 READ IT BEFORE HOLLYWOOD DOES 海報署名「捷克圖書館員協會」，官方品牌欄寫 National Library；b017 PRANK CALL 官方客戶寫 BIC，lovethework／One Show 寫 Golden Star Gifts & Stationery；b017 Krungthai 官方代理商 Euro RSCG Flagship、in 檔寫 Bangkok；b018 03060 官方有 Canopy／Hallway／Helicopter 三支、03064 有 Surprise Dinner／Parking Meter／Mother-in-law 三支，稿只寫一支；b015 BEAR 在 Effie 列為「Beer」，視為同一支屬推測。
+- 仍 uncertain（10 件）：b015 03021 KITCHEN、03028 BEAR；b016 03034 BUNSO（參賽片是整部紀錄片還是節錄）；b017 03046、03047（缺劇情）、03050 BIRDS（無文字說明）、03051 Ariel（看不出巧思）；b018 03060、03070、03075（缺劇情）。
+- 圖待本機補：沒圖 b017 03050 BIRDS；480×360 偏小 03046、03049、03064（03064 有浮水印）；看不出點子 03045（Vimeo CDN 圖，網址可能換）、03047、03070（字卡）。
