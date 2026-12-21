@@ -3,4 +3,4 @@
 - 2026-12-21 14:08（台北）雲端第 2 輪開工：b008 b009 b010 b011 b012 b013 b014
 - 2026-12-21 14:28（台北）雲端第 2 輪結束：寫完並驗完 b008–b014（70 件，收 57、不收 13）。待決新增 38 件（重複候選 2、【爭議】候選 1、不收 13 皆為找不到內容、uncertain 22），另有圖待補約 25 件、請本機確認 3 件（02967 不在得獎紀錄、03013 啤酒品牌不一致、02991 代理商）。連不上：adforum、adsspot、shots、Luerzer's、trendhunter、marketingweek、adage（403/405）、Vimeo（要驗證）、YouTube（讀不到內容）。沒撞額度。違規：無。
 - 2026-12-22 02:07（台北）雲端第 3 輪開工：b015 b016 b017 b018 b019 b020 b021
-- 2026-12-22 02:56（台北）雲端第 3 輪結束：寫完並驗完 b015–b021（70 件，收 65、不收 5）。待決新增 35 件（【爭議】候選 1、不收 5 皆為找不到內容或不在得獎紀錄、uncertain 23、請本機確認 7；重複候選 0），另有圖待補約 17 件。連不上：adforum、adsspot、Luerzer's、adage、strategyonline、oneclub、paultan、petapixel（403）、adsoftheworld（405）、commarts／welovead（503）、Vimeo（要驗證）、YouTube（讀不到內容）、D&AD（要登入）。沒撞額度。違規：無。
+- 2026-12-22 02:29（台北）雲端第 3 輪結束：寫完並驗完 b015–b021（70 件，收 65、不收 5）。待決新增 35 件（【爭議】候選 1、不收 5 皆為找不到內容或不在得獎紀錄、uncertain 23、請本機確認 7；重複候選 0），另有圖待補約 17 件。連不上：adforum、adsspot、Luerzer's、adage、strategyonline、oneclub、paultan、petapixel（403）、adsoftheworld（405）、commarts／welovead（503）、Vimeo（要驗證）、YouTube（讀不到內容）、D&AD（要登入）。沒撞額度。違規：無。
