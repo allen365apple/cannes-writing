@@ -5,3 +5,5 @@
 - 2026-12-22 02:07（台北）雲端第 3 輪開工：b015 b016 b017 b018 b019 b020 b021
 - 2026-12-22 02:29（台北）雲端第 3 輪結束：寫完並驗完 b015–b021（70 件，收 65、不收 5）。待決新增 35 件（【爭議】候選 1、不收 5 皆為找不到內容或不在得獎紀錄、uncertain 23、請本機確認 7；重複候選 0），另有圖待補約 17 件。連不上：adforum、adsspot、Luerzer's、adage、strategyonline、oneclub、paultan、petapixel（403）、adsoftheworld（405）、commarts／welovead（503）、Vimeo（要驗證）、YouTube（讀不到內容）、D&AD（要登入）。沒撞額度。違規：無。
 - 2026-12-22 14:07（台北）雲端第 4 輪開工：b022 b023 b024 b025 b026 b027
+- 2026-12-22 14:29（台北）雲端第 4 輪結束：寫完並驗完 b022–b027（60 件，收 60、不收 0）。待決新增 9 件（重複候選 1：b022 Orange VERNE TROYER 疑與 2004 金獅同系列；【爭議】候選 1：b027 Opel DOG 被 RSPCA 批評；uncertain 1：b024 STUDENT 等本機 whisper；缺內容 1；請本機確認 5），另有圖待補 17 件。連不上：adforum、adsspot、adage、campaignlive、marketingweek、mediapost、La Réclame（403）、thegrocer（405）、commarts（503）、Vimeo（403）、adsoftheworld（要驗證）、AdLand、Wayback（出口政策擋）、meme-meme.org（網域解析失敗）。沒撞額度。違規：無。
+- 2026-12-22 14:29（台北）全部寫完，等本機收尾／交下一年（2005 共 27 批全部寫完驗完；current.txt 所有排隊年份都已寫完）。
