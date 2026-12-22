@@ -57,3 +57,10 @@
 - 仍 uncertain（1 件）：b024 ltwm-03162 COCO DE MER〈STUDENT〉缺對白（影片沒字幕），已標 needs_audio，音檔是 Sostav 116.mpeg，等本機 whisper。
 - 請本機確認：b023 ltwm-03146 in 檔品牌寫 PANG!PANGE!，官方是 Pang!Pang!；b022 DULUX 官方名 ESCAPE，判斷與 COLOR CHEMISTRY 同組（驗收員以 Sostav 說明核過相符）。
 - 圖待本機補（8 件）：官方 case board 只有 240×180、改用的圖偏小 7 件（含 b023 ltwm-03141 THE BLOB 官方圖是模糊單格、b022 TOKYO、VERNE TROYER、b023 UNAUSTRALIAN、b024 BREEZE、NO MORE TANNING? 等，詳見 checks/check_b022_b023_b024.md）；b023 ltwm-03145 JUMBO TUBE 只有 132×99。
+
+## 2026-12-22 雲端第 4 輪：b025–b027
+- 重複候選 0、撤獎 0、不收 0。
+- 【爭議】候選：b027 ltwm-03189 OPEL ASTRA〈DOG〉——動保團體 RSPCA 批評過這支片（車主拿狗擦鳥屎），驗收員判定屬一般評論，只寫在 note、沒加【爭議】段，請本機決定是否加。03189 得獎片就是《愛爾蘭時報》報導的網路片，是比對畫面和代理商推定的。
+- 仍缺內容：b027 ltwm-03200 CEGETEL〈WESTERN〉缺 Foot 篇劇情；資料庫標 2004，La poursuite＝Chase 是推定。
+- 請本機確認：b025 ltwm-03168 COCA-COLA〈RIVALRIES〉原文沒分哪些情節屬 2006 續作，稿只確定蒼蠅與蒼蠅拍；b027 ltwm-03199 代理商依官方（清單寫 Y&R），Crown & Andrews 是客戶。
+- 圖待本機補（程式標 9 件，詳見 checks/check_b025_b026_b027.md）：b026 ltwm-03177 CAMPANA BROTHERS 沒圖；03178 UGOFF 只有 300×182；03174 DIAMOND 圖看不到雞；b025 03167、03169、03171 改用 YouTube 圖（偏小）；b027 03189、03197 只有 480×360。
