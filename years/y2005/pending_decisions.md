@@ -50,3 +50,10 @@
 - 仍 uncertain（13 件）：b019 03090 ESPN（缺 FEET）、03093 Intertool（缺另兩張）、03091 Toyota Bait、03081 Nextel（缺劇情與產品關係）、03096 BERLIN（缺影片版）、03161 THE SQUEEZE（缺分集內容）；b020 03107 Scotch DATE（來源不確定是這支）；b021 03113 BBC、03118 OroVerde、03111 Risk（缺其他幾張）、03114 TAXI、03116 SQUISHED、03120 FLY（寫不出點子，一句話只描述畫面；03116 說明在 lovethework 案例頁 rca-dlp-tv-307346，本機用瀏覽器可補；03114、03120 補不起來建議改不收）。
 - 請本機確認：b019 03161 來源列了 lovethework 的 ESPN SHORTS 卡片（Starcom 另一筆入圍，與內文無關），為湊兩個來源暫留；b021 03116 客戶 THOMPSON／THOMSON 拼法不一，稿用 Thomson。
 - 圖待本機補：沒圖 b019 03081、03096、03161；偏小 03085（480×360）；看不出點子 03091（看不到水怪）、b020 03097 Gandhi（只拍到腳）、b021 03114、03116（影片單格）。
+
+## 2026-12-22 雲端第 4 輪：b022–b024
+- 重複候選：b022 ltwm-03137 ORANGE〈VERNE TROYER〉——同系列 2004 年已拿金獅，本件是同點子的 2004 年續拍三支；repo 沒有 y2004 可比對，decision 未改，建議本機對 2004 資料確認是否重複。
+- 【爭議】候選 0、撤獎 0、不收 0。
+- 仍 uncertain（1 件）：b024 ltwm-03162 COCO DE MER〈STUDENT〉缺對白（影片沒字幕），已標 needs_audio，音檔是 Sostav 116.mpeg，等本機 whisper。
+- 請本機確認：b023 ltwm-03146 in 檔品牌寫 PANG!PANGE!，官方是 Pang!Pang!；b022 DULUX 官方名 ESCAPE，判斷與 COLOR CHEMISTRY 同組（驗收員以 Sostav 說明核過相符）。
+- 圖待本機補（8 件）：官方 case board 只有 240×180、改用的圖偏小 7 件（含 b023 ltwm-03141 THE BLOB 官方圖是模糊單格、b022 TOKYO、VERNE TROYER、b023 UNAUSTRALIAN、b024 BREEZE、NO MORE TANNING? 等，詳見 checks/check_b022_b023_b024.md）；b023 ltwm-03145 JUMBO TUBE 只有 132×99。
