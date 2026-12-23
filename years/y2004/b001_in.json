@@ -357,7 +357,7 @@
    "https://www.youtube.com/watch?v=RQjash3vZuU&list=PLd7qU5EESCWIxmeEhatjcN5DQLLuEkRM8"
   ],
   "zh_brief": "",
-  "note_from_selection": "疑似重複（不扣）：2006 已寫 13294、2008 已寫 03244（連結相同）都是 Real Men of Genius 廣播版；本件是 2004 Film 金的電視版《Mr Really, Really, Really Bad Dancer／Mr Way Too Much Cologne Wearer／Mr Giant Taco Salad Inventor》（Adweek 寫明），寫電視版、別混用廣播內容。是否保留待主對話決定",
+  "note_from_selection": "不寫，2004 Film 金補記到 2006 ltwm-13294（2026-12-23 柏文決定）｜疑似重複（不扣）：2006 已寫 13294、2008 已寫 03244（連結相同）都是 Real Men of Genius 廣播版；本件是 2004 Film 金的電視版《Mr Really, Really, Really Bad Dancer／Mr Way Too Much Cologne Wearer／Mr Giant Taco Salad Inventor》（Adweek 寫明），寫電視版、別混用廣播內容。是否保留待主對話決定",
   "official_awards": [
    {
     "level": "Gold",
@@ -397,7 +397,9 @@
    "https://www.lovethework.com/en/work/entries/mr-giant-taco-salad-inventor-425667",
    "https://www.lovethework.com/en/work/entries/mr-way-too-much-cologne-wearer-425670",
    "https://www.lovethework.com/en/work/entries/mr-really-really-really-bad-dancer-425696"
-  ]
+  ],
+  "decision": "不寫",
+  "dup_of": "ltwm-13294"
  },
  {
   "id": "ltwm-02667",
