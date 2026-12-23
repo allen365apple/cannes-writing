@@ -1,1 +1,2 @@
 - 2026-12-24 02:08（台北）雲端第 1 輪開工：b001 b002 b003 b004 b005 b006 b007
+- 2026-12-24 02:30（台北）雲端第 1 輪結束：寫完並驗完 b001–b007（70 件，收 66、重複 3、不收 1）。待決新增 12 件（重複候選 3、【爭議】候選 1、uncertain 6、不收 1〔照 in 檔指示，已收於 2006〕、媒體類獅子獎標不標金獅要統一 1），另有圖待補約 8 件、請本機確認約 8 件。連不上：adforum、campaignlive、adage、adsspot、Campaign、campaignasia、thedrum、Strategy、Marketing Week、oneclub、Behance、luerzersarchive、lareclame、hatads、adlatina、latinspots、MediaPost（403/405）、commarts（503）、adnews.com.au（網域解析失敗）、lovethework 內文（JS 載入讀不到）。沒撞額度。違規：無。

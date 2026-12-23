@@ -8,3 +8,14 @@
 - 仍 uncertain（4 件）：b001 02739 Bud Light《Immunity》（缺三支影片劇情，影片 https://www.youtube.com/watch?v=d_Y2TpiUEVk）；b002 02656 NIKE LAB HOLIDAY 03（缺年末版文字說明）；b003 02605 FedEx（缺 Career Maker、Remind Me、Jenkins 三支劇情，MBA 劇情取自加拿大版）；b004 02611 CNA BIRD/DOG（缺橫幅動態與互動方式）。
 - 圖：b002 THE OTHER GAME、WHAT IF? 改用 YouTube 縮圖只有 480×360（MUSICAL CHAIRS、WHAT IF? 為非官方頻道上傳）；b002 02593 官方圖只是字卡，改用 Edu Pou 作品頁海報；b003 02692 Sniffer 官方板 240×180，改用 cosmostreet 縮圖；b001 02592 Mountain 改用 PlayStation Europe YouTube 縮圖；b004 02822 Envy 官方圖看不出點子、依據只有一個來源。
 - 請本機確認：b002 NIKE iD 改版細節來源標 2005，推定與 2004 得獎同一次改版；b003 FedEx 戲院案報導稱金獅、award_line 寫媒體類獅子獎；b004 02609 HSBC 官方頁標 Gold、award_line 寫媒體類獅子獎（稿照官方預填）；b004 02616 動物園 Ads of the World 標 2005-09 刊出，與 2004 不合；b003 in 檔 Amnesty 的 adsoftheworld 連結是 2015 年別組作品，勿用。
+
+## 2026-12-24 雲端第 1 輪：b005–b007
+- 重複候選 2 件（寫手標「重複」，驗收員同意，decision 未動）：
+  - b005 ltwm-02865 併入 ltwm-02867：官方 02867 作品名含 WILKINSON FOOTBALL，是同一座銅獅。建議同意。
+  - b005 ltwm-02814（倫敦建築包覆）併入 ltwm-02633（橄欖球肖像）：同一批撞擊畫作的戶外放大版，屬同一場行動；02633 的 awards／【得獎】行已加戶外銅獅。若要分開收，改 02814 decision 並拿掉 02633 多加的獎。
+- 要統一決定：官方【得獎】行只寫「媒體類獅子獎」的件，標籤要不要標金獅？驗收員已把 b006 02620 沙宣、b007 02637、02640、02634、02639 的金獅改成「獅子獎／Lion」，和 b001、b003、b004 一致；b002 有一件仍標金獅。相關：b005 02610 官方行寫獅子獎、lovethework 標 Gold。
+- 【爭議】0、撤獎 0、不收 0。
+- 仍 uncertain（2 件）：b005 02618 V50 網站、02753 S40 網站（玩法說明只在 lovethework 搜尋摘要，作品頁內文是 JS 載入讀不到；本機用瀏覽器開可補）。
+- 待補查（本機用瀏覽器開 lovethework）：b007 02634 Rocco 的核心點子「ROCCO SPEAK」、Pot Noodle 女友遊戲玩法，目前都沒寫入。
+- 圖：b005 02617、02673 官方板模糊／暗，改用 YouTube 畫格（480×360 偏小）；b006 Next Shift 官方 240×180，改用文案 John Knecht 作品頁截圖。
+- 依據偏薄、請本機留意：b006 Weru（依畫面解讀）、Trojan Pleasure（只依官方圖）、UNICEF（只有官方板）、Vim（官方產品欄寫漂白水、來源是浴室清潔劑）；b007 BC SPCA（只有室友篇有劇情來源）。
