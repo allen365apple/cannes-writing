@@ -73,7 +73,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": true,
-  "note": "uncertain：官方頁面只有標題與類別（Audio & Radio > Craft），沒有劇本或音檔，radiocentre 頁面打開後沒有這支廣告。候選圖只有預留圖示。音檔可能在 https://adsspot.me/media/radio/weetabix-food-company-how-many-505a4c5cd4cf，但用 WebFetch 打開回 403，未確認；需要本機找音檔轉逐字稿。搜尋摘要提到的內容未寫入。已搜爭議：搜「Weetabix how many radio ad BBH controversy／complaint／withdrawn」，沒有找到這支廣告的爭議（搜到的是別年別支的 ASA 與澳洲案例，不算）。圖：沒有可用的圖。"
+  "note": "uncertain：官方頁面只有標題與類別（Audio & Radio > Craft），沒有劇本或音檔，radiocentre 頁面打開後沒有這支廣告。候選圖只有預留圖示。音檔可能在 https://adsspot.me/media/radio/weetabix-food-company-how-many-505a4c5cd4cf，但用 WebFetch 打開回 403，未確認；需要本機找音檔轉逐字稿。搜尋摘要提到的內容未寫入。已搜爭議：搜「Weetabix how many radio ad BBH controversy／complaint／withdrawn」，沒有找到這支廣告的爭議（搜到的是別年別支的 ASA 與澳洲案例，不算）。圖：沒有可用的圖。 2026-12-23 留住件補查：再找：YouTube／SoundCloud 搜「Weetabix How Many radio」只有別支（Noah、Rome 等）或無關檔；搜尋 D&AD、Aerial、AdForum 都沒有這支；adsspot 頁的 Wayback 只存到 _rsc 資料（無音檔網址），一般頁面存檔查詢時 Internet Archive 暫時離線。仍缺音檔或腳本，維持留住。"
  },
  {
   "id": "ltwm-06433",

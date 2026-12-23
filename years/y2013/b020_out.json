@@ -141,30 +141,26 @@
     "source_count": 2
    }
   ],
-  "awards_unverified": [
-   {
-    "level": "Silver",
-    "note": "官方獎項資料缺，依 in 檔 tier"
-   }
-  ],
-  "idea_one_liner": "福斯疲勞偵測技術的廣播廣告：讓聽眾聽見駕駛的內心獨白，在長途路上越飄越遠，再被疲勞偵測拉回路面",
+  "awards_unverified": [],
+  "idea_one_liner": "福斯疲勞偵測技術的廣播，旁白一直念「Road」，念著念著聯想到青蛙、王子，最後才被拉回「Road」",
   "brand_display": "Volkswagen（福斯汽車）",
-  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銀獅 Radio Silver Lion｜代理商：DDB Sydney\n\n【點子】這是福斯駕駛疲勞偵測技術（Driver Fatigue Detection）的廣播廣告，片名 Road。廣告獎資料庫（D&AD）的作品說明寫，這個系列把長途開車的催眠效果演出來：聽眾聽到每個角色的內心獨白漸漸飄離路面，再被福斯的疲勞偵測技術拉回來。\n\n【執行】官方得獎卡是銀獅獎盃的影片卡，沒有逐字稿；YouTube 上 DDB Worldwide 上傳的片名是「VW \"Road\"」。這裡沒有取得音檔內容，所以不寫情節與台詞。官方報名的作品名是 ROAD 與 STREET 兩支。\n\n資料來源：\nhttps://www.youtube.com/watch?v=jOBVU0LTiz4\nhttps://www.dandad.org/awards/professional/2014/radio-advertising/23888/road-street-drive/\nhttps://www.lovethework.com/work-awards/campaigns/volkswagen-driver-fatigue-technology-237984\nhttps://www.lovethework.com/en/work/entries/road-96244",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio, 廣播廣告, 廣播類, 銀獅, Silver Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, 汽車安全, 疲勞駕駛, 駕駛疲勞偵測, Driver Fatigue Detection, DDB SYDNEY, DDB, 澳洲, Australia, 長途駕駛, 催眠, 恍神, 聲音",
+  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銀獅 Radio Silver Lion｜代理商：DDB Sydney\n\n【點子】這是福斯駕駛疲勞偵測技術（Driver Fatigue Detection）的廣播。D&AD 的作品說明寫，這個系列把長途開車的催眠效果演出來：聽眾聽到角色的思緒漸漸飄離路面，再被福斯的疲勞偵測技術拉回來。做法是只用一連串單字：旁白像在默念眼前的路，同一個字重複幾次後，腦袋就開始順著發音和聯想亂跑。\n\n【執行】官方報名兩支，ROAD 與 STREET，每支只有三十秒左右。ROAD：旁白連念四次「Road」，接著滑到押韻的「Toad（蟾蜍）」，再聯想到青蛙、王子、哈利王子、Pippa（凱特王妃的妹妹），一路飄到「Bottom（屁股）」，然後突然回到「Road, Road, Road」。STREET 是同樣的結構：念了幾次「Street」，滑到「Meat（肉）」，再到牛排、牛、太太、離婚、拉斯維加斯，再被拉回「Street」。兩支都以「Keep your mind on the road（讓心思留在路上），福斯的疲勞偵測技術」收尾。\n\n資料來源：\nhttps://www.youtube.com/watch?v=jOBVU0LTiz4\nhttps://www.youtube.com/watch?v=iIqGj94EjM0\nhttps://www.dandad.org/awards/professional/2014/radio-advertising/23888/road-street-drive/\nhttps://www.lovethework.com/en/work/entries/road-96244",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio, 廣播廣告, 廣播類, 銀獅, Silver Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, 汽車安全, 疲勞駕駛, 駕駛疲勞偵測, Driver Fatigue Detection, DDB SYDNEY, DDB, 澳洲, Australia, 長途駕駛, 催眠, 恍神, 聲音, 字詞聯想, 聯想, 重複, 分心, Road, Street, 單字, 極簡",
   "category": "行銷案例",
   "references": [
    "https://www.youtube.com/watch?v=jOBVU0LTiz4",
+   "https://www.youtube.com/watch?v=iIqGj94EjM0",
    "https://www.dandad.org/awards/professional/2014/radio-advertising/23888/road-street-drive/",
-   "https://www.lovethework.com/work-awards/campaigns/volkswagen-driver-fatigue-technology-237984",
    "https://www.lovethework.com/en/work/entries/road-96244"
   ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 3,
-  "uncertain": true,
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：缺廣播內容。in 檔沒有官方獎項資料（official_awards 空），官方卡片頁沒有說明；從 YouTube 影片卡（銀獅獎盃＋廣播聲波圖樣，片名 VW \"Road\"）判斷是廣播類銀獅，類別細項與官方作品名查不到，所以【得獎】行只寫到「Radio類銀獅」，請驗收員對官方名單。D&AD 說明是 2014 年的同系列作品（Road, Street & Drive），可能與 2013 坎城這支不完全同一件。音檔：https://www.youtube.com/watch?v=jOBVU0LTiz4（雲端沒有轉寫工具，需本機 whisper）。沒有可用的圖（候選圖為空，YouTube 縮圖只是獎盃卡）。已搜爭議：搜「DDB Sydney Volkswagen driver fatigue Cannes 2013」，沒有找到相關指控。 2026-11-18 Opus 驗：官方獎項找到了：b019 ltwm-06556（Street Quest）的 in 檔 official 裡有 Radio 銀獅（Cars & Automotive Services，作品 ROAD、STREET，DDB Sydney，產品 VOLKSWAGEN DRIVER FATIGUE TECHNOLOGY），ltw road-96244 頁也確認 DDB Sydney／Volkswagen Group Australia／Silver；【得獎】行與 awards 改照官方，b019 那筆已移除這座獎。D&AD 頁標 2014、作品名 Road, Street & Drive，與官方 ROAD、STREET 同一系列，說明（內心獨白飄離路面、被疲勞偵測拉回）寫入點子與一句話。仍缺音檔內容，維持 uncertain。",
-  "idea_one_liner_r0": "福斯疲勞偵測技術的廣播廣告《Road》：用聲音演出，長途開車讓人恍神的催眠感"
+  "note": "uncertain：缺廣播內容。in 檔沒有官方獎項資料（official_awards 空），官方卡片頁沒有說明；從 YouTube 影片卡（銀獅獎盃＋廣播聲波圖樣，片名 VW \"Road\"）判斷是廣播類銀獅，類別細項與官方作品名查不到，所以【得獎】行只寫到「Radio類銀獅」，請驗收員對官方名單。D&AD 說明是 2014 年的同系列作品（Road, Street & Drive），可能與 2013 坎城這支不完全同一件。音檔：https://www.youtube.com/watch?v=jOBVU0LTiz4（雲端沒有轉寫工具，需本機 whisper）。沒有可用的圖（候選圖為空，YouTube 縮圖只是獎盃卡）。已搜爭議：搜「DDB Sydney Volkswagen driver fatigue Cannes 2013」，沒有找到相關指控。 2026-11-18 Opus 驗：官方獎項找到了：b019 ltwm-06556（Street Quest）的 in 檔 official 裡有 Radio 銀獅（Cars & Automotive Services，作品 ROAD、STREET，DDB Sydney，產品 VOLKSWAGEN DRIVER FATIGUE TECHNOLOGY），ltw road-96244 頁也確認 DDB Sydney／Volkswagen Group Australia／Silver；【得獎】行與 awards 改照官方，b019 那筆已移除這座獎。D&AD 頁標 2014、作品名 Road, Street & Drive，與官方 ROAD、STREET 同一系列，說明（內心獨白飄離路面、被疲勞偵測拉回）寫入點子與一句話。仍缺音檔內容，維持 uncertain。 2026-12-23 留住件補查：用 yt-dlp 下載 DDB Worldwide 上傳的 VW「Road」（jOBVU0LTiz4）與「Street」（iIqGj94EjM0），whisper large-v3 轉寫，依轉寫寫入兩支的字詞聯想內容。awards_unverified 那筆「官方獎項資料缺」已過時（11-18 Opus 驗已由 b019 in 檔官方資料確認），清空。【得獎】行沿用（本件 in 檔沒有 official.award_line）。YouTube 縮圖是銀獅獎盃卡，不能用，沒圖。內容已由音檔轉寫查清，uncertain 改 false。",
+  "idea_one_liner_r0": "福斯疲勞偵測技術的廣播廣告《Road》：用聲音演出，長途開車讓人恍神的催眠感",
+  "idea_one_liner_r1": "福斯疲勞偵測技術的廣播廣告：讓聽眾聽見駕駛的內心獨白，在長途路上越飄越遠，再被疲勞偵測拉回路面"
  },
  {
   "id": "ltwm-06231",
@@ -385,21 +381,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "福斯的廣播廣告《Mysteries of the Universe》（宇宙的奧祕），創作者說，聲音真的是物理學家霍金本人",
+  "idea_one_liner": "福斯 up! 小車的廣播，請物理學家霍金親自開口，說他花一輩子弄懂宇宙，卻想不通新車只要 7,995 英鎊",
   "brand_display": "Volkswagen（福斯汽車）",
-  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：ADAM&EVEDDB London\n\n【點子】這是 Adam&Eve DDB 倫敦為福斯做的廣播廣告，片名 Mysteries of the Universe（宇宙的奧祕）。創作團隊自己的作品頁寫著，聲音「really is Stephen Hawking」（真的是史蒂芬．霍金，英國理論物理學家）。\n\n【執行】目前沒有取得這支廣告的逐字稿或音檔內容，所以不寫情節與台詞。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/mysteries-of-the-universe-96234\nhttps://davidandjonathan.co.uk/Volkswagen-Stepen-Hawking-Radio\nhttps://www.youtube.com/watch?v=-ICOz4KUnoY",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio, 廣播廣告, 廣播類, 銅獅, Bronze Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, ADAM&EVE, ADAM&EVE DDB, DDB, 英國, United Kingdom, 倫敦, 史蒂芬霍金, Stephen Hawking, 霍金, 物理學家, 宇宙, 名人聲音, 聲音",
+  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：ADAM&EVEDDB London\n\n【背景】官方資料的產品是福斯 up!，屬於「Unbelievable Value（價格令人難以置信）」活動，代理商是 Adam&EveDDB 倫敦。\n\n【點子】要講一台車「便宜到難以置信」，就請全世界最會解釋宇宙的人來說他也想不通。創作團隊的作品頁寫明，聲音「真的是史蒂芬．霍金本人」（英國理論物理學家）。\n\n【執行】整支只有約四十秒，由霍金的聲音說：他花了一輩子去理解宇宙的運作、搞懂量子物理、弄清楚希格斯玻色子這類粒子；但宇宙裡還是有很多謎團，例如，你知道一台全新的福斯居然只要 7,995 英鎊起嗎？最後一句「It does my head in（這讓我想破頭）」收尾。用最嚴肅的科學口吻講一個價格，反差就是笑點。\n\n資料來源：\nhttps://www.youtube.com/watch?v=-ICOz4KUnoY\nhttps://davidandjonathan.co.uk/Volkswagen-Stepen-Hawking-Radio\nhttps://www.lovethework.com/en/work/entries/mysteries-of-the-universe-96234",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Radio, 廣播廣告, 廣播類, 銅獅, Bronze Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, ADAM&EVE, ADAM&EVE DDB, DDB, 英國, United Kingdom, 倫敦, 史蒂芬霍金, Stephen Hawking, 霍金, 物理學家, 宇宙, 名人聲音, 聲音, Volkswagen up!, VW up!, up!, 小車, 價格, 低價, Unbelievable Value, 量子物理, 希格斯玻色子, 反差, 幽默",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/mysteries-of-the-universe-96234",
+   "https://www.youtube.com/watch?v=-ICOz4KUnoY",
    "https://davidandjonathan.co.uk/Volkswagen-Stepen-Hawking-Radio",
-   "https://www.youtube.com/watch?v=-ICOz4KUnoY"
+   "https://www.lovethework.com/en/work/entries/mysteries-of-the-universe-96234"
   ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 3,
-  "uncertain": true,
-  "needs_audio": true,
-  "note": "uncertain：缺廣播內容。官方頁沒有說明文字，YouTube 頁只有片名「VW \"Mysteries of the Universe\"」，創作者作品頁（davidandjonathan）只有「it really is Stephen Hawking」一句；Campaign、AdsSpot 逐字稿頁 403 打不開。音檔：https://www.youtube.com/watch?v=-ICOz4KUnoY（雲端沒有轉寫工具，需本機 whisper）。沒有可用的圖（候選圖是預留 SVG，YouTube 縮圖只是銅獅獎盃卡）。搜尋摘要提到這支是 VW up! 的廣告、聽眾曾投訴未經霍金同意但電台後來確認他同意，這些只在搜尋摘要看到，未寫入，也不算爭議。已搜爭議：搜「Volkswagen Mysteries of the Universe Hawking radio controversy」，沒有找到造假、抄襲或撤獎指控。"
+  "text_source_level": 4,
+  "uncertain": false,
+  "needs_audio": false,
+  "note": "uncertain：缺廣播內容。官方頁沒有說明文字，YouTube 頁只有片名「VW \"Mysteries of the Universe\"」，創作者作品頁（davidandjonathan）只有「it really is Stephen Hawking」一句；Campaign、AdsSpot 逐字稿頁 403 打不開。音檔：https://www.youtube.com/watch?v=-ICOz4KUnoY（雲端沒有轉寫工具，需本機 whisper）。沒有可用的圖（候選圖是預留 SVG，YouTube 縮圖只是銅獅獎盃卡）。搜尋摘要提到這支是 VW up! 的廣告、聽眾曾投訴未經霍金同意但電台後來確認他同意，這些只在搜尋摘要看到，未寫入，也不算爭議。已搜爭議：搜「Volkswagen Mysteries of the Universe Hawking radio controversy」，沒有找到造假、抄襲或撤獎指控。 2026-12-23 留住件補查：用 yt-dlp 下載 DDB Worldwide 上傳音檔（-ICOz4KUnoY），whisper large-v3（含時間碼）轉寫全文，價格聽寫為 £7,995（無時間碼版誤成 707,995，以時間碼版為準），寫入執行。產品依官方 official.product（UP!，Unbelievable Value Campaign）。搜尋摘要提過的聽眾投訴仍未寫入、不算爭議。YouTube 縮圖是銅獅獎盃卡，不能用，沒圖。內容已由音檔轉寫查清，uncertain 改 false。",
+  "idea_one_liner_r0": "福斯的廣播廣告《Mysteries of the Universe》（宇宙的奧祕），創作者說，聲音真的是物理學家霍金本人"
  }
 ]

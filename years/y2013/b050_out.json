@@ -72,7 +72,7 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "已搜爭議：搜了「CDC Tips From Former Smokers Christine's Flavor Tip radio controversy／withdrawn」，沒有造假或撤獎報導（只有 CDC 活動 2025 年停播與 Christine 過世的新聞，與作品本身無關，未寫入）。讀稿依 CDC 公開的 60 秒廣播逐字稿 PDF（檔案作者欄為 Arnold Worldwide）整理；官方 lovethework 頁無文字。逐字稿是 2012 年版本，得獎報名版是否為同一長度未能確認。沒有可用圖片（lovethework 候選圖是預留圖示，廣播沒有畫面），image_url 留空。 2026-11-21 Opus 驗：事實抽查 CDC 60 秒逐字稿 PDF（以 pdftotext 讀出全文）：自我介紹、下顎切除、無牙、流質、音效順序、口味小提醒、旁白與戒菸專線皆相符，未改內容。"
+  "note": "已搜爭議：搜了「CDC Tips From Former Smokers Christine's Flavor Tip radio controversy／withdrawn」，沒有造假或撤獎報導（只有 CDC 活動 2025 年停播與 Christine 過世的新聞，與作品本身無關，未寫入）。讀稿依 CDC 公開的 60 秒廣播逐字稿 PDF（檔案作者欄為 Arnold Worldwide）整理；官方 lovethework 頁無文字。逐字稿是 2012 年版本，得獎報名版是否為同一長度未能確認。沒有可用圖片（lovethework 候選圖是預留圖示，廣播沒有畫面），image_url 留空。 2026-11-21 Opus 驗：事實抽查 CDC 60 秒逐字稿 PDF（以 pdftotext 讀出全文）：自我介紹、下顎切除、無牙、流質、音效順序、口味小提醒、旁白與戒菸專線皆相符，未改內容。 2026-12-23 留住件補查：內容已查清（前輪已用 CDC 60 秒逐字稿核對）。再找圖：YouTube 上 CDC 的 Christine 影片是另一位 Christine B.（不同人、不同作品），不能用；沒找到這支廣播的音檔或標題卡圖。維持沒圖，列入 noimage.json。"
  },
  {
   "id": "ltwm-06365",
@@ -159,7 +159,7 @@
   "brand": "PERSIL",
   "agency": "DDB MEXICO CITY",
   "links": [
-   "https://soundcloud.com/aldomurillo/persil-clean-your-image-1?in=aldomurillo/sets/persil-clean-your-image"
+   "https://soundcloud.com/aldomurillo/persil-clean-your-image-1"
   ],
   "decision": "收",
   "awards": [
@@ -171,21 +171,23 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Persil 洗衣精的墨西哥廣播廣告「Clean Your Image：心臟科醫師版」；文字內容待音檔轉寫",
+  "idea_one_liner": "Persil 洗衣精的廣播，心臟科醫師自我介紹愛吃咖哩、狂喝紅酒，每重講一次就洗掉一個污點，只剩名字和職稱",
   "brand_display": "Persil",
-  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：DDB MEXICO Mexico City\n\n【點子】這支廣播的文字內容在可打開的來源裡找不到。SoundCloud 頁面出現播放錯誤，官方 lovethework 頁只有作品名與獎項。能確認的只有：作品名是「CLEAN YOUR IMAGE CARDIOLOGIST」，屬於 Persil 的「Clean Your Image」系列廣播，由 DDB Mexico City 製作，是音檔作品。內容待本機轉寫後補寫。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/clean-your-image-cardiologist-193079\nhttps://soundcloud.com/aldomurillo/persil-clean-your-image-1?in=aldomurillo/sets/persil-clean-your-image",
+  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：DDB MEXICO Mexico City\n\n【背景】Persil 是德國漢高（Henkel）旗下的洗衣品牌。這支是 DDB México 為 Persil 做的「Clean Your Image（洗乾淨你的形象）」系列廣播之一。\n\n【點子】把「洗掉污漬」變成「洗掉形象上的污點」。廣播讓一個人反覆自我介紹，每重講一次，就把一個不光彩的習慣洗掉，直到只剩乾乾淨淨的身分。\n\n【執行】一位心臟科醫師開門請你進來：「請進，我是 Jorge González，我愛吃印度咖哩、狂喝紅酒、還把奶油抹滿全身，我會是你的心臟科醫師。」接著他重講一次，少了奶油；再講一次，少了咖哩；再一次，連紅酒也不見了；最後只剩下「請進，我是 Jorge González，我會是你的心臟科醫師。」結尾是「Clean your image in only one wash cycle（一次洗程就把形象洗乾淨）」和品牌名 Persil。系列中另有律師、心理治療師兩支，用同樣的結構。\n\n資料來源：\nhttps://soundcloud.com/aldomurillo/persil-clean-your-image-1\nhttps://www.merca20.com/?p=76718\nhttps://www.lovethework.com/en/work/entries/clean-your-image-cardiologist-193079",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播與音訊類, Audio & Radio, 銅獅, Bronze Lion, Persil, 洗衣精, 清潔用品, 日用品, Clean Your Image, 廣播, Radio, 墨西哥, Mexico, DDB Mexico, DDB, DDB Mexico City, 心臟科醫師, Cardiologist",
   "category": "行銷案例",
   "references": [
-   "https://www.lovethework.com/en/work/entries/clean-your-image-cardiologist-193079",
-   "https://soundcloud.com/aldomurillo/persil-clean-your-image-1?in=aldomurillo/sets/persil-clean-your-image"
+   "https://soundcloud.com/aldomurillo/persil-clean-your-image-1",
+   "https://www.merca20.com/?p=76718",
+   "https://www.lovethework.com/en/work/entries/clean-your-image-cardiologist-193079"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://i1.sndcdn.com/artworks-000116488556-ck1qaz-original.jpg",
+  "image_shows": "SoundCloud 音檔的標題卡：白色布料背景上是紅色 Persil 字樣與「CLEAN YOUR IMAGE」",
   "text_source_level": 2,
-  "uncertain": true,
-  "needs_audio": true,
-  "note": "音檔：https://soundcloud.com/aldomurillo/persil-clean-your-image-1?in=aldomurillo/sets/persil-clean-your-image（網頁打開顯示播放錯誤，需本機轉寫）。已搜爭議：搜了「Persil Clean Your Image DDB Mexico radio Cannes 2013 controversy／fake／scam／withdrawn」，沒有爭議報導。搜尋摘要提到的創作人員與 adforum 說明未打開，未寫入。缺：逐字稿或任何文字說明。無圖（廣播）。"
+  "uncertain": false,
+  "needs_audio": false,
+  "note": "音檔：https://soundcloud.com/aldomurillo/persil-clean-your-image-1?in=aldomurillo/sets/persil-clean-your-image（網頁打開顯示播放錯誤，需本機轉寫）。已搜爭議：搜了「Persil Clean Your Image DDB Mexico radio Cannes 2013 controversy／fake／scam／withdrawn」，沒有爭議報導。搜尋摘要提到的創作人員與 adforum 說明未打開，未寫入。缺：逐字稿或任何文字說明。無圖（廣播）。 2026-12-23 留住件補查：用 yt-dlp 從 SoundCloud（上傳者 aldomurillo 的 Persil Clean Your Image 清單）下載三支音檔，標題分別為 CARDIOLOGIST、ATTORNEY、THERAPIST；只轉寫並寫入 Cardiologist（本件），另兩支只提到存在。補讀 Merca2.0 2013-06-18 入圍報導。圖：用 SoundCloud 音檔的品牌標題卡（800×800，Persil＋CLEAN YOUR IMAGE），屬廣播可用的標題卡，但畫面看不出點子，柏文可再判斷。 2026-12-23 依 R1223 修正：【背景】刪掉 Merca2.0 入圍描述句、【執行】刪掉寫手推論的括號句；references 保留 Merca2.0（仍是補讀來源）。",
+  "idea_one_liner_r0": "Persil 洗衣精的墨西哥廣播廣告「Clean Your Image：心臟科醫師版」；文字內容待音檔轉寫"
  },
  {
   "id": "ltwm-06359",

@@ -369,20 +369,24 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "福特加拿大零件維修廠的廣播《Avocado》，屬「小心來路不明零件」系列，提醒車主提防非原廠維修中心",
+  "idea_one_liner": "福特加拿大維修廠的廣播，講到雜牌機油濾芯會讓雜質通過時，旁白就不斷混進西瓜、彈弓、犰狳等不相干的字",
   "brand_display": "Ford 零件與維修服務",
-  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：Y&R Toronto\n\n【背景】這是福特加拿大為旗下經銷商維修廠（Ford Parts & Service）做的廣播。WARC 的案例摘要寫，策略是鼓勵車主提防非原廠維修中心使用「來路不明的零件」，強調福特零件品質與技師訓練，目標是提升維修廠的使用率。\n\n【點子】系列主題是 Beware of Parts Unknown（小心來路不明的零件），用廣播、網路與賣場廣告說明為什麼車子需要對的零件。\n\n【執行】《Avocado》是這個系列的廣播作品之一，Y&R Toronto 製作。我沒有找到這支廣播的逐字稿或內容描述（官方頁只有音檔，雲端無法轉寫），所以不寫情節。\n\n資料來源：\nhttps://www.warc.com/content/article/A101967_Ford_Parts_26_Service_Avocado/101967\nhttps://www.lovethework.com/en/work/entries/avocado-91195",
+  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜Radio類銅獅 Radio Bronze Lion｜代理商：Y&R Toronto\n\n【背景】福特加拿大想讓車主回到經銷商維修廠（Ford Parts & Service）保養。坎城官方案例頁（2014 年的報名說明）寫：車子品質變好、保養間隔拉長，加上街頭修車廠與連鎖保養店競爭，回廠保養的次數一直下降。\n\n【策略】整個系列的主題是「Beware Of Parts Unknown（小心來路不明的零件）」，戲劇化地呈現用了劣質零件或非原廠技師可能出什麼差錯；官方說明指出 Avocado 是這個系列播出的第一支廣播，主打只用福特原廠 Motorcraft 機油濾芯，並推銷名為「The Works」的保養套餐。\n\n【點子】廣播要講「雜牌濾芯會讓不該通過的東西通過」，就讓旁白本身被「雜質」滲透：一段正經的保養說明裡，不斷混進毫不相干的字。\n\n【執行】旁白說：你的福特機油濾芯很重要（watermelon，西瓜）；時間一久（catapult，彈弓），機油裡會累積髒污與碎屑（Boston Terrier，波士頓㹴）……不要在福特車裡裝雜牌濾芯（Gravy Boat，醬汁壺），因為用雜牌的（crossbow，十字弓）機油（square dance，方塊舞）濾芯（accordion，手風琴），可能會讓不該通過的東西通過（armadillo，犰狳）。越講到後面亂入越密。接著介紹 The Works：83 項檢查，含輪胎換位與所有管線、皮帶、油液，59.99 元。結尾是「說到你的福特，小心來路不明的零件」，最後再冒出一句「Avocado（酪梨）」，也就是作品名。\n\n資料來源：\nhttps://web.archive.org/web/20260302123720/https://adsspot.me/media/radio/ford-parts-and-service-avocado-2b454708f5cb\nhttps://fcdn.me/bfe/400/ford-avocado-30286f5dbc9ceaff2b1addf61b.mp3\nhttps://web.archive.org/web/20241110173607/https://lovethework.com/work-awards/campaigns/avocado-245541\nhttps://www.warc.com/content/article/A101967_Ford_Parts_26_Service_Avocado/101967\nhttps://www.lovethework.com/en/work/entries/avocado-91195",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 廣播類, Radio, 銅獅, Bronze Lion, Ford, 福特, Ford Parts & Service, Y&R Toronto, Y&R, 汽車, 汽車維修, 汽車零件, 原廠零件, 維修廠, Beware of Parts Unknown, 廣播, 音檔, 加拿大, Canada, 多倫多, Toronto",
   "category": "行銷案例",
   "references": [
+   "https://web.archive.org/web/20260302123720/https://adsspot.me/media/radio/ford-parts-and-service-avocado-2b454708f5cb",
+   "https://fcdn.me/bfe/400/ford-avocado-30286f5dbc9ceaff2b1addf61b.mp3",
+   "https://web.archive.org/web/20241110173607/https://lovethework.com/work-awards/campaigns/avocado-245541",
    "https://www.warc.com/content/article/A101967_Ford_Parts_26_Service_Avocado/101967",
    "https://www.lovethework.com/en/work/entries/avocado-91195"
   ],
   "image_url": "",
   "image_shows": "",
-  "text_source_level": 3,
-  "uncertain": true,
-  "needs_audio": true,
-  "note": "uncertain：缺這支廣播的內容。音檔：官方頁（https://www.lovethework.com/en/work/entries/avocado-91195）有音檔，網頁抓不到檔案網址；搜尋摘要提到 Strategy 報導（頁面 403）稱它是系列第一支廣播、推 Motorcraft 機油濾清器與「The Works」保養組合，但未打開、未寫入。需要本機 whisper 轉逐字稿補寫。找不到好圖（官方只有音檔 SVG 預留圖），image_url 留空。已搜爭議：「Ford Parts and Service Avocado radio Y&R Toronto controversy／scam／withdrawn」，沒有相關爭議（搜尋摘要未寫入）。"
+  "text_source_level": 2,
+  "uncertain": false,
+  "needs_audio": false,
+  "note": "uncertain：缺這支廣播的內容。音檔：官方頁（https://www.lovethework.com/en/work/entries/avocado-91195）有音檔，網頁抓不到檔案網址；搜尋摘要提到 Strategy 報導（頁面 403）稱它是系列第一支廣播、推 Motorcraft 機油濾清器與「The Works」保養組合，但未打開、未寫入。需要本機 whisper 轉逐字稿補寫。找不到好圖（官方只有音檔 SVG 預留圖），image_url 留空。已搜爭議：「Ford Parts and Service Avocado radio Y&R Toronto controversy／scam／withdrawn」，沒有相關爭議（搜尋摘要未寫入）。 2026-12-23 留住件補查：adsspot 作品頁的 Wayback 存檔（2026-03）裡有音檔網址 fcdn.me/…ford-avocado….mp3，直接下載成功（audio/mpeg，約 1.2MB），whisper 轉寫後依逐字稿重寫；另讀到 lovethework 2014 campaign 頁 Wayback 存檔的官方說明（只取背景與策略，成效段落未寫入）。轉寫結尾的「We'll be right back」疑似 whisper 幻聽，未寫入。圖：adsspot 頁沒有圖，官方只有音檔圖示；沒圖。",
+  "idea_one_liner_r0": "福特加拿大零件維修廠的廣播《Avocado》，屬「小心來路不明零件」系列，提醒車主提防非原廠維修中心"
  }
 ]
