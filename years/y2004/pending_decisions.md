@@ -30,3 +30,11 @@
 - 圖：b008 02777 Dance 官方圖只拍到雙腳，建議換；b008 02649 Waterboy、b010 02665、02783 改用 YouTube 縮圖 480×360（02665 有 tvspots.tv 浮水印）；b008 Lynx 官方圖只有床戲（note 附替代圖）。
 - 依據偏薄：b010 02668、02666、02674、02706 只有官方圖板；b009 02660、02663，b010 02669，b011 MOUTH、SEAL 依畫面解讀。
 - 注意：b008 02777、b011 in 檔 YouTube 85k_caift74、4nWWBhIDDUU 是別支廣告，勿用。
+
+## 2026-12-24 雲端第 2 輪：b012–b014
+- 重複候選 1 件：b012 ltwm-02685 VAUXHALL MERIVA 併入 ltwm-02797 MERIVA LAUNCH（同一場「Two Worlds. One Car」上市行動，網站、網路廣告、直郵同一個點子；02797 已加 Cyber 銀獅，【得獎】行與官方預填不同）。寫手、驗收員都同意，decision 未動。建議同意；分開收的做法寫在 02685 的 note。
+- 【爭議】0、撤獎 0、不收 0。b014 02708 觀眾申訴遭委員會駁回（裁定書 241/03），不算規則卡的爭議，只寫在 note；PARK 版情節沒有來源，請本機看片。
+- 仍 uncertain（8 件，YouTube／Vimeo 擋、lovethework 要登入，請本機看片補）：b012 02689《Replacement Smoker》（缺旁白與結局，https://www.youtube.com/watch?v=qtxOW1izmL0）；b013 02690 118 118、02754 Delivery Guy（一句話仍只描述畫面，缺劇情）、02696 Golf Welcome（缺劇情）、02691 Italian Job（缺網站玩法）；b014 02699 Role Reversal（缺對白與結局）、02703 Fleas（犬種與跳蚤關聯不明）、02709 Bug（缺情節）。
+- 圖要選：b014 02704 目前用官方 case board（2048×1536，看得到禮服女孩和爸爸）；YouTube 畫格（男子倒在 Corolla 旁）點子更明顯但只有 480×360，請決定。b012 02689、b014 02699、02703 用 YouTube／Vimeo 縮圖。
+- 請本機確認：b012 02797 直效獎照官方銅獅（藝術指導作品頁寫銀獅）；b013 02695 清單標題 CRUCIFIX 對不上官方子作品名（Ooooh、Ungh、Yeeah、Aaagh），稿照官方寫碎形系列；b014 02697 照官方 Direct Response TV（lovethework 寫 Use of Media）；b014 02702 兩篇來源可能同源；b014 02704 背景刪掉疑似屬美國 Toyota 的目標族群設定。
+- 依據偏薄：b013 02815 Sideboard（依非官方頻道縮圖）、02838 MINI（依畫面）。
