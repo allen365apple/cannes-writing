@@ -19,3 +19,14 @@
 - 待補查（本機用瀏覽器開 lovethework）：b007 02634 Rocco 的核心點子「ROCCO SPEAK」、Pot Noodle 女友遊戲玩法，目前都沒寫入。
 - 圖：b005 02617、02673 官方板模糊／暗，改用 YouTube 畫格（480×360 偏小）；b006 Next Shift 官方 240×180，改用文案 John Knecht 作品頁截圖。
 - 依據偏薄、請本機留意：b006 Weru（依畫面解讀）、Trojan Pleasure（只依官方圖）、UNICEF（只有官方板）、Vim（官方產品欄寫漂白水、來源是浴室清潔劑）；b007 BC SPCA（只有室友篇有劇情來源）。
+
+## 2026-12-24 雲端第 2 輪：b008–b011
+- 重複候選 1 件：b009 ltwm-02746 ARTERY 併入 ltwm-02657（同一場「Give Up Before You Clog Up」戒菸行動，案例板上的 30 秒廣告就是 ARTERY；02657 已加影片類銀獅，【得獎】行與官方預填不同）。寫手、驗收員都同意，decision 未動。建議同意；若要分開收，改 02746 decision 並拿掉 02657 多加的銀獅。
+- 重複候選 1 件（建議分開收）：b008 ltwm-02652 與 ltwm-02777 都是 iPod 剪影；02652 是 OMD 媒體企劃、02777 是 TBWA 單支影片，作品與類別不同。目前兩件都收。
+- 【爭議】候選 1 件：b008 ltwm-02642 Bisley。AdLand 比較頁（https://adland.tv/bisley-vs-krause-musicnotes-vs-math）讀不到，搜尋摘要看來只是網友拿它比瑞士 1989 年 Krause 廣告，無正式指控或撤獎；暫不加【爭議】段，請本機開頁確認。
+- 撤獎 0、不收 0。
+- 仍 uncertain（5 件，lovethework 內文要用瀏覽器開才補得到）：b008 02646 PDK（網站互動方式）、02651 Kiss（玩法；搜尋摘要稱滑鼠轉頻道、轉對兩人就親吻，未寫入）；b009 02659 The Uninvited（網站互動方式）；b010 02672 百威（六支影片劇情）；b011 02677 Flor（互動方式與創意概念）。
+- 請本機確認：b009 02829 IBM 官方品牌欄寫奧地利、案例板寫德國與柏林，讀稿照案例板；b010 02783 有報導稱 Bud Light，稿照官方 Budweiser。
+- 圖：b008 02777 Dance 官方圖只拍到雙腳，建議換；b008 02649 Waterboy、b010 02665、02783 改用 YouTube 縮圖 480×360（02665 有 tvspots.tv 浮水印）；b008 Lynx 官方圖只有床戲（note 附替代圖）。
+- 依據偏薄：b010 02668、02666、02674、02706 只有官方圖板；b009 02660、02663，b010 02669，b011 MOUTH、SEAL 依畫面解讀。
+- 注意：b008 02777、b011 in 檔 YouTube 85k_caift74、4nWWBhIDDUU 是別支廣告，勿用。
