@@ -45,3 +45,11 @@
 - 請本機確認：b016 02724 SPY NINJA 在 The One Show 代理商寫 D-TRY，稿照官方 Dentsu；b016 MAASAI 有是否剝削的討論（原文 403 未讀），只記 note；b015 02718 名導簽名是否經本人同意來源未提，只記 note；b016 BIRDS 在 D&AD 列 2005 年。
 - 圖：b017 CRYING 官方 case board 只有 240×180，改用 YouTube 縮圖 480×360（仍偏小）；b016 花豹稿只有 600px。
 - 依據偏薄（依畫面解讀）：b015 02710、02711；b017 Falke、Bild、Fylm Fresh、Olympus E-1；b015 02712、02803 只有簡短劇情。
+
+## 2026-12-25 雲端第 1 輪：b018–b021
+- 要不要拆筆 1 件：b020 ltwm-02780 Diesel 官方同一筆有兩座銅獅、是兩組廣告（Work Hard 三件、Nature 的《Big Picture》，lovethework 421277）。稿照官方合寫一筆，建議維持；要拆請本機決定。
+- 重複 0、【爭議】0、撤獎 0、不收 0。
+- 仍 uncertain（10 件，都缺劇情；YouTube 要登入、AdForum 403，請本機看片）：b018 OFFICE（Elections Ontario，https://www.youtube.com/watch?v=YMVEplbyb0E）、VILLAGE（AIDES，https://www.youtube.com/watch?v=ibTxMvCZpFI）；b019 BUS（in 檔 YouTube 疑為別支）、SMILEY（兒童節目怎麼接退休理財）、CLEANING LADIES（缺結尾）、ALZHEIMER、NIGHT WATCHMAN；b020 02775 BERLIN（https://www.youtube.com/watch?v=Uz29asOe6js）；b021 02794 TIPS、02789 JOGGER（in 檔 YouTube 可能不是同支）。
+- 圖：b019 LISA 沒有可用圖（官方 240×180），image_url 留空；b021 02795 US Trust 原作極淡近全白，無替代；b018 MOTHER、VILLAGE、OFFICE，b019 POMMEL HORSE、CLEANING LADIES，b020 02775，b021 02796 沒用官方 case board（太小或看不出點子），改用劇照或 YouTube 縮圖。
+- 請本機確認：b018 官方作品名「JUST LIKE YOU MOTHER」疑為 your 誤植；b018 ZOO 製作名單 DDB Barcelona、【得獎】照官方 DDB ESPANA。
+- 依據偏薄（依畫面解讀）：b018 Save the Children、Tesco、美國陸軍、經濟學人；b019 LADIES DAY；b020 Camp Light、DHL、Fiat、Cafe del Mondo、Ariel；b021 Somela、Vespa、Dualit。
