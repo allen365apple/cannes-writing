@@ -38,3 +38,10 @@
 - 圖要選：b014 02704 目前用官方 case board（2048×1536，看得到禮服女孩和爸爸）；YouTube 畫格（男子倒在 Corolla 旁）點子更明顯但只有 480×360，請決定。b012 02689、b014 02699、02703 用 YouTube／Vimeo 縮圖。
 - 請本機確認：b012 02797 直效獎照官方銅獅（藝術指導作品頁寫銀獅）；b013 02695 清單標題 CRUCIFIX 對不上官方子作品名（Ooooh、Ungh、Yeeah、Aaagh），稿照官方寫碎形系列；b014 02697 照官方 Direct Response TV（lovethework 寫 Use of Media）；b014 02702 兩篇來源可能同源；b014 02704 背景刪掉疑似屬美國 Toyota 的目標族群設定。
 - 依據偏薄：b013 02815 Sideboard（依非官方頻道縮圖）、02838 MINI（依畫面）。
+
+## 2026-12-25 雲端第 1 輪：b015–b017
+- 重複 0、【爭議】0、撤獎 0、不收 0。
+- 仍 uncertain（6 件，YouTube 要登入、lovethework 沒說明，請本機看片或開站補）：b015 02716 W+K Tokyo Lab（缺網站說明）；b016 02728 HEART ATTACKS（缺片尾笑點，https://www.youtube.com/watch?v=stPqzghdw8E）、02724 SPY NINJA（缺結尾與證券服務關聯）；b017 02734 CRYING（缺劇情，https://www.youtube.com/watch?v=ixDGtfhxarY）、02736 AIWA（缺網站玩法，Behance 40084 本機可補）、02880 LION（缺劇情與結尾，https://www.youtube.com/watch?v=n86loYliAY0）。
+- 請本機確認：b016 02724 SPY NINJA 在 The One Show 代理商寫 D-TRY，稿照官方 Dentsu；b016 MAASAI 有是否剝削的討論（原文 403 未讀），只記 note；b015 02718 名導簽名是否經本人同意來源未提，只記 note；b016 BIRDS 在 D&AD 列 2005 年。
+- 圖：b017 CRYING 官方 case board 只有 240×180，改用 YouTube 縮圖 480×360（仍偏小）；b016 花豹稿只有 600px。
+- 依據偏薄（依畫面解讀）：b015 02710、02711；b017 Falke、Bild、Fylm Fresh、Olympus E-1；b015 02712、02803 只有簡短劇情。
