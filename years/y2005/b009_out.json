@@ -166,7 +166,7 @@
   "links": [
    "https://vimeo.com/11271117"
   ],
-  "decision": "收",
+  "decision": "重複",
   "awards": [
    {
     "level": "Gold",
@@ -192,8 +192,10 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "缺：這支影片的劇情與廣告主張。官方頁只有標題與獎項，Vimeo 要人機驗證打不開。搜尋摘要有劇情描述（寫到他在樂團成名前離團改走藝術），沒有打開原頁確認，未寫入。同品牌、同代理商同年的平面作品 STUART, JOHN, MORELL（ltwm-02955）畫面也在講 Stuart Sutcliffe 離開披頭四改當畫家的故事，疑似同一個點子的影片版與平面版，請主對話／驗收員決定是否算重複，本件 decision 未改。官方資料的代理商是 JWT（lovethework 頁面顯示 JWT Sao Paulo）。已搜爭議：「Kleenex Jinxed JWT Cannes 2005 controversy／withdrawn／fake」，沒有發現造假、抄襲或撤獎；搜尋摘要未寫入。 2026-12-21 Opus 驗：一句話把畫面誤拼的「Stucliffe」改回本名 Sutcliffe 並補身分。重複判斷：One Show 2006 頁（已打開）把 JWT Brazil／São Paulo 為 Kimberly-Clark 做的「Jinxed」列為雜誌平面系列（Consumer Magazine Campaign），表示「Jinxed」就是 STUART、JOHN、MORELL 平面系列的系列名，本件影片與 02955 平面是同一個點子的兩個版本，建議只收一筆（平面有畫面可寫，建議留 02955、本件併入），decision 未改，交主對話決定。",
-  "idea_one_liner_r0": "Kleenex 衛生紙的電視廣告 Jinxed，用網點人像和立體字卡介紹 Stuart Stucliffe，其餘劇情查不到來源"
+  "note": "併入 ltwm-02955（柏文 2026-12-25「都照建議」：One Show 把 Jinxed 列為這組平面的系列名，影片金與平面金是同一個點子，影片金獅併過去）。缺：這支影片的劇情與廣告主張。官方頁只有標題與獎項，Vimeo 要人機驗證打不開。搜尋摘要有劇情描述（寫到他在樂團成名前離團改走藝術），沒有打開原頁確認，未寫入。同品牌、同代理商同年的平面作品 STUART, JOHN, MORELL（ltwm-02955）畫面也在講 Stuart Sutcliffe 離開披頭四改當畫家的故事，疑似同一個點子的影片版與平面版，請主對話／驗收員決定是否算重複，本件 decision 未改。官方資料的代理商是 JWT（lovethework 頁面顯示 JWT Sao Paulo）。已搜爭議：「Kleenex Jinxed JWT Cannes 2005 controversy／withdrawn／fake」，沒有發現造假、抄襲或撤獎；搜尋摘要未寫入。 2026-12-21 Opus 驗：一句話把畫面誤拼的「Stucliffe」改回本名 Sutcliffe 並補身分。重複判斷：One Show 2006 頁（已打開）把 JWT Brazil／São Paulo 為 Kimberly-Clark 做的「Jinxed」列為雜誌平面系列（Consumer Magazine Campaign），表示「Jinxed」就是 STUART、JOHN、MORELL 平面系列的系列名，本件影片與 02955 平面是同一個點子的兩個版本，建議只收一筆（平面有畫面可寫，建議留 02955、本件併入），decision 未改，交主對話決定。",
+  "idea_one_liner_r0": "Kleenex 衛生紙的電視廣告 Jinxed，用網點人像和立體字卡介紹 Stuart Stucliffe，其餘劇情查不到來源",
+  "same_as": "ltwm-02955",
+  "duplicate_of": "ltwm-02955"
  },
  {
   "id": "ltwm-02955",
@@ -214,12 +216,19 @@
     "subcategory": "Toiletries & OTC Pharmacy",
     "count": 1,
     "source_count": 1
+   },
+   {
+    "level": "Gold",
+    "category": "Film",
+    "subcategory": "Toiletries & OTC Pharmacy",
+    "count": 1,
+    "source_count": 1
    }
   ],
   "awards_unverified": [],
   "idea_one_liner": "Kleenex 面紙海報只排一行字：披頭四早期團員 Stuart Sutcliffe 在樂團走紅前離團去當畫家，角落放一盒面紙",
   "brand_display": "Kleenex 衛生紙",
-  "full_text": "【得獎】2005 坎城獅子獎（Cannes Lions 2005）｜Press類金獅 Press Gold Lion｜代理商：JWT\n\n【點子】海報看得到的做法：整張白底海報只有中間一行細長的文字，用不同字型與小圖拼成一句話，右下角放一盒 Kleenex 面紙。\n\n【執行】這行字從左到右是：星形符號、黑白網點人像與「STUART STUCLIFFE」、「joins the BEATLES」（加入披頭四，配上樂團剪影）、一小段看不清的小字，然後是「A FEW MONTHS BEFORE THE BAND HIT THE TOP CHARTS HE LEFT THE GROUP TO TRY A CAREER AS AN ABSTRACT PAINTER」（在樂團登上排行榜前幾個月，他離開樂團，改去嘗試抽象畫家的事業），其中「CHARTS」配唱片圖案、「CAREER」配爆炸星形。文字的內容只講這個人的選擇，沒有出現衛生紙的說明文字；右下角的面紙盒是唯一的品牌線索。\n\n本稿依作品畫面解讀，只看到一張海報。官方作品名單還有 JOHN 與 MORELL 兩張，沒有看到畫面。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/stuart-404644\nhttps://www.lovethework.com/en/work/entries/john-404645\nhttps://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2005/press/high/05037.jpg",
+  "full_text": "【得獎】2005 坎城獅子獎（Cannes Lions 2005）｜Press類金獅 Press Gold Lion、影片類金獅 Film Gold Lion｜代理商：JWT\n\n【點子】海報看得到的做法：整張白底海報只有中間一行細長的文字，用不同字型與小圖拼成一句話，右下角放一盒 Kleenex 面紙。\n\n【執行】這行字從左到右是：星形符號、黑白網點人像與「STUART STUCLIFFE」、「joins the BEATLES」（加入披頭四，配上樂團剪影）、一小段看不清的小字，然後是「A FEW MONTHS BEFORE THE BAND HIT THE TOP CHARTS HE LEFT THE GROUP TO TRY A CAREER AS AN ABSTRACT PAINTER」（在樂團登上排行榜前幾個月，他離開樂團，改去嘗試抽象畫家的事業），其中「CHARTS」配唱片圖案、「CAREER」配爆炸星形。文字的內容只講這個人的選擇，沒有出現衛生紙的說明文字；右下角的面紙盒是唯一的品牌線索。\n\n本稿依作品畫面解讀，只看到一張海報。官方作品名單還有 JOHN 與 MORELL 兩張，沒有看到畫面。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/stuart-404644\nhttps://www.lovethework.com/en/work/entries/john-404645\nhttps://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2005/press/high/05037.jpg",
   "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2005, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Press類, Press, 平面類, 金獅, Gold Lion, 盥洗用品與成藥, Toiletries & OTC Pharmacy, Kleenex, 舒潔, Kimberly-Clark, 金百利克拉克, 衛生紙, 面紙, 面紙盒, JWT, 平面廣告, 印刷廣告, 海報, 單行文字, 字型排版, Typography, 披頭四, The Beatles, Stuart Sutcliffe, Stuart Stucliffe, 抽象畫家, 網點人像, 唱片, 白底, 極簡",
   "category": "行銷案例",
   "references": [
@@ -232,7 +241,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明。缺：廣告想把「離團的人」和面紙連在一起的說法（可能是惋惜或後悔，但沒有來源，未寫入）；JOHN、MORELL 兩張沒看到畫面。同品牌影片 JINXED（ltwm-02954）疑似同一個點子，見該件 note。已搜爭議：「Kleenex Stuart John Morell press JWT Cannes 2005 controversy／plagiarism」，沒有發現造假、抄襲或撤獎（搜到的抄襲部落格文章是 2007 年另一支作品，不算）；搜尋摘要未寫入。 2026-12-21 Opus 驗：一句話改正名字拼法（畫面印 STUCLIFFE，本名 Sutcliffe）、「衛生紙」改「面紙」，並把巧思（只講一個錯過成名的人、品牌只用面紙盒暗示）放進句子。One Show 2006 把這組平面列為「Jinxed」系列，與影片 02954 同一個點子，見 02954 note。",
+  "note": "依作品畫面解讀，無文字說明。缺：廣告想把「離團的人」和面紙連在一起的說法（可能是惋惜或後悔，但沒有來源，未寫入）；JOHN、MORELL 兩張沒看到畫面。同品牌影片 JINXED（ltwm-02954）疑似同一個點子，見該件 note。已搜爭議：「Kleenex Stuart John Morell press JWT Cannes 2005 controversy／plagiarism」，沒有發現造假、抄襲或撤獎（搜到的抄襲部落格文章是 2007 年另一支作品，不算）；搜尋摘要未寫入。 2026-12-21 Opus 驗：一句話改正名字拼法（畫面印 STUCLIFFE，本名 Sutcliffe）、「衛生紙」改「面紙」，並把巧思（只講一個錯過成名的人、品牌只用面紙盒暗示）放進句子。One Show 2006 把這組平面列為「Jinxed」系列，與影片 02954 同一個點子，見 02954 note。 2026-12-25 併入 02954《Jinxed》影片金獅（同一個點子的影片版，柏文都照建議）；補查時可把影片內容一起寫進來。",
   "idea_one_liner_r0": "Kleenex 衛生紙海報用單行文字講 Stuart Stucliffe，他在披頭四竄紅前幾個月離團，改行當抽象畫家"
  },
  {
