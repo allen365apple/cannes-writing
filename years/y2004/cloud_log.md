@@ -7,3 +7,4 @@
 - 2026-12-25 14:08（台北）雲端第 2 輪開工：b022 b023 b024 b025 b026 b027 b028
 - 2026-12-25 14:33（台北）雲端第 2 輪結束：寫完並驗完 b022–b028（63 件，收 62、重複 1、不收 0）。待決新增 21 件（重複候選 2〔02870→02872 建議同意；02819／02860 建議分開收〕、【爭議】候選 1〔02807 貓片，屬別支，只記 note〕、uncertain 15、請本機確認 3），另有圖不理想約 10 件。連不上：adforum、adsspot、campaignlive、Marketing Week、Ad Age、Strategy、Design Week、Lürzer's、lareclame、oneclub、iF Design、L'Argus、propmark、metafilter（403／405）、YouTube 影片頁（429）、Cannes 舊影片檔（503）、lovethework 內文（讀不到）；The Inspiration Room 的 STIHL 頁轉址到不相干網域，沒跟過去。沒撞額度。違規：無。2004 剩 b029 一批。
 - 2026-12-26 02:08（台北） 雲端第 1 輪開工：b029；同輪另寫 2005 b028–b029、2003 b001–b004
+- 2026-12-26 02:18（台北）雲端第 1 輪結束（2004 部分）：寫完並驗完 b029（7 件，收 7、不收 0、重複 0）。待決新增 3 件（【爭議】候選 1〔99701 VW Cops〕、疑似重複 1〔99704／99705 Napster，建議分開收〕、uncertain 1〔99707 Guinness〕），另有依據偏薄 3 件、圖不理想 2 件。連不上：Campaign、Marketing Week、AdForum、lbbonline、artshub、部分 One Show 清單頁（403）、virtualsofa.net（網域解析失敗）、Wayback（出口政策擋）、lovethework 內文（讀不到）。沒撞額度。違規：無。2004 共 29 批全部寫完驗完。

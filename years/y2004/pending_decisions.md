@@ -68,3 +68,10 @@
 - 請本機確認：b026 02864 官方《Chorin Monast》第三張配圖較像 Maria Laach 修道院，疑官方配錯圖（讀稿沒寫建築名）；b024 PRISONER 2003-11 被巴西 Conar 暫停播出，照規則屬禁播、只記 note。
 - 圖：b027 02872 用非官方 YouTube《Elevator》縮圖（480×360）；b026 02854 用 YouTube 影格（480×360）、02859 改用 Vimeo 縮圖；b027 02885 圖看不出點子。
 - 依據偏薄（依畫面解讀）：b024 THE CAPTAIN（靠維基傳說條目與縮圖）；b026 02868 STIHL、02857 Heinz、02864；b027 02879 Casa Claudia、02875 Hutch；b028 Wolkenstein。
+
+## 2026-12-26 02 時雲端第 1 輪（b029）
+- 【爭議】候選 1 件：b029 ltwm-99701 VW Cops（雪梨 BMF 主張 2001 年已提過同概念，DDB 否認；只有 Postkiwi 一個來源），讀稿已有【爭議】段，照收。
+- 疑似重複 1 件：b029 99704 與 99705 同一 Napster 上市活動，但官方是兩座分開的金獅、子類別不同，in 檔已註明分開寫；寫手與驗收員都沒動 decision，建議分開收。
+- 仍 uncertain 1 件：b029 99707 Guinness（缺 2004 參賽內容、機制與圖；唯一來源 Preston Rutt 作品頁混有 2005 年作品，可能是後來年度；image_url 空），請本機補或判斷。
+- 依據偏薄（依畫面解讀）：99702 Sphere（4 張只找到 2 張圖，Pararescue Jumpers、16 Air Assault 沒圖）；99703 Tattoo（玩法無文字說明；One Show 列 2005、客戶寫 Instituto Nokia，靠畫面 code·blood 認定同件）；99706 Bounce 玩法只依 Adweek 付費文章開頭與官方圖（Commarts 抽查對得上）。
+- 圖：99703 只有 163×497（橫幅原尺寸，驗收員判保留）；99707 沒圖。
