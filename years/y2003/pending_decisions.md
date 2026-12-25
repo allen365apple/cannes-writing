@@ -57,3 +57,12 @@
 - 請本機確認：b009 02373 Ray Charles、Blues 兩款涉膚色與族群，上線前請留意；02381 in 檔代理商 BBDO Madrid、官方 Contrapunto（照官方）；02375 in 檔片名 BOTTON 應為 BUTTON；b011 02423 鈦獅依 in 檔，lovethework 卡片只顯示直效銀獅。
 - 圖不理想：b009 02375 Giffarine 官方畫格看不出點子，「肚臍臉」只有 120×90；b011 02423 BMW Films 用《Ambush》縮圖 480×360（官方候選是預留圖）。
 - 【爭議】候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b006、b007、b008）
+- 請本機決定：b008 Gordon's 本件沒有說明也沒有圖，驗收員補了同年同代理商入圍作〈New Bottle〉案例板的一段（已標明是入圍的另一件），維持 uncertain、不配圖。要用這段上線，還是改不收？（in 檔 fcdn.me 圖是 2004 年案例板，未用。）
+- 【爭議】1 件（照收，讀稿已有【爭議】段）：b008 COG（Fischli & Weiss 指像《The Way Things Go》，代理商承認是靈感來源，未提告、坎城沒撤獎）。
+- 不收 1 件：b007 02507 STRAW（銅獅屬實，informabtl 只有預留圖，Wayback 雲端連不上，請本機再查）。
+- 仍 uncertain 3 件：b007 02350 Johnny Twist（西班牙投件版說明讀不到，搜尋摘要稱在 Antena 3、Tele 5 節目上疊動畫角色；一句話改成兩版共通說法，執行段與圖仍是阿根廷版，需本機登入 lovethework 補；in 檔與官方頁的圖其實是 Shell V-Power「Escape」DM 案例板，未用）；b008 RUB（劇情缺；驗收員查無 2002 得獎紀錄，判不是 2002 作品、不是重複）、Gordon's（見上）。
+- 請本機確認：b007 Birthday 劇情主要靠 Selfstorming；Eurolingo 依影片畫格（官方 case board 全黑）；b008 Bundaberg 另有平面銀獅（AdsSpot 摘要，未寫入）；b006 World Press Photo 展件數 200／160 不一，未寫。
+- 圖不理想：b006 Sheet Metal、The Sculptor 用第三方 YouTube 影格 480×360；b007 Elephant Tower 官方圖看不到百事；b008 FISH（模糊）、COG、DIVING、SWAP、RUB 官方分鏡看不太出點子。
+- 重複候選 0、坎城撤獎 0。
