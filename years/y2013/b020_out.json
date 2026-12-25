@@ -271,29 +271,26 @@
     ]
    }
   ],
-  "awards_unverified": [
-   {
-    "level": "Silver",
-    "note": "官方獎項資料缺，依 in 檔 tier"
-   }
-  ],
-  "idea_one_liner": "福斯原廠零件平面廣告：把照片做成拼圖，飛盤、隱形眼鏡等物換成一塊拼圖塊，標語說裝得上不代表能用",
+  "awards_unverified": [],
+  "idea_one_liner": "福斯原廠零件海報把照片做成拼圖，飛盤的位置塞進形狀吻合、圖案卻是蛇的拼圖塊，提醒車主零件裝得上不代表能用",
   "brand_display": "Volkswagen（福斯汽車）",
-  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜戶外類銀獅 Outdoor Silver Lion｜代理商：OGILVY CAPE TOWN\n\n【點子】標語是「Just because it fits, doesn't mean it'll work. Choose Volkswagen Genuine Parts.」（合得上不代表能用，請選福斯原廠零件）。當時景氣不好，不少車主改買便宜的非原廠零件；而這些零件常常剛好裝得上去，看起來沒問題，卻無法正常運作，過一陣子就出狀況。\n\n【執行】找到的案例是 Ogilvy & Mather Cape Town 為福斯南非做的拼圖系列海報：整張照片被做成一幅拼圖，畫面裡本來該是某個東西的地方換成一塊拼圖塊。例如草地上兩人互丟的飛盤變成一塊拼圖塊、女生放進眼睛的隱形眼鏡位置也是一塊拼圖塊。每張下方都是同一句標語與 VW 標誌。\n\n資料來源：\nhttps://www.oneclub.org/awards/theoneshow/-award/18946/puzzles\nhttps://d2z00kf51ll94q.cloudfront.net/archive/os/2013/large/13102A_1.jpg\nhttps://www.adruby.com/volkswagen/volkswagen-ask-volkswagen-genuine-parts",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, Print, 平面廣告, 海報, Poster, 銀獅, Silver Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, 汽車零件, 原廠零件, Genuine Parts, OGILVY CAPE TOWN, Ogilvy & Mather, 南非, South Africa, 拼圖, Puzzle, 拼圖塊, 視覺雙關, 合得上, 隱形眼鏡, 足球, 守門員, 草地",
+  "full_text": "【得獎】2013 坎城獅子獎（Cannes Lions 2013）｜戶外類銀獅 Outdoor Silver Lion｜代理商：OGILVY CAPE TOWN\n\n【背景】福斯南非要推廣原廠零件。當時景氣不好，不少車主改買便宜的無牌零件，不買原廠的。\n\n【洞察】很多便宜的仿冒零件真的裝得進車子，所以看起來是安全的選擇；但它們無法正常運作，車子遲早會出問題。\n\n【點子】用拼圖講這件事：一塊拼圖的形狀剛好卡得進去，不代表它就是對的那一塊。標語是「Just because it fits, doesn't mean it'll work. Choose Volkswagen Genuine Parts.」（裝得上，不代表能用。請選福斯原廠零件）。\n\n【執行】一組三張海報，每張都把一張照片做成完整的拼圖，只有最關鍵的那一塊形狀吻合、圖案卻不對：\n- 〈Frisbee〉（飛盤）：草地上一男一女在玩丟接，空中該是飛盤的那一塊，印的是一條盤起來的蛇。\n- 〈Contact Lens〉（隱形眼鏡）：女生對著鏡子戴隱形眼鏡，指尖上的那一塊，印的是針尖朝上的圖釘。\n- 〈Ball〉（球）：足球場上守門員正要開大腳，腳邊該是球的那一塊，印的是一張戴眼鏡男生的臉。\n三張下方都是同一句標語與福斯標誌。\n\n資料來源：\nhttps://www.oneclub.org/awards/theoneshow/-award/19090/puzzles\nhttps://www.oneclub.org/awards/theoneshow/-award/18946/puzzles\nhttps://www.adsoftheworld.com/campaigns/contact-lens\nhttps://www.bizcommunity.com/Article/196/111/95150.html",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2013, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 海報, Poster, 銀獅, Silver Lion, Volkswagen, 福斯, 福斯汽車, VW, 汽車, 汽車零件, 原廠零件, Genuine Parts, OGILVY CAPE TOWN, Ogilvy & Mather, 南非, South Africa, 拼圖, Puzzle, 拼圖塊, 視覺雙關, 合得上, 隱形眼鏡, 足球, 守門員, 草地, 戶外類, Outdoor, 戶外廣告, OOH, 飛盤, Frisbee, Contact Lens, 蛇, 圖釘, 仿冒零件",
   "category": "行銷案例",
   "references": [
+   "https://www.oneclub.org/awards/theoneshow/-award/19090/puzzles",
    "https://www.oneclub.org/awards/theoneshow/-award/18946/puzzles",
-   "https://d2z00kf51ll94q.cloudfront.net/archive/os/2013/large/13102A_1.jpg",
-   "https://www.adruby.com/volkswagen/volkswagen-ask-volkswagen-genuine-parts"
+   "https://www.adsoftheworld.com/campaigns/contact-lens",
+   "https://www.bizcommunity.com/Article/196/111/95150.html"
   ],
-  "image_url": "https://d2z00kf51ll94q.cloudfront.net/archive/os/2013/large/13102A_1.jpg",
-  "image_shows": "拼圖風格海報：草地上兩個人互丟一塊拼圖塊，整張照片被做成拼圖，下方是標語與 VW 標誌",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_url": "https://image.adsoftheworld.com/6e29cljtt82julq62xe2tkh4njlq",
+  "image_shows": "〈Frisbee〉海報：做成拼圖的草地照片，一男一女在玩丟接，空中該是飛盤的那一塊拼圖印著一條盤起來的蛇，下方是標語與福斯標誌",
+  "text_source_level": 2,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "uncertain：不確定對得上官方作品。in 檔沒有官方獎項資料與作品名（official_awards 空），官方 lovethework 頁只有標題「VOLKSWAGEN GENUINE PARTS」沒有內容；【得獎】行只能用 in 檔的銀獅與代理商寫，請驗收員對官方名單。讀稿與圖用的是 One Show 2013「Puzzles」（Ogilvy & Mather Cape Town，福斯南非，Merit）的拼圖系列，看起來是同代理商同品牌同年作品，但 in 檔給的 Behance 連結「Fixed Posters」打不開（403），沒辦法確認「Puzzles」就是坎城得獎那組。圖是 One Show 檔案站圖，640 px 寬。已搜爭議：搜「Volkswagen Genuine Parts Ogilvy Cape Town puzzle posters scam ad controversy」，沒有找到相關指控。 2026-11-18 Opus 驗：打開圖確認：草地兩人互丟的是拼圖塊形狀的飛盤，原句寫「球」不對，已改；「足球場守門員」那張沒有可開的圖或文字，刪掉。One Show 頁（13102A，Newspaper 類 Merit，Writer Sanjiv Mistry）只有概念說明。lovethework 有兩個 VOLKSWAGEN GENUINE PARTS campaign 頁（224791、223785），內文需訂閱，看不到年份與類別；搜尋只找到 2014 年廣播作品。仍無法確認坎城 2013 銀獅的類別與作品名，【得獎】行維持寫手版，維持 uncertain。 2026-12-23 柏文「都照建議」：官方戶外銀獅（2013:Outdoor:051，原誤掛 06362）改記到本件；本件仍留住待補查。",
-  "idea_one_liner_r0": "福斯原廠零件平面廣告：把照片做成拼圖，球與隱形眼鏡的位置換成拼圖塊，標語說合得上不代表能用"
+  "note": "uncertain：不確定對得上官方作品。in 檔沒有官方獎項資料與作品名（official_awards 空），官方 lovethework 頁只有標題「VOLKSWAGEN GENUINE PARTS」沒有內容；【得獎】行只能用 in 檔的銀獅與代理商寫，請驗收員對官方名單。讀稿與圖用的是 One Show 2013「Puzzles」（Ogilvy & Mather Cape Town，福斯南非，Merit）的拼圖系列，看起來是同代理商同品牌同年作品，但 in 檔給的 Behance 連結「Fixed Posters」打不開（403），沒辦法確認「Puzzles」就是坎城得獎那組。圖是 One Show 檔案站圖，640 px 寬。已搜爭議：搜「Volkswagen Genuine Parts Ogilvy Cape Town puzzle posters scam ad controversy」，沒有找到相關指控。 2026-11-18 Opus 驗：打開圖確認：草地兩人互丟的是拼圖塊形狀的飛盤，原句寫「球」不對，已改；「足球場守門員」那張沒有可開的圖或文字，刪掉。One Show 頁（13102A，Newspaper 類 Merit，Writer Sanjiv Mistry）只有概念說明。lovethework 有兩個 VOLKSWAGEN GENUINE PARTS campaign 頁（224791、223785），內文需訂閱，看不到年份與類別；搜尋只找到 2014 年廣播作品。仍無法確認坎城 2013 銀獅的類別與作品名，【得獎】行維持寫手版，維持 uncertain。 2026-12-23 柏文「都照建議」：官方戶外銀獅（2013:Outdoor:051，原誤掛 06362）改記到本件；本件仍留住待補查。 2026-12-25 留住件補查：確認是同一件，放行。Bizcommunity 95150 的 2013 坎城得獎表列 FRISBEE、CONTACT LENS、BALL（VOLKSWAGEN GENUINE PARTS，Ogilvy & Mather Cape Town，Outdoor Silver Lion Campaign）；Ads of the World 同名三張（OOH，2013 年 6 月）的圖、標語與 One Show「Puzzles」海報組（13232A，有文字說明點子）一致，創意名單也相同。戶外銀獅依柏文 12-23 決定歸本件，【得獎】行與 awards 已有這座，沒有要再補的。打開三張原圖重看：拼圖塊上印的是蛇、圖釘、人臉，不是單純「換成一塊拼圖塊」，一句話與讀稿已改正；圖換成 1732 寬的清楚版。",
+  "idea_one_liner_r0": "福斯原廠零件平面廣告：把照片做成拼圖，球與隱形眼鏡的位置換成拼圖塊，標語說合得上不代表能用",
+  "idea_one_liner_r1": "福斯原廠零件平面廣告：把照片做成拼圖，飛盤、隱形眼鏡等物換成一塊拼圖塊，標語說裝得上不代表能用"
  },
  {
   "id": "ltwm-06189",

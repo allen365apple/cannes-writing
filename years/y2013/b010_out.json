@@ -99,12 +99,12 @@
    "https://www.marketingoops.com/?p=24924",
    "https://www.warc.com/content/article/warc-awards-asia/coca-cola-a-million-reasons-to-believe-in-thailand/en-gb/99917"
   ],
-  "image_url": "",
-  "image_shows": "",
+  "image_url": "https://ascentialcdn.filespin.io/api/v1/storyboard/1f5e68f06a274b728ec15677523451ac/storyboard_000111.jpg",
+  "image_shows": "官方案例影片畫面：夜裡曼谷一棟高樓的牆面上投影著民眾的鼓勵留言與可口可樂瓶，左側泰文邀民眾透過可口可樂臉書傳訊息，右下角是瓶身造型的理由計數器",
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方 lovethework 卡片只有標題，Campaign Asia 需登入，內容依 Bizcommunity 的案例整理、Marketing Oops!（泰文）的活動初期報導與 WARC 摘要頁。兩個來源對書與大樓燈光牆各講一部分，讀稿都照來源寫，並標示為「預計」。成效數字（參與人數、互動數、市占、快樂指數）各來源不一且為自報，未寫。沒找到好圖：候選圖是過期 s3 網址（403）；lovethework 另一張案例卡的圖只是紅底「THAILAND Land of Smiles」字卡，不算作品畫面，故 image_url 留空。已搜爭議：搜「Coca-Cola A Million Reasons to Believe in Thailand controversy / criticism / fake」，沒有造假或撤獎紀錄，僅有自報數字各來源不一。 2026-11-17 Opus 驗：事實抽查 Bizcommunity：第二品牌、停產缺貨、Summer Fun、4D 互動燈光牆、晚間新聞合作、Digital Gateway Mall 屋頂包成可樂瓶相符；原文是「史上最嚴重的水災之一」，已改。網站投稿方式與捐書在 Bizcommunity 沒有，依寫手另一來源 Marketing Oops。補圖未成：lovethework 案例圖是「THAILAND Land of Smiles」字卡，Bizcommunity 圖只有 200 寬，image_url 仍空。"
+  "note": "官方 lovethework 卡片只有標題，Campaign Asia 需登入，內容依 Bizcommunity 的案例整理、Marketing Oops!（泰文）的活動初期報導與 WARC 摘要頁。兩個來源對書與大樓燈光牆各講一部分，讀稿都照來源寫，並標示為「預計」。成效數字（參與人數、互動數、市占、快樂指數）各來源不一且為自報，未寫。沒找到好圖：候選圖是過期 s3 網址（403）；lovethework 另一張案例卡的圖只是紅底「THAILAND Land of Smiles」字卡，不算作品畫面，故 image_url 留空。已搜爭議：搜「Coca-Cola A Million Reasons to Believe in Thailand controversy / criticism / fake」，沒有造假或撤獎紀錄，僅有自報數字各來源不一。 2026-11-17 Opus 驗：事實抽查 Bizcommunity：第二品牌、停產缺貨、Summer Fun、4D 互動燈光牆、晚間新聞合作、Digital Gateway Mall 屋頂包成可樂瓶相符；原文是「史上最嚴重的水災之一」，已改。網站投稿方式與捐書在 Bizcommunity 沒有，依寫手另一來源 Marketing Oops。補圖未成：lovethework 案例圖是「THAILAND Land of Smiles」字卡，Bizcommunity 圖只有 200 寬，image_url 仍空。 2026-12-25 留住件補查：補到圖，放行（內容前幾輪已查清）。官方頁（186894）原始碼裡有案例影片，逐格看到第 111 格：曼谷 centralworld 旁高樓牆面投影民眾留言，畫面有泰文「透過 Facebook Coca-Cola 一起傳訊息鼓勵泰國人」。右下角有影片自帶的小計數器「5,434 Reasons」。"
  },
  {
   "id": "ltwm-05948",
