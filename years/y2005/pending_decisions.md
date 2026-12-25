@@ -64,3 +64,11 @@
 - 仍缺內容：b027 ltwm-03200 CEGETEL〈WESTERN〉缺 Foot 篇劇情；資料庫標 2004，La poursuite＝Chase 是推定。
 - 請本機確認：b025 ltwm-03168 COCA-COLA〈RIVALRIES〉原文沒分哪些情節屬 2006 續作，稿只確定蒼蠅與蒼蠅拍；b027 ltwm-03199 代理商依官方（清單寫 Y&R），Crown & Andrews 是客戶。
 - 圖待本機補（程式標 9 件，詳見 checks/check_b025_b026_b027.md）：b026 ltwm-03177 CAMPANA BROTHERS 沒圖；03178 UGOFF 只有 300×182；03174 DIAMOND 圖看不到雞；b025 03167、03169、03171 改用 YouTube 圖（偏小）；b027 03189、03197 只有 480×360。
+
+## 2026-12-26 02 時雲端第 1 輪（b028、b029：官方名單補收批）
+- 不收 1 件：b028 ltwm-99303 MINI《AFFAIR》（官方名單有廣播金獅，bizcommunity 證實得獎，但找不到內容或音檔；AdsSpot 403）。是內容不足、不是撤獎；本機若找到音檔可改收。
+- 仍 uncertain 2 件：b029 99312 XTREME（缺混亂現場實際拍了什麼）；99313 DEATH PENALTY（缺信件全文與核心手法，只有官方縮圖的信件開頭）。建議：99313 本機也補不到就改不收，請決定。
+- 待轉寫 1 件：b028 99304 NTRA（needs_audio；代理商 YouTube「NTRA Radio」https://www.youtube.com/watch?v=gcpLXqDIyEA 是否含得獎五支未確認，五支劇情沒寫）。
+- 請本機確認：b029 99309 lovethework 另有一筆標成廣播金獅（389982），驗收員判斷是 lovethework 分類標錯（官方只有 Cyber 金），已寫進 note；b028 99308 代理商照官方寫 Dentsu（Sostav 列 Tohokushinsha 與 THA）；b028 99302 Harvey Nichols 依畫面解讀（FashionUnited 寫的月份與圖不同，以圖為準）；b029 99311 做法靠圖與示範影片畫面解讀。
+- 圖：沒圖或只有 132×99 縮圖 6 件：b028 99304、99306、99307；b029 99310、99312、99313。
+- 重複候選 0、【爭議】候選 0、坎城撤獎 0。
