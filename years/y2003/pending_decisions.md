@@ -29,3 +29,10 @@
 - 請本機確認：b021 02555 Gator 劇情依澳洲版裁定書（車款 Discovery，官方作品是 Freelander），請看片核對；官方圖沒拍到鱷魚。b021 CBS 片名 Adweek 作〈Fast Food〉。b022 Calvé 類別他處寫 Baking & Sweet Foods；b027 AVOID ABUSE 做法來自 ClickZ 評審文章（沒寫品牌名，比對 One Show 圖判定同一支，圖只有 640×82）。
 - 圖不理想：b021 02527 CBS 只有 240×180；02521 用 YouTube 縮圖；b022 Calvé 用 YouTube 畫面（case board 只有遠景）。
 - 【爭議】候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b018、b019、b020、b023）
+- 不收 2 件（銅獅屬實，找不到作品內容與圖）：b023 02545 THE TRUTH（只找到 One Show 2002 的 thetruth.com 網站截圖，無法確認是坎城 2003 那一版）；02548 Identity 官網（找不到任何來源）。建議本機看 Wayback 後決定是否改收。
+- 仍 uncertain（缺影片劇情，請本機看片補）：b018 02472 PEGGY'S RING（https://www.youtube.com/watch?v=yglBdRTX8no）、02479 PhotoEspaña（缺旁白與創意說明）；b019 ltwm-02497 Budweiser（三支都缺劇情，一句話沒有核心點子，也沒有圖）；b020 02512 SAVE、02518 WOMEN、02515 Chiclets（Home 等三支）、02519 STORM（圖僅 240×180）；b023 02551 Loctite（缺結局，https://www.youtube.com/watch?v=hj16-Cv4bx8）、02542 小便斗貼紙（缺機制說明，已改寫成「依畫面看」）。驗收員另列 Goalkeeper 一件缺影片。
+- 請本機確認：b018 PhotoEspaña 主圖人物近全裸（藝術照），請看是否適合上線；b018 Einstein 官方品牌 Perma、畫面署名 Perdizes Kennel；KRASS 電扇、滅火器圖取自官方圖庫相鄰編號；b019 ltwm-02494 Havaianas 的 RAINBOW（005632）、WOMEN HAVE WON（005629）圖靠排除法推定（驗收員判合理）；b020 Dresdner 案例板印有其他獎項與成效（圖照用、內文未寫），Samsung BRUTUS 那張沒看到。
+- 圖不理想：b018 Peggy、b023 Loctite 用 YouTube 縮圖 480×360。
+- 重複候選 0、【爭議】候選 0、坎城撤獎 0。
