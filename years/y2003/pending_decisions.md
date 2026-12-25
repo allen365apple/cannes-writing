@@ -36,3 +36,9 @@
 - 請本機確認：b018 PhotoEspaña 主圖人物近全裸（藝術照），請看是否適合上線；b018 Einstein 官方品牌 Perma、畫面署名 Perdizes Kennel；KRASS 電扇、滅火器圖取自官方圖庫相鄰編號；b019 ltwm-02494 Havaianas 的 RAINBOW（005632）、WOMEN HAVE WON（005629）圖靠排除法推定（驗收員判合理）；b020 Dresdner 案例板印有其他獎項與成效（圖照用、內文未寫），Samsung BRUTUS 那張沒看到。
 - 圖不理想：b018 Peggy、b023 Loctite 用 YouTube 縮圖 480×360。
 - 重複候選 0、【爭議】候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b015、b016、b017）
+- 仍 uncertain 6 件（請本機看片補）：b016 02499 Axe〈Hunchback〉（查不到劇情，一句話只是暫代稿，**不能上線**；in 檔 YouTube 不是同一片，疑似 2008 法國 Axe Hero；圖只有 240×180）、02452 MINI〈This is America〉（缺對白與笑點）、02449 阿根廷航空（一句話改依《民族報》片尾句；Rome 篇只有分鏡格）、02455（三支裡的高爾夫篇只靠分鏡格與台詞對照）；b017 02463 HIGH JUMP（只有分鏡格，限高桿與跳高關係是推讀）、02468 LUCY MOONFLOWER（缺劇情來源）。
+- 請本機確認：b015 02443 GANG 笑點靠黑人男性刻板印象，補搜沒有公開批評，依規則不算【爭議】（讀稿已提醒）；02439 POWA lovethework 另有 2004 同名媒體類入圍紀錄；b017 Andy Mehrhol 的 Warhol 諧仿與 mehr 雙關是推讀（只取得案例板第 2/2 頁）；in 檔作品名 SITCK，官方是 STICK。b017 Zazoo 2006 年遭禁播、HP 在澳洲被投訴暴力（裁定不成立），寫手判不算爭議。
+- 圖不理想：b016 02449、02455 用 YouTube 畫格；b017 Familiprix、Lucy 只有 480×360；HP Digital Crime Fighting 圖看不到游標。
+- 重複候選 0、【爭議】候選 0、坎城撤獎 0。
