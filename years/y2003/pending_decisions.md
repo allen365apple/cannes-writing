@@ -49,3 +49,11 @@
 - 請本機確認：b013 Ice Station 劇情只有一個葡文部落格來源、圖看不出番茄醬梗；b012 02398 劇情靠部落格、02477 只看到 Indonesia 一件、02501 只看到 Opinion；02403、02404 第二來源只是名單頁。
 - 圖不理想：b013 02412 Bubble Boy、02415 Devil's Island 用 YouTube 截圖；b014 02422、02431、02569 只有 240×180；02428 用網友上傳香港版縮圖；b012 02403 偏小。
 - 重複候選 0、【爭議】候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b009、b010、b011）
+- 重複 1 件（寫手已標、驗收員判合理）：b010 ltwm-02491 PIXIE DUST 併入 02492（官方報名作品名明列 PIXIE DUST，清單 PIIXE 是錯字）。請本機確認。
+- 不收 2 件：b009 02583 Prudential Photographs（銅獅屬實，找不到影片內容，官方圖 240×180，建議本機看片後改收）；b010 ltwm-02590 Wimbledon 2002（官方只確認 Cyber 銅，找到的素材都是 2003 版，in 檔 YouTube 已失效）。
+- 仍 uncertain 2 件（請本機看片補）：b009 02376 Suckling Pig（缺劇情，一句話沒有核心點子）；b011 02467 Super Sub（缺劇情，https://www.youtube.com/watch?v=T1C4p4Kqm3Y；官方 case board 驗收員判很可能是同支開場）。
+- 請本機確認：b009 02373 Ray Charles、Blues 兩款涉膚色與族群，上線前請留意；02381 in 檔代理商 BBDO Madrid、官方 Contrapunto（照官方）；02375 in 檔片名 BOTTON 應為 BUTTON；b011 02423 鈦獅依 in 檔，lovethework 卡片只顯示直效銀獅。
+- 圖不理想：b009 02375 Giffarine 官方畫格看不出點子，「肚臍臉」只有 120×90；b011 02423 BMW Films 用《Ambush》縮圖 480×360（官方候選是預留圖）。
+- 【爭議】候選 0、坎城撤獎 0。
