@@ -13,3 +13,11 @@
 - 依據偏薄（依畫面解讀）：b001 02447 Farewell；b002 02377 SCOUT（只有官方頁與圖板）；b003 Rebirth、Bar/Tunnel/Stairs、Bikini、Notes。
 - 圖不理想：b001 LAMP、KITCHEN、BORED TO DEATH、YOUNG LOVE 用 YouTube 480×360（KITCHEN 看不出樣品間反轉）；Volvo 411×284；b002 ANGRY CHICKEN、STICKMAN、WILD HORSES、RUCKER 用 YouTube 480×360。
 - 重複候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b024、b025、b026）
+- 仍 uncertain 3 件：b024 ltwm-02571 Mizuno〈Half Foot〉（找不到橫幅本體與文字說明，用的靜態稿無法確認是得獎版）；b025 Unox〈Birthday Party〉（缺劇情，請本機看片補：https://www.youtube.com/watch?v=Yenk0lF2JmI）；b026 ltwm-02589 MilesMoreFriends（缺作品素材與圖，做法依 InsideFlyer；in 檔 Drive 圖是同代理商另一件 i-fly 會刊，未用）。
+- 重複候選 1 件：b025 Embratel〈Dates〉與同代理商同任務的〈Numbers〉；寫手與驗收員都判點子不同、不算重複，請本機確認。
+- 圖不理想：b024 02560 種族隔離博物館、b025 Dog Walker 官方圖只有 240×180，改用 YouTube 縮圖 480×360（Apartheid Museum 對白沒聽，可轉寫核對：https://www.youtube.com/watch?v=sQkeYYMM5Cw）。
+- 請本機確認：b026 RBS 只有官方作品頁與案例板；ONE-HOUR PHOTO 有來源寫 2006，依 Slate 認定 2003；b025 Laufen、BSA 的官方卡片分類與 in 檔不同。
+- 依畫面解讀：b024 Twix、Colgate、Opel、X-Trail、Schin；b025 Pringles、東方紅小巴。
+- 【爭議】候選 0、坎城撤獎 0。
