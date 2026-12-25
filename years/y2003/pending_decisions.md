@@ -21,3 +21,11 @@
 - 請本機確認：b026 RBS 只有官方作品頁與案例板；ONE-HOUR PHOTO 有來源寫 2006，依 Slate 認定 2003；b025 Laufen、BSA 的官方卡片分類與 in 檔不同。
 - 依畫面解讀：b024 Twix、Colgate、Opel、X-Trail、Schin；b025 Pringles、東方紅小巴。
 - 【爭議】候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b021、b022、b027）
+- 重複候選 1 件：b027 VETERAN 與 b003 ltwm-02409（BAR, TUNNEL, STAIRS）。驗收員並排比官方圖（007450 對 Stairs 007466），同一場拍攝、同一少年、同一坐姿，判定是同一點子的平面版與戶外版，建議標重複、併入 02409 並加上 Press Silver。decision 與 b003 都沒動，請本機決定。
+- 不收 2 件（官方確認金獅，找不到稿面）：b027 FINGERPRINTS（Renault；bannerblog 403，web.archive.org 有 20251229184022 存檔但雲端連不上，請本機用瀏覽器開 bannerblog.com.au/2006/09/renault_clio_fingerp.php，有內容就改收）；OUR STATE / 300% INFLATION（Flor de Caña；只找到 Horizont 寫 Ogilvy 法蘭克福得金獅，沒有稿面描述）。
+- 仍 uncertain 5 件（缺劇情，請本機看片補）：b021 02521 KETCHUP（https://www.youtube.com/watch?v=x1-wutWBoUs）、02523 Telenor SUBWAY／THEATRE；b022 02532 BEACH BABES、02539 PARTNER、02541 TIMELESS BEAUTY（後兩件圖也看不出點子）。
+- 請本機確認：b021 02555 Gator 劇情依澳洲版裁定書（車款 Discovery，官方作品是 Freelander），請看片核對；官方圖沒拍到鱷魚。b021 CBS 片名 Adweek 作〈Fast Food〉。b022 Calvé 類別他處寫 Baking & Sweet Foods；b027 AVOID ABUSE 做法來自 ClickZ 評審文章（沒寫品牌名，比對 One Show 圖判定同一支，圖只有 640×82）。
+- 圖不理想：b021 02527 CBS 只有 240×180；02521 用 YouTube 縮圖；b022 Calvé 用 YouTube 畫面（case board 只有遠景）。
+- 【爭議】候選 0、坎城撤獎 0。
