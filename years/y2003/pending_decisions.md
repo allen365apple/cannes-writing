@@ -66,3 +66,9 @@
 - 請本機確認：b007 Birthday 劇情主要靠 Selfstorming；Eurolingo 依影片畫格（官方 case board 全黑）；b008 Bundaberg 另有平面銀獅（AdsSpot 摘要，未寫入）；b006 World Press Photo 展件數 200／160 不一，未寫。
 - 圖不理想：b006 Sheet Metal、The Sculptor 用第三方 YouTube 影格 480×360；b007 Elephant Tower 官方圖看不到百事；b008 FISH（模糊）、COG、DIVING、SWAP、RUB 官方分鏡看不太出點子。
 - 重複候選 0、坎城撤獎 0。
+
+## 2026-12-26 週六加跑（b005）
+- 仍 uncertain 1 件：02340 Tango〈Waterbed〉（劇情補上「豪豬戳破果汁水床」，依 Vimeo 補 2002 年、導演 Noam Murro；但寫明劇情的 selfstorming 頁年份、代理商、導演都寫錯，Campaign 報導 403，請本機開報導或看片確認：https://www.youtube.com/watch?v=RHpOnp6KQlY）。
+- 請本機修圖源：02335 SK Telecom 的 in 檔 case board（lovethework 本件卡片也掛同一張）其實是 Infiniti FX45 上市案，稿已改用影片畫面。
+- 請本機確認：02332 第四張《Ticket》對應依畫面判斷；02328 清單多列的《Lion》不在官方得獎名單，沒寫。
+- 重複候選 0、【爭議】候選 0、坎城撤獎 0。
