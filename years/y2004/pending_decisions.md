@@ -53,3 +53,11 @@
 - 圖：b019 LISA 沒有可用圖（官方 240×180），image_url 留空；b021 02795 US Trust 原作極淡近全白，無替代；b018 MOTHER、VILLAGE、OFFICE，b019 POMMEL HORSE、CLEANING LADIES，b020 02775，b021 02796 沒用官方 case board（太小或看不出點子），改用劇照或 YouTube 縮圖。
 - 請本機確認：b018 官方作品名「JUST LIKE YOU MOTHER」疑為 your 誤植；b018 ZOO 製作名單 DDB Barcelona、【得獎】照官方 DDB ESPANA。
 - 依據偏薄（依畫面解讀）：b018 Save the Children、Tesco、美國陸軍、經濟學人；b019 LADIES DAY；b020 Camp Light、DHL、Fiat、Cafe del Mondo、Ariel；b021 Somela、Vespa、Dualit。
+
+## 2026-12-25 雲端第 2 輪：b022、b023、b025
+- 重複候選 1 件：b023 02819 與 02860（哈雷）都是撕轉印刺青的點子；驗收員判斷不算重複（國家、代理商、業務、類別都不同），建議分開收，decision 沒動。
+- 【爭議】候選 1 件：b022 02807 Evil Twin 同概念的「貓被天窗夾斷頭」影片有動保爭議；寫手與驗收員都認為屬別支提案，目前只記 note，要不要加【爭議】段請本機決定。
+- 仍 uncertain（10 件，缺劇情或內容的文字來源，請本機看片或開站補）：b022 02802 Lullaby（https://www.youtube.com/watch?v=imHfjvuBqmk）、02807 Evil Twin（缺 Wunderman 得獎網站內容）、02808 Speedy（缺互動說明）；b023 02813 HAND、02820 TRUST、02824 MOHAWKS（in 檔 YouTube 是樂團歌，不是廣告）；b025 02841、02843、02844、02851（Time for a Wee、Outtakes、Mr Mulder、Flight Attendant 等，Flight Attendant in 檔影片已失效）。
+- 圖：b025 Motoglyph 只找到 80×60 縮圖，需人工補；b025 02852 補的現場圖 320×427 偏小；b022 02807 用 YouTube 縮圖；b025 Car、Outtakes、Time for a Wee 用 480×360 影格（官方圖僅 240×180）。
+- 請本機確認：b022 02801 有創意人作品頁列為 2003 年入圍，稿照官方銅獅；b025 nzgirl 預算兩個來源不一（2,500／5,000 美元），讀稿並列。
+- 依據偏薄（依畫面解讀）：b022 02800、02805、02806、02811；b025 Let's Talk、WOMAD、Senso。
