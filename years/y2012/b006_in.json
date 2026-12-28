@@ -20,20 +20,6 @@
     "subcategory": "Creative Effectiveness",
     "count": 1,
     "source_count": 1
-   },
-   {
-    "level": "Bronze",
-    "category": "Outdoor",
-    "subcategory": "Cosmetics & Beauty, Toiletries & Pharmacy",
-    "count": 1,
-    "source_count": 2
-   },
-   {
-    "level": "Gold",
-    "category": "Press",
-    "subcategory": "Cosmetics & Beauty",
-    "count": 1,
-    "source_count": 2
    }
   ],
   "official_case": "",
@@ -53,29 +39,9 @@
      "entry_titles": [
       "AXE ‘EXCITE’ – RETURNING TO UNIVERSAL TRUTHS TO CREATE GLOBAL HITS"
      ]
-    },
-    {
-     "level": "Bronze",
-     "category": "Outdoor",
-     "subcategory": "Cosmetics & Beauty, Toiletries & Pharmacy",
-     "count": 1,
-     "entry_titles": [
-      "FIREWORKS",
-      "PETROL STATION"
-     ]
-    },
-    {
-     "level": "Gold",
-     "category": "Press",
-     "subcategory": "Cosmetics & Beauty",
-     "count": 1,
-     "entry_titles": [
-      "FIREWORKS",
-      "PETROL STATION"
-     ]
     }
    ],
-   "award_line": "【得獎】2012 坎城獅子獎（Cannes Lions 2012）｜創意實效類全場大獎 Creative Effectiveness Grand Prix、Press類金獅 Press Gold Lion、戶外類銅獅 Outdoor Bronze Lion｜代理商：BBH LONDON"
+   "award_line": "【得獎】2012 坎城獅子獎（Cannes Lions 2012）｜創意實效類全場大獎 Creative Effectiveness Grand Prix｜代理商：BBH LONDON"
   },
   "image_candidates": [
    "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/2012/effectiveness/thumbs/00087_1.jpg"

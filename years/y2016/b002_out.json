@@ -256,7 +256,7 @@
   "links": [
    "https://clios.com/awards/winner/public-relations/burger-king/mcwhopper-13236"
   ],
-  "decision": "收",
+  "decision": "重複",
   "awards": [
    {
     "level": "Gold",
@@ -378,7 +378,8 @@
   "text_source_level": 2,
   "uncertain": false,
   "needs_audio": false,
-  "note": "官方作品名 MCWHOPPER 與 in 檔一致，in 檔另列多支（BIG MAC、WHOPPER 等）是戶外類的子作品。圖板印有成效數字，讀稿未寫。官方 clios 頁（in 檔連結）404，改以 Ads of the World、Time、CS Monitor 與案例板整理。未發現造假、抄襲或撤獎指控（已搜尋，無結果）。"
+  "note": "官方作品名 MCWHOPPER 與 in 檔一致，in 檔另列多支（BIG MAC、WHOPPER 等）是戶外類的子作品。圖板印有成效數字，讀稿未寫。官方 clios 頁（in 檔連結）404，改以 Ads of the World、Time、CS Monitor 與案例板整理。未發現造假、抄襲或撤獎指控（已搜尋，無結果）。",
+  "duplicate_of": "ltwm-08638"
  },
  {
   "id": "ltwm-07951",

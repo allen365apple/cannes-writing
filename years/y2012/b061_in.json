@@ -1,0 +1,69 @@
+[
+ {
+  "id": "ltwm-99201",
+  "year": 2012,
+  "tier": "GOLD",
+  "categories": [],
+  "title": "FIREWORKS / PETROL STATION",
+  "brand": "AXE ANARCHY",
+  "agency": "BBH LONDON",
+  "raw": "",
+  "links": [],
+  "zh_brief": "",
+  "note_from_selection": "2026-12-28 柏文「都照建議」：從 ltwm-05285 拆出｜award_key：2012:Press:003、2012:Outdoor:066",
+  "official_awards": [
+   {
+    "level": "Gold",
+    "category": "Press",
+    "subcategory": "Cosmetics & Beauty",
+    "count": 1
+   },
+   {
+    "level": "Bronze",
+    "category": "Outdoor",
+    "subcategory": "Cosmetics & Beauty, Toiletries & Pharmacy",
+    "count": 1
+   }
+  ],
+  "official_case": "",
+  "official_summary": "",
+  "image_candidates": [
+   "https://portal-assets.imgix.net/archive/2012/stitched/688c8f6d0a4ac2d96747e35eb4af42fd.jpg",
+   "https://portal-assets.imgix.net/archive/2012/stitched/fef3ab7a141dc2734e3ebc31e46df6b9.jpg"
+  ],
+  "ltw_card_urls": [
+   "https://www.lovethework.com/en/work/entries/petrol-station-233123",
+   "https://www.lovethework.com/en/work/entries/fireworks-233157"
+  ],
+  "official": {
+   "brand": "UNILEVER",
+   "product": "AXE",
+   "agencies": [
+    "BBH LONDON"
+   ],
+   "awards": [
+    {
+     "level": "Bronze",
+     "category": "Outdoor",
+     "subcategory": "Cosmetics & Beauty, Toiletries & Pharmacy",
+     "count": 1,
+     "entry_titles": [
+      "FIREWORKS",
+      "PETROL STATION"
+     ]
+    },
+    {
+     "level": "Gold",
+     "category": "Press",
+     "subcategory": "Cosmetics & Beauty",
+     "count": 1,
+     "entry_titles": [
+      "FIREWORKS",
+      "PETROL STATION"
+     ]
+    }
+   ],
+   "award_line": "【得獎】2012 坎城獅子獎（Cannes Lions 2012）｜Press類金獅 Press Gold Lion、戶外類銅獅 Outdoor Bronze Lion｜代理商：BBH LONDON"
+  }
+ }
+]

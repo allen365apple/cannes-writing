@@ -111,7 +111,7 @@
     "links": [
       "https://www.adsoftheworld.com/campaign/the-center-for-protection-of-childrens-rights-foundation-leo-burnett-08-2013"
     ],
-    "decision": "收",
+    "decision": "重複",
     "awards": [
       {
         "level": "Silver",
@@ -137,7 +137,9 @@
     "text_source_level": 2,
     "uncertain": false,
     "needs_audio": false,
-    "note": "in 檔沒有 official 官方預填，【得獎】行是依 lovethework 卡片（Child Abuse，Design Silver，Leo Burnett Thailand）自行寫成，請驗收員核對。疑似與同批 ltwm-06320（A GIRL, A BOY，官方作品名 Child Abuse／A Girl 2／A Boy 2）是同一組海報，建議重複只收一筆、獎項併入 06320，交主對話決定，未改 decision。標題 It Never Goes Away 只出現在搜尋摘要（Trend Hunter 403），海報實際標語是 The pain lasts a lifetime，讀稿用海報上看到的字。畫面描述依海報圖與 Digital Synopsis 說明。已搜爭議：「CPCR Leo Burnett child abuse ad controversy／criticism／fake／withdrawn」，沒有針對這組的爭議。網路搜尋結果的概述文字提到來電數，未寫入。 2026-11-18 Opus 驗：判斷為重複：Trend Hunter 2013 年 7 月的「It Never Goes Away」報導就是 CPCR／Leo Burnett Bangkok 這組「孩子身後站著年老自己」的海報，與 06320 同一組作品；06320 有官方預填（設計銀＋戶外銅），本筆無官方資料、【得獎】行為自寫。建議本筆改 decision: 重複、same_as: ltwm-06320（交主對話決定，未改）。"
+    "note": "in 檔沒有 official 官方預填，【得獎】行是依 lovethework 卡片（Child Abuse，Design Silver，Leo Burnett Thailand）自行寫成，請驗收員核對。疑似與同批 ltwm-06320（A GIRL, A BOY，官方作品名 Child Abuse／A Girl 2／A Boy 2）是同一組海報，建議重複只收一筆、獎項併入 06320，交主對話決定，未改 decision。標題 It Never Goes Away 只出現在搜尋摘要（Trend Hunter 403），海報實際標語是 The pain lasts a lifetime，讀稿用海報上看到的字。畫面描述依海報圖與 Digital Synopsis 說明。已搜爭議：「CPCR Leo Burnett child abuse ad controversy／criticism／fake／withdrawn」，沒有針對這組的爭議。網路搜尋結果的概述文字提到來電數，未寫入。 2026-11-18 Opus 驗：判斷為重複：Trend Hunter 2013 年 7 月的「It Never Goes Away」報導就是 CPCR／Leo Burnett Bangkok 這組「孩子身後站著年老自己」的海報，與 06320 同一組作品；06320 有官方預填（設計銀＋戶外銅），本筆無官方資料、【得獎】行為自寫。建議本筆改 decision: 重複、same_as: ltwm-06320（交主對話決定，未改）。 2026-12-28 柏文「都照建議」：同一組海報，併入 ltwm-06320（同一座設計銀獅原本就掛在 06320，不另加獎）。",
+    "same_as": "ltwm-06320",
+    "duplicate_of": "ltwm-06320"
   },
   {
     "id": "ltwm-06109",
