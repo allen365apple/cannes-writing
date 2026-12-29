@@ -1,0 +1,7 @@
+## 2026-12-30 02:08 雲端第 1 輪（b001～b004）
+- 【爭議】1 件（照收，讀稿已有【爭議】段）：b003 02078 Champagne（法國導演 Audrey Schebat 告抄襲）。b001 02117 Doggie Style 的動物團體批評屬一般評論，驗收員已從【爭議】段移到 note。
+- 仍 uncertain 3 件（需本機看片）：b002 02146 SCHOOL（缺劇情文字，需確認駕駛身分與台詞）；b002 02212 GOURD（缺劇情與片尾；畫面有部落男性裸體）；b004 02095 Frisk（缺說明，YouTube「FRISK Horses」是否即《Jockey》未確認，《Glasses》沒找到）。
+- 請本機決定：b003 02077 Staggering Innovation 用官方報名案例板當圖，板上緞帶寫「Media Innovation Award」（別的獎，非坎城字樣），接受或換圖？
+- 請本機確認：b004 02086 LOVE XXX 書的內容依瑞典版《Kärleksbrevsboken》報導推定是同一本；b001 Oslo 有西語站寫代理商是 Publicis Kitchen（稿依官方 Leo Burnett）；b004 02091 官方說明板把 Steve McCurry 拼成 Steven Curry。
+- 圖不理想：b003 02085 Millencolin 沒圖（Vimeo 60397075 回 404）；b004 02088 Nissan 河馬版沒圖；b003 02079 NYT 圖在 Google 雲端硬碟，建議轉存；另 10 件只有 480×360 YouTube 小圖（畫面對得上）。
+- 重複候選 0、坎城撤獎 0、違規 0。
