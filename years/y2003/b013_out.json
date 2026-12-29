@@ -125,9 +125,9 @@
   "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/cannes/winners/2003/press/high/006586.jpg",
   "image_shows": "四名身材矮小的人扮成披頭四走過 Abbey Road 斑馬線，右下角是「Big sound, small size.」與兩顆小球形喇叭",
   "text_source_level": 2,
-  "uncertain": false,
+  "uncertain": true,
   "needs_audio": false,
-  "note": "依作品畫面解讀，無文字說明。敏感：以侏儒症體型者作視覺梗，今日眼光可能有爭議；已搜爭議：「Morel Big sound small size ad controversy／criticized offensive」，未找到針對本作的批評，故不加【爭議】段。MARILYN 扮 Marilyn Manson 依造型判斷。 2026-12-25 Opus 驗：打開 006586 看過：四名成年矮小演員扮披頭四走 Abbey Road，右下「Big sound, small size.」與小喇叭，一句話與讀稿描述相符；「侏儒症」屬推測，讀稿只寫「身材矮小」，保留。以身材當視覺梗屬敏感題材，但未查到公開批評，依規則不算【爭議】，交本機決定是否上線。awards 改回官方格式。"
+  "note": "依作品畫面解讀，無文字說明。敏感：以侏儒症體型者作視覺梗，今日眼光可能有爭議；已搜爭議：「Morel Big sound small size ad controversy／criticized offensive」，未找到針對本作的批評，故不加【爭議】段。MARILYN 扮 Marilyn Manson 依造型判斷。 2026-12-25 Opus 驗：打開 006586 看過：四名成年矮小演員扮披頭四走 Abbey Road，右下「Big sound, small size.」與小喇叭，一句話與讀稿描述相符；「侏儒症」屬推測，讀稿只寫「身材矮小」，保留。以身材當視覺梗屬敏感題材，但未查到公開批評，依規則不算【爭議】，交本機決定是否上線。awards 改回官方格式。 2026-12-29 本機：身材矮小者當視覺梗，等柏文決定要不要上線，先標 uncertain。"
  },
  {
   "id": "ltwm-02413",

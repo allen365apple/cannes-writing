@@ -150,9 +150,9 @@
     "image_url": "https://s3.eu-west-1.amazonaws.com/portal-assets.lionsfestivals.com/archive/cannes/winners/2003/press/high/007450.jpg",
     "image_shows": "黑白照片：少年穿軍裝外套坐在階梯上，胸前一排手把符號勳章，右上角 PS2 標誌",
     "text_source_level": 2,
-    "uncertain": false,
+    "uncertain": true,
     "needs_audio": false,
-    "note": "【疑似重複，請驗收員判】與 b003 ltwm-02409「BAR, TUNNEL, STAIRS」（戶外銀獅）是同一組 Veteran 系列，本件畫面就是階梯那張；依內容重疊只收一筆的規則，可能應併入 02409（加 Press Silver）並標重複。跨批，先照寫、decision 維持收。已搜爭議：PlayStation \"Veteran\" 2003 controversy／complaint／child soldier，未見本件爭議。 2026-12-25 Opus 驗：判定與 b003 ltwm-02409 同一組系列：下載本件官方圖 007450 與 02409 的 Stairs 007466 比對，是同一場拍攝、同一少年同一姿勢的階梯照（裁切與勳章略異），屬同一點子的平面版與戶外版；建議本件標重複併入 02409（加 Press Silver），decision 未改，交主對話。"
+    "note": "【疑似重複，請驗收員判】與 b003 ltwm-02409「BAR, TUNNEL, STAIRS」（戶外銀獅）是同一組 Veteran 系列，本件畫面就是階梯那張；依內容重疊只收一筆的規則，可能應併入 02409（加 Press Silver）並標重複。跨批，先照寫、decision 維持收。已搜爭議：PlayStation \"Veteran\" 2003 controversy／complaint／child soldier，未見本件爭議。 2026-12-25 Opus 驗：判定與 b003 ltwm-02409 同一組系列：下載本件官方圖 007450 與 02409 的 Stairs 007466 比對，是同一場拍攝、同一少年同一姿勢的階梯照（裁切與勳章略異），屬同一點子的平面版與戶外版；建議本件標重複併入 02409（加 Press Silver），decision 未改，交主對話。 2026-12-29 本機：疑似重複（併入 02409），等柏文決定，先標 uncertain 不上線。"
   },
   {
     "id": "ltwm-99715",
