@@ -5,3 +5,9 @@
 - 請本機確認：b004 02086 LOVE XXX 書的內容依瑞典版《Kärleksbrevsboken》報導推定是同一本；b001 Oslo 有西語站寫代理商是 Publicis Kitchen（稿依官方 Leo Burnett）；b004 02091 官方說明板把 Steve McCurry 拼成 Steven Curry。
 - 圖不理想：b003 02085 Millencolin 沒圖（Vimeo 60397075 回 404）；b004 02088 Nissan 河馬版沒圖；b003 02079 NYT 圖在 Google 雲端硬碟，建議轉存；另 10 件只有 480×360 YouTube 小圖（畫面對得上）。
 - 重複候選 0、坎城撤獎 0、違規 0。
+
+## 2026-12-30 02:08 雲端第 1 輪（b005～b007）
+- 仍 uncertain 4 件：b006 02105 IKEA〈Dog〉（缺劇情，只有不可靠的 Selfstorming 描述）；b006 02110 Brotherhood FDNY（缺得獎網站本身的畫面與操作，圖是同名攝影集書封）；b006 02169 IKEA〈Nice & Tidy〉（缺劇情；in 檔 YouTube 連結其實是法國 IKEA〈Little Cars〉）；b007 02115 CEPSA（缺寄送對象與日記「未完成」的用意）。
+- 請本機確認：b007 02121 委託方是否為 SOS Mata Atlântica（官方品牌寫 BRAZILIAN RAIN FOREST，讀稿沒寫）；b006 02111 Fox 官方代理商是製作公司 Harvest，創意實為 TBWA\Chiat\Day 舊金山（【得獎】行照官方）。
+- 圖不理想：02104、02105、02169、02277 只有小圖；b005 02098 圖是 Google 雲端硬碟直連，上線要轉存。
+- 重複候選 0、【爭議】0、坎城撤獎 0、違規 0。
