@@ -120,7 +120,7 @@
   "text_source_level": 3,
   "uncertain": true,
   "needs_audio": false,
-  "note": "缺影片完整情節與對白的文字來源，內容只依片名與 Vimeo 縮圖（Vimeo 頁面有人機驗證，標題與說明由 oEmbed 取得）。影片：https://vimeo.com/77621975 ，請看片確認。官方 case board 只拍到空的服飾區、看不出點子，故改用 Vimeo 縮圖。已搜爭議：「Value City Role Reversal commercial controversy OR complaints 2004」，無相關結果。 2026-12-24 Opus 驗：官方 case board 打開看過，只有空的女裝區與走道，看不出點子，維持 Vimeo 縮圖（640×313）。另搜 Value City Role Reversal 未找到劇情文字（Vimeo player 也擋）。仍缺對白與結局。"
+  "note": "缺影片完整情節與對白的文字來源，內容只依片名與 Vimeo 縮圖（Vimeo 頁面有人機驗證，標題與說明由 oEmbed 取得）。影片：https://vimeo.com/77621975 ，請看片確認。官方 case board 只拍到空的服飾區、看不出點子，故改用 Vimeo 縮圖。已搜爭議：「Value City Role Reversal commercial controversy OR complaints 2004」，無相關結果。 2026-12-24 Opus 驗：官方 case board 打開看過，只有空的女裝區與走道，看不出點子，維持 Vimeo 縮圖（640×313）。另搜 Value City Role Reversal 未找到劇情文字（Vimeo player 也擋）。仍缺對白與結局。 2026-12-29 留住件補查：Luerzer's Archive 有這支片的條目（luerzersarchive.com/work/value-city/），但頁面 403；搜尋摘要說概念是「大人才是忍不住想逛的那個」，創意代理商是 Cliff Freeman & Partners，未寫入。Vimeo 影片要登入、播放器回 401；YouTube 找不到；官方 campaign 頁（value-city-store-282376）Wayback 沒有存檔。維持 uncertain：缺對白、結局與文字來源；登入 Vimeo 看片（27 秒）即可補。"
  },
  {
   "id": "ltwm-02701",
@@ -268,21 +268,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Purina 除蚤洗毛劑 Tratto 的廣告不拍狗，用一個個冒出的犬種名字塞滿畫面，最後亮出產品",
+  "idea_one_liner": "Purina 除蚤產品的廣告，在畫面上排滿狗的品種名，產品一放上去，字母 i 上面的黑點就像跳蚤，紛紛掉下來",
   "brand_display": "Purina Tratto",
-  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銀獅 Film Silver Lion｜代理商：PUBLICIS SALLES NORTON\n\n【背景】Tratto 是 Purina 旗下的寵物產品線，這支片推的是給狗用的除蚤產品（葡萄牙文 pulgas 就是跳蚤）。\n\n【執行】依影片畫面：整支片是米白色的底，沒有狗、沒有人，只有像書頁上排版的犬種英文名稱，例如 Dalmatian（大麥町）、Pointer（指示犬）、Rottweiler（羅威納）。名稱一開始零星出現在不同位置，接著越來越多（Golden Retriever、Fox Terrier、Saint Bernard 等陸續浮現），最後整個畫面排滿各種犬種名，中央出現一瓶 Tratto。\n\n（旁白與音效的內容、名稱出現方式與跳蚤的關聯，沒有找到文字說明。）\n\n資料來源：\nhttps://www.youtube.com/watch?v=MzKu7FOBrEI\nhttps://www.lovethework.com/en/work/entries/fleas-428884",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銀獅, Silver Lion, Purina, 普瑞納, Ralston Purina, Tratto, PUBLICIS SALLES NORTON, Publicis, 寵物, Pet Care, 寵物用品, 除蚤, 跳蚤, Flea, Pulgas, 洗毛劑, 狗, Dog, 犬種, 電視廣告, TVC, 純文字動畫, Typography, 字體排版, 極簡, Minimalism, 聲音創意, 巴西, Brazil, 聖保羅",
+  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銀獅 Film Silver Lion｜代理商：PUBLICIS SALLES NORTON\n\n【背景】Tratto 是 Purina 旗下的寵物產品線，這支片推的是給狗用的除蚤產品（報名產品名 Tratto Pulgas，葡萄牙文 pulgas 就是跳蚤）。\n\n【點子】把英文字母 i 上面那個小黑點，當成躲在狗身上的跳蚤。\n\n【執行】整支片長約 30 秒，看不到狗，米白色的底上只有像書頁一樣排版的文字。犬種名稱一個接一個浮現：Pointer（指示犬）、Dalmatian（大麥町）、Rottweiler（羅威納）、Golden Retriever（黃金獵犬）……最後排滿整個畫面。\n這時一隻手伸進來，把一瓶 Tratto 放在畫面中央。幾秒後，所有犬種名裡的 i 都開始掉點，小黑點落到畫面底部的橫線上，散成一排，留下一堆沒有點的 i。\n畫面接著換成品牌標誌「Purina Tratto」。看似結束了，連 Purina 自己的 i 也掉下最後一個黑點，孤零零落在底線上。\n\n資料來源：\nhttps://www.youtube.com/watch?v=MzKu7FOBrEI\nhttps://www.lovethework.com/en/work/entries/fleas-428884",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銀獅, Silver Lion, Purina, 普瑞納, Ralston Purina, Tratto, PUBLICIS SALLES NORTON, Publicis, 寵物, Pet Care, 寵物用品, 除蚤, 跳蚤, Flea, Pulgas, 狗, Dog, 犬種, 電視廣告, TVC, 純文字動畫, Typography, 字體排版, 極簡, Minimalism, 巴西, Brazil, 聖保羅, 文字遊戲, 字母創意, 字母 i, 黑點, 視覺雙關, Visual Pun, 動態文字, Kinetic Typography, 幽默",
   "category": "行銷案例",
   "references": [
    "https://www.youtube.com/watch?v=MzKu7FOBrEI",
    "https://www.lovethework.com/en/work/entries/fleas-428884"
   ],
   "image_url": "https://i.ytimg.com/vi/MzKu7FOBrEI/hq3.jpg",
-  "image_shows": "影片畫面：米白底上排滿犬種英文名稱，中央是一瓶 Purina Tratto",
-  "text_source_level": 3,
-  "uncertain": true,
+  "image_shows": "影片畫面：犬種英文名稱排滿畫面，中央是一瓶 Purina Tratto，字母 i 的黑點已掉到底部橫線上",
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺文字說明：點子與跳蚤的關聯（可能靠聲音或字的跳動）看靜態畫格無法確定，一句話只寫看得到的部分，請看片確認：https://www.youtube.com/watch?v=MzKu7FOBrEI 。官方 case board 幾乎空白，故改用同片 YouTube 畫格。已搜爭議：「Tratto pulgas Purina plágio OR polêmica 2004」，無相關結果。 2026-12-24 Opus 驗：官方 case board 打開看過，只有淡色底上「– Dalmatian」「– Pointer」兩個字，看不出產品，維持 YouTube hq3（看得到滿版犬種名與 Tratto 瓶）。每個犬種名前都有一個短橫線，是否與跳蚤有關仍看不出。"
+  "note": "缺文字說明：點子與跳蚤的關聯（可能靠聲音或字的跳動）看靜態畫格無法確定，一句話只寫看得到的部分，請看片確認：https://www.youtube.com/watch?v=MzKu7FOBrEI 。官方 case board 幾乎空白，故改用同片 YouTube 畫格。已搜爭議：「Tratto pulgas Purina plágio OR polêmica 2004」，無相關結果。 2026-12-24 Opus 驗：官方 case board 打開看過，只有淡色底上「– Dalmatian」「– Pointer」兩個字，看不出產品，維持 YouTube hq3（看得到滿版犬種名與 Tratto 瓶）。每個犬種名前都有一個短橫線，是否與跳蚤有關仍看不出。 2026-12-29 留住件補查：下載 YouTube 整支影片（31 秒）放大比對：產品放上前 i 都有點，之後點全部消失並堆在底線，片尾 Purina 的 i 也掉點，點子由影片本身確認。搜尋摘要顯示坎城另有同概念網路橫幅（tratto-pulgas-flea-treatment-308252，原文打不開，未寫入）說明也是「i 的點掉下來」，與本片一致；若該橫幅也在清單，屬疑似重複。影片無旁白（whisper 只有雜訊幻聽）。一句話與讀稿重寫，uncertain 改 false。圖維持 hq3（480×360，已看得到掉落的點）。",
+  "idea_one_liner_r0": "Purina 除蚤洗毛劑 Tratto 的廣告不拍狗，用一個個冒出的犬種名字塞滿畫面，最後亮出產品"
  },
  {
   "id": "ltwm-02704",
@@ -388,20 +389,22 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "智利的 Selton 殺蟲劑廣告，鏡頭貼著堆滿工具的工作檯，讓一隻小蟲當主角",
+  "idea_one_liner": "智利殺蟲劑 Selton 的廣告裡，一隻小蟲在工作檯上被噴死，靈魂才剛往上飄，結果連靈魂也跟著死掉",
   "brand_display": "Selton 殺蟲劑",
-  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銀獅 Film Silver Lion｜代理商：ZEGERS DDB\n\n【背景】Selton 是 Clorox 公司旗下的殺蟲劑品牌，這支片由智利代理商 ZEGERS DDB 製作，片名就叫「Bug」（蟲）。\n\n【執行】從官方得獎影片的畫面看得到：鏡頭壓得很低，貼著一張修車工坊般的工作檯拍；檯面左側有一隻小蟲，旁邊放著紅色的罐子、工具與雜物，背景是鐵捲門和掛滿零件的牆，一個人背對鏡頭在後面忙。\n\n（完整情節與結尾沒有打開到的文字來源。）\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/bug-428544\nhttps://cdn.filespin.io/api/v1/conversion/a6dacd6ef25e404f9a42890c3b34a25a",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銀獅, Silver Lion, Selton, Selton Insecticide, Clorox, 高樂氏, ZEGERS DDB, DDB, 家用品, Household, 殺蟲劑, Insecticide, 日用品, 蟲, Bug, 昆蟲視角, 電視廣告, TVC, 工作檯, 工坊, 修車廠, 工具, 智利, Chile, 聖地牙哥",
+  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銀獅 Film Silver Lion｜代理商：ZEGERS DDB\n\n【背景】Selton 是 Clorox 公司旗下的殺蟲劑品牌，這支片由智利代理商 ZEGERS DDB 製作，片名就叫「Bug」（蟲）。\n\n【點子】用誇張的方式講殺蟲力：不只殺死蟲，連蟲的靈魂都逃不掉。\n\n【執行】一隻蟲在工作檯上飛快地爬。一隻手拿著 Selton 殺蟲劑伸進畫面，對準牠一噴，蟲當場死掉。接著牠的靈魂開始往上飄，但才剛飄起來，靈魂也死了。最後畫面再次出現 Selton 產品。\n從官方作品畫面看得到，場景像一間修車工坊：鏡頭壓得很低，貼著檯面拍，檯上放著紅色的罐子、工具和雜物，後面是鐵捲門和掛滿零件的牆。\n\n資料來源：\nhttps://web.archive.org/web/20240914152427/https://www.lovethework.com/work-awards/campaigns/shelton-insecticide-324141\nhttps://www.lovethework.com/en/work/entries/bug-428544\nhttps://cdn.filespin.io/api/v1/conversion/a6dacd6ef25e404f9a42890c3b34a25a",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銀獅, Silver Lion, Selton, Selton Insecticide, Clorox, 高樂氏, ZEGERS DDB, DDB, 家用品, Household, 殺蟲劑, Insecticide, 日用品, 蟲, Bug, 昆蟲視角, 電視廣告, TVC, 工作檯, 工坊, 修車廠, 工具, 智利, Chile, 聖地牙哥, 靈魂, Soul, 死兩次, 黑色幽默, Dark Humour, 誇張手法, Exaggeration, 產品功效",
   "category": "行銷案例",
   "references": [
+   "https://web.archive.org/web/20240914152427/https://www.lovethework.com/work-awards/campaigns/shelton-insecticide-324141",
    "https://www.lovethework.com/en/work/entries/bug-428544",
    "https://cdn.filespin.io/api/v1/conversion/a6dacd6ef25e404f9a42890c3b34a25a"
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/a6dacd6ef25e404f9a42890c3b34a25a",
   "image_shows": "影片畫面：工坊的工作檯上有一隻小蟲，背景是鐵捲門與一名背對鏡頭的人",
-  "text_source_level": 3,
-  "uncertain": true,
+  "text_source_level": 0,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺文字情節：一句話與讀稿只寫看得到的畫面，點子不完整。搜尋摘要（AdForum，頁面 403）提到蟲被噴死後靈魂升起又死一次，未寫入，請本機看片或開該頁確認：https://adforum.com/talent/22969-victor-mora/work/39625 ；adsspot 也擋。已搜爭議：「Selton Bug Zegers DDB plagiarism OR fake OR withdrawn」，無相關結果。 2026-12-24 Opus 驗：官方圖打開看過，工作檯上有小蟲、紅色噴罐與玩具車，與讀稿相符。另搜仍只有 AdForum（403）與搜尋摘要，未寫入。"
+  "note": "缺文字情節：一句話與讀稿只寫看得到的畫面，點子不完整。搜尋摘要（AdForum，頁面 403）提到蟲被噴死後靈魂升起又死一次，未寫入，請本機看片或開該頁確認：https://adforum.com/talent/22969-victor-mora/work/39625 ；adsspot 也擋。已搜爭議：「Selton Bug Zegers DDB plagiarism OR fake OR withdrawn」，無相關結果。 2026-12-24 Opus 驗：官方圖打開看過，工作檯上有小蟲、紅色噴罐與玩具車，與讀稿相符。另搜仍只有 AdForum（403）與搜尋摘要，未寫入。 2026-12-29 留住件補查：坎城官方 campaign 頁的 Wayback 存檔（2024-09-14）讀到完整劇情說明，該頁只有 Bug 一件，與本件相符。一句話與讀稿重寫，uncertain 改 false。圖維持官方案例圖。",
+  "idea_one_liner_r0": "智利的 Selton 殺蟲劑廣告，鏡頭貼著堆滿工具的工作檯，讓一隻小蟲當主角"
  }
 ]
