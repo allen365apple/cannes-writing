@@ -35,3 +35,11 @@
 - 推讀成分高：b016 02219 BIC 填字遊戲、02202 The Pub（驗收員已刪掉沒有來源的【洞察】）；b015 Boeri、Casio、Izzo、Bosch、Sprinter 依畫面解讀。
 - 圖不理想：b017 02215 沒圖；02186、02188、02199、02204、02207、02216、POODLE 只有小圖；b015 02266、b017 02209 圖在 Google 雲端硬碟，上線要轉存。
 - 重複候選 0、【爭議】0、坎城撤獎 0、違規 0。
+
+## 2026-12-31 02:08 雲端第 3 輪（b019、b020、b021）
+- 不收待本機決定 4 件（都只查到得獎紀錄、找不到內容，非撤獎）：b019 02234 Carrier〈THE FLY〉、02237 Telefonica〈BLIND〉；b020 02252 Harvard Pilgrim〈STORE〉；b021 02262 Citizens Against Terrorism〈TOURISTS〉（代理商也無法查證）。
+- 仍 uncertain 4 件（需本機看片）：b019 02267 DaimlerChrysler EMBRYO（缺結尾字卡與汽車的關聯）；b020 02250 SAFETY BELT（只看到 4 張縮圖）；b021 02270 Amnesty BBQ（缺中段旁白與字卡）、02264 Monopoly LITTLE GIRL（缺台詞劇情，影片依標題與片尾標語認定）。
+- 請本機確認：b020 02251 Rexona 官方代理商欄是製作公司 Film Master，驗收員建議改 Lowe Pirella Milan（Film Master 官網有寫；【得獎】行照官方）；b019 02242 Nidar、02235 Samaritans 對應哪支得獎片屬推定；b019 02243 lovethework 的 B&O〈Make Bargains〉頁掛的是「0% 折扣」圖，疑似官方掛錯。
+- 【爭議】候選判斷：b021 02260 OBOS 女子版當年被挪威性別平等中心批評性別歧視，寫手與驗收員都判為一般評論、不列【爭議】，只寫 note；本機如要列可再改。
+- 圖不理想：b020 02256 Tabasco 沒圖（One Show 上的是另一件〈Plate〉）；02242、02235、02267、02248、02250、02253、02264 只有 480×360 小圖。
+- 重複候選 0、坎城撤獎 0、違規 0。
