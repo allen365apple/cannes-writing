@@ -1,9 +1,10 @@
-*坎城雲端寫稿｜2002 第 1 輪（12/30 02:08）*
-• 這輪寫完並驗收：b001～b007，共 7 批 70 件（全收）
-• 這輪寫到的作品（舉 3～5 件）：Nike〈Tag〉、Nike〈Champagne〉、National Geographic〈Afghan Girl〉、Fox Sports〈Leaf Blower〉、IKEA〈Dog〉
-• 2002 進度：已完成 7／23 批，剩 16 批
-• 待決新增：約 15 件（爭議 1、uncertain 7、請本機確認或決定 7；另有缺圖、小圖、雲端硬碟圖要轉存，都寫在 pending_decisions.md）
+*坎城雲端寫稿｜2002 第 2 輪（12/30 14:08）*
+• 這輪寫完並驗收：b008～b014，共 7 批 70 件（收 65，不收 5 件待本機決定）
+• 這輪寫到的作品（舉 3～5 件）：Tate〈Tate Modern's Warholiser〉、UNICEF〈Child Slavery Catalogue〉、Durex〈Wasp〉、FedEx〈Great Idea〉、McDonald's〈Zoo〉
+• 2002 進度：已完成 14／23 批，剩 9 批
+• 待決新增：24 件（uncertain 13、不收待決 5、請本機確認 6；爭議 0、重複 0），細節在 pending_decisions.md
 • 問題：
-  • 好幾個廣告資料站（AdForum、Campaign、Ad Age 等）擋程式讀取，YouTube 影片頁看不到，部分劇情只能靠畫面解讀，所以 uncertain 較多
-  • 2014 b057（9 件）還是有稿但沒進驗收清單，跟前幾輪一樣沒動，請本機確認要不要補驗
-• 預計：照一天 14 批，剩下約 1～2 天寫完（12/31 左右），隊伍裡 2002 是最後一年，之後等本機做前置
+  • 不收的 5 件（Audi〈Quattro〉、Abba〈Early Morning〉、Absolut〈Perfection〉、Nescafé〈Dog〉、DHL〈Fingers〉）都只查到得獎紀錄、找不到作品內容，本機用瀏覽器開 AdForum 或 adsspot 看片就能改收
+  • 廣告資料站（AdForum、Campaign、Ad Age 等）照樣擋程式讀取，YouTube 看不到影片，劇情多只能靠畫面解讀，所以 uncertain 較多
+  • 2014 b057 還是有稿但沒進驗收清單，這輪一樣沒動
+• 預計：照一天 14 批，剩下約 1 天寫完（12/31 左右），2002 是隊伍最後一年，之後等本機做前置
