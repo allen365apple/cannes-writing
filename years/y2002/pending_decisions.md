@@ -26,3 +26,12 @@
 - 【爭議】候選判斷：b014 02280 McDonald's〈ZOO〉有 Irish Times 專欄批評教孩子操弄父母，驗收員判為一般評論、不列【爭議】，只寫 note；本機如要列可再改。
 - 圖不理想：多件只有 YouTube 480×360（02177、02182、02155、02162、02213、FedEx 等），02137 沒圖。
 - 重複候選 0、坎城撤獎 0、違規 0。
+
+## 2026-12-31 02:08 雲端第 3 輪（b015、b016、b017、b018）
+- 不收待本機決定 1 件（只查到得獎紀錄、找不到內容，非撤獎）：b015 02194 Mercedes〈Detroit 網站〉，建議本機用瀏覽器開 lovethework 再決定。
+- 建議本機看片、仍查不到就改不收：b016 02198 AIDS Hilfe Wien（只有一格官方畫面，in 檔 YouTube 連結 404）。
+- 仍 uncertain 7 件（缺劇情與旁白，需本機看片）：b015 02189 You Never Know（https://www.youtube.com/watch?v=Zjrv5TxBqlI）；b016 02199 Airbus MAGMA（https://www.youtube.com/watch?v=JiTVNaVwJNg）、02198；b017 02216 Dunkin、02204 Nashua、02217 NASCAR、02207 Turf。
+- 請本機確認：b017 02207《Turf》影片是否即得獎支屬推定；b017 02215 Yard 代理商實為 JC Advertising、官方列的是製作公司 Backyard（【得獎】行照官方），請決定是否改；b016 02199 外部只查到 Havas Paris 署名（【得獎】行照官方）；b017 02209 官方產品欄 QUOMEM 與戒菸基金會的關係無來源；b018 POODLE 代理商推定 Publicis、來源未直接寫。
+- 推讀成分高：b016 02219 BIC 填字遊戲、02202 The Pub（驗收員已刪掉沒有來源的【洞察】）；b015 Boeri、Casio、Izzo、Bosch、Sprinter 依畫面解讀。
+- 圖不理想：b017 02215 沒圖；02186、02188、02199、02204、02207、02216、POODLE 只有小圖；b015 02266、b017 02209 圖在 Google 雲端硬碟，上線要轉存。
+- 重複候選 0、【爭議】0、坎城撤獎 0、違規 0。
