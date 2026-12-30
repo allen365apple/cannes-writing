@@ -2,3 +2,4 @@
 - 2026-12-30 03:50 結尾：寫完驗完 b001～b007（70 件，收 70）；待決新增：【爭議】1、uncertain 7、請本機確認／決定 7、圖不理想若干；連不上：AdForum、Campaign、Ad Age、Lürzer's、AdsSpot、Ads of the World、Behance、Marketing Week 等回 403／405，YouTube 觀看頁要登入或 429、Vimeo 部分打不開；沒撞額度；違規 0（b002 寫手用了舊的獎項欄位，驗收員已全改照官方）。
 - 2026-12-30 14:08 開工：b008 b009 b010 b011 b012 b013 b014
 - 2026-12-30 14:35 結尾：寫完驗完 b008～b014（70 件，收 65、不收 5 待本機決定）；待決新增：uncertain 13、不收待決 5、請本機確認 6、【爭議】0（ZOO 判一般評論）、圖不理想若干；連不上：AdForum、AdsSpot、Campaign、Ad Age、LatinSpots、Lürzer's、shots.net、Behance、Marketing Week 等回 403／405，YouTube 觀看頁 429，web.archive.org 被出口政策擋，theautochannel、fpdgi.org 不在允許網域；沒撞額度；違規 0。
+- 2026-12-31 02:08 開工：b015 b016 b017 b018 b019 b020 b021
