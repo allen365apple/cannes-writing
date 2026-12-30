@@ -18,3 +18,11 @@
 - 請本機看片補強：b008 02124 Axe（寫手只看到縮圖，驗收員抽查來源相符）。
 - 圖不理想：b009 02298 沒圖；b008 02126、02221、02196，b009 02133、02136 只有小圖；b011 BUS、ONE IN FOUR、GOALPOSTS 用 YouTube 影格；LEXUS 圖解析度低。
 - 重複候選 0、【爭議】0、坎城撤獎 0、違規 0。
+
+## 2026-12-30 14:08 雲端第 2 輪（b010、b012、b013、b014）
+- 不收待本機決定 3 件（都只查到得獎紀錄、找不到內容，非撤獎；本機打得開 AdForum／adsspot 就可改收）：b010 02229 Absolut〈Absolut Perfection〉、b012 02159 Nescafé〈DOG〉（AdForum 搜尋摘要：年輕男子拜訪女友父母、拿餅乾沾咖啡）、b013 02178 DHL〈FINGERS〉。
+- 仍 uncertain 8 件（需本機看片或補說明）：b010 02261 FAKE（缺完整劇情）、b010 02137 ABSOLUT COMPOSER/GIFT/PROTECTION（缺 Composer、Protection 內容，沒圖）；b012 02163 Manix RENTAL FLAT（https://www.youtube.com/watch?v=gd79VCGFkAs）、b012 02157 CLASSROOM（https://www.youtube.com/watch?v=gCukUzLdlBI）；b013 02176 FedEx GREAT IDEA（影片是否得獎支靠內容比對）、02165 THE PLANE（缺劇情）、02166 Gaudi ORIGINS（只看到 3 個鏡頭）、02167 Generali STAPLES（巧思靠推讀）。
+- 請本機確認：b012 02213 RIO 代理商官方 RESULT DDB Amstelveen、荷蘭資料庫寫 DDB Amsterdam（【得獎】行照官方，已寫 note）；b010 02140 影片版本是否即得獎版、02249 公車段落與事故的關係；b014 02177 得獎報導對應本支屬推定；b014 02245 缺寄送名單來源。
+- 【爭議】候選判斷：b014 02280 McDonald's〈ZOO〉有 Irish Times 專欄批評教孩子操弄父母，驗收員判為一般評論、不列【爭議】，只寫 note；本機如要列可再改。
+- 圖不理想：多件只有 YouTube 480×360（02177、02182、02155、02162、02213、FedEx 等），02137 沒圖。
+- 重複候選 0、坎城撤獎 0、違規 0。
