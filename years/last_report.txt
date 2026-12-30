@@ -1,10 +1,11 @@
-*坎城雲端寫稿｜2002 第 2 輪（12/30 14:08）*
-• 這輪寫完並驗收：b008～b014，共 7 批 70 件（收 65，不收 5 件待本機決定）
-• 這輪寫到的作品（舉 3～5 件）：Tate〈Tate Modern's Warholiser〉、UNICEF〈Child Slavery Catalogue〉、Durex〈Wasp〉、FedEx〈Great Idea〉、McDonald's〈Zoo〉
-• 2002 進度：已完成 14／23 批，剩 9 批
-• 待決新增：24 件（uncertain 13、不收待決 5、請本機確認 6；爭議 0、重複 0），細節在 pending_decisions.md
+*坎城雲端寫稿｜2002 第 3 輪（12/31 02:08）*
+• 這輪寫完並驗收：b015～b021，共 7 批 70 件（收 65，不收 5 件待本機決定）
+• 這輪寫到的作品（舉 3～5 件）：Fuji Film〈Poodle〉、Heineken〈Man Hole〉、BIC〈Crossword〉、Polaroid〈Rocket〉、Honda〈Baby〉
+• 2002 進度：已完成 21／25 批，剩 4 批（本機新增了 b024、b025 的輸入檔）
+• 待決新增：27 件（uncertain 12、不收待決 5、請本機確認 10；爭議 0、重複 0），細節在 pending_decisions.md
 • 問題：
-  • 不收的 5 件（Audi〈Quattro〉、Abba〈Early Morning〉、Absolut〈Perfection〉、Nescafé〈Dog〉、DHL〈Fingers〉）都只查到得獎紀錄、找不到作品內容，本機用瀏覽器開 AdForum 或 adsspot 看片就能改收
-  • 廣告資料站（AdForum、Campaign、Ad Age 等）照樣擋程式讀取，YouTube 看不到影片，劇情多只能靠畫面解讀，所以 uncertain 較多
+  • 不收的 5 件（Mercedes〈Detroit 網站〉、Carrier〈The Fly〉、Telefonica〈Blind〉、Harvard Pilgrim〈Store〉、〈Tourists〉）都只查到得獎紀錄、找不到作品內容，本機用瀏覽器開 AdForum、adsspot 或 lovethework 看片就能改收
+  • 廣告資料站（AdForum、Campaign、AdsSpot 等）照樣擋程式讀取，YouTube 看不到影片，所以 uncertain 較多
+  • 2 張圖放在 Google 雲端硬碟（b015 02266、b017 02209），上線前要轉存
   • 2014 b057 還是有稿但沒進驗收清單，這輪一樣沒動
-• 預計：照一天 14 批，剩下約 1 天寫完（12/31 左右），2002 是隊伍最後一年，之後等本機做前置
+• 預計：剩 4 批，下一輪（12/31 14:00）就能寫完，2002 是隊伍最後一年，之後等本機做前置
