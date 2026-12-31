@@ -1,11 +1,11 @@
-*坎城雲端寫稿｜2002 第 3 輪（12/31 02:08）*
-• 這輪寫完並驗收：b015～b021，共 7 批 70 件（收 65，不收 5 件待本機決定）
-• 這輪寫到的作品（舉 3～5 件）：Fuji Film〈Poodle〉、Heineken〈Man Hole〉、BIC〈Crossword〉、Polaroid〈Rocket〉、Honda〈Baby〉
-• 2002 進度：已完成 21／25 批，剩 4 批（本機新增了 b024、b025 的輸入檔）
-• 待決新增：27 件（uncertain 12、不收待決 5、請本機確認 10；爭議 0、重複 0），細節在 pending_decisions.md
+*坎城雲端寫稿｜2002 第 4 輪（12/31 14:08）*
+• 這輪寫完並驗收：b022～b025，共 4 批 31 件（收 21，不收 10 件待本機決定）
+• 這輪寫到的作品（舉 3～5 件）：The Economist〈Cow / White Lines〉、Hallmark〈Hooper〉、Molson〈Bellies〉、WWF Japan〈WWF I～III〉、Nike〈Shade Running〉
+• 2002 進度：已完成 25／25 批，全部寫完驗完
+• 待決新增：19 件（不收待決 10、uncertain 2、請本機確認 7；爭議 0、重複 0），細節在 pending_decisions.md
 • 問題：
-  • 不收的 5 件（Mercedes〈Detroit 網站〉、Carrier〈The Fly〉、Telefonica〈Blind〉、Harvard Pilgrim〈Store〉、〈Tourists〉）都只查到得獎紀錄、找不到作品內容，本機用瀏覽器開 AdForum、adsspot 或 lovethework 看片就能改收
-  • 廣告資料站（AdForum、Campaign、AdsSpot 等）照樣擋程式讀取，YouTube 看不到影片，所以 uncertain 較多
-  • 2 張圖放在 Google 雲端硬碟（b015 02266、b017 02209），上線前要轉存
+  • 不收的 10 件都只查到得獎紀錄、找不到作品內容（不是撤獎）；其中 PGA TOUR、Dulcolax、Westpac 三件搜尋摘要看得到劇情，本機用瀏覽器開 AdForum、adsspot 很可能就能改收
+  • 廣告資料站（adsspot、AdForum、Lürzer's、shots.net 等）照樣擋程式讀取，有幾件只能依畫面解讀
+  • Molson〈Bellies〉的圖放在 Google 雲端硬碟，上線前要轉存
   • 2014 b057 還是有稿但沒進驗收清單，這輪一樣沒動
-• 預計：剩 4 批，下一輪（12/31 14:00）就能寫完，2002 是隊伍最後一年，之後等本機做前置
+• 預計：隊伍裡的年份（2017～2002）都寫完了，等本機收尾、做下一批年份的前置

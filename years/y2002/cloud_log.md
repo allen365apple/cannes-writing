@@ -5,5 +5,5 @@
 - 2026-12-31 02:08 開工：b015 b016 b017 b018 b019 b020 b021
 - 2026-12-31 02:31 結尾：寫完驗完 b015～b021（70 件，收 65、不收 5 待本機決定）；待決新增：uncertain 12、不收待決 5、請本機確認 10、【爭議】0（OBOS 判一般評論）、圖不理想若干；連不上：AdForum、AdsSpot、Campaign、MediaPost、Medium、oneclub 部分頁回 403，Ads of the World 405，Fandom 402，Marketing Week 人機驗證，YouTube 觀看頁 429，cloudfront 舊圖逾時，studiofunk 不在允許網域；沒撞額度；違規 0。
 - 2026-12-31 14:08 開工：b022 b023 b024 b025
-- 2026-12-31 14:35 結尾：寫完驗完 b022～b025（31 件，收 21、不收 10 待本機決定）；待決新增：不收待決 10、uncertain 2、請本機確認 7、【爭議】0、重複 0、圖不理想若干；連不上：adsspot、AdForum、Campaign、MediaPost、Lürzer's、dmnews、GlobeNewswire、bizjournals、golfdigest 回 403，shots.net 405，welovead 503，Adeevee 空白；沒撞額度；違規 0。
-- 2026-12-31 14:35 全部寫完，等本機收尾／交下一年（2002 共 25 批都已寫完驗完；隊伍裡沒有更早的年份）。
+- 2026-12-31 14:19 結尾：寫完驗完 b022～b025（31 件，收 21、不收 10 待本機決定）；待決新增：不收待決 10、uncertain 2、請本機確認 7、【爭議】0、重複 0、圖不理想若干；連不上：adsspot、AdForum、Campaign、MediaPost、Lürzer's、dmnews、GlobeNewswire、bizjournals、golfdigest 回 403，shots.net 405，welovead 503，Adeevee 空白；沒撞額度；違規 0。
+- 2026-12-31 14:19 全部寫完，等本機收尾／交下一年（2002 共 25 批都已寫完驗完；隊伍裡沒有更早的年份）。
