@@ -43,3 +43,11 @@
 - 【爭議】候選判斷：b021 02260 OBOS 女子版當年被挪威性別平等中心批評性別歧視，寫手與驗收員都判為一般評論、不列【爭議】，只寫 note；本機如要列可再改。
 - 圖不理想：b020 02256 Tabasco 沒圖（One Show 上的是另一件〈Plate〉）；02242、02235、02267、02248、02250、02253、02264 只有 480×360 小圖。
 - 重複候選 0、坎城撤獎 0、違規 0。
+
+## 2026-12-31 14:08 雲端第 4 輪（b022、b023、b024、b025）
+- 不收待本機決定 10 件（都只查到得獎紀錄、找不到內容，非撤獎）：b022 02275 PGA TOUR〈SHOPPING CART〉、02284 Dulcolax〈DEPARTURE〉、02282 Westpac〈GUITAR〉（這 3 件搜尋摘要看得到劇情，但原頁 403／405，本機打得開很可能改收）、02279 Fiat〈VERTICAL〉、02281 Estrella Damm〈FOREVER〉（只有影片可看）；b023 02294 Philips〈ALARM CLOCK〉、02290 光明乳業〈FOOTBALL〉、02297 BSV〈SHOPLIFTER〉；b024 99725 L'Oreille〈WE MAKE〉；b025 99729 ECPAT〈THIS EVENING 10,000 MEN ...〉（本機打得開 adsspot 可看海報）。網址寫在各件 note。
+- 仍 uncertain 2 件（需本機看片）：b022 02289 Fiat（缺《Chess》《After-Hours》劇情；《Quarrel》＝Buonaseeera＝報名的《The Argument》已查到）；b023 02295 Banana Boat〈BUS〉（只看到 3 張縮圖）。
+- 請本機確認：b022 02276 CRUK 劇情只來自學生分析，版本是否即得獎版；b024 99726 Pilão 靠 2003 One Show〈Coffee〉比對判定；b024 99727 Ad Council 三支與作品名對應屬推定；b024 99728 WWF 第三支內容缺、圖網址由作品編號組出；b024 99723 Cazebonne 代理商疑點（Echo 名單掛在另一家美國公司，原頁打不開，【得獎】行照官方）；b024 99722 Lurpak PEAS 沒看到圖；b023 02286 官方品牌 Direct Line、畫面是西班牙 Linea Directa，投遞方式沒來源。
+- 推讀成分高：b022 02273、02278；b023 多件（VOLUNTEER、BELLIES、LEAVE、字典、OLD BULL、GLASSES PACK）；b024 99724 Nike Freestyle；b025 99730、99731 依畫面解讀。
+- 圖不理想：b022 02289、b023 02295、b024 99721 只有 480×360；b024 99727 寬 524 px；b023 02293 圖在 Google 雲端硬碟，上線要轉存；lovethework 的 RED SQUARE 與 ULTRAVIOLET RAYS 兩頁圖片對調（b025 99731）。
+- 重複候選 0、【爭議】0、坎城撤獎 0、違規 0。
