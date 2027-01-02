@@ -237,10 +237,10 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "西班牙儲蓄銀行 Caja Madrid，替旗下社會公益事業，拍了一支以阿茲海默症為題的影片",
+  "idea_one_liner": "西班牙銀行 Caja Madrid 的公益廣告，讓阿茲海默症自己開口，說要幫大家一個忙：把美好回憶全部刪掉",
   "brand_display": "Caja Madrid",
-  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：FCB/TAPSA\n\n【背景】Caja Madrid 是西班牙的儲蓄銀行，設有社會公益事業（Obra Social）。官方登記的產品就是這項社會公益，作品名為〈Alzheimer〉，參賽子類別是企業形象。\n\n【執行】官方案例圖是影片中的一格：樹林裡，一名穿黃上衣的女子站在步道旁。網路上兩支標為 Caja Madrid「Alzheimer」的影片，截圖畫面包括老式家庭錄影質感的女子笑臉、幼兒、戴眼鏡的年長男性、在服飾店裡的女子、張大嘴喊叫的女孩、相擁而笑的男女，以及像神經組織的暗色影像。\n\n這些畫面如何串成故事、旁白說了什麼，目前沒有打開得到的文字說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/alzheimer-426408\nhttps://www.youtube.com/watch?v=3TiI_K5X9io\nhttps://www.youtube.com/watch?v=o07gBPGT22s",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 企業形象, Corporate Image, Caja Madrid, 馬德里儲蓄銀行, Obra Social, FCB/TAPSA, FCB, Tapsa, 銀行, 金融, Finance, 社會公益, CSR, 企業社會責任, 阿茲海默症, Alzheimer, 失智症, 影片, 電視廣告, TVC, 感性, 西班牙, Spain, 家庭錄影, 樹林, 長者, 幼兒",
+  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：FCB/TAPSA\n\n【背景】Caja Madrid 是西班牙的儲蓄銀行，設有社會公益事業（Obra Social）。這支 45 秒影片談的是阿茲海默症，要讓客戶知道銀行把錢投入哪些社會公益。\n\n【點子】讓疾病當旁白。一個男聲從頭到尾主張「回憶該死」，聽起來像在發表歪理，直到快結尾才報上名字：阿茲海默。\n\n【執行】旁白開口就說：「我說，讓回憶去死。」他問大家記得過去有什麼用，又把「我年輕時比較漂亮」、「真想回到 20 歲」說成讓人嫌棄現在自己的噁心句子。接著他宣布，只要你想起從前的日子有多美好，他就會出現，幫你一個大忙：刪掉那段回憶，埋進遺忘的最深處。最後他要大家仔細聽他的名字：「阿茲海默。不過我不希望你們記得。」\n\n畫面把回憶和毀掉回憶的動作快速交錯。一邊是老式家庭錄影般的片段：海邊的男孩、抱著球的幼兒、相擁的男女、樹林裡穿黃上衣的女子。另一邊是老照片被火燒、被筆塗黑、被刀片刮掉人臉，底片被剪斷，書上的字一行行被塗掉，中間還穿插像神經細胞的暗色影像。\n\n片尾黑底白字寫著「我們的敵人很強，但我們人更多」，接著打出 600 萬名客戶、每年 1.5 億歐元投入社會公益，並列出帕金森氏症、家暴、毒品、身心障礙等其他關注的議題。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/alzheimer-426408\nhttps://www.youtube.com/watch?v=3TiI_K5X9io\nhttps://www.youtube.com/watch?v=o07gBPGT22s",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, 企業形象, Corporate Image, Caja Madrid, 馬德里儲蓄銀行, Obra Social, FCB/TAPSA, FCB, Tapsa, 銀行, 金融, Finance, 社會公益, CSR, 企業社會責任, 阿茲海默症, Alzheimer, 失智症, 影片, 電視廣告, TVC, 感性, 西班牙, Spain, 家庭錄影, 樹林, 長者, 幼兒, 旁白, Voice-over, 疾病擬人, 擬人化, Personification, 反話, 反轉, 回憶, Memory, 老照片, 燒照片, 底片",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/alzheimer-426408",
@@ -249,10 +249,11 @@
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/dc79fc665a3b4a31ab01315d577c265b",
   "image_shows": "影片截圖：樹林步道旁站著一名穿黃上衣的女子",
-  "text_source_level": 3,
-  "uncertain": true,
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺劇情、旁白與標語，一句話目前只能寫題材。兩支 YouTube 的縮圖差異大（不確定是否同一版本），請本機看片確認。AdForum 回 403、Vimeo 要驗證。lovethework 另有 2005 年 Caja Madrid 阿茲海默募款作品，是另一件，未混用。已搜爭議：Caja Madrid Alzheimer polémica／plagio／retirado，未見。"
+  "note": "缺劇情、旁白與標語，一句話目前只能寫題材。兩支 YouTube 的縮圖差異大（不確定是否同一版本），請本機看片確認。AdForum 回 403、Vimeo 要驗證。lovethework 另有 2005 年 Caja Madrid 阿茲海默募款作品，是另一件，未混用。已搜爭議：Caja Madrid Alzheimer polémica／plagio／retirado，未見。 2027-01-02 留住件補查：看完兩支 YouTube 全片（同一版本、剪輯略有不同）並轉寫西語旁白，補上旁白內容、畫面與片尾字卡；官方圖的黃衣女子在片中第 3 秒附近出現，確認是同一支。圖沿用官方圖，但只看得到樹林裡的女子，看不太出點子。找不到另外的文字報導。",
+  "idea_one_liner_r0": "西班牙儲蓄銀行 Caja Madrid，替旗下社會公益事業，拍了一支以阿茲海默症為題的影片"
  },
  {
   "id": "ltwm-02764",
@@ -408,10 +409,10 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "Sony 印度替手持攝影機拍廣告，鏡頭對著巷子裡，一名拿棍巡邏的守夜人",
+  "idea_one_liner": "Sony 手持攝影機廣告：印度守夜人走在明亮巷子裡，卻拿手電筒照路，片尾才點出其實是晚上，是夜拍功能拍的",
   "brand_display": "Sony",
-  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：SAATCHI & SAATCHI\n\n【背景】客戶是 Sony India，產品是 Handycam 手持攝影機，代理商 Saatchi & Saatchi 新德里，作品名〈Night Watchman〉（守夜人）。\n\n【執行】影片截圖是大白天的一條窄巷，像固定機位拍下的畫面。一名穿白上衣、深色長褲、戴帽子的男子拿著長棍，從巷子深處朝鏡頭方向走來。右側前景的電線桿上貼著家教廣告字樣與電話號碼，旁邊是斑駁的白牆與長了雜草的地面。\n\n守夜人走近之後發生什麼、和攝影機的哪個功能有關，目前沒有打開得到的文字說明，這裡不推測。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/night-watchman-427382\nhttps://www.youtube.com/watch?v=N200dg45JXE\nhttps://www.afaqs.com/news/advertising/9317_saatchi-lowe-keep-india-in-lion-hunt-with-4-film-nominations",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Sony, 索尼, Sony India, SAATCHI & SAATCHI, Saatchi, 消費電子, Consumer Electronics, 家電影音, 攝影機, Handycam, Camcorder, 影片, 電視廣告, TVC, 固定鏡頭, 幽默, 印度, India, 新德里, 守夜人, Night Watchman, 木棍, 巷子, 電線桿, 小廣告",
+  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：SAATCHI & SAATCHI\n\n【背景】客戶是 Sony India，產品是 Handycam 手持攝影機，要介紹的功能是 Super NightShot（夜間拍攝）。代理商是新德里的 Saatchi & Saatchi。\n\n【點子】讓畫面看起來像白天，人的行為卻像在夜裡。觀眾先覺得守夜人很奇怪，看到片尾的功能名稱才想通：那其實是晚上，是攝影機把黑夜拍得跟白天一樣亮。\n\n【執行】全片只有一個固定鏡頭，對著一條看起來很明亮的巷子，有斑駁的白牆、雜草和貼著家教廣告的電線桿。遠處走來一名戴帽子、留八字鬍的守夜人，一手拿長棍，嘴裡含著哨子，另一手舉著手電筒，邊走邊往牆上和四周照。\n\n他越走越近，一直走到鏡頭前，還舉著手電筒往旁邊的高處照，好像四周一片漆黑。這時畫面轉黑，只打出「Super NightShot Handycam」和 Sony 標誌，全片沒有另外解釋。\n\n影片由 Prasad Raghavan 執導，他與 Emmanuel Upputuru 同時擔任創意總監，攝影是 Aseem Mishra。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/night-watchman-427382\nhttps://www.youtube.com/watch?v=N200dg45JXE\nhttps://www.afaqs.com/news/advertising/9317_saatchi-lowe-keep-india-in-lion-hunt-with-4-film-nominations",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, Sony, 索尼, Sony India, SAATCHI & SAATCHI, Saatchi, 消費電子, Consumer Electronics, 家電影音, 攝影機, Handycam, Camcorder, 影片, 電視廣告, TVC, 固定鏡頭, 幽默, 印度, India, 新德里, 守夜人, Night Watchman, 木棍, 巷子, 電線桿, 小廣告, 夜拍, 夜視, Night Shot, 產品功能展示, 反差, 反轉, 一鏡到底, 手電筒, Flashlight, 哨子",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/night-watchman-427382",
@@ -420,9 +421,10 @@
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/255f14068bd149cd983903d27198e366",
   "image_shows": "影片截圖：窄巷中一名守夜人走在遠處，前景電線桿貼著廣告字",
-  "text_source_level": 3,
-  "uncertain": true,
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺劇情、結尾與產品功能的關聯。已搜爭議：Sony Handycam night watchman scam／撤獎，未見。"
+  "note": "缺劇情、結尾與產品功能的關聯。已搜爭議：Sony Handycam night watchman scam／撤獎，未見。 2027-01-02 留住件補查：看完導演本人頻道上傳的全片（說明欄寫 2004 坎城銅獅、製作名單），補上手電筒、片尾「Super NightShot」字卡與產品功能的關聯。「其實是晚上」由片名、守夜人動作與片尾功能名稱得出，片中沒有旁白說明。",
+  "idea_one_liner_r0": "Sony 印度替手持攝影機拍廣告，鏡頭對著巷子裡，一名拿棍巡邏的守夜人"
  }
 ]

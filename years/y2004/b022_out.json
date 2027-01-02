@@ -275,10 +275,10 @@
    }
   ],
   "awards_unverified": [],
-  "idea_one_liner": "德國電視台 SWR 反電視暴力：恐怖片角色輪番登場，再問孩子睡前看了多少暴力",
+  "idea_one_liner": "德國電視台 SWR 反電視暴力：配著溫柔的搖籃曲，恐怖片角色輪番登場，片尾問你的孩子睡前看了多少暴力",
   "brand_display": "德國 SWR 電視台",
-  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：OGILVY & MATHER FRANKFURT\n\n【背景】SWR 是德國的公共電視台。這支〈Lullaby〉（搖籃曲）是它反對電視暴力宣導的影片，由法蘭克福的奧美（Ogilvy & Mather）製作。\n\n【點子】片名是哄小孩睡覺的搖籃曲，畫面卻是嚇人的恐怖片人物。這個落差指向一個大人容易忽略的情境：孩子上床前，電視上播的可能就是這些東西。\n\n【執行】從看得到的畫面：一名紅髮、紅鼻子的小丑對著鏡頭招手；一名男子的臉從破掉的門板縫隙裡探出來，齜牙咧嘴。片尾黑底白字打出問題：「How much violence do your kids see before they go to sleep?」（你的孩子睡前看了多少暴力？）\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/lullaby-428245\nhttps://www.youtube.com/watch?v=imHfjvuBqmk\nhttps://www.dandad.org/awards/professional/2004/tv-cinema-advertising-non-english-language/13405/lullaby/",
-  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, SWR, 西南德廣播公司, Südwestrundfunk, OGILVY & MATHER FRANKFURT, Ogilvy, 奧美, 媒體, 電視台, TV Station, 公益廣告, PSA, 電視廣告, TVC, 影片, 反暴力, 電視暴力, TV Violence, 兒童保護, 親子, 睡前, 搖籃曲, Lullaby, 恐怖片, Horror, 小丑, Clown, 電影片段, 反差, 驚悚, 德國, Germany, 法蘭克福",
+  "full_text": "【得獎】2004 坎城獅子獎（Cannes Lions 2004）｜影片類銅獅 Film Bronze Lion｜代理商：OGILVY & MATHER FRANKFURT\n\n【背景】SWR 是德國的公共電視台。這支〈Lullaby〉（搖籃曲）是它反對電視暴力的宣導影片，由法蘭克福的奧美（Ogilvy & Mather）製作。\n\n【點子】把哄小孩睡覺的歌，配上最不該在睡前看到的畫面。歌越溫柔，畫面越可怕，父母就越容易意識到，孩子上床前電視播的可能就是這些東西。\n\n【執行】整支片的聲音是英文版搖籃曲〈Lullaby and good night〉，歌詞哄人閉上眼睛、好好休息。畫面則是一個接一個的恐怖片與暴力電影片段：紅髮小丑對著鏡頭招手、舉著武器的鬼娃娃站在夜空下、滿頭插針的怪人直視鏡頭；接著是戰場上重傷的士兵、舉槍的男子、從破門縫裡探頭獰笑的男人，以及好幾張沾滿血的臉。\n\n最後一個鏡頭是嘴邊沾血的男子俯身在錄音機旁，一手隨著音樂輕輕擺動。歌聲結束，黑底白字打出問題：「How much violence do your kids see before they go to sleep?」（你的孩子睡前看了多少暴力？）接著是「SWR Television. Against violence on TV.」（SWR 電視台，反對電視暴力）。\n\n資料來源：\nhttps://www.lovethework.com/en/work/entries/lullaby-428245\nhttps://www.youtube.com/watch?v=imHfjvuBqmk\nhttps://www.dandad.org/awards/professional/2004/tv-cinema-advertising-non-english-language/13405/lullaby/",
+  "tags": "得獎創意案例, 坎城獅子獎, 坎城獅子獎 2004, 坎城, 坎城創意節, Cannes Lions, 坎城案例, 坎城廣告獎, 影片類, Film, 銅獅, Bronze Lion, SWR, 西南德廣播公司, Südwestrundfunk, OGILVY & MATHER FRANKFURT, Ogilvy, 奧美, 媒體, 電視台, TV Station, 公益廣告, PSA, 電視廣告, TVC, 影片, 反暴力, 電視暴力, TV Violence, 兒童保護, 親子, 睡前, 搖籃曲, Lullaby, 恐怖片, Horror, 小丑, Clown, 電影片段, 反差, 驚悚, 德國, Germany, 法蘭克福, 音樂, Music, 布拉姆斯搖籃曲, 聲畫對比, 電影剪輯, 鬼娃娃",
   "category": "行銷案例",
   "references": [
    "https://www.lovethework.com/en/work/entries/lullaby-428245",
@@ -287,10 +287,11 @@
   ],
   "image_url": "https://cdn.filespin.io/api/v1/conversion/77f13242bb5048be99573aa9adf0b479",
   "image_shows": "影片畫面：紅髮小丑在紅色燈光中對鏡頭舉手",
-  "text_source_level": 3,
-  "uncertain": true,
+  "text_source_level": 4,
+  "uncertain": false,
   "needs_audio": false,
-  "note": "缺聲音內容：搜尋摘要稱片中各恐怖角色合唱布拉姆斯搖籃曲（來自 lovethework 活動頁與資料庫網站，打開讀不到或 403），未寫入；請看片確認後補進一句話與讀稿：https://www.youtube.com/watch?v=imHfjvuBqmk 。畫面依官方圖與 YouTube 自動影格（i.ytimg.com/vi/imHfjvuBqmk/hq1–3.jpg）。「公共電視台」為常識性身分說明。已搜爭議：「SWR Lullaby controversy／copyright／plagiarism／withdrawn」，未見相關爭議。"
+  "note": "缺聲音內容：搜尋摘要稱片中各恐怖角色合唱布拉姆斯搖籃曲（來自 lovethework 活動頁與資料庫網站，打開讀不到或 403），未寫入；請看片確認後補進一句話與讀稿：https://www.youtube.com/watch?v=imHfjvuBqmk 。畫面依官方圖與 YouTube 自動影格（i.ytimg.com/vi/imHfjvuBqmk/hq1–3.jpg）。「公共電視台」為常識性身分說明。已搜爭議：「SWR Lullaby controversy／copyright／plagiarism／withdrawn」，未見相關爭議。 2027-01-02 留住件補查：看完全片並轉寫歌詞，確認全片聲音是英文搖籃曲，補上各段畫面與片尾兩張字卡。搜尋摘要稱角色「合唱」搖籃曲，沒有打得開的來源，讀稿只寫歌聲配畫面。",
+  "idea_one_liner_r0": "德國電視台 SWR 反電視暴力：恐怖片角色輪番登場，再問孩子睡前看了多少暴力"
  },
  {
   "id": "ltwm-02804",
